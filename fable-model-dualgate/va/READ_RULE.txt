@@ -1,0 +1,25 @@
+VA READ RULE, fixed at Fri Dec 18 06:20:10 UTC 2026 BEFORE any circuit output of package VA existed (no va_circ_*.json exists at this time;
+not even the regression of item 1 has been started).
+
+Phasor: Z = drain-density carrier phasor of a cell in a slot = VG's / VB's read: least-squares fit (DC + 2 harmonics)
+  on the last whole carrier period inside the plateau of the cell's own window (level n: window offset n S / 3,
+  plateau from +4 to 0.8 S - 4 units), y = Im(Z e^{i w0 t}), absolute time. A continuously pumped cell is read in the
+  window it would have if gated at its level (the latch L: level 0).
+Axis and unit level, per cell type (2/2/2 or single layer) and per pump depth, from VA's OWN noise-free plain row at the
+  same depth on the same grid (source s -> c1 -> c2 -> c3 -> c4, every link 10 dB, phase 270, the source driven in every
+  slot with the 8 bits 1 -1 -1 1 -1 1 1 -1, a '1' = clamp amplitude 0.0197 along the amplified axis 75.6 deg):
+    phi = arg( sum_k b_k Z_s,k )      (b_k = +-1 the source's own bits, Z_s,k the SOURCE cell's phasor in slot k)
+    so that the source reads its own bit;
+    L = Re( Z e^{-i phi} )            for EVERY cell of every circuit at that depth (one rule, no per-cell, per-gate or
+                                       per-level fit, no global sign other than the one fixed by the source);
+    TRUE if L > 0, FALSE if L < 0. L exactly 0, a non-finite L, a missing read or a non-finite (dead) row = WRONG.
+    L1 = median over the 8 slots of |L| of the level-1 cell c1 of that plain row: the unit level. Levels are quoted
+    in units of L1 ("lowest correct level" = min over slots of L x expected sign / L1).
+  Check (not a fit): every cell of the plain row must read the source's bit; any cell that does not is reported.
+  The axis phi and L1 of the 2/2/2 cell at depth p are taken from the plain row in the noise-free half-adder run at p
+  (RM240 for RM240 runs; RM360 runs use their own RM360 plain row) and applied unchanged to every noisy run, the
+  programmable gate and the accumulator at that depth (the accumulator's latch at 0.1555 and its gated cells at their
+  own depth: the axis of the gated cells' depth is used for ALL cells of that circuit). The single-layer cell uses its
+  own plain row at each of its depths.
+Expected values (fixed now, from TASK.md): CARRY = a AND b, SUM = a XOR b at the gates and after every follower;
+  programmable gate G = a OR b if P TRUE, a AND b if P FALSE; accumulator a_{k+1} = a_k XOR b_k from a0.

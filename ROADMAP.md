@@ -104,6 +104,10 @@ DG1–DG5 and TG1–TG5, with G1, L0 and QG1–QG3 as prerequisites (its Table T
 Part IV, a fork in the device (pairs of resonant-tunnelling diodes, no graphene),
 states four gates of its own, RG1–RG4 (its Section 13); RG1 is one pumped pair, and
 their pass thresholds are not yet set.
+Part V, back on graphene with a pump in place of the drift current, states one gate of
+its own, PG1 (its Section 10): a single cell between two gate layers, pumped at 2 THz
+through its lower gates, that rings at 1 THz in one of two phases chosen by a weak input
+and does not ring without the pump. Its pass threshold is not yet set.
 A promoted note proposes re-issuing G1 as G1a (existence) and G1b (a knee
 report) with every convention pinned; adoption is the maintainer's, and Part I's
 repository copy keeps one pre-registered G1 row and records the re-issue as a
