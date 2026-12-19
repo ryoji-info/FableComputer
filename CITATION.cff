@@ -38,8 +38,9 @@ preferred-citation:
     the full revision history live in papers/REVISION-HISTORY.md, and
     papers/ERRATA.md reports any adopted correction not yet in the current deposit
     (three rows outstanding, opened 3 November 2026, on Part I's own citations). For the quantum extension
-    cite Part II, for the ternary-model embedding Part III, and for the RTD-pair
-    parametron, a fork in the device, Part IV (see references).
+    cite Part II, for the ternary-model embedding Part III, for the RTD-pair
+    parametron, a fork in the device, Part IV, and for the pumped graphene cell
+    between two gate layers and its half adder Part V (see references).
 references:
   - type: report
     title: >-
@@ -89,3 +90,21 @@ references:
       results of a circuit model that is not one of the released chains of
       Parts I to III; the model, its listings and the stored runs are
       fable-model-parametron/ in this repository.
+  - type: report
+    title: >-
+      The Fable Computer, Part V: A Half Adder of Pumped Graphene-Plasmon
+      Phase Cells Between Two Gate Layers
+    authors:
+      - family-names: Furui
+        given-names: Ryoji
+    year: 2026
+    month: 12
+    version: v1.0
+    url: https://github.com/ryoji-info/FableComputer/blob/main/papers/Fable-Computer-Part-V.pdf
+    notes: >-
+      Draft, not yet deposited on Zenodo. A graphene-plasmon cell with no drift
+      current, pumped at twice its carrier through gates 2 nm below the sheet;
+      bits are phases. Its claims are results of a one-dimensional cell model
+      that is not one of the released chains of Parts I to III; the two codes
+      of that model, their job files and the stored runs are
+      fable-model-dualgate/ in this repository.

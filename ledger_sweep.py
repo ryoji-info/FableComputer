@@ -56,6 +56,8 @@ DISPOSED_FILE = {
     "papers/Fable-Computer-Part-I.docx": "corrected in the v6.0 revision; docx twin",
     "papers/Fable-Computer-Part-II.pdf": "corrected in the v2.0 revision (July 2026); the repository copy is v2.1 (October 2026), deposited as 10.5281/zenodo.23758729; remaining signature words sit inside correction language",
     "papers/Fable-Computer-Part-II.docx": "corrected in the v2.0 revision; docx twin",
+    "papers/Fable-Computer-Part-V.pdf": "clean: Part V names the 4-ps slot only as the slot at which the timing budget of Part I is not met (its Section 1.3), and MacCormack only as the scheme of its own first code (its Sections 4.2 and A.8)",
+    "papers/Fable-Computer-Part-V.docx": "clean: docx twin of the Part V PDF; the same three places",
     "docs/Fable-Computer-Introduction.pdf": "corrected 2026-07-26 (rev. 4/5 notes); signatures remain in the historical rev. 3 note",
     "docs/Fable-Computer-Introduction.docx": "corrected 2026-07-26 (rev. 4 note); ditto",
     "docs/Fable-Computer-Community-Guidelines.pdf": "corrected 2026-07-26 (rev. 4/5 notes); stale versions remain only inside rev. 3",
@@ -84,6 +86,14 @@ CLEAN_LINE = (
      "clean: the Part III v1.1 block names the released floor's plane as note 2026-08-02 corrects it"),
     ("agents/runs/2026-11-03-review-cui-2021/inputs/gather_results.json", "gate-charge memory of Part I",
      "clean: an agent's note on the gate-charge retention floor (Part I 6.4, hBN tunnelling), not the retired avg16 reading"),
+    ("fable-model-dualgate/ha/ha_engine.py", "MacCormack",
+     "clean: Part V's first code is a MacCormack scheme and names it; not the phantom option of fable-model-chain/solver.py"),
+    ("fable-model-dualgate/MODEL.md", "MacCormack",
+     "clean: describes the MacCormack scheme of Part V's first code (ha/ha_engine.py)"),
+    ("fable-model-dualgate/README.md", "MacCormack",
+     "clean: names the scheme of Part V's first code and its grids MC99 and MC159"),
+    ("fable-model-dualgate/ref/sbg_ref.py", "1-dB compression knee band, same plane",
+     "clean: a reference constant with its plane named (the source plane, on the line above); it feeds only that file's own printed yardsticks, and no result of Part V uses it"),
 )
 
 EXEMPT_DIRS = ("notes",)

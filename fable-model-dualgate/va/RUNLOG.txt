@@ -1,0 +1,29 @@
+START Fri Dec 18 06:17:04 UTC 2026
+Fri Dec 18 06:20:10 UTC 2026 READ_RULE.txt written (before any circuit output)
+2026-12-18T06:21:08Z | python va_cw.py cfg_vacw_D_onset_single_RM240.json -> va_cw_D_onset_single_RM240.json | log cloud_logs/va_cw_D_onset_single_RM240.log | 230 s | exit 0 | JOB DONE
+Fri Dec 18 06:25:38 UTC 2026 D cell onset (VA, RM240, VB method) = 0.1199 (bracket 0.1175 decays -0.00420/unit, 0.1200 grows +0.00018/unit); configs written with va_mk.py 0.1199
+Fri Dec 18 06:31:37 UTC 2026 checkpoint test (cfg_va_CKTEST_*: 2 slots, 17 rows incl. noise; resumed run killed at 40 s with ckpt every 5 s, resumed from block 738 of 6296) = straight run to the last digit (max diff 0.000e+00 of every slot phasor, slot um and umax_run)
+2026-12-18T06:20:18Z | python va_circ.py cfg_va_REG_I1_p0.1407.json -> va_circ_REG_I1_p0.1407.json | log cloud_logs/va_REG_I1_p0.1407.log | 703 s | exit 0 | JOB DONE
+rows 33 | max |dZ| 0.000e+00 (rel 0.000e+00) | max d umax_run 0.000e+00 | max d slot um 0.000e+00 | bad flags differing 0 | nsteps 449334 vs 449334
+2026-12-18T06:25:48Z | python va_circ.py cfg_va_A_n0_p0.1407.json -> va_circ_A_n0_p0.1407.json | log cloud_logs/va_A_n0_p0.1407.log | 1016 s | exit 0 | JOB DONE
+2026-12-18T06:31:24Z | python va_circ.py cfg_va_D_n0_abs.json -> va_circ_D_n0_abs.json | log cloud_logs/va_D_n0_abs.log | 1716 s | exit 0 | JOB DONE
+2026-12-18T06:42:44Z | python va_circ.py cfg_va_A_n0_p0.1259.json -> va_circ_A_n0_p0.1259.json | log cloud_logs/va_A_n0_p0.1259.log | 1057 s | exit 0 | JOB DONE
+2026-12-18T06:32:02Z | python va_circ.py cfg_va_A_th_p0.1555.json -> va_circ_A_th_p0.1555.json | log cloud_logs/va_A_th_p0.1555.log | 2284 s | exit 0 | JOB DONE
+2026-12-18T07:00:21Z | python va_circ.py cfg_va_A_n0_p0.1555.json -> va_circ_A_n0_p0.1555.json | log cloud_logs/va_A_n0_p0.1555.log | 1173 s | exit 0 | JOB DONE
+Fri Dec 18 07:20:45 UTC 2026 lanes re-ordered (time): lane 1 -> ... D_n0_on D_th4_p0.115503 C_n0; lane 3 -> ... A_th_p0.1407_a B_p0.1407 C_th4; A_2th_p0.1407_b (2nd ten rows of twice thermal at 0.1407) dropped for time. Lane bash parents 658, 770 stopped; their running jobs (pid 1443, 1014) continue; RUNLOG lines for those two tags added by hand.
+2026-12-18T07:00:00Z | python va_circ.py cfg_va_A_th_p0.1407_b.json -> va_circ_A_th_p0.1407_b.json | log cloud_logs/va_A_th_p0.1407_b.log | 2707 s | exit 0 | JOB DONE
+2026-12-18T07:10:08Z | python va_circ.py cfg_va_A_2th_p0.1555.json -> va_circ_A_2th_p0.1555.json | log cloud_logs/va_A_2th_p0.1555.log | ~2240 s (line added by hand, parent stopped) | JOB DONE
+2026-12-18T07:17:5xZ | python va_circ.py cfg_va_A_th_p0.1407_a.json -> va_circ_A_th_p0.1407_a.json | log cloud_logs/va_A_th_p0.1407_a.log | 2544 s (line added by hand, parent stopped) | JOB DONE
+Fri Dec 18 08:09:33 UTC 2026 lane 2 extended: D_th4_p0.109086 after A_2th_p0.1407_a
+2026-12-18T07:47:26Z | python va_circ.py cfg_va_D_n0_on.json -> va_circ_D_n0_on.json | log cloud_logs/va_D_n0_on.log | 1681 s | exit 0 | JOB DONE
+2026-12-18T07:45:07Z | python va_circ.py cfg_va_A_th_p0.1259.json -> va_circ_A_th_p0.1259.json | log cloud_logs/va_A_th_p0.1259.log | 2321 s | exit 0 | JOB DONE
+2026-12-18T08:02:26Z | python va_circ.py cfg_va_B_p0.1407.json -> va_circ_B_p0.1407.json | log cloud_logs/va_B_p0.1407.log | 2352 s | exit 0 | JOB DONE
+2026-12-18T08:15:27Z | python va_circ.py cfg_va_D_th4_p0.115503.json -> va_circ_D_th4_p0.115503.json | log cloud_logs/va_D_th4_p0.115503.log | 1640 s | exit 0 | JOB DONE
+2026-12-18T08:23:48Z | python va_circ.py cfg_va_A_2th_p0.1407_a.json -> va_circ_A_2th_p0.1407_a.json | log cloud_logs/va_A_2th_p0.1407_a.log | 2630 s | exit 0 | JOB DONE
+2026-12-18T08:41:38Z | python va_circ.py cfg_va_C_th4.json -> va_circ_C_th4.json | log cloud_logs/va_C_th4.log | 1790 s | exit 0 | JOB DONE
+2026-12-18T08:42:47Z | python va_circ.py cfg_va_C_n0.json -> va_circ_C_n0.json | log cloud_logs/va_C_n0.log | 1943 s | exit 0 | JOB DONE
+Fri Dec 18 09:15:54 UTC 2026 started A_n0_p0.1407_RM360 (item 7) in a free lane
+2026-12-18T09:07:45Z | python va_circ.py cfg_va_D_th4_p0.109086.json -> va_circ_D_th4_p0.109086.json | log cloud_logs/va_D_th4_p0.109086.log | 1705 s | exit 0 | JOB DONE
+2026-12-18T09:15:53Z | python va_circ.py cfg_va_A_n0_p0.1407_RM360.json -> va_circ_A_n0_p0.1407_RM360.json | log cloud_logs/va_A_n0_p0.1407_RM360.log | 1762 s | exit 0 | JOB DONE
+Fri Dec 18 09:45:31 UTC 2026 STAGE 1 CLOSED
+Fri Dec 18 09:48:23 UTC 2026 stage 2 written into study/reports/stage16-va-report.txt; nothing of VA running; hand back
