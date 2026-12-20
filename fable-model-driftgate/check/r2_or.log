@@ -1,0 +1,31 @@
+﻿==== first code ====
+[first ] G09 t_r 42.864: OR axis 357.5 deg c -0.3439 m_O 0.1979 | tune spread 0.0172 F_O 11.52 wrong 0 of 128
+     arm A: '0' |Z| 0.4256 at -132.05 deg (range over slots 0.0002) ; '1' |Z| 0.3521 at  -71.67 deg (range 0.0001) ; |Z1 - Z0| 0.3962
+     arm B: '0' |Z| 0.4256 at -132.05 deg (range over slots 0.0002) ; '1' |Z| 0.3521 at  -71.67 deg (range 0.0001) ; |Z1 - Z0| 0.3962
+           grid\test_G09.json     noise 0.0038: wrong OR 0 of 320, lowest right 0.704, spread 0.0168
+           grid\test_G09.json     noise 0.0076: wrong OR 0 of 160, lowest right 0.489, spread 0.0296
+           post\x1.json           noise 0.0038: wrong OR 0 of 1024, lowest right 0.692, spread 0.0164
+           post\x2.json           noise 0.0076: wrong OR 0 of 1024, lowest right 0.507, spread 0.0313
+[first ] C6 t_r 42.864: OR axis 1.0 deg c -0.4409 m_O 0.2077 | tune spread 0.0156 F_O 13.33 wrong 0 of 128
+     arm A: '0' |Z| 0.5534 at -124.90 deg (range over slots 0.0002) ; '1' |Z| 0.4559 at  -77.40 deg (range 0.0002) ; |Z1 - Z0| 0.4161
+     arm B: '0' |Z| 0.5534 at -124.89 deg (range over slots 0.0002) ; '1' |Z| 0.4559 at  -77.41 deg (range 0.0002) ; |Z1 - Z0| 0.4161
+           e1\test_C6.json        noise 0.0038: wrong OR 0 of 320, lowest right 0.746, spread 0.0163
+           e1\test_C6.json        noise 0.0076: wrong OR 0 of 160, lowest right 0.571, spread 0.0337
+           post\j1.json           noise 0.0038: wrong OR 0 of 1024, lowest right 0.772, spread 0.0158
+           post\j2.json           noise 0.0076: wrong OR 0 of 1024, lowest right 0.525, spread 0.0321
+[first ] G01 t_r 42.864: OR axis 352.5 deg c -0.2185 m_O 0.0906 | tune spread 0.0296 F_O 3.06 wrong 1 of 128
+     arm A: '0' |Z| 0.2950 at -131.60 deg (range over slots 0.0120) ; '1' |Z| 0.2630 at  -86.30 deg (range 0.0033) ; |Z1 - Z0| 0.2169
+     arm B: '0' |Z| 0.2951 at -131.61 deg (range over slots 0.0121) ; '1' |Z| 0.2631 at  -86.31 deg (range 0.0033) ; |Z1 - Z0| 0.2170
+           grid\test_G01.json     noise 0.0038: wrong OR 0 of 320, lowest right 0.040, spread 0.0301
+           grid\test_G01.json     noise 0.0076: wrong OR 3 of 160, lowest right 0.007, spread 0.0563
+==== second code ====
+[second] G09 t_r 42.864: OR axis 355.5 deg c -0.3246 m_O 0.1859 | tune spread 0.0170 F_O 10.96 wrong 0 of 128
+     arm A: '0' |Z| 0.4155 at -132.44 deg (range over slots 0.0006) ; '1' |Z| 0.3472 at  -74.83 deg (range 0.0005) ; |Z1 - Z0| 0.3723
+     arm B: '0' |Z| 0.4153 at -132.45 deg (range over slots 0.0004) ; '1' |Z| 0.3470 at  -74.82 deg (range 0.0004) ; |Z1 - Z0| 0.3723
+           test th: wrong OR 0 of 320, lowest right 0.721, spread 0.0166
+           test th2: wrong OR 0 of 160, lowest right 0.518, spread 0.0314
+[second] G01 t_r 42.864: OR axis 349.5 deg c -0.2060 m_O 0.0847 | tune spread 0.0288 F_O 2.94 wrong 0 of 128
+     arm A: '0' |Z| 0.2861 at -133.41 deg (range over slots 0.0123) ; '1' |Z| 0.2580 at  -89.70 deg (range 0.0035) ; |Z1 - Z0| 0.2042
+     arm B: '0' |Z| 0.2861 at -133.41 deg (range over slots 0.0123) ; '1' |Z| 0.2579 at  -89.56 deg (range 0.0025) ; |Z1 - Z0| 0.2048
+           test th: wrong OR 0 of 320, lowest right 0.098, spread 0.0297
+           test th2: wrong OR 8 of 160, lowest right 0.236, spread 0.0637

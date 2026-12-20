@@ -1,0 +1,9 @@
+﻿drain wave and largest fluid speed, held states, slot 2: first code | second code | difference
+with viscosity    no drift, 0.140, bit 0   wave 0.5145 | 0.4790 | +7.4 %   speed 0.3717 | 0.3078 | +20.8 %   fluid leaves at the source end 48 % of the time
+with viscosity    no drift, 0.140, bit 1   wave 0.5594 | 0.5383 | +3.9 %   speed 0.2943 | 0.2785 | +5.7 %   fluid leaves at the source end 49 % of the time
+with viscosity    final design, bit 0      wave 0.4264 | 0.4161 | +2.5 %   speed 0.3547 | 0.3400 | +4.3 %   fluid leaves at the source end 37 % of the time
+with viscosity    final design, bit 1      wave 0.3520 | 0.3473 | +1.4 %   speed 0.2491 | 0.2460 | +1.2 %   fluid leaves at the source end 37 % of the time
+without viscosity no drift, 0.140, bit 0   wave 0.5528 | 0.5486 | +0.8 %   speed 0.4042 | 0.3975 | +1.7 %   fluid leaves at the source end 47 % of the time
+without viscosity no drift, 0.140, bit 1   wave 0.6875 | 0.6802 | +1.1 %   speed 0.3789 | 0.3792 | -0.1 %   fluid leaves at the source end 47 % of the time
+without viscosity final design, bit 0      wave 0.4013 | 0.3968 | +1.1 %   speed 0.4709 | 0.4499 | +4.7 %   fluid leaves at the source end 37 % of the time
+without viscosity final design, bit 1      wave 0.5324 | 0.5281 | +0.8 %   speed 0.3553 | 0.3556 | -0.1 %   fluid leaves at the source end 43 % of the time

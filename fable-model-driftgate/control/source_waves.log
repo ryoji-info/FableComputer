@@ -1,0 +1,6 @@
+8926 states; largest residual of the cubic 1.2e-14; two waves enter for u > 0, one for u <= 0, in every state
+determinant of the two conditions for u > 0: at least 0.094; of one condition for u <= 0: density 1, pressure less stress at least 0.146
+K 0.424, h 0.69, u -0.36: speeds of the three waves -0.926, -0.066, +0.272
+K 0.424, h 0.69, u -0.30: speeds of the three waves -0.868, -0.050, +0.318
+K 0.424, h 0.69, u +0.00: speeds of the three waves -0.582, +0.000, +0.582
+K 0.424, h 0.69, u +0.20: speeds of the three waves -0.401, +0.030, +0.772

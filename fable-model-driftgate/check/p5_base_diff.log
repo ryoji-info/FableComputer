@@ -1,0 +1,83 @@
+﻿===== first code
+  DIFFERENT: ha_engine.py  (+8 / -2 lines)
+      --- part5
+      +++ study3
+      @@ -107,0 +108,3 @@
+      +NU0 = float(os.environ.get('P6_NU0', NU0))          # Part VI device study: viscosity and stress relaxation set by env (default Part V's)
+      +TAU_EE = float(os.environ.get('P6_TAU_EE', TAU_EE))
+      +EDGE = float(os.environ.get('P6_EDGE', '4.0'))       # Part VI: rise/fall of the slot window in units (default Part V's 4.0)
+      @@ -134 +137 @@
+      -def window(tloc, nslots, S=SLOT, on=0.8, edge=4.0):
+      +def window(tloc, nslots, S=SLOT, on=0.8, edge=EDGE):
+      @@ -170 +173,4 @@
+      -        self.nu0 = float(nu0); self.tau_ee = float(tau_ee); self.pi_bc = pi_bc
+      +        self.nu0 = float(nu0) if np.ndim(nu0) == 0 else None; self.tau_ee = float(tau_ee) if np.ndim(tau_ee) == 0 else None; self.pi_bc = pi_bc
+      +        if np.ndim(tau) > 0 or np.ndim(nu0) > 0 or np.ndim(tau_ee) > 0:     # Part VI map study: material values per row (B,1,1); scalars = unchanged
+      +            rowv = lambda v: torch.tensor(np.broadcast_to(np.asarray(v, dtype=float), (B,)).copy(), dtype=DT, device=DEV).reshape(B, 1, 1)
+      +            self.tau, self.nu0, self.tau_ee = rowv(tau), rowv(nu0), rowv(tau_ee)
+  DIFFERENT: ha_fa_core.py  (+3 / -1 lines)
+      --- part5
+      +++ study3
+      @@ -17 +17,3 @@
+      -assert E.TAU == 3.4359 and E.NU0 == 0.01544 and E.TAU_EE == 0.3356 and E.LU_NM == 576.62
+      +if not (os.environ.get('T2_TAU') or os.environ.get('P6_NU0') or os.environ.get('P6_TAU_EE')):   # Part VI: asserts kept for Part V's case
+      +    assert E.TAU == 3.4359 and E.NU0 == 0.01544 and E.TAU_EE == 0.3356
+      +assert E.LU_NM == 576.62
+  DIFFERENT: ha_run.py  (+23 / -6 lines)
+      --- part5
+      +++ study3
+      @@ -19,0 +20,5 @@
+      +_mat = _job0.get('mat')                                # Part VI: material values in model units {tau, nu0, tau_ee}; absent = Part V's
+      +if _mat:
+      +    os.environ['T2_TAU'] = repr(_mat['tau']); os.environ['P6_NU0'] = repr(_mat['nu0']); os.environ['P6_TAU_EE'] = repr(_mat['tau_ee'])
+      +if _job0.get('edge'):
+      +    os.environ['P6_EDGE'] = repr(_job0['edge'])
+      @@ -22 +27,9 @@
+      -assert E.TAU == 3.4359 and E.NU0 == 0.01544 and E.TAU_EE == 0.3356
+      +_rowmat = bool(_job0.get('rowmat'))                    # Part VI map study: material values and calibration per ROW (row keys mat, cal)
+      +if _rowmat:
+      +    assert not _mat and all(r.get('mat') and r.get('cal') for r in _job0['rows']), 'rowmat job: every row needs its own mat and cal'
+      +elif not _mat:
+      +    assert E.TAU == 3.4359 and E.NU0 == 0.01544 and E.TAU_EE == 0.3356
+      +else:
+      +    assert E.TAU == _mat['tau'] and E.NU0 == _mat['nu0'] and E.TAU_EE == _mat['tau_ee']
+      +    assert _job0.get('cal'), 'a job with other material values needs its own calibration (job key cal)'
+      +assert abs(E.EDGE - _job0.get('edge', 4.0)) < 1e-12
+      @@ -46 +59 @@
+      -            gain[b, l] = 0.0 if loss[l] is None else 10 ** (-loss[l] / 20.0) / P0
+      +            gain[b, l] = 0.0 if loss[l] is None else 10 ** (-loss[l] / 20.0) / (r['cal']['P0'] if _rowmat else P0)
+      @@ -47,0 +61 @@
+      +    axr = [math.radians(r['cal']['axis']) if _rowmat else ax for r in rows]
+      @@ -62 +76 @@
+      -                x[:, b, kc] += bb * amp * w * np.sin(E.W0 * t + ax + math.radians(dphi))
+      +                x[:, b, kc] += bb * amp * w * np.sin(E.W0 * t + axr[b] + math.radians(dphi))
+      @@ -80,0 +95,3 @@
+      +    mkw = dict(nu0=E.NU0, tau_ee=E.TAU_EE)
+      +    if _rowmat:
+      +        mkw = dict(tau=[r['mat']['tau'] for r in rows], nu0=[r['mat']['nu0'] for r in rows], tau_ee=[r['mat']['tau_ee'] for r in rows])
+      @@ -83,2 +100,2 @@
+      -                dec=max(1, npp // 150), noise_rng=job.get('noise_rng', 1234), pi_bc='odd', nu0=E.NU0, tau_ee=E.TAU_EE,
+      -                links=([l[0] for l in links], [l[1] for l in links], delay, gain), koff=koff, penv=penv)
+      +                dec=max(1, npp // 150), noise_rng=job.get('noise_rng', 1234), pi_bc='odd',
+      +                links=([l[0] for l in links], [l[1] for l in links], delay, gain), koff=koff, penv=penv, **mkw)
+      @@ -88 +105 @@
+      -    te = koff[:, :, None] + np.arange(nslots)[None, None, :] * E.SLOT + 0.8 * E.SLOT - 8.0
+      +    te = koff[:, :, None] + np.arange(nslots)[None, None, :] * E.SLOT + 0.8 * E.SLOT - 2.0 * E.EDGE   # Part VI: 8.0 = 2 x edge (Part V: edge 4)
+  identical 7, line ends only 0, different 3
+===== first code ref
+  identical 1, line ends only 0, different 0
+===== second code
+  DIFFERENT: va_h_core.py  (+6 / -0 lines)
+      --- part5
+      +++ study3
+      @@ -218,0 +219,4 @@
+      +    # P6 (study3/phase, BRIEF3 4.1/4.6): mass factor m = sqrt(Hs); force (h/m) d[m K (h - h_ref)]/dx adds
+      +    # h K (h - h_ref) d(ln m)/dx to the force, i.e. -h K (h - h_ref) d(ln m)/dx to the source. Zero where Hs = 1.
+      +    lm = 0.5 * torch.log(Hsg)
+      +    srch = srch - kh * Hm * (Hm - hrh) * (lm[:, 1:] - lm[:, :-1]) / dxc
+      @@ -226,0 +231,2 @@
+      +    lmh = 0.5 * (lm[:, 1:] + lm[:, :-1])                                     # P6 mass factor (see above)
+      +    srcf = srcf - 0.5 * (ka + kb) * hsm * (hsm - 0.5 * (ra + rb)) * (lmh[:, 1:] - lmh[:, :-1]) / dxc
+  identical 83, line ends only 0, different 1
+===== second code ref
+  identical 1, line ends only 0, different 0

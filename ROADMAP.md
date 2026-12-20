@@ -108,6 +108,13 @@ Part V, back on graphene with a pump in place of the drift current, states one g
 its own, PG1 (its Section 10): a single cell between two gate layers, pumped at 2 THz
 through its lower gates, that rings at 1 THz in one of two phases chosen by a weak input
 and does not ring without the pump. Its pass threshold is not yet set.
+Part VI, back on the drift gain of Parts I–III with Part V's segment gates below the
+sheet, states one gate of its own, SG1 (its Section 11), in two steps: a single cell,
+fed with a 1-THz wave through its top gate, whose output wave turns its phase by tens
+of degrees, with little change of its size, when a static voltage is put on the segment
+gate at the source end, first without a drift current and then with one that amplifies
+the wave. Part I's G1 is the prerequisite of the second step. SG1's pass threshold is
+not yet set.
 A promoted note proposes re-issuing G1 as G1a (existence) and G1b (a knee
 report) with every convention pinned; adoption is the maintainer's, and Part I's
 repository copy keeps one pre-registered G1 row and records the re-issue as a

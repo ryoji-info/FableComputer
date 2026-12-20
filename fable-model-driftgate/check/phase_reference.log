@@ -1,0 +1,123 @@
+== first code: SUM axis -2.63, CARRY/OR axis 357.5; margins 0.1980/0.1980/0.1979
+   noise-free, smallest level of SUM / CARRY / OR in units of the margin, against the error phi of the reference (degrees):
+     phi  -20: +0.879 / -0.213 / -0.091
+     phi  -15: +0.932 / +0.097 / +0.166
+     phi  -10: +0.970 / +0.404 / +0.435
+     phi   -5: +0.992 / +0.706 / +0.713
+     phi   -2: +0.999 / +0.883 / +0.885
+     phi   +0: +1.000 / +1.000 / +1.000
+     phi   +2: +0.999 / +0.884 / +0.883
+     phi   +5: +0.992 / +0.708 / +0.701
+     phi  +10: +0.970 / +0.413 / +0.383
+     phi  +15: +0.932 / +0.116 / +0.049
+     phi  +20: +0.879 / -0.179 / -0.299
+     SUM   first wrong without noise at phi = -60.0 and +60.0
+     CARRY first wrong without noise at phi = -16.6 and +17.0
+     OR    first wrong without noise at phi = -18.2 and +15.8
+   sum port, mean phasor for none / one / two ones against the CARRY axis: along [-0.5421 -0.1459  0.2503]  across [-0.6563 -0.6572 -0.6581]
+   stored noisy test rows read with the turned reference, thermal, 320 slots of round 3:
+     phi   +0: wrong 0/0/0 of 320
+     phi   -2: wrong 0/0/0 of 320
+     phi   +2: wrong 0/0/0 of 320
+     phi   -5: wrong 0/0/0 of 320
+     phi   +5: wrong 0/0/0 of 320
+     phi   -8: wrong 0/0/0 of 320
+     phi   +8: wrong 0/0/0 of 320
+     phi  -10: wrong 0/0/0 of 320
+     phi  +10: wrong 0/0/0 of 320
+     phi  -12: wrong 0/0/0 of 320
+     phi  +12: wrong 0/0/1 of 320
+     phi  -15: wrong 0/8/5 of 320
+     phi  +15: wrong 0/15/27 of 320
+     no wrong output from phi = -13.50 to +11.75 (steps of 0.25)
+   stored noisy test rows read with the turned reference, thermal, 1,024 slots of round 2:
+     phi   +0: wrong 0/0/0 of 1024
+     phi   -2: wrong 0/0/0 of 1024
+     phi   +2: wrong 0/0/0 of 1024
+     phi   -5: wrong 0/0/0 of 1024
+     phi   +5: wrong 0/0/0 of 1024
+     phi   -8: wrong 0/0/0 of 1024
+     phi   +8: wrong 0/0/0 of 1024
+     phi  -10: wrong 0/0/0 of 1024
+     phi  +10: wrong 0/0/0 of 1024
+     phi  -12: wrong 0/0/0 of 1024
+     phi  +12: wrong 0/0/3 of 1024
+     phi  -15: wrong 0/29/11 of 1024
+     phi  +15: wrong 0/42/93 of 1024
+     no wrong output from phi = -13.50 to +11.00 (steps of 0.25)
+   stored noisy test rows read with the turned reference, twice thermal, 1,024 slots of round 2:
+     phi   +0: wrong 0/0/0 of 1024
+     phi   -2: wrong 0/0/0 of 1024
+     phi   +2: wrong 0/0/0 of 1024
+     phi   -5: wrong 0/0/0 of 1024
+     phi   +5: wrong 0/0/0 of 1024
+     phi   -8: wrong 0/0/0 of 1024
+     phi   +8: wrong 0/0/2 of 1024
+     phi  -10: wrong 0/0/0 of 1024
+     phi  +10: wrong 0/3/4 of 1024
+     phi  -12: wrong 0/9/5 of 1024
+     phi  +12: wrong 0/23/17 of 1024
+     phi  -15: wrong 0/73/59 of 1024
+     phi  +15: wrong 0/134/103 of 1024
+     no wrong output from phi = -10.25 to +7.50 (steps of 0.25)
+   matched     bit 0: 0.4256 at -132.05 deg (largest distance of a slot from the mean 0.0002); bit 1: 0.3521 at  -71.67 deg (0.0001)
+   1 % longer  bit 0: 0.4112 at -135.89 deg (largest distance of a slot from the mean 0.0003); bit 1: 0.3635 at  -77.28 deg (0.0002)
+   the 1 % longer cell turns bit 0 by -3.83 deg and bit 1 by -5.61 deg, sizes x 0.966 and x 1.032
+   both arms matched     read with the frozen axes: smallest level +1.000 / +1.000 / +1.001
+        axes derived anew: margins 0.1981 / 0.1981 / 0.1981, SUM axis -2.63, CARRY axis 357.5
+   both arms 1 % longer  read with the frozen axes: smallest level +0.908 / +0.700 / +0.793
+        axes derived anew: margins 0.1907 / 0.1907 / 0.1907, SUM axis -10.32, CARRY axis 349.5
+== second code: SUM axis -4.45, CARRY/OR axis 355.5; margins 0.1861/0.1861/0.1858
+   noise-free, smallest level of SUM / CARRY / OR in units of the margin, against the error phi of the reference (degrees):
+     phi  -20: +0.879 / -0.277 / -0.160
+     phi  -15: +0.932 / +0.048 / +0.114
+     phi  -10: +0.969 / +0.371 / +0.400
+     phi   -5: +0.992 / +0.689 / +0.696
+     phi   -2: +0.999 / +0.877 / +0.878
+     phi   +0: +1.000 / +1.000 / +1.000
+     phi   +2: +0.999 / +0.877 / +0.875
+     phi   +5: +0.992 / +0.691 / +0.683
+     phi  +10: +0.970 / +0.378 / +0.347
+     phi  +15: +0.932 / +0.064 / -0.005
+     phi  +20: +0.879 / -0.248 / -0.370
+     SUM   first wrong without noise at phi = -59.9 and +59.9
+     CARRY first wrong without noise at phi = -15.8 and +16.1
+     OR    first wrong without noise at phi = -17.1 and +15.0
+   sum port, mean phasor for none / one / two ones against the CARRY axis: along [-0.5108 -0.1386  0.2337]  across [-0.655  -0.6546 -0.6535]
+   stored noisy test rows read with the turned reference, thermal, 1,024 slots of round 3:
+     phi   +0: wrong 0/0/0 of 1024
+     phi   -2: wrong 0/0/0 of 1024
+     phi   +2: wrong 0/0/0 of 1024
+     phi   -5: wrong 0/0/0 of 1024
+     phi   +5: wrong 0/0/0 of 1024
+     phi   -8: wrong 0/0/0 of 1024
+     phi   +8: wrong 0/0/0 of 1024
+     phi  -10: wrong 0/0/0 of 1024
+     phi  +10: wrong 0/0/0 of 1024
+     phi  -12: wrong 0/0/0 of 1024
+     phi  +12: wrong 0/0/1 of 1024
+     phi  -15: wrong 0/76/32 of 1024
+     phi  +15: wrong 0/138/124 of 1024
+     no wrong output from phi = -12.50 to +11.75 (steps of 0.25)
+   stored noisy test rows read with the turned reference, twice thermal, 1,024 slots of round 3:
+     phi   +0: wrong 0/0/0 of 1024
+     phi   -2: wrong 0/0/0 of 1024
+     phi   +2: wrong 0/0/0 of 1024
+     phi   -5: wrong 0/0/0 of 1024
+     phi   +5: wrong 0/0/0 of 1024
+     phi   -8: wrong 0/0/1 of 1024
+     phi   +8: wrong 0/1/1 of 1024
+     phi  -10: wrong 0/0/3 of 1024
+     phi  +10: wrong 0/2/6 of 1024
+     phi  -12: wrong 0/7/17 of 1024
+     phi  +12: wrong 0/37/34 of 1024
+     phi  -15: wrong 0/88/120 of 1024
+     phi  +15: wrong 0/190/132 of 1024
+     no wrong output from phi = -7.25 to +7.25 (steps of 0.25)
+   matched     bit 0: 0.4153 at -132.45 deg (largest distance of a slot from the mean 0.0004); bit 1: 0.3470 at  -74.82 deg (0.0004)
+   1 % longer  bit 0: 0.4017 at -136.67 deg (largest distance of a slot from the mean 0.0004); bit 1: 0.3573 at  -80.31 deg (0.0004)
+   the 1 % longer cell turns bit 0 by -4.21 deg and bit 1 by -5.49 deg, sizes x 0.967 and x 1.030
+   both arms matched     read with the frozen axes: smallest level +1.000 / +1.000 / +1.001
+        axes derived anew: margins 0.1862 / 0.1862 / 0.1862, SUM axis -4.39, CARRY axis 355.5
+   both arms 1 % longer  read with the frozen axes: smallest level +0.920 / +0.686 / +0.767
+        axes derived anew: margins 0.1803 / 0.1803 / 0.1803, SUM axis -12.27, CARRY axis 347.5

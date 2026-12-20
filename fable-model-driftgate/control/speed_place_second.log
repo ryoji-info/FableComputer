@@ -1,0 +1,14 @@
+﻿second code, 240 cells, no drift, 0.060, bit 0   largest speed 0.1821 at   0.7 nm,  19.2 units into slot 0; drain wave 0.2680
+second code, 240 cells, no drift, 0.060, bit 1   largest speed 0.1327 at 149.7 nm,  25.1 units into slot 0; drain wave 0.2600
+second code, 240 cells, no drift, 0.140, bit 0   largest speed 0.3078 at   0.7 nm,  11.0 units into slot 0; drain wave 0.4790
+second code, 240 cells, no drift, 0.140, bit 1   largest speed 0.2785 at 161.6 nm,  41.6 units into slot 0; drain wave 0.5383
+second code, 240 cells, final design, bit 0      largest speed 0.3400 at 127.3 nm,  17.8 units into slot 0; drain wave 0.4161
+second code, 240 cells, final design, bit 1      largest speed 0.2460 at 157.1 nm,  37.2 units into slot 0; drain wave 0.3473
+   261 s
+second code, 480 cells, no drift, 0.060, bit 0   largest speed 0.1827 at   0.4 nm,  21.3 units into slot 1; drain wave 0.2673
+second code, 480 cells, no drift, 0.060, bit 1   largest speed 0.1317 at 148.5 nm,  21.0 units into slot 0; drain wave 0.2567
+second code, 480 cells, no drift, 0.140, bit 0   largest speed 0.3081 at   0.4 nm,  11.0 units into slot 0; drain wave 0.4779
+second code, 480 cells, no drift, 0.140, bit 1   largest speed 0.2782 at 161.2 nm,  41.6 units into slot 0; drain wave 0.5340
+second code, 480 cells, final design, bit 0      largest speed 0.3408 at 127.0 nm,  17.8 units into slot 0; drain wave 0.4172
+second code, 480 cells, final design, bit 1      largest speed 0.2444 at 156.0 nm,  33.2 units into slot 0; drain wave 0.3430
+   560 s

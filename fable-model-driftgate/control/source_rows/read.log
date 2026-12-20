@@ -1,0 +1,90 @@
+
+first code, final design:   both conditions at all times (stored rows)  |  only the density while fluid flows out  |  only the pressure while it flows out
+  read end                       42.864                 | 42.864                 | 42.864
+  sizes of bit 0 and bit 1       0.4256 / 0.3521        | 0.4300 / 0.3589        | 0.4255 / 0.3508
+  phase between them (degrees)   60.38                  | 59.96                  | 59.93
+  wave for unequal bits          0.3962                 | 0.3990                 | 0.3931
+  margins SUM / CARRY / OR       0.1980 / 0.1980 / 0.1979 | 0.1994 / 0.1994 / 0.1993 | 0.1965 / 0.1965 / 0.1964
+  F on the tuning rows           11.96 / 11.53 / 11.52  | 11.90 / 11.43 / 11.41  | 11.95 / 11.52 / 11.50
+  wrong of 128 tuning slots      0/0/0                  | 0/0/0                  | 0/0/0
+  fluid speed without noise      0.3574                 | 0.3606                 | 0.3558
+  fluid speed, tuning rows       0.3687                 | 0.3723                 | 0.3669
+  test rows, 1 x thermal,  320 slots: wrong 0/0/0; F 11.72 / 11.83 / 11.82; lowest right 0.74 / 0.76 / 0.76; speed 0.3765 | wrong 0/0/0; F 11.63 / 11.76 / 11.74; lowest right 0.73 / 0.76 / 0.76; speed 0.3812 | wrong 0/0/0; F 11.72 / 11.83 / 11.81; lowest right 0.74 / 0.76 / 0.76; speed 0.3745
+  test rows, 2 x thermal,  160 slots: wrong 0/0/0; F 6.47 / 6.28 / 6.27; lowest right 0.61 / 0.70 / 0.42; speed 0.3878 | wrong 0/0/0; F 6.41 / 6.23 / 6.21; lowest right 0.60 / 0.70 / 0.41; speed 0.3918 | wrong 0/0/0; F 6.47 / 6.28 / 6.26; lowest right 0.60 / 0.69 / 0.41; speed 0.3857
+  test rows, 3 x thermal,  512 slots: wrong 0/0/0; F 4.05 / 3.95 / 3.94; lowest right 0.10 / 0.12 / 0.19; speed 0.4110 | wrong 0/0/0; F 4.02 / 3.91 / 3.91; lowest right 0.09 / 0.12 / 0.17; speed 0.4159 | wrong 0/0/0; F 4.05 / 3.95 / 3.94; lowest right 0.10 / 0.12 / 0.18; speed 0.4083
+  test rows, 4 x thermal,  512 slots: wrong 1/3/0; F 3.07 / 3.05 / 3.05; lowest right 0.00 / 0.12 / 0.11; speed 0.4336 | wrong 2/3/0; F 3.05 / 3.03 / 3.03; lowest right 0.04 / 0.13 / 0.10; speed 0.4391 | wrong 1/3/0; F 3.07 / 3.05 / 3.05; lowest right 0.01 / 0.12 / 0.11; speed 0.4302
+
+first code, control without drift, clock 0.140:   both conditions at all times (stored rows)  |  only the density while fluid flows out  |  only the pressure while it flows out
+  read end                       38.864                 | 38.864                 | 38.864
+  sizes of bit 0 and bit 1       0.5145 / 0.5594        | 0.5185 / 0.5648        | 0.5092 / 0.5551
+  phase between them (degrees)   31.27                  | 31.17                  | 31.09
+  wave for unequal bits          0.2926                 | 0.2945                 | 0.2887
+  margins SUM / CARRY / OR       0.1463 / 0.1463 / 0.1463 | 0.1472 / 0.1472 / 0.1472 | 0.1443 / 0.1443 / 0.1443
+  F on the tuning rows           16.73 / 14.63 / 14.63  | 16.65 / 14.55 / 14.55  | 16.70 / 14.56 / 14.56
+  wrong of 128 tuning slots      0/0/0                  | 0/0/0                  | 0/0/0
+  fluid speed without noise      0.3730                 | 0.3907                 | 0.3635
+  fluid speed, tuning rows       0.3851                 | 0.4039                 | 0.3744
+  test rows, 1 x thermal,  320 slots: wrong 0/0/0; F 15.33 / 15.68 / 15.68; lowest right 0.81 / 0.82 / 0.83; speed 0.3895 | wrong 0/0/0; F 15.23 / 15.56 / 15.56; lowest right 0.81 / 0.82 / 0.83; speed 0.4088 | wrong 0/0/0; F 15.29 / 15.61 / 15.61; lowest right 0.81 / 0.82 / 0.83; speed 0.3783
+  test rows, 2 x thermal,  160 slots: wrong 0/0/0; F 7.31 / 7.32 / 7.32; lowest right 0.64 / 0.66 / 0.60; speed 0.4039 | wrong 0/0/0; F 7.26 / 7.28 / 7.28; lowest right 0.64 / 0.66 / 0.60; speed 0.4248 | wrong 0/0/0; F 7.27 / 7.29 / 7.29; lowest right 0.64 / 0.66 / 0.60; speed 0.3910
+  test rows, 3 x thermal,  512 slots: wrong 0/0/0; F 5.27 / 5.22 / 5.22; lowest right 0.40 / 0.49 / 0.40; speed 0.4184 | wrong 0/0/0; F 5.24 / 5.19 / 5.19; lowest right 0.39 / 0.48 / 0.39; speed 0.4404 | wrong 0/0/0; F 5.25 / 5.20 / 5.20; lowest right 0.40 / 0.48 / 0.40; speed 0.4035
+  test rows, 4 x thermal,  512 slots: wrong 0/0/0; F 3.75 / 3.83 / 3.83; lowest right 0.01 / 0.34 / 0.14; speed 0.4386 | wrong 1/0/0; F 3.73 / 3.81 / 3.81; lowest right 0.30 / 0.33 / 0.14; speed 0.4628 | wrong 0/0/0; F 3.74 / 3.82 / 3.82; lowest right 0.01 / 0.34 / 0.14; speed 0.4209
+
+first code, control without drift, clock 0.120:   both conditions at all times (stored rows)  |  only the density while fluid flows out
+  read end                       38.864                 | 38.864
+  sizes of bit 0 and bit 1       0.4677 / 0.4970        | 0.4717 / 0.5027
+  phase between them (degrees)   33.30                  | 33.18
+  wave for unequal bits          0.2778                 | 0.2798
+  margins SUM / CARRY / OR       0.1389 / 0.1389 / 0.1389 | 0.1399 / 0.1399 / 0.1399
+  F on the tuning rows           13.97 / 13.92 / 13.92  | 13.95 / 13.82 / 13.82
+  wrong of 128 tuning slots      0/0/0                  | 0/0/0
+  fluid speed without noise      0.3336                 | 0.3482
+  fluid speed, tuning rows       0.3464                 | 0.3617
+  test rows, 1 x thermal,  320 slots: not run | wrong 0/0/0; F 13.55 / 13.83 / 13.83; lowest right 0.79 / 0.79 / 0.81; speed 0.3646
+  test rows, 2 x thermal,  160 slots: not run | wrong 0/0/0; F 6.43 / 6.45 / 6.45; lowest right 0.58 / 0.61 / 0.55; speed 0.3805
+  test rows, 3 x thermal,  512 slots: not run | wrong 0/0/0; F 4.65 / 4.59 / 4.59; lowest right 0.32 / 0.43 / 0.31; speed 0.3977
+  test rows, 4 x thermal,  512 slots: not run | wrong 1/0/0; F 3.32 / 3.40 / 3.40; lowest right 0.22 / 0.23 / 0.02; speed 0.4204
+
+second code, final design:   both conditions at all times (stored rows)  |  only the density while fluid flows out  |  only the pressure while it flows out
+  read end                       42.864                 | 42.864                 | 42.864
+  sizes of bit 0 and bit 1       0.4153 / 0.3470        | 0.4210 / 0.3567        | 0.4193 / 0.3503
+  phase between them (degrees)   57.63                  | 59.75                  | 58.81
+  wave for unequal bits          0.3723                 | 0.3914                 | 0.3826
+  margins SUM / CARRY / OR       0.1861 / 0.1861 / 0.1858 | 0.1955 / 0.1956 / 0.1954 | 0.1912 / 0.1912 / 0.1911
+  F on the tuning rows           12.22 / 10.97 / 10.96  | 12.04 / 10.89 / 10.86  | 12.12 / 10.93 / 10.92
+  wrong of 128 tuning slots      0/0/0                  | 0/0/0                  | 0/0/0
+  fluid speed without noise      0.3413                 | 0.3558                 | 0.3497
+  fluid speed, tuning rows       0.3550                 | 0.3706                 | 0.3640
+  test rows, 1 x thermal, 1024 slots: wrong 0/0/0; F 11.82 / 12.06 / 12.04; lowest right 0.72 / 0.77 / 0.75; speed 0.3572 | wrong 0/0/0; F 11.71 / 11.94 / 11.92; lowest right 0.70 / 0.77 / 0.76; speed 0.3744 | wrong 0/0/0; F 11.76 / 12.00 / 11.98; lowest right 0.71 / 0.77 / 0.75; speed 0.3677
+  test rows, 2 x thermal, 1024 slots: wrong 0/0/0; F 5.57 / 6.16 / 6.15; lowest right 0.44 / 0.47 / 0.44; speed 0.3748 | wrong 0/0/0; F 5.49 / 6.08 / 6.07; lowest right 0.42 / 0.49 / 0.44; speed 0.3960 | wrong 0/0/0; F 5.52 / 6.11 / 6.11; lowest right 0.43 / 0.48 / 0.43; speed 0.3877
+  test rows, 3 x thermal,  512 slots: wrong 1/0/0; F 3.87 / 3.65 / 3.65; lowest right 0.20 / 0.24 / 0.11; speed 0.3831 | wrong 1/0/0; F 3.84 / 3.63 / 3.63; lowest right 0.21 / 0.26 / 0.10; speed 0.4043 | wrong 1/0/0; F 3.86 / 3.64 / 3.64; lowest right 0.21 / 0.25 / 0.11; speed 0.3967
+  test rows, 4 x thermal,  512 slots: wrong 2/0/3; F 2.99 / 2.93 / 2.93; lowest right 0.01 / 0.24 / 0.09; speed 0.4021 | wrong 4/0/3; F 2.94 / 2.89 / 2.88; lowest right 0.05 / 0.25 / 0.07; speed 0.4314 | wrong 2/0/3; F 2.97 / 2.91 / 2.91; lowest right 0.01 / 0.24 / 0.08; speed 0.4214
+
+second code, control without drift, clock 0.140:   both conditions at all times (stored rows)  |  only the density while fluid flows out  |  only the pressure while it flows out
+  read end                       42.864                 | 42.864                 | 42.864
+  sizes of bit 0 and bit 1       0.4787 / 0.5376        | 0.5156 / 0.5631        | 0.5065 / 0.5546
+  phase between them (degrees)   29.66                  | 30.92                  | 30.65
+  wave for unequal bits          0.2663                 | 0.2912                 | 0.2843
+  margins SUM / CARRY / OR       0.1330 / 0.1329 / 0.1328 | 0.1455 / 0.1453 / 0.1451 | 0.1419 / 0.1418 / 0.1417
+  F on the tuning rows           15.06 / 15.57 / 15.55  | 15.11 / 15.54 / 15.51  | 15.21 / 15.55 / 15.54
+  wrong of 128 tuning slots      0/0/0                  | 0/0/0                  | 0/0/0
+  fluid speed without noise      0.3075                 | 0.3862                 | 0.3601
+  fluid speed, tuning rows       0.3182                 | 0.4048                 | 0.3763
+  test rows, 1 x thermal, 1024 slots: wrong 0/0/0; F 14.79 / 15.06 / 15.04; lowest right 0.73 / 0.78 / 0.78; speed 0.3183 | wrong 0/0/0; F 14.88 / 15.14 / 15.12; lowest right 0.74 / 0.78 / 0.80; speed 0.4065 | wrong 0/0/0; F 14.82 / 15.07 / 15.06; lowest right 0.73 / 0.78 / 0.79; speed 0.3769
+  test rows, 2 x thermal, 1024 slots: wrong 0/0/0; F 7.19 / 7.34 / 7.33; lowest right 0.52 / 0.56 / 0.55; speed 0.3261 | wrong 0/0/0; F 7.22 / 7.38 / 7.37; lowest right 0.53 / 0.55 / 0.56; speed 0.4200 | wrong 0/0/0; F 7.19 / 7.35 / 7.34; lowest right 0.53 / 0.56 / 0.56; speed 0.3886
+  test rows, 3 x thermal,  512 slots: wrong 0/0/0; F 4.91 / 4.89 / 4.89; lowest right 0.46 / 0.55 / 0.34; speed 0.3362 | wrong 0/0/0; F 4.95 / 4.88 / 4.88; lowest right 0.48 / 0.55 / 0.36; speed 0.4401 | wrong 0/0/0; F 4.93 / 4.87 / 4.87; lowest right 0.47 / 0.54 / 0.35; speed 0.4036
+  test rows, 4 x thermal,  512 slots: wrong 0/0/0; F 3.98 / 3.84 / 3.84; lowest right 0.26 / 0.25 / 0.12; speed 0.3435 | wrong 0/0/0; F 4.00 / 3.83 / 3.82; lowest right 0.25 / 0.25 / 0.10; speed 0.4596 | wrong 0/0/0; F 3.98 / 3.81 / 3.81; lowest right 0.25 / 0.25 / 0.10; speed 0.4195
+
+second code, control without drift, clock 0.120:   both conditions at all times (stored rows)  |  only the density while fluid flows out
+  read end                       38.864                 | 38.864
+  sizes of bit 0 and bit 1       0.4374 / 0.4799        | 0.4695 / 0.5014
+  phase between them (degrees)   31.71                  | 32.91
+  wave for unequal bits          0.2539                 | 0.2767
+  margins SUM / CARRY / OR       0.1269 / 0.1266 / 0.1268 | 0.1383 / 0.1380 / 0.1381
+  F on the tuning rows           13.45 / 13.02 / 13.05  | 13.68 / 13.27 / 13.28
+  wrong of 128 tuning slots      0/0/0                  | 0/0/0
+  fluid speed without noise      0.2836                 | 0.3441
+  fluid speed, tuning rows       0.2917                 | 0.3561
+  test rows, 1 x thermal, 1024 slots: not run | wrong 0/0/0; F 13.26 / 13.23 / 13.24; lowest right 0.73 / 0.78 / 0.76; speed 0.3651
+  test rows, 2 x thermal, 1024 slots: not run | wrong 0/0/0; F 6.50 / 6.79 / 6.79; lowest right 0.49 / 0.48 / 0.41; speed 0.3776
+  test rows, 3 x thermal,  512 slots: not run | wrong 0/0/0; F 4.28 / 4.36 / 4.36; lowest right 0.25 / 0.45 / 0.42; speed 0.3962
+  test rows, 4 x thermal,  512 slots: not run | wrong 0/0/1; F 3.45 / 3.30 / 3.30; lowest right 0.12 / 0.08 / 0.23; speed 0.4179

@@ -1,0 +1,24 @@
+﻿first  code, both    ,  99 cells, no drift, 0.140, bit 0   wave 0.5145 at -125.09 deg, largest speed 0.3717
+first  code, both    ,  99 cells, no drift, 0.140, bit 1   wave 0.5594 at  -93.82 deg, largest speed 0.2943
+first  code, both    ,  99 cells, final design, bit 0      wave 0.4264 at -132.17 deg, largest speed 0.3547
+first  code, both    ,  99 cells, final design, bit 1      wave 0.3520 at  -71.70 deg, largest speed 0.2491
+first  code, density ,  99 cells, no drift, 0.140, bit 0   wave 0.5185 at -123.93 deg, largest speed 0.3893
+first  code, density ,  99 cells, no drift, 0.140, bit 1   wave 0.5648 at  -92.76 deg, largest speed 0.2998
+first  code, density ,  99 cells, final design, bit 0      wave 0.4307 at -131.12 deg, largest speed 0.3579
+first  code, density ,  99 cells, final design, bit 1      wave 0.3588 at  -71.11 deg, largest speed 0.2536
+first  code, pressure,  99 cells, no drift, 0.140, bit 0   wave 0.5092 at -124.89 deg, largest speed 0.3623
+first  code, pressure,  99 cells, no drift, 0.140, bit 1   wave 0.5551 at  -93.80 deg, largest speed 0.2919
+first  code, pressure,  99 cells, final design, bit 0      wave 0.4262 at -131.74 deg, largest speed 0.3532
+first  code, pressure,  99 cells, final design, bit 1      wave 0.3507 at  -71.75 deg, largest speed 0.2483
+first  code, density , 199 cells, no drift, 0.140, bit 0   wave 0.5168 at -123.87 deg, largest speed 0.3879
+first  code, density , 199 cells, no drift, 0.140, bit 1   wave 0.5617 at  -92.77 deg, largest speed 0.2978
+first  code, density , 199 cells, final design, bit 0      wave 0.4277 at -130.66 deg, largest speed 0.3559
+first  code, density , 199 cells, final design, bit 1      wave 0.3542 at  -70.86 deg, largest speed 0.2521
+first  code, pressure, 199 cells, no drift, 0.140, bit 0   wave 0.5078 at -124.72 deg, largest speed 0.3615
+first  code, pressure, 199 cells, no drift, 0.140, bit 1   wave 0.5527 at  -93.74 deg, largest speed 0.2910
+first  code, pressure, 199 cells, final design, bit 0      wave 0.4245 at -131.30 deg, largest speed 0.3512
+first  code, pressure, 199 cells, final design, bit 1      wave 0.3468 at  -71.59 deg, largest speed 0.2470
+first  code, density , 399 cells, no drift, 0.140, bit 0   wave 0.5160 at -123.89 deg, largest speed 0.3867
+first  code, density , 399 cells, no drift, 0.140, bit 1   wave 0.5602 at  -92.62 deg, largest speed 0.2974
+first  code, density , 399 cells, final design, bit 0      wave 0.4256 at -130.54 deg, largest speed 0.3551
+first  code, density , 399 cells, final design, bit 1      wave 0.3521 at  -70.68 deg, largest speed 0.2513
