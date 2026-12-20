@@ -1,0 +1,19 @@
+﻿slot 58.581193853837874 tc 54.0 te 6.0 dt 0.0011862835255587157
+W1 max 1.0
+edge 0 -> 1 centred at t = 112.58119385383787
+  t - centre =  -4.000: source-gate level in the code -0.20000   raised cosine of BRIEF4 -0.20000   difference +0.00000
+  t - centre =  -3.500: source-gate level in the code -0.20000   raised cosine of BRIEF4 -0.20000   difference +0.00000
+  t - centre =  -3.000: source-gate level in the code -0.20000   raised cosine of BRIEF4 -0.20000   difference +0.00000
+  t - centre =  -2.500: source-gate level in the code -0.20000   raised cosine of BRIEF4 -0.18978   difference -0.01022
+  t - centre =  -2.000: source-gate level in the code -0.20000   raised cosine of BRIEF4 -0.15981   difference -0.04019
+  t - centre =  -1.000: source-gate level in the code -0.20000   raised cosine of BRIEF4 -0.05000   difference -0.15000
+  t - centre =  -0.100: source-gate level in the code -0.20000   raised cosine of BRIEF4 +0.08430   difference -0.28430
+  t - centre =  -0.001: source-gate level in the code -0.20000   raised cosine of BRIEF4 +0.09984   difference -0.29984
+  t - centre =  +0.000: source-gate level in the code +0.10000   raised cosine of BRIEF4 +0.10000   difference +0.00000
+  t - centre =  +0.001: source-gate level in the code +0.10016   raised cosine of BRIEF4 +0.10016   difference +0.00000
+  t - centre =  +0.100: source-gate level in the code +0.11570   raised cosine of BRIEF4 +0.11570   difference -0.00000
+  t - centre =  +1.000: source-gate level in the code +0.25000   raised cosine of BRIEF4 +0.25000   difference +0.00000
+  t - centre =  +2.000: source-gate level in the code +0.35981   raised cosine of BRIEF4 +0.35981   difference +0.00000
+  t - centre =  +2.900: source-gate level in the code +0.39959   raised cosine of BRIEF4 +0.39959   difference +0.00000
+  t - centre =  +3.000: source-gate level in the code +0.40000   raised cosine of BRIEF4 +0.40000   difference +0.00000
+  t - centre =  +3.500: source-gate level in the code +0.40000   raised cosine of BRIEF4 +0.40000   difference +0.00000

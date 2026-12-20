@@ -1,0 +1,11 @@
+bias 0.0: answers 5.038 and 4.399 per unit of clock, 35.9 degrees apart, SUM level 2.968
+   source-side level +0.02            bit 0 +1.26 deg +0.16 dB, bit 1 +0.62 deg -0.16 dB; share of the SUM level 0.0489, 0.0310; 10 % at 0.0409
+   drain-side level +0.02             bit 0 -0.33 deg -0.02 dB, bit 1 -0.37 deg +0.01 dB; share of the SUM level 0.0106, 0.0098; 10 % at 0.1879
+   whole cell 1 % longer              bit 0 -4.02 deg -0.07 dB, bit 1 -3.74 deg +0.33 dB; share of the SUM level 0.1194, 0.1140; 10 % at 0.0084
+   source-side S stretch 1 % longer   bit 0 -1.69 deg -0.03 dB, bit 1 -1.39 deg +0.14 dB; share of the SUM level 0.0502, 0.0430; 10 % at 0.0199
+bias 0.5: answers 11.280 and 5.940 per unit of clock, 59.7 degrees apart, SUM level 9.739
+   source-side level +0.02            bit 0 +3.02 deg +0.25 dB, bit 1 +0.31 deg -0.25 dB; share of the SUM level 0.0702, 0.0178; 10 % at 0.0285
+   drain-side level +0.02             bit 0 -0.40 deg -0.05 dB, bit 1 -0.30 deg +0.01 dB; share of the SUM level 0.0108, 0.0033; 10 % at 0.1848
+   whole cell 1 % longer              bit 0 -6.46 deg -0.85 dB, bit 1 -5.00 deg +0.43 dB; share of the SUM level 0.1646, 0.0628; 10 % at 0.0061
+   source-side S stretch 1 % longer   bit 0 -2.88 deg -0.37 dB, bit 1 -1.78 deg +0.18 dB; share of the SUM level 0.0748, 0.0228; 10 % at 0.0134
+   bias +2 %                          bit 0 -0.95 deg +0.15 dB, bit 1 +0.23 deg +0.07 dB; share of the SUM level 0.0283, 0.0055; 10 % at 0.0706

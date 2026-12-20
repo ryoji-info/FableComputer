@@ -1,0 +1,15 @@
+﻿G1 viscous, linear check: J_th = 0.118759; |H|(J = 0) = 5.2875
+  bias 0.0 J_th: |H| =  5.2875  regenerative gain  +0.00 dB  free decay rate -0.18916 per unit  (time constant   5.29 units =  1.31 ps)  slowest wave 1.401 v_F
+  bias 0.3 J_th: |H| =  7.6895  regenerative gain  +3.25 dB  free decay rate -0.13164 per unit  (time constant   7.60 units =  1.88 ps)  slowest wave 1.318 v_F
+  bias 0.5 J_th: |H| = 10.8316  regenerative gain  +6.23 dB  free decay rate -0.09342 per unit  (time constant  10.70 units =  2.65 ps)  slowest wave 1.262 v_F
+  bias 0.6 J_th: |H| = 13.3991  regenerative gain  +8.08 dB  free decay rate -0.07443 per unit  (time constant  13.43 units =  3.32 ps)  slowest wave 1.235 v_F
+  bias 0.7 J_th: |H| = 17.0065  regenerative gain +10.15 dB  free decay rate -0.05557 per unit  (time constant  18.00 units =  4.45 ps)  slowest wave 1.207 v_F
+  bias 0.8 J_th: |H| = 21.2883  regenerative gain +12.10 dB  free decay rate -0.03685 per unit  (time constant  27.13 units =  6.71 ps)  slowest wave 1.179 v_F
+final design: bias 0.5 J_th, source-side levels -0.20 / +0.40
+  bit 0: |H| = 11.1052 (+0.22 dB against the unshifted cell), phase +37.52 deg against the unshifted cell, free decay rate -0.06441
+  bit 1: |H| = 7.0969 (-3.67 dB against the unshifted cell), phase -34.20 deg against the unshifted cell, free decay rate -0.12576
+  bit 1 against bit 0: -71.71 deg; |H1 - H0| = 11.1461; |H0| + |H1| = 18.2021; ||H0| - |H1|| = 4.0083
+alternative: bias 0.6 J_th, source-side levels -0.05 / +0.40
+  bit 0: |H| = 13.9578 (+0.35 dB against the unshifted cell), phase +10.55 deg against the unshifted cell, free decay rate -0.06718
+  bit 1: |H| = 7.8769 (-4.61 dB against the unshifted cell), phase -40.33 deg against the unshifted cell, free decay rate -0.11310
+  bit 1 against bit 0: -50.88 deg; |H1 - H0| = 10.8688; |H0| + |H1| = 21.8347; ||H0| - |H1|| = 6.0809

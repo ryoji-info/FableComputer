@@ -1,0 +1,33 @@
+﻿D1 frozen: t_r 42.864  thS   -2.63 cS 0.1981 mS 0.1980 | thC  357.5 cC +0.0523 mC 0.1980 | thO  357.5 cO -0.3439 mO 0.1979
+A1E3: frozen noise-free wrong [0, 0, 0] lowest right [0.999, 1.0, 1.0] resid 0.0002 | anew m 0.1979/0.1980/0.1980 | own rule t_r 38.864 F 12.25/11.22/11.21 | umax nf 0.358 th 0.369
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.735/0.773/0.814 | spread 0.0179/0.0178/0.0178 | F 11.09/11.11/11.11
+A1EH: frozen noise-free wrong [0, 0, 0] lowest right [0.999, 0.999, 1.0] resid 0.0002 | anew m 0.1979/0.1980/0.1980 | own rule t_r 38.864 F 12.36/12.57/12.56 | umax nf 0.372 th 0.376
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.731/0.820/0.829 | spread 0.0159/0.0165/0.0165 | F 12.42/12.01/12.00
+A2i: frozen noise-free wrong [0, 0, 0] lowest right [0.96, 0.999, 0.96] resid 0.0174 | anew m 0.1938/0.1980/0.1979 | own rule t_r 38.864 F 11.43/12.07/12.06 | umax nf 0.364 th 0.375
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.747/0.833/0.771 | spread 0.0177/0.0170/0.0170 | F 11.18/11.64/11.63
+A2ii: frozen noise-free wrong [0, 0, 0] lowest right [0.902, 0.926, 0.829] resid 0.0003 | anew m 0.1885/0.1885/0.1884 | own rule t_r 38.864 F 11.98/11.70/11.70 | umax nf 0.341 th 0.356
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.683/0.690/0.686 | spread 0.0219/0.0234/0.0234 | F 9.06/8.46/8.45
+A2iii: frozen noise-free wrong [0, 0, 0] lowest right [1.0, 0.995, 0.919] resid 0.0002 | anew m 0.2058/0.2058/0.2057 | own rule t_r 42.864 F 14.98/12.64/12.64 | umax nf 0.371 th 0.383
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.802/0.821/0.688 | spread 0.0158/0.0270/0.0270 | F 12.56/7.33/7.33
+A2iv: frozen noise-free wrong [0, 0, 0] lowest right [0.974, 0.996, 0.975] resid 0.0053 | anew m 0.1959/0.1980/0.1979 | own rule t_r 38.864 F 12.58/12.43/12.42 | umax nf 0.362 th 0.372
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.774/0.789/0.823 | spread 0.0174/0.0175/0.0175 | F 11.35/11.30/11.30
+A2v: frozen noise-free wrong [0, 0, 0] lowest right [0.981, 0.981, 0.981] resid 0.0142 | anew m 0.1945/0.1978/0.1978 | own rule t_r 38.864 F 12.51/11.95/11.89 | umax nf 0.357 th 0.371
+      frozen axes, 8 thermal           wrong S/C/O 0/0/0 of 128 | lowest right 0.755/0.765/0.699 | spread 0.0157/0.0176/0.0176 | F 12.58/11.28/11.28
+R5 x 0.5 (read ends [19.432, 21.432, 23.432, 25.432, 27.432]): t_r 25.432  thS    0.24 cS 0.1923 mS 0.1874 | thC    1.5 cC +0.0851 mC 0.1867 | thO    8.0 cO -0.3778 mO 0.1672
+      8 thermal                        wrong S/C/O 0/0/0 of 128 | lowest right 0.736/0.840/0.763 | spread 0.0159/0.0158/0.0156 | F 11.82/11.80/10.75 | umax 0.3716
+R5 x 0.75 (read ends [29.147999999999996, 32.147999999999996, 35.147999999999996, 38.147999999999996, 41.147999999999996]): t_r 29.147999999999996  thS   -1.67 cS 0.1976 mS 0.1947 | thC  358.0 cC +0.0437 mC 0.1957 | thO  359.0 cO -0.3636 mO 0.1946
+      8 thermal                        wrong S/C/O 0/0/0 of 128 | lowest right 0.801/0.825/0.794 | spread 0.0158/0.0147/0.0146 | F 12.29/13.32/13.31 | umax 0.3719
+R5 x 1.5 (read ends [58.29599999999999, 64.29599999999999, 70.29599999999999, 76.29599999999999, 82.29599999999999]): t_r 64.29599999999999  thS   -2.44 cS 0.1978 mS 0.1978 | thC  357.5 cC +0.0529 mC 0.1978 | thO  357.5 cO -0.3427 mO 0.1978
+      8 thermal                        wrong S/C/O 0/0/0 of 128 | lowest right 0.744/0.853/0.797 | spread 0.0159/0.0155/0.0155 | F 12.43/12.72/12.72 | umax 0.3695
+grd_n99_p800: m anew 0.1982/0.1982/0.1981; frozen axes wrong [0, 0, 0] lowest right [1.0, 0.994, 0.992]; umax [0.3577498097161937, 0.3576377641971582]; max |dZ| against N=99 design row 0.0014 of |Z| 0.426
+grd_n199_p800: m anew 0.1958/0.1958/0.1957; frozen axes wrong [0, 0, 0] lowest right [0.977, 0.981, 0.958]; umax [0.35533673383355835, 0.35522159087767535]; max |dZ| against N=99 design row 0.0044 of |Z| 0.426
+XBclk110: frozen noise-free wrong [0, 0, 0] lowest right [0.922, 0.997, 0.922] umax 0.371
+XBclk120: frozen noise-free wrong [0, 0, 0] lowest right [0.85, 0.982, 0.85] umax 0.385
+XBJ105: frozen noise-free wrong [0, 0, 0] lowest right [0.936, 0.989, 0.936] umax 0.368
+XBJ110: frozen noise-free wrong [0, 0, 0] lowest right [0.872, 0.98, 0.872] umax 0.378
+XBlv005: frozen noise-free wrong [0, 0, 0] lowest right [0.936, 0.937, 0.938] umax 0.357
+XBlv010: frozen noise-free wrong [0, 0, 0] lowest right [0.823, 0.824, 0.824] umax 0.357
+XABclk080: frozen noise-free wrong [0, 0, 0] lowest right [0.78, 0.86, 0.641] umax 0.323
+XABclk120: frozen noise-free wrong [0, 0, 0] lowest right [1.0, 0.963, 0.831] umax 0.385
+XABJ095: frozen noise-free wrong [0, 0, 0] lowest right [0.925, 0.949, 0.874] umax 0.347
+XABJ105: frozen noise-free wrong [0, 0, 0] lowest right [1.0, 1.021, 0.947] umax 0.368

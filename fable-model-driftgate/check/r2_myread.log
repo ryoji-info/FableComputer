@@ -1,0 +1,44 @@
+﻿==== first code (gain folder) ====
+[first ] G01: t_r 46.864  thS  -13.26 cS 0.1136 mS 0.0987 | thC  350.0 cC 0.0229 mC 0.1031 | tune spread 0.0297/0.0303 F 3.32/3.40 wrong 1/0 of 128 umax 0.292
+           test grid\test_G01.json     noise 0.0038: wrong SUM 0 CARRY 0 of 320 | lowest right 0.079/0.124 | spread 0.0282/0.0300 F 3.50/3.44 | umax 0.292 | seeds unique True (201000..201519)
+           test grid\test_G01.json     noise 0.0076: wrong SUM 7 CARRY 0 of 160 | lowest right 0.035/0.134 | spread 0.0596/0.0535 F 1.66/1.93 | umax 0.324 | seeds unique True (201100..201609)
+[first ] G02: t_r 38.864  thS  -31.39 cS 0.1328 mS 0.1263 | thC  329.0 cC 0.1665 mC 0.1290 | tune spread 0.0224/0.0271 F 5.64/4.76 wrong 0/0 of 128 umax 0.365
+[first ] G03: t_r 46.864  thS   13.06 cS 0.1457 mS 0.1334 | thC   13.5 cC -0.0423 mC 0.1351 | tune spread 0.0245/0.0224 F 5.44/6.03 wrong 0/0 of 128 umax 0.293
+[first ] G04: t_r 38.864  thS   -4.53 cS 0.2045 mS 0.1992 | thC  355.5 cC 0.0425 mC 0.2008 | tune spread 0.0215/0.0188 F 9.25/10.68 wrong 0/0 of 128 umax 0.370
+[first ] G05: t_r 38.864  thS    3.58 cS 0.1855 mS 0.1814 | thC    3.0 cC -0.0226 mC 0.1825 | tune spread 0.0211/0.0214 F 8.60/8.52 wrong 0/0 of 128 umax 0.349
+[first ] G06: t_r 42.864  thS   23.83 cS 0.1680 mS 0.1672 | thC   23.5 cC -0.2087 mC 0.1675 | tune spread 0.0188/0.0181 F 8.89/9.27 wrong 0/0 of 128 umax 0.322
+[first ] G07: t_r 42.864  thS   -3.62 cS 0.1198 mS 0.1182 | thC  356.5 cC 0.0348 mC 0.1190 | tune spread 0.0213/0.0214 F 5.56/5.55 wrong 0/0 of 128 umax 0.274
+[first ] G08: t_r 38.864  thS  -22.96 cS 0.1625 mS 0.1611 | thC  336.5 cC 0.2138 mC 0.1613 | tune spread 0.0174/0.0165 F 9.27/9.77 wrong 0/0 of 128 umax 0.370
+[first ] G09: t_r 42.864  thS   -2.63 cS 0.1981 mS 0.1980 | thC  357.5 cC 0.0523 mC 0.1980 | tune spread 0.0165/0.0172 F 11.96/11.53 wrong 0/0 of 128 umax 0.369
+           test grid\test_G09.json     noise 0.0038: wrong SUM 0 CARRY 0 of 320 | lowest right 0.725/0.704 | spread 0.0157/0.0168 F 12.60/11.79 | umax 0.374 | seeds unique True (209000..209519)
+           test grid\test_G09.json     noise 0.0076: wrong SUM 0 CARRY 0 of 160 | lowest right 0.539/0.582 | spread 0.0321/0.0296 F 6.17/6.68 | umax 0.387 | seeds unique True (209100..209609)
+           test post\x1.json           noise 0.0038: wrong SUM 0 CARRY 0 of 1024 | lowest right 0.753/0.779 | spread 0.0159/0.0164 F 12.45/12.05 | umax 0.377 | seeds unique True (520000..520563)
+           test post\x2.json           noise 0.0076: wrong SUM 0 CARRY 0 of 1024 | lowest right 0.543/0.550 | spread 0.0330/0.0313 F 6.00/6.33 | umax 0.390 | seeds unique True (530000..530563)
+[first ] G10: t_r 38.864  thS    8.09 cS 0.1839 mS 0.1835 | thC    8.0 cC -0.0579 mC 0.1837 | tune spread 0.0172/0.0157 F 10.69/11.68 wrong 0/0 of 128 umax 0.343
+[first ] C1: t_r 38.864  thS   -7.36 cS 0.2011 mS 0.2008 | thC  352.5 cC 0.1054 mC 0.2009 | tune spread 0.0153/0.0153 F 13.11/13.16 wrong 0/0 of 128 umax 0.385
+[first ] C2: t_r 38.864  thS   -4.62 cS 0.1732 mS 0.1730 | thC  355.5 cC 0.0475 mC 0.1730 | tune spread 0.0148/0.0166 F 11.71/10.43 wrong 0/0 of 128 umax 0.350
+[first ] C3: t_r 38.864  thS  -13.76 cS 0.1850 mS 0.1847 | thC  346.0 cC 0.1683 mC 0.1847 | tune spread 0.0134/0.0144 F 13.79/12.86 wrong 0/0 of 128 umax 0.373
+[first ] C4: t_r 42.864  thS   -3.50 cS 0.1873 mS 0.1870 | thC  356.5 cC 0.0249 mC 0.1870 | tune spread 0.0152/0.0139 F 12.34/13.45 wrong 0/0 of 128 umax 0.372
+[first ] C5: t_r 42.864  thS   -7.99 cS 0.1785 mS 0.1779 | thC  352.0 cC 0.0345 mC 0.1779 | tune spread 0.0176/0.0157 F 10.10/11.33 wrong 0/0 of 128 umax 0.379
+[first ] C6: t_r 42.864  thS    1.24 cS 0.2081 mS 0.2078 | thC    1.0 cC -0.0248 mC 0.2078 | tune spread 0.0151/0.0156 F 13.80/13.33 wrong 0/0 of 128 umax 0.380
+           test e1\test_C6.json        noise 0.0038: wrong SUM 0 CARRY 0 of 320 | lowest right 0.702/0.779 | spread 0.0159/0.0163 F 13.06/12.78 | umax 0.385 | seeds unique True (406000..406519)
+           test e1\test_C6.json        noise 0.0076: wrong SUM 0 CARRY 0 of 160 | lowest right 0.619/0.650 | spread 0.0324/0.0337 F 6.41/6.17 | umax 0.392 | seeds unique True (406100..406609)
+           test post\j1.json           noise 0.0038: wrong SUM 0 CARRY 0 of 1024 | lowest right 0.743/0.790 | spread 0.0161/0.0158 F 12.89/13.15 | umax 0.382 | seeds unique True (500000..500563)
+           test post\j2.json           noise 0.0076: wrong SUM 0 CARRY 0 of 1024 | lowest right 0.509/0.441 | spread 0.0313/0.0321 F 6.63/6.48 | umax 0.391 | seeds unique True (510000..510563)
+==== second code (phase folder) ====
+kinds tune ['nf', 'th'] kinds test ['th', 'th2'] bad rows 0 0
+second code: noisy rows 280 unique seeds 280
+[second] G01: t_r 50.864  thS  -18.70 cS 0.1073 mS 0.0976 | thC  342.5 cC 0.0279 mC 0.0949 | tune spread 0.0285/0.0295 F 3.43/3.21 wrong 0/0 of 128 umax 0.283 rows 8
+           test kind th   noise 0.00384: wrong SUM 0 CARRY 0 of 320 | lowest right 0.250/0.166 | spread 0.0290/0.0288 F 3.36/3.29 | umax 0.295 | seeds unique True (501010..501201)
+           test kind th2  noise 0.00768: wrong SUM 12 CARRY 7 of 160 | lowest right 0.054/0.025 | spread 0.0603/0.0586 F 1.62/1.62 | umax 0.316 | seeds unique True (501210..501301)
+[second] G02: t_r 42.864  thS  -33.30 cS 0.1233 mS 0.1210 | thC  327.0 cC 0.1606 mC 0.1226 | tune spread 0.0226/0.0214 F 5.37/5.72 wrong 0/0 of 128 umax 0.352 rows 8
+[second] G03: t_r 42.864  thS   11.67 cS 0.1398 mS 0.1220 | thC   12.5 cC -0.0673 mC 0.1307 | tune spread 0.0253/0.0264 F 4.83/4.95 wrong 0/0 of 128 umax 0.306 rows 8
+[second] G04: t_r 38.864  thS   -5.81 cS 0.1944 mS 0.1895 | thC  354.5 cC 0.0271 mC 0.1908 | tune spread 0.0175/0.0208 F 10.85/9.18 wrong 0/0 of 128 umax 0.360 rows 8
+[second] G05: t_r 42.864  thS    0.97 cS 0.1760 mS 0.1735 | thC    1.0 cC -0.0271 mC 0.1741 | tune spread 0.0189/0.0203 F 9.19/8.57 wrong 0/0 of 128 umax 0.339 rows 8
+[second] G06: t_r 38.864  thS   23.45 cS 0.1582 mS 0.1562 | thC   24.5 cC -0.2361 mC 0.1567 | tune spread 0.0193/0.0170 F 8.10/9.22 wrong 0/0 of 128 umax 0.408 rows 8
+[second] G07: t_r 38.864  thS   -6.11 cS 0.1130 mS 0.1101 | thC  354.0 cC 0.0330 mC 0.1114 | tune spread 0.0215/0.0205 F 5.11/5.42 wrong 0/0 of 128 umax 0.301 rows 8
+[second] G08: t_r 38.864  thS  -23.86 cS 0.1514 mS 0.1502 | thC  336.0 cC 0.1906 mC 0.1506 | tune spread 0.0165/0.0165 F 9.09/9.14 wrong 0/0 of 128 umax 0.356 rows 8
+[second] G09: t_r 42.864  thS   -4.45 cS 0.1861 mS 0.1861 | thC  355.5 cC 0.0476 mC 0.1861 | tune spread 0.0152/0.0170 F 12.22/10.97 wrong 0/0 of 128 umax 0.367 rows 8
+           test kind th   noise 0.00384: wrong SUM 0 CARRY 0 of 320 | lowest right 0.786/0.755 | spread 0.0155/0.0166 F 12.04/11.22 | umax 0.371 | seeds unique True (509010..509201)
+           test kind th2  noise 0.00768: wrong SUM 0 CARRY 0 of 160 | lowest right 0.472/0.590 | spread 0.0358/0.0314 F 5.19/5.93 | umax 0.380 | seeds unique True (509210..509301)
+[second] G10: t_r 38.864  thS    6.51 cS 0.1704 mS 0.1701 | thC    6.5 cC -0.0660 mC 0.1703 | tune spread 0.0156/0.0148 F 10.93/11.49 wrong 0/0 of 128 umax 0.331 rows 8

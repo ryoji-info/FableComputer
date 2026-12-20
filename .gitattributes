@@ -16,3 +16,8 @@ fable-model-parametron/tables.md text eol=lf
 # .json files gzip-compressed, every text file with LF line ends). Switch line-end conversion off for the folder, so
 # that a clone with core.autocrlf=true checks the files out unchanged and the hashes hold.
 fable-model-dualgate/** -text
+
+# fable-model-driftgate/ is checked against its MANIFEST.sha256 in the same way (the .json files gzip-compressed, every
+# text file with the line ends it was written with: LF in most, CR LF or both in some). Switch line-end conversion off
+# for the folder, so that the hashes hold on every checkout.
+fable-model-driftgate/** -text

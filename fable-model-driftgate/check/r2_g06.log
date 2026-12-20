@@ -1,0 +1,46 @@
+﻿second code: um_slot by bit of the slot (mean / max over slots 1..16), noise-free and thermal rows
+  G02 nf: bit0 slots mean 0.327 max 0.332 | bit1 slots mean 0.290 max 0.291
+  G02 th: bit0 slots mean 0.329 max 0.352 | bit1 slots mean 0.293 max 0.303
+  G04 nf: bit0 slots mean 0.333 max 0.344 | bit1 slots mean 0.257 max 0.257
+  G04 th: bit0 slots mean 0.334 max 0.360 | bit1 slots mean 0.259 max 0.272
+  G05 nf: bit0 slots mean 0.315 max 0.323 | bit1 slots mean 0.257 max 0.257
+  G05 th: bit0 slots mean 0.318 max 0.339 | bit1 slots mean 0.261 max 0.279
+  G06 nf: bit0 slots mean 0.310 max 0.385 | bit1 slots mean 0.216 max 0.227
+  G06 th: bit0 slots mean 0.313 max 0.408 | bit1 slots mean 0.221 max 0.253
+  G08 nf: bit0 slots mean 0.336 max 0.341 | bit1 slots mean 0.278 max 0.278
+  G08 th: bit0 slots mean 0.338 max 0.356 | bit1 slots mean 0.281 max 0.292
+  G09 nf: bit0 slots mean 0.339 max 0.356 | bit1 slots mean 0.246 max 0.246
+  G09 th: bit0 slots mean 0.340 max 0.367 | bit1 slots mean 0.250 max 0.262
+  G10 nf: bit0 slots mean 0.315 max 0.324 | bit1 slots mean 0.246 max 0.246
+  G10 th: bit0 slots mean 0.316 max 0.331 | bit1 slots mean 0.250 max 0.261
+second G06 nf arm A bits [0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0]
+   um_slot [0.301, 0.295, 0.295, 0.296, 0.214, 0.303, 0.214, 0.304, 0.381, 0.224, 0.385, 0.227, 0.214, 0.214, 0.214, 0.214, 0.298] umax 0.385
+second G06 nf arm B bits [0, 0, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 0]
+   um_slot [0.301, 0.308, 0.215, 0.303, 0.295, 0.295, 0.214, 0.214, 0.214, 0.304, 0.214, 0.214, 0.299, 0.295, 0.214, 0.214, 0.298] umax 0.308
+second G02 nf arm A um_slot [0.339, 0.325, 0.325, 0.325, 0.289, 0.332, 0.289, 0.332, 0.325, 0.289, 0.328, 0.289, 0.291, 0.29, 0.291, 0.29, 0.327] umax 0.339
+second G02 nf arm B um_slot [0.339, 0.325, 0.289, 0.332, 0.325, 0.324, 0.289, 0.29, 0.291, 0.332, 0.29, 0.29, 0.328, 0.324, 0.289, 0.29, 0.327] umax 0.339
+
+first code: umax per row
+  G01_A_nf     umax 0.269  slow0 0.499 slow1 0.517
+  G01_B_nf     umax 0.269  slow0 0.499 slow1 0.517
+  G02_A_nf     umax 0.348  slow0 0.499 slow1 0.517
+  G02_B_nf     umax 0.348  slow0 0.499 slow1 0.517
+  G03_A_nf     umax 0.272  slow0 0.499 slow1 0.517
+  G03_B_nf     umax 0.271  slow0 0.499 slow1 0.517
+  G04_A_nf     umax 0.351  slow0 0.499 slow1 0.517
+  G04_B_nf     umax 0.351  slow0 0.499 slow1 0.517
+  G02 thermal rows umax: min 0.342 max 0.365
+  G05_A_nf     umax 0.331  slow0 0.508 slow1 0.517
+  G05_B_nf     umax 0.331  slow0 0.508 slow1 0.517
+  G06_A_nf     umax 0.311  slow0 0.517 slow1 0.560
+  G06_B_nf     umax 0.311  slow0 0.517 slow1 0.560
+  G07_A_nf     umax 0.258  slow0 0.508 slow1 0.541
+  G07_B_nf     umax 0.258  slow0 0.508 slow1 0.541
+  G06 thermal rows umax: min 0.313 max 0.322
+  G08_A_nf     umax 0.355  slow0 0.508 slow1 0.541
+  G08_B_nf     umax 0.355  slow0 0.508 slow1 0.541
+  G09_A_nf     umax 0.357  slow0 0.508 slow1 0.541
+  G09_B_nf     umax 0.357  slow0 0.508 slow1 0.541
+  G10_A_nf     umax 0.330  slow0 0.526 slow1 0.541
+  G10_B_nf     umax 0.330  slow0 0.526 slow1 0.541
+first code result keys ['umax', 'slow0', 'slow1', 'Zfree', 'Zfree20', 'ymean_end', 'ymean_20', 'dead', 'seconds', 'S', 'tr', 'dt', 'dec', 'device']

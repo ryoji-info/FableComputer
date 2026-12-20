@@ -1,0 +1,6 @@
+﻿final design, bit 0    drift alone 0.446 kW/cm2, whole flow during the burst 2.10 kW/cm2 (4.72 times)
+final design, bit 1    drift alone 0.402 kW/cm2, whole flow during the burst 1.74 kW/cm2 (4.33 times)
+final design, no shift drift alone 0.427 kW/cm2, whole flow during the burst 2.62 kW/cm2 (6.13 times)
+no drift, clock 0.140, bit 0    whole flow during the burst 2.36 kW/cm2; largest fluid speed 0.3717 at 0 nm; drain wave 0.5145
+no drift, clock 0.140, bit 1    whole flow during the burst 3.37 kW/cm2; largest fluid speed 0.2943 at 166 nm; drain wave 0.5594
+no drift, clock 0.140, no shift whole flow during the burst 3.18 kW/cm2; largest fluid speed 0.3491 at 0 nm; drain wave 0.5807

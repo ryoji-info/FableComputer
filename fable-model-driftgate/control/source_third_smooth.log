@@ -1,0 +1,44 @@
+source_third.py with SMOOTH = 0.1
+stiffness over the S gates and in the gap at the rest density: 0.361032, 0.430923
+third program, both    , 100 cells, no drift, 0.140, bit 0   wave 0.3958 at -112.59 deg, largest speed 0.3517, fluid flows out for 50 % of the burst
+third program, both    , 100 cells, no drift, 0.140, bit 1   wave 0.5526 at  -93.64 deg, largest speed 0.2954, fluid flows out for 49 % of the burst
+third program, both    , 100 cells, final design, bit 0      wave 0.4241 at -131.55 deg, largest speed 0.3566, fluid flows out for 42 % of the burst
+third program, both    , 100 cells, final design, bit 1      wave 0.3525 at  -71.49 deg, largest speed 0.2506, fluid flows out for 41 % of the burst
+third program, density , 100 cells, no drift, 0.140, bit 0   wave 0.5171 at -124.27 deg, largest speed 0.3874, fluid flows out for 48 % of the burst
+third program, density , 100 cells, no drift, 0.140, bit 1   wave 0.5653 at  -93.03 deg, largest speed 0.3056, fluid flows out for 49 % of the burst
+third program, density , 100 cells, final design, bit 0      wave 0.4229 at -132.16 deg, largest speed 0.3582, fluid flows out for 42 % of the burst
+third program, density , 100 cells, final design, bit 1      wave 0.3596 at  -70.82 deg, largest speed 0.2556, fluid flows out for 41 % of the burst
+third program, pressure, 100 cells, no drift, 0.140, bit 0   wave 0.5080 at -124.82 deg, largest speed 0.3611, fluid flows out for 48 % of the burst
+third program, pressure, 100 cells, no drift, 0.140, bit 1   wave 0.5559 at  -93.70 deg, largest speed 0.2978, fluid flows out for 49 % of the burst
+third program, pressure, 100 cells, final design, bit 0      wave 0.4241 at -131.61 deg, largest speed 0.3545, fluid flows out for 42 % of the burst
+third program, pressure, 100 cells, final design, bit 1      wave 0.3527 at  -71.48 deg, largest speed 0.2508, fluid flows out for 41 % of the burst
+   1435 steps per carrier period, 69 s
+third program, both    , 200 cells, no drift, 0.140, bit 0   wave 0.4201 at -108.97 deg, largest speed 0.3134, fluid flows out for 49 % of the burst
+third program, both    , 200 cells, no drift, 0.140, bit 1   wave 0.5431 at  -93.17 deg, largest speed 0.2874, fluid flows out for 49 % of the burst
+third program, both    , 200 cells, final design, bit 0      wave 0.4230 at -131.04 deg, largest speed 0.3496, fluid flows out for 42 % of the burst
+third program, both    , 200 cells, final design, bit 1      wave 0.3465 at  -71.44 deg, largest speed 0.2474, fluid flows out for 41 % of the burst
+third program, density , 200 cells, no drift, 0.140, bit 0   wave 0.5158 at -124.08 deg, largest speed 0.3867, fluid flows out for 48 % of the burst
+third program, density , 200 cells, no drift, 0.140, bit 1   wave 0.5618 at  -92.98 deg, largest speed 0.3033, fluid flows out for 49 % of the burst
+third program, density , 200 cells, final design, bit 0      wave 0.4223 at -131.73 deg, largest speed 0.3559, fluid flows out for 42 % of the burst
+third program, density , 200 cells, final design, bit 1      wave 0.3535 at  -70.72 deg, largest speed 0.2525, fluid flows out for 41 % of the burst
+third program, pressure, 200 cells, no drift, 0.140, bit 0   wave 0.5068 at -124.59 deg, largest speed 0.3603, fluid flows out for 48 % of the burst
+third program, pressure, 200 cells, no drift, 0.140, bit 1   wave 0.5522 at  -93.61 deg, largest speed 0.2954, fluid flows out for 49 % of the burst
+third program, pressure, 200 cells, final design, bit 0      wave 0.4231 at -131.12 deg, largest speed 0.3509, fluid flows out for 42 % of the burst
+third program, pressure, 200 cells, final design, bit 1      wave 0.3468 at  -71.43 deg, largest speed 0.2476, fluid flows out for 41 % of the burst
+   2870 steps per carrier period, 189 s
+
+source_third.py with SMOOTH = 0.4
+stiffness over the S gates and in the gap at the rest density: 0.361032, 0.430923
+third program, both    , 100 cells, no drift, 0.140, bit 0   wave 0.4113 at -113.95 deg, largest speed 0.3522, fluid flows out for 49 % of the burst
+third program, both    , 100 cells, no drift, 0.140, bit 1   wave 0.5528 at  -93.60 deg, largest speed 0.2993, fluid flows out for 49 % of the burst
+third program, both    , 100 cells, final design, bit 0      wave 0.4247 at -131.36 deg, largest speed 0.3575, fluid flows out for 42 % of the burst
+third program, both    , 100 cells, final design, bit 1      wave 0.3531 at  -71.52 deg, largest speed 0.2510, fluid flows out for 41 % of the burst
+third program, density , 100 cells, no drift, 0.140, bit 0   wave 0.5173 at -124.30 deg, largest speed 0.3872, fluid flows out for 48 % of the burst
+third program, density , 100 cells, no drift, 0.140, bit 1   wave 0.5655 at  -93.01 deg, largest speed 0.3098, fluid flows out for 49 % of the burst
+third program, density , 100 cells, final design, bit 0      wave 0.4238 at -131.99 deg, largest speed 0.3601, fluid flows out for 42 % of the burst
+third program, density , 100 cells, final design, bit 1      wave 0.3603 at  -70.85 deg, largest speed 0.2561, fluid flows out for 41 % of the burst
+third program, pressure, 100 cells, no drift, 0.140, bit 0   wave 0.5082 at -124.80 deg, largest speed 0.3609, fluid flows out for 48 % of the burst
+third program, pressure, 100 cells, no drift, 0.140, bit 1   wave 0.5562 at  -93.66 deg, largest speed 0.3020, fluid flows out for 49 % of the burst
+third program, pressure, 100 cells, final design, bit 0      wave 0.4248 at -131.41 deg, largest speed 0.3599, fluid flows out for 42 % of the burst
+third program, pressure, 100 cells, final design, bit 1      wave 0.3534 at  -71.51 deg, largest speed 0.2512, fluid flows out for 41 % of the burst
+   1435 steps per carrier period, 70 s

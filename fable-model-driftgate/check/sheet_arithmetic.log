@@ -1,0 +1,26 @@
+1. gate voltages at 353 K: mu(n0) = 0.1034 eV, C_q = 0.02481 F/m2 (0.02747 at T = 0); C(2 nm) 0.01470, C(5 nm) 0.00588, C(10 nm) 0.00294 F/m2
+   S gate on 2/2/2,  10 % of the density: parallel plates  10.90 mV, with the sheet  23.82 mV (factor 2.185); Part V, field level: 23.5 mV (+1.3 %)
+   S gate on 10/5/5, 10 % of the density: parallel plates  27.25 mV, with the sheet  36.94 mV (factor 1.355); Part V, field level: 36.7 mV (+0.6 %)
+   S gate on 5/5/5,  10 % of the density: parallel plates  27.25 mV, with the sheet  40.17 mV (factor 1.474)
+   S gate on 10/2/2, 10 % of the density: parallel plates  10.90 mV, with the sheet  18.65 mV (factor 1.711)
+   S gate on 5/5/5,  shift -0.200: parallel plates   -54.5 mV, with the sheet   -82.0 mV (factor 1.504)
+   S gate on 5/5/5,  shift +0.400: parallel plates  +109.0 mV, with the sheet  +155.7 mV (factor 1.429)
+   S gate on 5/5/5,  shift -0.050: parallel plates   -13.6 mV, with the sheet   -20.2 mV (factor 1.481)
+   S gate on 5/5/5,  shift +0.029: parallel plates    +7.9 mV, with the sheet   +11.6 mV (factor 1.470)
+   S gate on 5/5/5,  shift +0.105: parallel plates   +28.6 mV, with the sheet   +41.8 mV (factor 1.460)
+   S gate on 5/5/5,  step from -0.20 to +0.40: 163.5 and 237.7 mV (factor 1.454)
+   S gate on 10/2/2, shift -0.200: parallel plates   -21.8 mV, with the sheet   -38.3 mV (factor 1.756)
+   S gate on 10/2/2, shift +0.400: parallel plates   +43.6 mV, with the sheet   +71.6 mV (factor 1.643)
+   S gate on 10/2/2, step from -0.20 to +0.40: 65.4 and 109.9 mV (factor 1.681)
+   top gate of 5/5/5, clock 0.060: parallel plates 16.4 mV, with the sheet 24.1 mV
+   top gate of 5/5/5, clock 0.075: parallel plates 20.4 mV, with the sheet 30.1 mV
+2. wave speed over the Fermi velocity: Part I, Eq. (1) | form with frequent collisions | difference
+   S stretch, 5/5/5  g = 2.336: 1.401 | 1.291 | -7.8 %
+   gap, 5/5/5        g = 3.115: 1.530 | 1.434 | -6.3 %
+   S stretch, 2/2/2  g = 0.934: 1.142 | 0.983 | -13.9 %
+   gap, 2/2/2        g = 1.246: 1.202 | 1.060 | -11.8 %
+3. exponent of the wave impedance against the density at h_s = 1: without the mass factor | with it
+   S stretch, 5/5/5  -0.856 | -0.356
+   S stretch, 2/2/2  -0.921 | -0.421
+4. drift 1.39e+05 m/s, mass 0.0205 m_e, lifetime 0.85 ps: voltage along the cell 6.82 mV; tilt of the rest density between two gates 5 nm away:
+   parallel plates 5.00 %, with the sheet 3.40 %

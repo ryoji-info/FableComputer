@@ -1,0 +1,14 @@
+﻿first code, Q3 (continuous wave, A = 0.002, carrier frequency), |Z|/A by bias (J/J_th):
+  0.00: 5.2635
+  0.70: 18.5335  (+10.93 dB against no drift)
+first code, map at 0.5 J_th (J = 0.0597495), A = 0.002:
+  unshifted cell: |Z|/A = 11.1246  (+6.50 dB against no drift)
+  source-side level -0.20: |Z|/A = 11.0551 (-0.05 dB against the unshifted cell), phase -35.05 deg
+  source-side level +0.40: |Z|/A = 5.7771 (-5.69 dB against the unshifted cell), phase +29.32 deg
+  bit 1 against bit 0, small signal: +64.37 deg, size ratio 0.523
+first code, R6/R7: burst with the clock 0.060 through the top gate at 0.5 J_th, read end 42.864:
+  unshifted      |Z| = 0.4780, |Z|/clock = 7.967; small-signal |Z|/A = 11.125; ratio 0.716 = -2.90 dB
+  bit 0 (-0.20)  |Z| = 0.4257, |Z|/clock = 7.096; small-signal |Z|/A = 11.055; ratio 0.642 = -3.85 dB
+  bit 1 (+0.40)  |Z| = 0.3520, |Z|/clock = 5.866; small-signal |Z|/A = 5.777; ratio 1.015 = +0.13 dB
+  (the small-signal values are continuous waves at the source clamp; round 1 found a clock through the top gate
+   to act as 1.05 times the same clock at the clamp; the burst is read about four decay times after it starts)

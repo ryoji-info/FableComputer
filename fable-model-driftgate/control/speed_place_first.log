@@ -1,0 +1,21 @@
+﻿first code,  99 cells, no drift, 0.060, bit 0   largest speed 0.1979 at   3.6 nm,  22.8 units into slot 0; drain wave 0.2790
+first code,  99 cells, no drift, 0.060, bit 1   largest speed 0.1344 at 148.0 nm,  22.6 units into slot 1; drain wave 0.2615
+first code,  99 cells, no drift, 0.140, bit 0   largest speed 0.3717 at   0.0 nm,  12.6 units into slot 1; drain wave 0.5145
+first code,  99 cells, no drift, 0.140, bit 1   largest speed 0.2943 at 166.1 nm,  41.3 units into slot 2; drain wave 0.5594
+first code,  99 cells, final design, bit 0      largest speed 0.3547 at 126.4 nm,  17.3 units into slot 0; drain wave 0.4264
+first code,  99 cells, final design, bit 1      largest speed 0.2491 at 155.2 nm,  36.8 units into slot 0; drain wave 0.3520
+   93 s
+first code, 199 cells, no drift, 0.060, bit 0   largest speed 0.1975 at   1.8 nm,  22.8 units into slot 0; drain wave 0.2780
+first code, 199 cells, no drift, 0.060, bit 1   largest speed 0.1332 at 149.1 nm,  20.6 units into slot 0; drain wave 0.2588
+first code, 199 cells, no drift, 0.140, bit 0   largest speed 0.3726 at   3.6 nm,  12.6 units into slot 1; drain wave 0.5132
+first code, 199 cells, no drift, 0.140, bit 1   largest speed 0.2936 at 163.4 nm,  41.3 units into slot 2; drain wave 0.5572
+first code, 199 cells, final design, bit 0      largest speed 0.3527 at 127.5 nm,  17.3 units into slot 0; drain wave 0.4248
+first code, 199 cells, final design, bit 1      largest speed 0.2479 at 156.3 nm,  36.8 units into slot 0; drain wave 0.3482
+   187 s
+first code, 399 cells, no drift, 0.060, bit 0   largest speed 0.1972 at   1.8 nm,  22.8 units into slot 0; drain wave 0.2774
+first code, 399 cells, no drift, 0.060, bit 1   largest speed 0.1328 at 148.7 nm,  20.6 units into slot 0; drain wave 0.2578
+first code, 399 cells, no drift, 0.140, bit 0   largest speed 0.3736 at   1.8 nm,  12.6 units into slot 1; drain wave 0.5125
+first code, 399 cells, no drift, 0.140, bit 1   largest speed 0.2933 at 163.0 nm,  41.3 units into slot 2; drain wave 0.5562
+first code, 399 cells, final design, bit 0      largest speed 0.3518 at 126.3 nm,  17.3 units into slot 0; drain wave 0.4239
+first code, 399 cells, final design, bit 1      largest speed 0.2473 at 155.9 nm,  32.7 units into slot 0; drain wave 0.3466
+   396 s

@@ -1,0 +1,18 @@
+== first code, no drift, clock 0.140: SUM axis -27.95, CARRY/OR axis 332.0, margins 0.1463/0.1463/0.1463
+   sum port for none / one / two ones: sizes [1.029 1.034 1.119]  along the CARRY axis [-0.127  0.166  0.458]  across it [-1.021 -1.021 -1.021]
+   SUM   first wrong without noise at -60.0 and +60.0 degrees
+   CARRY first wrong without noise at -8.0 and +8.3 degrees
+   OR    first wrong without noise at -8.1 and +8.2 degrees
+   thermal, tuning rows         128 slots: no wrong output from -6.50 to +6.50 degrees (steps of 0.25)
+   1 x thermal, test rows       320 slots: no wrong output from -6.50 to +6.75 degrees (steps of 0.25)
+   2 x thermal, test rows       160 slots: no wrong output from -4.50 to +5.00 degrees (steps of 0.25)
+   3 x thermal, test rows       512 slots: no wrong output from -3.50 to +3.25 degrees (steps of 0.25)
+== second code, no drift, clock 0.140: SUM axis -33.30, CARRY/OR axis 327.0, margins 0.1330/0.1329/0.1328
+   sum port for none / one / two ones: sizes [0.957 0.982 1.076]  along the CARRY axis [-0.047  0.219  0.486]  across it [-0.956 -0.958 -0.96 ]
+   SUM   first wrong without noise at -59.9 and +59.9 degrees
+   CARRY first wrong without noise at -7.7 and +8.1 degrees
+   OR    first wrong without noise at -7.8 and +7.9 degrees
+   thermal, tuning rows         128 slots: no wrong output from -6.50 to +6.50 degrees (steps of 0.25)
+   1 x thermal, test rows      1024 slots: no wrong output from -6.00 to +6.25 degrees (steps of 0.25)
+   2 x thermal, test rows      1024 slots: no wrong output from -4.25 to +4.50 degrees (steps of 0.25)
+   3 x thermal, test rows       512 slots: no wrong output from -2.50 to +2.75 degrees (steps of 0.25)

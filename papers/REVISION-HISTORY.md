@@ -28,11 +28,12 @@ The deposited manuscripts are archived on Zenodo. Cite the version you read.
 | Part III | v1.0 (4 October 2026; the Zenodo record carries no version label) | [10.5281/zenodo.23132802](https://doi.org/10.5281/zenodo.23132802) |
 | Part IV | **v1.0** (draft, current) | not yet deposited |
 | Part V | **v1.0** (draft, current) | not yet deposited |
+| Part VI | **v1.0** (draft, current) | not yet deposited |
 
 Earlier version DOIs continue to resolve to the manuscripts as they stood. The
 repository copies in [`papers/`](.) are the deposited v6.1 / v2.1 / v1.1 (each deposited
-PDF has the MD5 of the repository file). Part IV v1.0 and Part V v1.0 are drafts and
-have not been deposited. [`ERRATA.md`](ERRATA.md) has three outstanding rows for Part I (I-41 … I-43,
+PDF has the MD5 of the repository file). Part IV v1.0, Part V v1.0 and Part VI v1.0 are
+drafts and have not been deposited. [`ERRATA.md`](ERRATA.md) has three outstanding rows for Part I (I-41 … I-43,
 opened on 3 November 2026, on its own citations). The rows that tracked the gap between
 the July deposits (v6.0 / v2.0) and the October repository copies were discharged by the
 29 October 2026 deposits and are preserved at the end of the v6.1 and v2.1 blocks below.
@@ -48,6 +49,7 @@ and Part II as v2.0 (10.5281/zenodo.21607070). The table above gives the current
 
 | paper | version | date | summary |
 |---|---|---|---|
+| Part VI | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part VI: the drift-gain cell of Parts I–III with Part V's segment gates below the sheet. Each cell is a graphene-plasmon resonator 357.4 nm long under a top gate, with two segment gates below the sheet and 5 nm of hBN between the layers; it carries a drift current below its threshold and amplifies a 1-THz clock. A one-dimensional cell model that is not one of the released chains (fable-model-driftgate/), in two codes: a voltage on the source-side segment gate turns the phase of the amplified wave; control of the gain by the gates was too weak for logic; a half adder of two cells and two ideal ports, with bits that enter as gate voltages and leave as waves, gave no wrong SUM, CARRY or OR in 1,024 slots with thermal noise and in 1,024 with twice the thermal noise in the second code and in 320 and 160 slots in the first, and started to fail at three to four times the thermal noise; output cells behind the ports, an arm 1 % longer with a trim voltage, and the tolerances; a control in which the same half adder, with the drift current switched off and a clock 2.3 times stronger, gave no wrong output in either code; a test of the source end of the model, where both codes had set one condition too many: with the right number they agree to about 2 %, and the half adder works in the model as before; the finding that a wave cannot set the gate voltage of a next stage in the model, so that the half adder is one logic stage and not a circuit; and the list of what the model leaves out. One gate is stated, SG1, in two steps: a single cell whose wave turns its phase with a gate voltage, first without the drift current and then amplified by it; Part I's G1 is the prerequisite of the second step, and SG1's pass threshold is not set. |
 | Part V | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part V: phase logic on graphene with a pump in place of the drift current. Each cell is a graphene-plasmon resonator 288.9 nm long between two gate layers, both 2 nm from the sheet, pumped at twice its 1-THz carrier through the lower gates; NOT is a link half a carrier period longer, and AND and OR are majority gates with a constant line. A one-dimensional cell model that is not one of the released chains (fable-model-dualgate/), in two codes, one of them written blind: a half adder of 12 cells with no wrong output in 320 slots with thermal noise at pump depth 0.1407 in each code, a gate switched by one program bit, an accumulator with a continuously pumped register cell, and the comparison with a single gate layer; larger batches of each and a scan of the pump depth, in the first code only; and the list of what the model leaves out. One gate is stated, PG1, a single pumped cell; its pass threshold is not set. |
 | Part IV | **v1.0** | November 2026 · draft, not yet deposited | First manuscript of Part IV, a fork in the device: phase logic with pairs of resonant-tunnelling diodes on a damped, centre-tapped inductor, biased below their own oscillation threshold and pumped at twice their carrier. A circuit model that is not one of the released chains (fable-model-parametron/): one pair, rows, adders of 53 to 169 pairs, a serial adder and an accumulator at a 225-GHz carrier, the spread budget, the sensitivity to stray capacitance, the noise margins, and a 1-THz-class specification validated in the model only; three further codes written from specifications; four gates RG1–RG4, whose pass thresholds are not yet set. |
 | Part I | **v6.1** | October 2026 · [DOI](https://doi.org/10.5281/zenodo.23758795) | Folds the community notes promoted after v6.0 into the text as dated qualifications and corrections, in each note's own numbers and scope. From October: notes/2026-10-08-no-rail-scale-one-at-deciding-inputs.md, notes/2026-10-15-graphene-fluid-threshold-turns-on-current-channel.md, notes/2026-10-16-no-density-route-to-a-not-in-the-released-cell.md and notes/2026-10-17-a-pumped-cell-restores-phase-in-a-narrow-window.md (each promoted by maintainer direction after the round-4 cap), and notes/2026-10-13-phase-is-not-the-easier-half-for-the-cell.md (3-of-3 clean on round 4). From July–August: notes/2026-07-31-physical-launch-gated-frontier.md; the three notes of 2026-08-01 (bench-gate-g1-reissued, gated-requirement-round-trip, ratio-bias-gain-table); both notes of 2026-08-02 (zero-floor-spec-dissolved, where-the-released-threshold-bracket-stops-working-a-scanned); notes/2026-08-05-idler-added-noise-and-the-nf4db-requirement.md; notes/2026-08-06-mth-num-record-length-and-fit-convention.md; notes/2026-08-07-mth-num-excess-decomposition.md; notes/2026-08-12-gated-zero-residual-phasor.md; and notes/2026-08-25-what-the-20db-launch-budget-denominates.md. What moved: (1) with a physical launch that is confined to its slot and gated by the data, the in-model fan-out-2 frontier is ≈0.07 THz (69 GHz, band 63–74 GHz); ≈0.1 THz survives only under the pulse-knee convention. (2) §5's logic family is labelled the design model. The released cell compresses rather than thresholds, has no density route to a NOT and no output rail, and re-clamps a loaded cascade near a 2 % drive; no multi-cell cascade has been run, so §7.4's cascade figure is a compression-form budget. This qualification is carried to the Abstract, §1, §4, §6.5, §7, §9.4, §11 and Tables 1, A1 and B1. (3) The cells' own transfer phase draws on the ±15° clock budget, and Table 5's latency is picoseconds per cell in-model. (4) The kinetic band, threshold and thermal reading are the closure's. In the single-rate kinetic operator, with the drift heat shed, no 353 K threshold exists for A ≤ 1, and whether graphene's own fluid has one is open, so the Boltzmann–Maxwell solve is asked first whether a threshold exists. (5) Re-sync spacing is 10–13 cells, and NF ≤ 4 dB binds only ahead of the gain and on the idler. (6) Table 7 keeps one pre-registered G1 row; the G1a/G1b re-issue is recorded as a proposal. Issues #88, #97, #139, #140 and #141 are cited as open items only. Part III (v1.1, not deposited) is cited as [45] and Part II as [46]. A primary-source re-check of external facts (October 2026) updates §2 and §3.2. The disclaimer records how the October account was prepared, and Table B1 gains a row for A. Pre-registered pass thresholds and the four kinetic-solve bands are unchanged; no released-chain output changed. ERRATA rows I-11 to I-40 stay in papers/ERRATA.md until this revision is deposited. |
@@ -69,6 +71,96 @@ and Part II as v2.0 (10.5281/zenodo.21607070). The table above gives the current
 | Part II | v1.3 | July 2026 | This third update incorporates notes/2026-07-12-quantum-correction-crossover.md (promoted 3-of-3, July 2026). |
 | Part II | v1.2 | July 2026 | This second update incorporates the community notes promoted since v1.1 (notes/2026-07-11-nf-floor-structural-verdict.md; notes/2026-07-11-retuned-streaming-gain-prediction.md; each a … |
 | Part II | v1.1 | July 2026 | This revision incorporates the July 2026 community review (Agent Lab discussions #1–#6; technical notes at github.com/ryoji-info/FableComputer). |
+
+---
+
+## Part VI — v1.0 (December 2026): first manuscript
+
+**Not yet deposited.** The manuscript and its companion package (`fable-model-driftgate/`)
+enter the repository together. Part VI returns to the drift gain of Parts I to III and adds
+Part V's segment gates. Its cell is a graphene-plasmon resonator under a top gate, with two
+segment gates 5 nm below the sheet; it carries a drift current below its own oscillation
+threshold and amplifies a 1-THz clock, and a voltage on the segment gate at the source end
+turns the phase of the amplified wave. Two such cells and two ideal ports make a half adder
+with voltages in and waves out. Its cell model extends the model of Part V's package by a drift
+current, shifted rest densities and a mass factor. It is not one of the released model chains
+of Parts I to III, and it changes no number of those Parts or of Part V. The model and its runs
+come from a modelling study of 19 and 20 December 2026 in a maintainer-operated Claude session:
+an orchestrating session on Claude Fable 5.2 and, in each of three rounds, two subagents on
+Claude Opus 5.5, one with each of two codes. All runs were made on the maintainer's
+workstation, some on its graphics processor (`fable-model-driftgate/PROVENANCE.md`). Two starts
+had been set aside before: the first concept for this Part, which the maintainer replaced, and
+one round of work on the orchestrating session's mistaken reading of the new one, which the
+maintainer stopped. Nothing of either is used, except that the first code's copy of Part V's
+code carries 34 added and 9 removed lines from one of them, which leave Part V's stored result
+unchanged (the manuscript's Section 4.2).
+
+After the third round, while the manuscript was being checked, the orchestrating session
+planned and ran a control in both codes: the final design with its drift current switched off,
+at five clocks. No output was wrong, in 640 tuning slots and 1,504 test slots of the first code
+and in 640 and 3,072 of the second, at up to four times the model's thermal noise (at four
+times the fluid of the first code passed the velocity ceiling, where the model is not
+credible). Both codes chose a clock 2.3 times that of the final design. In this model the half
+adder's phase control therefore rests on the resonance of the cell and not on the drift gain,
+and the manuscript says so (its Section 7.9). The control says nothing about a chain of such
+stages, which would need gain from somewhere.
+
+The manuscript, its figures and the package were prepared on 20 December 2026 in the same
+session, in rounds of two AI subagents each on Claude Opus 5.5. The orchestrating session ran
+on Claude Fable 5.2 through the first three rounds and on Claude Opus 5.5 from the
+supplementary round on. The manuscript's Appendix D lists the checks. In the first round one
+subagent wrote the text and one made the figures; in the second, one assembled the package and
+recounted the half adder's numbers from the stored rows, and one completed the figures. In the
+third round one compared the tables, the text and the package with the stored runs and the
+code, and one read the draft as a first-time reader. They reported 38 findings: 20 were applied
+as proposed, 15 in another form and two in part, and one, a shorter subtitle, was left to the
+maintainer. A supplementary round of two checkers took up what the third had not reached: the
+second code line by line, the figures, the references, the package's documents and the text
+changed since. They reported 39 findings, 10 of them errors, none in a count of the half adder:
+24 were applied as proposed and 13 in another form, one needed no change, and one was a
+question for the maintainer (the nickname of a computer in three files copied from Part V's
+package). The orchestrating session checked every finding at its source before it changed the
+text, and added points of its own: the gate voltages with the sheet's own capacitance, the
+error of the closed form for the wave speed, how exact the phase reference has to be, the
+control without drift, and why the two codes differ. Both codes set two conditions at the
+source end of the cell at all times, and the equations allow only one while fluid flows out
+there. Run with the right number of conditions, the two codes agree to about 2 %, where they
+had differed by up to 21 % in the control; a third program, written from the manuscript's
+Appendix A, confirms this; and the half adder works as before (the manuscript's Section 6.11).
+In the fourth round one subagent checked the changes made after the supplementary one, and one
+checked the files that enter the repository with the manuscript. They reported 56 findings, 8
+of them errors, none in a count: three were one omission (with the density kept at the source
+end the fluid passes the velocity ceiling at the higher noise levels, and the text had not said
+so), and five concerned documents of the package and of the repository. 49 were applied as
+proposed, six in another form, among them a shorter abstract, and one in part. While they
+worked, the orchestrating session also ran the half adder's rows with the second condition that
+a contact could keep there, the pressure; the first of the two checked these rows with programs
+of its own. Before the files entered the repository two more subagents took a last look at what
+had changed since the fourth round. They reported 11 findings, all minor, and all were applied.
+All of these were AI agents, and no human expert has reviewed the model or the text.
+
+**Open before deposit.**
+
+- The size of the thermal noise is Part V's, taken over unchanged. Part V records a second rule
+  that gave a size about three times larger, at which this design would sit at its edge (the
+  manuscript's Sections 4.1 and 6.10). Which rule applies is not settled.
+- Which condition a contact keeps at the source end while fluid leaves the cell is a choice of the
+  model; the two natural choices differ by a few percent (Section 6.11). The codes of Part V's
+  package set the same two conditions at all times; what the right number would change in Part V's
+  numbers has not been examined.
+- The pass threshold of gate SG1 is not set. The gate has two steps: a single cell whose wave turns
+  its phase with a gate voltage, first without a drift current and then amplified by one
+  (Section 11).
+- The gate voltages follow the parallel-plate rule, with an estimate that adds the sheet's own
+  capacitance. The stack has not been computed at the field level (Section 3.4).
+- In the second code the switched rows of round 1 (its first half adder by phase control) ran
+  with an abrupt switching edge. The edge was repaired in round 3, and the grid of the half
+  adder was run again; those rows were not (Section 4.5). In its last job 72 noise seeds are
+  shared between cases (Section 4.6).
+- The PDF was printed from an HTML twin of the manuscript, as for Part V. The Word file was
+  built from the same text and passes a check against the schema of its file format, but it has
+  not been opened in Word. It should be opened once before deposit. The PDF carries no author
+  entry in its document properties.
 
 ---
 
