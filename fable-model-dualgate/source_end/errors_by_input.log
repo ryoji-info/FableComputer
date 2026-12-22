@@ -1,0 +1,4 @@
+as stored wrong SUM outputs in 5 of the five large batches: 440 | {'equal 00': 326, 'equal 11': 111, 'unequal': 3} | unequal inputs: {'r11_ha1_x0.85_f0_s64, twice thermal': 3}
+density   wrong SUM outputs in 5 of the five large batches: 536 | {'equal 00': 406, 'unequal': 4, 'equal 11': 126} | unequal inputs: {'r11_ha1_x0.85_f0_s64, twice thermal': 4}
+pressure  wrong SUM outputs in 5 of the five large batches: 412 | {'equal 00': 307, 'equal 11': 102, 'unequal': 3} | unequal inputs: {'r11_ha1_x0.85_f0_s64, twice thermal': 3}
+120 numbers counted in both ways, 0 differ

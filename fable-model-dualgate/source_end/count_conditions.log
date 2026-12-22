@@ -1,0 +1,10 @@
+k = nu0/tau_ee = 0.046007;  K over the source-side S stretch = 0.240009
+numerical scan: 180480 states (K 0.05 to 1.5, h 0.2 to 2.5, |u| 1e-6 to 1.5): 0 with another count or a complex speed
+   inflow:  density and stress fix the two entering waves: smallest determinant / (K h + k) = 0.093 (0 would be singular)
+   outflow: pressure fixes the one entering wave:          smallest coefficient / (K h + k) = 1.000; density always does
+   u = +0.20, h = 1: wave speeds -0.3583, +0.0355, +0.7228 -> 2 enter at x = 0
+   u = +0.01, h = 1: wave speeds -0.5256, +0.0016, +0.5440 -> 2 enter at x = 0
+   u = -0.01, h = 1: wave speeds -0.5440, -0.0016, +0.5256 -> 1 enter at x = 0
+   u = -0.20, h = 1: wave speeds -0.7228, -0.0355, +0.3583 -> 1 enter at x = 0
+   u = 0      : wave speeds -0.5348, -0.0000, +0.5348; the slow wave stands still and needs no condition
+   at the drain end u = 0 at all times (closed end): one wave comes in from the cell's end, one condition (q = 0) is right there

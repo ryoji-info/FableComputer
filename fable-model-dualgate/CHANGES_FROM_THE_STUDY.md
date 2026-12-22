@@ -7,7 +7,8 @@ were kept as they are in the study. In the repository the `.json` files among th
 SHA-256 of each (`python unpack.py --check`). The hashes of the files as stored are in `MANIFEST.sha256`. Everything
 else in the package (`README.md`, `MODEL.md`, `PROVENANCE.md`, this file, `unpack.py`, `MANIFEST.sha256`,
 `STORED.sha256`, `recount/`, `tables/`, `figures/`) was written for the package on 19 December 2026 and is not a file
-of the study.
+of the study. Nor is anything in `source_end/`, which was added on 23 December 2026 (`source_end/README.md`); the first seven
+of the files just named were changed on that day to go with it.
 
 The package therefore differs from the study only by what it leaves out:
 

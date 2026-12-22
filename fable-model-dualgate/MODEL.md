@@ -97,13 +97,20 @@ source node is
 so the clamp follows the S gate under it ("the clamp follows the gate"). s(t) is the sum of the cell's own source drive
 (section 6) and of its linked inputs (section 7); n(t) is the clamp noise (section 8). Mirror ghosts: h - clamp odd,
 q even. The viscous stress is mirrored odd at the source (`_pi_ghost`, `pi_bc='odd'`): Pi = 0 at the clamp, a contact
-free of viscous stress.
+free of viscous stress (the mirror leaves the value of the source node itself small, not exactly zero). The density and
+Pi = 0 are both set at all times. While fluid flows out at x = 0 the equations take only one condition there; `source_end/`
+runs both codes with one (paper, Section 5.9). The even mirror of q has the slope of q zero at x = 0, although the density
+there moves and mass balance asks for dq/dx = -dh/dt: a smaller error of the grid, taken out in `source_end/ends.py`.
 
 **Drain, x = L**: q = J = 0, a closed end (`_bc_mc`: q - J odd, h even, Pi even). The output is y(t) = h(L, t) - 1
 (`Sim.drain`).
 
 Second code: the clamp value `H0 = hs0 + fol PA0 sp0 + s` in `PEngine._one` (fol = 1, PA0 = p P(0)), ghost current
-`H0 q[0]/h[0]`, drain current J; the stress at the source face relaxes with a zero velocity gradient (`_visc`).
+`H0 q[0]/h[0]`, drain current J; the stress at the source face relaxes with a zero velocity gradient (`_visc`)
+from zero, so it stays zero: here, too, both conditions are set at all times. The grid of this code holds values in cells, and
+H0 is the density of its ghost cell (`_gh`), whose centre lies half a grid cell outside x = 0 (0.6 nm on RM240);
+`source_end/` sets it at x = 0 itself. In the same way the closed drain, q = J, stands in the ghost cell beyond x = L, half a
+grid cell outside; `source_end/ends.py` puts it at x = L.
 
 ## 5. The slot window and the clock
 
@@ -321,6 +328,15 @@ carrier periods, the logarithm of the drain amplitude per carrier period is fitt
 on, and the zero of the rate is found by linear interpolation between two depths (`ha/ha3_job.py` `on159`, `ha/ha3_cal.py`, on MC159): 0.14808 for `s2_2_2` (the stored 0.1481) and 0.12834 for
 `sinf_2_2` (`ha/res/ha3_cal.json`). The second code finds 0.1392 (`2/2/2`, an earlier package of the study; quoted in
 `va/TASK.md`) and 0.1199 (single layer, `va/va_cw.py`, `va/va_cw_D_onset_single_RM240.json`, `va/RUNLOG.txt` 06:25:38).
+With the right number of conditions at the source end (paper, Section 5.9) the onsets of `2/2/2` in the first and the
+second code are 0.1478 and 0.1450 if the pressure is kept while fluid flows out, and 0.1441 and 0.1438 if the density
+is kept. They were measured in one way in both codes (a wave of 0.002, the pump at full depth from the start), which
+gives 0.1480 and 0.1392 with both conditions at all times. With both at all times, but set at x = 0 itself as in the
+new runs, it gives 0.1479 and 0.1451: most of the difference between the codes comes from the place where the second
+code sets the density (`source_end/tables.md`). The rest comes from the two smaller errors at the ends named in
+section 4. Without them, and without an error in time of the new source end itself, the control gives 0.1463 and
+0.1465. With the density kept the onset depends on the size of the wave and on how a code finds the stress at x = 0
+(`source_end/README.md`, `source_end/ends.md`).
 
 ## 12. What the model leaves out
 
