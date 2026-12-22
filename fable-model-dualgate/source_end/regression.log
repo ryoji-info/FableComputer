@@ -1,0 +1,12 @@
+first code, ha1_x0.95_f0 (17 rows, cpu) against ha/res (cpu)               largest difference: wave 8.1e-15 (largest wave 0.483), speed 1.5e-15
+first code, ha1_x0.95_f0 (17 rows, cpu) against ha/r11_out (cuda)          largest difference: wave 1.2e-14 (largest wave 0.483), speed 1.7e-15
+first code, reg (1 rows, cpu) against ha/res (cpu)                         largest difference: wave 8.0e-16 (largest wave 0.358), speed 6.7e-16
+first code, reg (1 rows, cpu) against ha/r11_out (cuda)                    largest difference: wave 1.2e-15 (largest wave 0.358), speed 7.8e-16
+first code, single cell, growth of a seed, MC159 against ha/res/on159      largest difference: wave 4.2e-15 (largest wave 0.004), speed 2.4e-15; onset 0.14808 (stored 0.14808)
+first code, single cell, 4 states, MC99 against ha/cal                     largest difference: wave 1.8e-13 (largest wave 0.306), speed 1.1e-15; phase 1.1e-11 deg
+second code, CKTEST_straight (17 rows, cpu) against va                     largest difference: wave 9.0e-16 (largest wave 0.383), speed 8.9e-16
+second code, A_n0_p0.1407 (17 rows, cuda) against va                       largest difference: wave 1.1e-15 (largest wave 0.419), speed 1.0e-15
+second code, CKTEST_straight (17 rows, cuda) against va                    largest difference: wave 6.5e-16 (largest wave 0.383), speed 1.2e-15
+second code, CKTEST_straight (17 rows, cpu, later forms.py) against va     largest difference: wave 9.0e-16 (largest wave 0.383), speed 8.9e-16
+second code, single cell of the single-layer control, 19 depths against va largest difference: wave 1.9e-15 (largest wave 0.268), speed 1.2e-15; growth rates 1.2e-13; onset 0.1199 (Part V: 0.1199)
+11 comparisons, largest difference of any wave or speed: 1.8e-13

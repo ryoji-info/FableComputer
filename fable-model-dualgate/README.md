@@ -3,7 +3,8 @@
 The cell model behind **The Fable Computer, Part V: A Half Adder of Pumped Graphene-Plasmon Phase Cells Between Two
 Gate Layers**: two independent codes of a one-dimensional electron-fluid model of a pumped graphene-plasmon cell, the
 job files of every half-adder, programmable-gate and accumulator run of Part V, the stored results of those runs,
-the tables read from them, and scripts that recount the paper's numbers from the stored results.
+the tables read from them, and scripts that recount the paper's numbers from the stored results. The folder
+`source_end/` holds the half-adder runs of Section 5.9, with the right number of conditions at the source end.
 
 ## Status
 
@@ -14,21 +15,24 @@ the tables read from them, and scripts that recount the paper's numbers from the
 - The files in `ha/`, `va/` and `ref/` are unchanged byte-for-byte copies of the files of the study that produced
   Part V (`CHANGES_FROM_THE_STUDY.md` lists what was left out and why). The study itself, with its other cells and
   questions, is not part of this package.
+- `source_end/` was added on 23 December 2026, four days after the rest. It puts another source end into both codes from
+  outside; no file of `ha/`, `va/` or `ref/` was changed for it.
 
 ## Requirements
 
 - Python 3.11 and numpy: enough for the recount, the tables and the checks of stored results (`recount/`, `tables/`,
-  `ha/ha_check.py`, `va/va_tab.py`, `va/va_sum.py`, `va/va_regcmp.py`).
-- PyTorch in addition, to run a job (`ha/ha_run.py`, `va/va_circ.py`). No graphics processor is needed: every job runs
-  on the processor with the physics unchanged; a graphics processor only makes the large batches faster.
+  `ha/ha_check.py`, `va/va_tab.py`, `va/va_sum.py`, `va/va_regcmp.py`, `source_end/check_all.py`).
+- PyTorch in addition, to run a job (`ha/ha_run.py`, `va/va_circ.py`; in `source_end/` the scripts `run_*`, `cell_first.py`,
+  `cell_second.py`, `ends.py`, `ends_test.py`, `front.py` and `links.py`). No graphics processor is needed: every job runs on
+  the processor with the physics unchanged; a graphics processor only makes the large batches faster.
 - Tested on 19 December 2026 on Windows 11 with Python 3.11.6, numpy 2.4.6, PyTorch 2.6.0+cu124 (scipy 1.17.1 is
   installed but not used). The study's cloud machine ran Python 3.11 with numpy, scipy and PyTorch on the processor;
   their versions were not recorded.
 
 ## How the results are stored
 
-In the repository every `.json` file of this package (job files, configurations, calibrations, results and tables, 196
-files) is stored gzip-compressed as `.json.gz`: about 10 MB instead of about 29 MB. Part IV's package stores its runs in the
+In the repository every `.json` file of this package (job files, configurations, calibrations, results and tables, 570
+files) is stored gzip-compressed as `.json.gz`: about 24 MB instead of about 66 MB. Part IV's package stores its runs in the
 same way. One more reason applies here: the repository's sweep for retired claims (`ledger_sweep.py`) reads every plain
 `.json` file as text, and one of its patterns, a group of four digits, occurs by accident in long lists of stored
 numbers. The codes and the listings read plain `.json` files, so they are run in a working copy:
@@ -37,14 +41,16 @@ numbers. The codes and the listings read plain `.json` files, so they are run in
     cd ../../dualgate-work
 
 `unpack.py` (standard library only) copies the package, unpacks every `.json.gz` and checks each unpacked file against
-`STORED.sha256`. The unpacked files are byte for byte the files of the study. `python unpack.py --check` checks the
-package as it is stored, against `MANIFEST.sha256` and `STORED.sha256`, and writes nothing; run in a working copy, it
-checks the plain `.json` files against `STORED.sha256`.
+`STORED.sha256`. The unpacked files of `ha/` and `va/` are byte for byte the files of the study. `python unpack.py --check`
+checks the package as it is stored, against `MANIFEST.sha256` and `STORED.sha256`, and writes nothing; run in a working copy,
+it checks the plain `.json` files against `STORED.sha256`.
 
 ## Commands
 
 Every command below was run in a working copy of this package, from its top folder, and gave the result stated.
-`python` is Python 3.11. On Linux or macOS write `/` for `\` and `export NAME=value` for `$env:NAME = 'value'`.
+On another processor or with another version of numpy the last digits of some numbers can differ (in a test with numpy's AVX2
+loops switched off, by 5e-16 at most, and no count changed). `recount/check_va_tables.py`, `tables/build_tables.py` and, after
+`source_end/check_all.py`, `unpack.py --check` then report it. `python` is Python 3.11. On Linux or macOS write `/` for `\` and `export NAME=value` for `$env:NAME = 'value'`.
 
 **(a) Recount the paper's numbers from the stored results** (numpy only, about 1 s):
 
@@ -93,6 +99,13 @@ stored cloud run to 8e-15 and with the stored workstation run to 1.2e-14, with n
 `tables/all_tables.json` holds the tables of the large batches as they were read on 18 December 2026;
 `build_tables.py` checks that its rebuild equals them.
 
+**(d) Section 5.9: the source end with the right number of conditions** (numpy only, about half a minute):
+
+    python source_end/check_all.py         # ten listings: the results counted in two ways, Tables B7 to B10, the numbers of Section 5.9
+
+Each listing must print what its stored log holds. `source_end/README.md` gives the result, the commands that run its jobs
+again and compare them with the stored results, and what was not done.
+
 **The seal of the blind values.** The second code closed its blind stage at 09:45:31 UTC on 18 December 2026 by saving
 `va/STAGE1_VALUES.md` and recording its SHA-256 in its report, before it opened the first code's report. The recorded
 value is
@@ -128,6 +141,8 @@ place.
 | the first code reproduces its predecessor's regression run bit for bit; the cross-check against the predecessor engine, 3 cells x 3 rows | **no**: the predecessor engine and the cross-check script are not in the package |
 | the second code's driver reproduces the earlier gate check bit for bit | **no**: the earlier gate check's stored output is not in the package (the result of that run, `va/va_circ_REG_I1_p0.1407.json`, is) |
 | the second code's agent kept to its barriers (blind stage) | **no**: rests on the agent's report and the times in `va/RUNLOG.txt` |
+| Section 5.9: with both conditions at all times the changed programs give stored results again, 2e-13 | yes: `python source_end/regression.py` (11 comparisons) |
+| Section 5.9: the half-adder results counted in two ways | yes: `python source_end/recount.py`, then `python source_end/count_part5.py` (2,784 numbers, 0 differences); Table B10: `python source_end/ends_count.py` |
 | the read rules were fixed before the runs | in part: the times are in `ha/RUNLOG.txt` and `va/READ_RULE.txt`; the file times and the repository's history are not in the package |
 
 ## Files
@@ -160,6 +175,7 @@ place.
 | `recount/` | the independent recount and the checks listed above |
 | `tables/` | every table as JSON and Markdown, and the script that rebuilds them |
 | `figures/` | the Blender scripts of the eleven figures of Part V (`figures/README.md`) |
+| `source_end/` | Section 5.9: the half adder in both codes with the right number of conditions at the source end; scripts, results and counts (`source_end/README.md`) |
 
 ## Names
 
@@ -203,6 +219,11 @@ Every check of the study and of this package was made by an AI agent; no human h
   study's file of the same path (219 of 219 equal), packed the `.json` files, and, in a working copy made by
   `unpack.py`, ran commands (a) and (c), the seal check and the checks of stored results again and re-ran `reg`.
 - The figures (`figures/`): made by another AI agent (Claude Opus 5.5) with Blender.
+- The folder `source_end/` and the sentences that name it (20, 22 and 23 December 2026): made by another Claude session, which ran on
+  Claude Opus 5.5 and from the second day on Claude Opus 5.6. Subagents on both models checked them; `source_end/README.md` says what they
+  found. The session compared `ha/`, `va/` and `ref/` with the files published before (219 of 219 equal), made the two lists of
+  checksums again, and ran `unpack.py --check`, the recount, the seal check, the check of the figures' numbers and the listings of
+  `source_end/` in a fresh working copy.
 
 ## Limits, in the paper's words (Part V, Section 8)
 
@@ -211,7 +232,9 @@ tested by a second kind of model or by an experiment." In particular:
 
 - "One cell model, one dimension, for every circuit. No circuit was run at the field level or in any device model
   (design; open)."
-- "Ideal ends: the density is imposed at the source (the clamp), and no current leaves the drain."
+- "Ideal ends: the density is imposed at the source (the clamp), and no current leaves the drain." "Both conditions are
+  set at all times, which is one too many while fluid flows out of the cell there. Of the circuits of this Part only the
+  half adder was run again with the right number (Section 5.9)."
 - "A link is a one-way formula with a chosen loss and phase. It reads a drain without loading it, has no back-action,
   and its delay is exact (design)."
 - "Every input and every constant line is an ideal wave at the carrier, locked in phase to the pump. The coherent
@@ -223,7 +246,10 @@ tested by a second kind of model or by an experiment." In particular:
 - "The thermal size of the clamp noise was set by one rule; on an earlier cell another rule gave a size about three
   times larger, and the study does not settle which applies (open)."
 - "The large batches ran in one code. The blind check covered the small runs only (Section 4.3)."
-- "The two codes' onsets differ by 6 % and the cause is not known."
+- "The two codes' onsets differ by 6 %. This comes from the codes' grids at the two ends of the cell, most of it from the
+  source end, where the second code sets the density half a grid cell outside. With the conditions set at the source end
+  itself the onsets differ by at most 2.7 % in Tables B9 and B10, and both codes lose SUMs with thermal noise at 0.85 times
+  the first code's onset (in-model, two codes; Section 5.9)."
 
 The labels in brackets are the paper's own (Part V, "Labels").
 

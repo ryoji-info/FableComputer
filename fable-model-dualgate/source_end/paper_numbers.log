@@ -1,0 +1,151 @@
+5.9       At the source end two waves enter while fluid flows in, and one while it flows out; at the closed drain end one enters, and one condition is set there
+          <- signs of the wave speeds; all states: count_conditions.log
+5.9       about half to two thirds of the time
+          <- share of the last carrier period with outflow at the source: 51 to 68 % in 88 runs of one cell
+5.9       No CARRY was wrong in any of these runs, at any depth and noise level (34,208 slots in the two forms together).
+          <- count_part5.json, all 138 cases
+5.9       At depth 0.1407 with thermal noise no SUM of 320 was wrong in either code with the pressure kept. With the density kept none was wrong in the first code and one in the second, in both followers but not at the gate.
+          <- 0.1407, thermal noise, jobs ha1_x0.95_f0, ha1x_x0.95_f0_s12 and A_th_p0.1407_a, A_th_p0.1407_b
+5.9       stayed 9.2 % (first code) and 8.0 % (second code) below the ceiling with the pressure kept, and 11.4 and 9.1 % with the density kept, against 9.3 and 9.6 % in the earlier runs
+          <- the same runs
+5.9       The margins of the two codes thus lie further apart than before
+          <- 1.2 points with the pressure kept and 2.3 with the density kept (first code the larger), 0.3 as published (second code the larger)
+5.3       the margins with thermal noise are 8.0 to 11.6 % at 0.1407 and 1.7 to 5.2 % at 0.1555
+          <- all rows of Tables B7 and B8 at these depths with thermal noise; the second code's over its grid cells
+5.9       none of 1,024 SUMs was wrong with the pressure kept, and one with the density kept, after two followers
+          <- r11_ha1_x0.95_f0_s64, thermal noise
+5.9       In its rows of 128 slots 3 of 2,048 were wrong after two followers with the pressure kept, as in the earlier runs, and 6 with the density kept
+          <- r11_ha1long_x0.95_f0, thermal noise
+5.9       1 of 128 after two followers with the pressure kept, and 5 with the density kept
+          <- A_th_p0.1259 (second code, thermal noise); as published none
+5.3       the first code saw them 1.0 to 1.3 times as often as the second after the first follower, and 0.5 to 1.2 times after the second
+          <- wrong SUMs at 0.1407 with twice thermal noise, of 320 and of 160 slots
+5.3       lies in the same ranges, at 1.0 and 1.2 times
+          <- the same for the control
+5.4       With the conditions set at the source end itself it saw them too, 1 to 5 of 128 after two followers
+          <- second code at 0.1259, thermal noise: the two new forms and the control
+5.3       The weakest SUM at 0.1407 then lies at the decision line in both codes if the density is kept
+          <- thermal noise: lowest SUM after two followers 0.000 and -0.021
+5.3       if the pressure is kept, it is 0.08 in the first code and 0.50 in the second
+          <- the same with the pressure kept
+5.5       the window is the same if the pressure is kept there while fluid flows out, and 0.925 to about 1.075 times 0.1481 if the density is kept
+          <- depth scan: no wrong SUM and at least 3 % of margin; pressure kept 0.900 to 1.050, as published
+5.9       are 0.1478 and 0.1450 with the pressure kept, and 0.1441 and 0.1438 with the density kept
+          <- from a wave of 0.002 in one cell, MC159 and RM240
+5.9       6 % apart in Section 4.2
+          <- the same with both conditions in the codes' old way: 6.11 %
+A.3       are 0.1478 / 0.1450 with the pressure kept and 0.1441 / 0.1438 with the density kept; on MC99 and RM360 they are 0.1483 / 0.1456 and 0.1444 / 0.1451
+          <- the same on both pairs of grids
+A.3       With both conditions set at all times in the codes' old way it gives 0.1480 / 0.1392, and 0.1503 / 0.1411 on MC99 and RM360
+          <- the same
+A.3       in the control of Section 5.9 it gives 0.1479 / 0.1451, and 0.1483 / 0.1456
+          <- the same
+A.3       With the pressure kept, this way gives 0.1477 in the first code
+          <- growth of a wave of a millionth, MC159
+5.9       0.95 to 0.98 times
+          <- 0.1407 over the onsets of the two new forms and of the control on all four grids
+5.9       Its onsets are 0.1479 in the first code and 0.1451 in the second. So most of the 6 % between the codes came from the place where the second code had set the density
+          <- control: 1.92 % between the codes instead of 6.11 %; on MC99 and RM360 1.84 % instead of 6.33 %
+5.9       kept the second code's own formulas and moved only this place; its onset is 0.1447
+          <- ghost cell at 2 H0 - h instead of H0, nothing else changed (both_mirror): 0.1447 and 0.1454 on RM240 and RM360; control 0.1451 and 0.1456; as published 0.1392 and 0.1411
+5.9       In these runs the right number alone lowers the onset by less than 0.1 % in both codes if the pressure is kept, and by 2.5 % (first code) and 0.9 % (second code) if the density is kept
+          <- from the control to the new forms; on MC99 and RM360 2.6 and 0.3 % with the density kept
+5.9       at 0.1407 with thermal noise the margin is 9.6 % in the earlier runs, 8.4 % in the control and 8.0 % with the pressure kept
+          <- second code; the place makes 1.15 of the 1.58 points of margin between as published and pressure kept; at 0.1259 the control loses 1 SUM of 128 after two followers, as with the pressure kept
+5.9       In the first code, where the density had stood at the end itself all along, the control stays close to the earlier runs (Table B9)
+          <- 0.1407, thermal noise: no wrong SUM of 320, margin 9.5 % instead of 9.3 %; pressure kept 9.2 %
+5.9       the margins are about 2 points (first code) and 0.7 points (second code) larger than in the control
+          <- density kept against the control, 0.1407, thermal noise
+5.9       with twice thermal noise 8 of 160 after two followers instead of 3
+          <- wrong SUMs of the second code, density kept against the control, 0.1407
+B9        At 0.1407 the speed at the second code's source end itself is at most 0.0035 above the largest in its grid cells in the control, and below it with the pressure kept
+          <- largest speed at x = 0 less the largest in the grid cells, without, with thermal and with twice thermal noise: control -0.0047 +0.0026 +0.0035; pressure kept -0.0190 -0.0158 -0.0135
+5.9       In the runs of Tables B7 and B9 with thermal noise it reaches 0.418 at depth 0.1407, which would leave a margin of 2.6 % instead of 9.1 %, and 0.466, above the ceiling, at 0.1555
+          <- largest speed at x = 0 itself, second code, density kept, thermal noise; in the grid cells 0.390 and 0.419
+5.9       Without it, in the same runs (Table B10), the speed there reaches 0.395 at 0.1407 and 0.439, still above the ceiling, at 0.1555
+          <- second code, density kept, thermal noise, state at x = 0 at the middle of the time step; in the grid cells 0.390 and 0.420
+5.9       With the peak at the source end counted, however, the second code's margin is smaller, 7.9 against 8.4 % in the runs of Table B10
+          <- density kept against the control, 0.1407, thermal noise; over the grid cells 9.0 and 8.4 %
+5.3       They leave out a short peak of the speed at the second code's source end, which in one of the two forms of Section 5.9 goes above the ceiling at 0.1555
+          <- speeds at x = 0 in ends/second/density/speed_A_*_p0.1555.json
+B7        With the density kept the speed at this code's source end goes above the ceiling at 0.1555, by 7 to 11 %, for less than 0.1 time units in the whole run of a cell
+          <- the same, without noise, with thermal and with twice thermal noise: 7.0, 8.5, 10.7 %; at most 0.093 time units
+5.9       in the OR gate without noise it lasts about five time steps on RM240, RM360 and RM480 (480 grid cells) alike
+          <- ends/front_density_*: steps above the middle between the peak and the mean speed after it, in both ways
+5.9       with the density kept the full level of a cell is 11 % (first code) and 7 % (second code) lower than in the control
+          <- mean wave of cell a, 0.1407, no noise: 0.3195 and 0.3448, control 0.3587 and 0.3688
+5.3, 8    onsets differ by at most 2.7 %
+          <- the two new forms and the control, any pair of grids: at most 2.21 % in Table B9 and 2.61 % in Table B10
+5.9       The onsets of the control are then 0.1463 in the first code and 0.1465 in the second, and those with the pressure kept 0.1463 and 0.1465
+          <- MC159 and RM240, without the smaller errors; the two codes differ by 0.17, 0.58, 0.17, 0.59 % (control, pressure kept; each on MC159 / RM240 and MC99 / RM360)
+5.9       With the density kept the onsets are then 0.1425 and 0.1445, 1.4 % apart
+          <- the same
+5.9       if each code does it in the way of the other, the onsets are 0.1439 in the first code and 0.1436 in the second
+          <- ends/stress; with the same way in both codes any pair of the grids of Table B10 is at most 1.22 % (from the inside) and 2.12 % (stress equation) apart
+5.9       Without the three errors the right number alone thus lowers the onset in this form by 1.4 to 2.6 % on MC159 and RM240
+          <- against the control; stress from the inside 1.6 and 1.4 %, stress equation 2.6 and 2.0 % (first and second code)
+A.3       With the stress continued from the inside the onsets are 0.1436, 0.1439 and 0.1435 in the first code (MC99, MC159 and 239 grid cells), 0.1445, 0.1454 and 0.1468 in the second (RM240, RM360 and RM480) and 0.1435, 0.1436 and 0.1434 in the third program (105, 210 and 420)
+          <- ends/stress/first, ends/second, out/third and ends/grids/third; cell_third.py continues the stress of the inside to x = 0
+A.3       With the stress equation they are 0.1416, 0.1425 and 0.1429 in the first code and 0.1436, 0.1447 and 0.1454 in the second
+          <- ends/first and ends/stress/second
+A.3       So on finer grids the two ways come together in the first code. In the second both onsets rise towards the control, whose onset on RM480 is 0.1466
+          <- distance between the two ways: 0.0020, 0.0015, 0.0006 in the first code, 0.0009, 0.0007, 0.0014 in the second
+A.3       On RM480 rounding errors matter in this form: with the disturbance of 0.002 at the start changed by 10<sup>−14</sup> to 10<sup>−11</sup> of itself the growth rates near these two onsets change by up to 0.0007 per time unit, and the onsets by up to 0.0002
+          <- ends/rounding, five changed starts each; onsets 0.14671 to 0.14699 with its own way, 0.14540 to 0.14545 with the stress equation
+A.3       In the control there, and on the coarser grids, such a change does nothing
+          <- ends/rounding: no other growth rate changes by more than 1e-14
+5.9       on RM480 its onsets lie at most 0.9 % below the control
+          <- stress equation 0.85 %, its own way -0.04 %
+A.3       With the first grid cells 4 and 10 times shorter than on the grid of 105 the onsets are 0.1425 and 0.1424 with the stress from the inside and 0.1420 and 0.1421 with the stress equation, against 0.1460 and 0.1461 in the control; with the first grid cells 4 times shorter than on the grid of 210 they are 0.1430 (from the inside) and 0.1428 (stress equation), against 0.1467
+          <- cell_fine_end.py; on 105 grid cells themselves 0.1435, 0.1419 and 0.1460
+A.3       gets only 7 to 11 nm into the cell of 289 nm, or 3 to 4 of 105 grid cells
+          <- key slow, depths 0.1410 to 0.1435 on the finer grids
+A.3       On RM480 its grid cells are 0.60 nm long, shorter than the first cells of 0.69 nm in the third program, and still its onsets lie at most 0.9 % below the control there
+          <- the cell is 288.87 nm long; the grid of 105 cells made 4 times finer next to the source end
+A.3       lowers the onset by 2.4 to 2.7 % when the grid is fine enough
+          <- the same onsets, each against the control on its grid
+5.9       next to the source end the two ways come together, at 2.4 to 2.7 %
+          <- the same
+A.3       had raised the second code's onset with the density kept by 0.0006 on RM240 and 0.0007 on RM360. In the control and with the pressure kept it had changed the onset by at most 0.0003
+          <- ends/start against ends/second: the state at x = 0 from the start of each time step, and at its middle
+2.2       at 0.95 to 0.99 times its value
+          <- 0.1407 over all onsets of Tables B9 (without the earlier runs) and B10
+B10       With the density kept and the two ways to find the stress exchanged between the codes (Section 5.9) the five rows at 0.1407 give, in their order: 0 / 0 / 0, 11.7 %; 0 / 1 / 3, 9.9 %; 2 / 11 / 12, 8.3 %; 0 / 0 / 0, 10.7 %; 0 / 0 / 0, 9.1 %
+          <- ends/stress; keys stress/... in ends_count.json
+B10       With the speed at the source end counted the last two margins are 8.3 and 5.9 %
+          <- keys umax_source and umax_run, ends/stress/second
+B10       In the first code the lowest SUM at the gate without noise is then 0.51 in that code's unit, against 0.62 with its own way
+          <- job ha1_x0.95_f0; in the control 0.61
+Abstract  at depth 0.1407 with thermal noise no CARRY and at most 3 SUMs of 320 were wrong in each code, all behind the gate
+          <- the two forms in both codes in Tables B7 and B10, and the density kept with the two ways to find the stress exchanged: 0 / 0 / 0, 0 / 0 / 0, 0 / 0 / 0, 0 / 1 / 1, 0 / 0 / 0, 0 / 0 / 0, 0 / 0 / 0, 0 / 1 / 1, 0 / 1 / 3, 0 / 0 / 0
+Abstract  the largest fluid speed stayed 5.9 to 10.6 % below the ceiling
+          <- the runs without the three errors: the two forms in both codes, the density kept in both ways to find the stress, with the speed at x = 0 counted
+B10       With the speed at the source end itself counted too they are 8.4 % (control), 7.9 % (density kept) and 8.0 % (pressure kept) at 0.1407 with thermal noise
+          <- over the grid cells only: 8.4, 9.0, 8.0
+B10       this code was also run at depth 0.1555: 0 / 0 / 0 wrong SUMs of 16 without noise and 0 / 0 / 0 of 128 with thermal noise, with margins of 3.2 and 2.2 %. The speed at the source end itself still goes above the ceiling there, by 0.9 and 2.4 %, for about 0.02 time units at most in the run of a cell
+          <- ends_count.json and the keys umax_source and over_source, density kept
+5.9       With thermal noise no CARRY was wrong in these eight cases, and no SUM of 320 in six of them; in the second code with the density kept 0 / 1 / 1 were wrong at the gate / after one / after two followers, and in the first code with the density kept and the stress found in the other way 0 / 1 / 3
+          <- ends_count.json, 0.1407, the jobs of Table B9
+5.9       With the speed at the source end counted, the largest fluid speed stayed 5.9 to 10.6 % below the ceiling; the smallest margin is that of the second code with the density kept and the stress found in the other way
+          <- the same runs: first code in the control 9.1, first code with the density kept 10.6, first code with the pressure kept 8.8, second code in the control 8.4, second code with the density kept 7.9, second code with the pressure kept 8.0, first code with the density kept and the stress found in the other way 9.9, second code with the density kept and the stress found in the other way 5.9
+A.3       a straight line through the values on several grids, read at grid spacing zero, gives 0.1475 in the first code (59 to 239 grid cells), 0.1468 in the second (160 to 480) and 0.1473 in the third program (105 to 420
+          <- control, ends as in Table B9: 59: 0.1486, 99: 0.1483, 159: 0.1479, 239: 0.1477; 160: 0.1440, 240: 0.1451, 360: 0.1456, 480: 0.1459; 105: 0.1460, 210: 0.1466, 420: 0.1469
+A.3       Without the smaller errors, and with the change at the source end spread over a range of 0.01 in fluid speed, the first code's onsets are up to 0.0023 higher, and the others change by at most 0.0008
+          <- ends/first/density_w0.01, ends/second/density_w0.01, out/third, ends/fine: 0.1439, 0.1439, 0.1435, 0.1444, 0.1452, 0.1463, 0.1435, 0.1435, 0.1434; against the sharp switch +0.0023, +0.0015, +0.0006, -0.0001, -0.0002, -0.0005, -0.0000, -0.0001, +0.0001; on RM480 the onsets of the changed starts count too
+A.3       So its onsets become those with the stress from the inside, to within 0.0004
+          <- first code, the switch spread, less ends/stress: +0.00031, +0.00002, -0.00003
+A.3       from a disturbance of a millionth this program, with the same spread, gives 0.1447 and 0.1451 on 105 and 210 grid cells, against 0.1435 and 0.1435 from the larger wave
+          <- the switch spread; the waves' own rates
+A.3       waves of up to 0.05 fade, while one of 0.06 grows; in the control all of them fade at one rate, to within 0.0001 per time unit, and so they do with the pressure kept
+          <- sizes.py, 105 grid cells, the switch spread: 0.0000 -0.0009, 0.0001 -0.0009, 0.0004 -0.0010, 0.0013 -0.0010, 0.0040 -0.0011, 0.0133 -0.0013, 0.0250 -0.0016, 0.0356 -0.0017, 0.0474 -0.0007, 0.0589 +0.0010; table in ends.md
+A.3       Without the spread the growth of waves below 0.005 comes out anywhere between about −0.003 and +0.005 per time unit in the third program at depth 0.1440, depending on their size and on the length of the time steps; with the spread it is about −0.001 for all of them, and with half the spread about −0.0005, which is worth about 0.0003 in pump depth
+          <- sizes.py: five waves, each with the time steps of cell_third.py and with steps a quarter as long; half the spread with steps half as long; the growth of a wave of a millionth rises by 0.0016 per 0.001 of depth
+A.3       Found from a disturbance of a millionth, as the 0.1481 of Table A2 was, the first code's onset in the control is then 0.1462
+          <- without the smaller error, MC159
+5.9       a margin of 12.1 % instead of 13.3 % in the first code and 9.6 % instead of 10.7 % in the second, against 10.9 and 9.6 % in the control
+          <- links.py: the start of the noise-free run at 0.1407 with the density kept and the links stronger by the ratio of the levels
+D         in 11 comparisons, to 2 × 10<sup>−13</sup>
+          <- regression.log: 1.8e-13
+D         2,784 numbers were compared for Tables B7 to B9 and 614 for the runs without the three errors, and none differed
+          <- count_part5.log and ends_count.log
+75 statements, each borne out by the stored results

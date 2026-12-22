@@ -9,9 +9,9 @@
                                 MANIFEST.sha256) it checks the plain .json files against STORED.sha256 instead
 
 In the repository every .json file of the package (job files, configurations, calibrations, results, tables) is stored
-gzip-compressed, about 10 MB instead of about 29 MB (README.md, "How the results are stored"). The codes and the listings read
-plain .json files, so they are run in a working copy. The unpacked files are byte for byte the files of the study;
-STORED.sha256 lists the SHA-256 of each.
+gzip-compressed, about 24 MB instead of about 66 MB (README.md, "How the results are stored"). The codes and the listings read
+plain .json files, so they are run in a working copy. The unpacked files of ha/ and va/ are byte for byte the
+files of the study; STORED.sha256 lists the SHA-256 of each unpacked file.
 
 Standard library only (Python 3.8 or later).
 """
@@ -108,7 +108,7 @@ def unpack(dst):
         print("This folder is already a working copy (it has no MANIFEST.sha256); there is nothing to unpack.")
         return 2
     if os.path.normcase(dst) == here or os.path.normcase(dst).startswith(here + os.sep):
-        print("Choose a folder outside this package (and outside the repository): the working copy holds about 29 MB of")
+        print("Choose a folder outside this package (and outside the repository): the working copy holds about 66 MB of")
         print("plain .json files that do not belong in the repository.")
         return 2
     if os.path.exists(dst) and os.listdir(dst):
