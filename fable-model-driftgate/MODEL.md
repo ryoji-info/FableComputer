@@ -36,9 +36,9 @@ stress Pi. Both codes:
 | viscous stress (Maxwell form) | `ha_engine.py` (Part V, unchanged), updated inside `GSim.run`; `pi_bc='odd'` | `va_h_core.py` `_visc` (split after the hydrodynamic step) |
 | rest density h_s and shapes W1, W2 | `g_engine.py` `sgate_shapes`, `GSim._hsK` | `p6core.py` `grid`, `profile`; `r3core.py` `R3Engine.prof_t` |
 | stiffness at shifted density | `g_engine.py` `kfac` with g0 of Part I's Eq. (1) per stretch (`G0STRETCH`, `g0_profile`) | `p6core.py` `Kclosed` (exact), `Kpoly` (degree-10 fit on h_s in [0.5, 1.5], relative error 1.5e-6, used in the time-switched engines) |
-| source end x = 0 | `GSim._bc`: h(0) = h_ref(0) + drive + noise + links (`clamp`), ghost h = 2 clamp - h(2) | `step_RMp`/`_gh`: H0 = h_s(0) + clock + noise (+ link drive); `r3core.py` `R3Engine.step` |
-| source end, viscous stress: zero (a contact free of viscous stress, as in Part V) | `ha_engine.py` `_pi_ghost` with `pi_bc='odd'`: Pi mirrored with the opposite sign about the node x = 0 | `_visc`: the ghost cell has the velocity of the first cell, so Pi on the face x = 0 relaxes to zero |
-| drain end x = L | `GSim._bc`: q(L) = J; no condition on Pi (even mirror) | `_gh`: Q at the drain = J; no condition on Pi (it follows from the ghost velocity J/h of the last cell) |
+| source end x = 0, density and current | `GSim._bc`: h(0) = h_ref(0) + drive + noise + links (`clamp`) at the node x = 0, ghost h = 2 clamp - h(2); the current is mirrored evenly about x = 0 (ghost q = q(2)), which the mass balance there does not allow | `step_RMp`/`_gh`: H0 = h_s(0) + clock + noise (+ link drive) in the ghost cell, whose centre lies half a grid cell (0.7 nm in the main cell) outside x = 0; the current there is H0 times the fluid speed of the first cell; `r3core.py` `R3Engine.step` |
+| source end, viscous stress: zero (a contact free of viscous stress, as in Part V) | `ha_engine.py` `_pi_ghost` with `pi_bc='odd'`: Pi mirrored with the opposite sign about the node x = 0, which keeps it small there, but not at zero | `_visc`: the ghost cell has the velocity of the first cell, so Pi on the face x = 0 relaxes to zero |
+| drain end x = L | `GSim._bc`: q(L) = J at the node x = L; no condition on Pi (even mirror) | `_gh`: Q = J in the ghost cell, whose centre lies half a grid cell outside x = L; no condition on Pi (it follows from the ghost velocity J/h of the last cell) |
 | output | `GSim.drain`: y = h(L) - h_ref(L) (`yref=True`, rounds 2 and 3; round 1: h(L) - h_s(L)) | `R3Engine.block`: y = h(L) - h_s(L) - clock (top-gate feed) = h(L) - h_ref(L) |
 
 With J = 0 and s1 = s2 = 0 both codes reduce to Part V's codes without the pump; `gain/code/ha/g_passive_check.py` and
@@ -108,7 +108,8 @@ paper; stored in `gain/matrix.json`, `phase/matrix.json`). Bias J = f x J_th wit
 | G09 = D1 | final design | 0.5 (J = 0.05975 first; 0.059611 second) | -0.2, +0.4 | 0.06 | 42.864 (both codes) | `gain/r3/design3.json` `D1`; `phase/r3/runs/axes_r3.json` `D1` |
 | C6 = D2 | alternative design | 0.6 (J = 0.0717 first) | -0.05, +0.4 | 0.075 | 42.864 first, 38.864 second | `design3.json` `D2`; `axes_r3.json` `D2` |
 | C1 ... C5, T in `control/` | the control without the drift current (Section 7.9 of the paper) | 0 | -0.2, +0.4 | 0.06, 0.08, 0.10, 0.12, 0.14; T: 0.14 | 38.864 first, 42.864 second (at 0.14) | `control/choice.json` |
-| D, C, N in `control/source_rows/` | the final design and the control at two clocks, with the right number of conditions at the source end (Section 6.11; D and C in both forms, N with the density kept) | 0.5, 0, 0 | -0.2, +0.4 | 0.06, 0.14, 0.12 | D: 42.864; C: 38.864 first, 42.864 second; N: 38.864 | `control/source_rows/read.json` |
+| D, C, N in `control/source_rows/` | the final design and the control at two clocks, with the right number of conditions at the source end, and in the second code with the density at x = 0 itself (Section 6.11; D and C in both forms, N with the density kept) | 0.5, 0, 0 | -0.2, +0.4 | 0.06, 0.14, 0.12 | D: 42.864; C: 38.864 first, 42.864 second; N: 38.864 | `control/source_rows/read.json` |
+| D, N in `control/ends/` | the final design and the control at two clocks, with every end of the cell put right and the density kept (Section 6.11, Table B10) | 0.5, 0 | -0.2, +0.4 | 0.06; 0.12 and 0.14 | D: 42.864; N: 38.864 at 0.12, 38.864 first and 42.864 second at 0.14 | `control/ends/first/`, `control/ends/second/` |
 | G01 ... G10 | the ten grid points of round 2 (Table 2 of the paper) | | | | | `gain/r2/runs/grid/grid*.json`; `phase/r3/runs/arm_A.json` |
 | C1 ... C6 | candidates of round 2's step E1 (first code) | | | | | `gain/r2/runs/e1/` |
 | G0, G1, GI | the three cells of section 3 | | | | | |
@@ -146,11 +147,13 @@ session) and `recount/recount.py` (this package, numpy only):
 | K at shifted density | `kfac` with g0 per stretch (exact) | degree-10 polynomial in h_s - 1 (relative error 1.5e-6) |
 | noise | 256 evenly spaced tones (repeats with a sign change after 510 carrier periods) | 64 tones at random places in 64 bins |
 | start of a row | settles 150 units | Newton steady state |
-| zero viscous stress at the source end | odd mirror about the node | velocity of the ghost cell. Density and stress together are one condition too many while the fluid flows out of the cell there; each scheme settles that in its own way, and the differences between the two codes come from it: with the right number of conditions they agree to about 2 % (paper, Section 6.11; `control/source_forms.py`, `control/source_closure.py`, `control/source_rows.py`) |
+| zero viscous stress at the source end | odd mirror about the node | velocity of the ghost cell. Density and stress together are one condition too many while the fluid flows out of the cell there; each scheme settles that in its own way: the second code sets the density half a grid cell outside x = 0, the first keeps the stress at x = 0 small, but not at zero. Most of the difference between the two codes comes from this end of the cell. With the right number of conditions, and in the second code with the density at x = 0 itself, they agree to about 2 % (paper, Section 6.11; `control/source_forms.py`, `control/source_closure.py`, `control/source_rows.py`). When the smaller errors at both ends are put right as well, they agree within 1.3 % in the waves and 0.9 % in the fluid speeds of the final design and the control (paper, Tables B11 and B12; `control/ends/`) |
+| drain current | at the node x = L | half a grid cell outside x = L; in the final design this makes 10 to 15 % of the difference in the wave for unequal bits (paper, Section 6.11; `control/ends/`) |
 | device of the large jobs | processor; in `control/` the graphics processor | graphics processor (CUDA graph), checked against the processor to 1.3e-14 on a test job (`phase/code/t_r2gpu.py`; result `phase/r2/runs/t_r2gpu.json`) |
 
 ## 8. What the package checks
 
 See `README.md`: the regression job of Part V with each code (the changed engines still give Part V's stored result),
 one stored noise-free row pair of the final design re-run with each code, the recount of the counts from the stored
-rows, the orchestrating session's check scripts in `check/`, and the control without the drift current in `control/`.
+rows, the orchestrating session's check scripts in `check/`, the control without the drift current in `control/`, and the
+runs at the ends of the cell in `control/ends/`.
