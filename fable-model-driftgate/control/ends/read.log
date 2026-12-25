@@ -1,0 +1,336 @@
+The runs of 23 December 2026 at the ends of the cell, read from the files of this folder.
+First code / second code, unless a line says otherwise.  "Density kept" and "pressure kept": what the source end keeps while fluid flows out.
+
+TABLE B10, the last three rows (128 tuning slots; test slots at thermal noise, twice, 3 x and 4 x: 1024, 1024, 512, 512 in each code)
+
+| design; clock | source end | margin of SUM | smaller F of SUM and CARRY | wrong, first code | wrong, second code | fluid speed, tuning rows | fluid speed, thermal test rows | over the ceiling from |
+|---|---|---|---|---|---|---|---|---|
+| final design; 0.060 | density, every end put right | 0.199 / 0.197 | 11.4 / 11.0 | 0, 0, 0, 5 | 0, 0, 1, 5 | 0.372 / 0.373 | 0.381 / 0.377 | 4 x / 4 x |
+| control; 0.140 | density, every end put right | 0.147 / 0.146 | 14.6 / 15.3 | not run | not run | 0.401 / 0.406 | not run | not run |
+| control; 0.120 | density, every end put right | 0.140 / 0.139 | 13.9 / 13.3 | 0, 0, 0, 1 | 0, 0, 0, 0 | 0.360 / 0.357 | 0.363 / 0.366 | - / - |
+
+TABLE B11 (first code minus second code, in percent of the second; density kept / pressure kept)
+
+| ends put right | control at 0.140: wave of bit 0 | control: largest fluid speed | control: wave for unequal bits | final design: wave of bit 0 | final design: wave for unequal bits | final design: largest fluid speed |
+|---|---|---|---|---|---|---|
+| none (as published) | 7.4 | 20.8 | 9.8 | 2.5 | 6.6 | 4.3 |
+| place alone | 2.8 | 7.4 | 4.3 | 1.6 | 3.8 | 2.0 |
+| stress alone | 5.3 | 17.7 | 7.2 | 2.3 | 5.4 | 3.8 |
+| place and stress: the same two conditions at x = 0 in both codes | 0.7 | 4.7 | 1.9 | 1.4 | 2.6 | 1.5 |
+| number alone | 0.6 / 0.4 | 1.5 / 1.4 | 1.4 / 1.4 | 2.8 / 1.9 | 1.8 / 3.2 | 1.7 / 1.9 |
+| number and place | 0.5 / 0.5 | 1.2 / 0.9 | 1.0 / 1.7 | 2.2 / 1.5 | 1.8 / 2.8 | 1.3 / 1.5 |
+| drain alone | 7.3 | 20.6 | 9.3 | 1.8 | 5.8 | 3.7 |
+| mirror alone | 6.9 | 20.3 | 9.0 | 2.2 | 5.8 | 4.2 |
+| all | 0.2 / 0.2 | 0.1 / 0.2 | 0.6 / 0.5 | 1.2 / 0.5 | 0.9 / 1.3 | 0.9 / 0.7 |
+| all, on 199 and 480 grid cells (as published there: 7.4, 20.9, 8.9, 1.8, 5.0, 3.5) | 0.2 / 0.2 | 0.2 / 0.3 | 0.1 / 0.3 | 1.1 / 0.5 | 0.3 / 1.0 | 0.7 / 0.5 |
+
+THE SHARES under Table B11 (percent of the published gap, averaged over all orders; density kept / pressure kept)
+
+| error put right | control at 0.140: wave of bit 0 | control: largest fluid speed | final design: wave for unequal bits |
+|---|---|---|---|
+| number | 48 / 49 | 56 / 57 | 39 / 26 |
+| place | 30 / 30 | 31 / 31 | 19 / 24 |
+| stress | 13 / 13 | 7 / 7 | 8 / 7 |
+| drain | 1 / 1 | 1 / 1 | 15 / 13 |
+| mirror | 5 / 5 | 3 / 2 | 8 / 9 |
+| middle of the time step | 0 / 0 | 0 / 0 | -2 / -1 |
+| left with every end put right | 3 / 3 | 1 / 1 | 14 / 20 |
+
+TABLE B12 (first code / second code; third program: density kept; pressure kept)
+
+| state | quantity | both, as published | both, at x = 0 | density kept | pressure kept | third program |
+|---|---|---|---|---|---|---|
+| final design, bit 0 | wave | 0.426 / 0.416 | 0.426 / 0.420 | 0.429 / 0.424 | 0.425 / 0.423 | 0.423; 0.423 |
+| final design, bit 0 | speed | 0.355 / 0.340 | 0.353 / 0.348 | 0.358 / 0.355 | 0.353 / 0.351 | 0.356; 0.351 |
+| final design, bit 1 | wave | 0.352 / 0.347 | 0.350 / 0.350 | 0.357 / 0.355 | 0.350 / 0.348 | 0.352; 0.345 |
+| final design, bit 1 | speed | 0.249 / 0.246 | 0.248 / 0.249 | 0.253 / 0.253 | 0.248 / 0.248 | 0.252; 0.247 |
+| control at 0.140, bit 0 | wave | 0.514 / 0.479 | 0.504 / 0.501 | 0.517 / 0.516 | 0.508 / 0.507 | 0.515; 0.506 |
+| control at 0.140, bit 0 | speed | 0.372 / 0.308 | 0.362 / 0.346 | 0.386 / 0.386 | 0.361 / 0.360 | 0.386; 0.360 |
+| control at 0.140, bit 1 | wave | 0.559 / 0.538 | 0.553 / 0.553 | 0.563 / 0.563 | 0.554 / 0.553 | 0.561; 0.551 |
+| control at 0.140, bit 1 | speed | 0.294 / 0.279 | 0.291 / 0.290 | 0.298 / 0.298 | 0.292 / 0.291 | 0.304; 0.296 |
+| control at 0.120, bit 0 | wave | 0.468 / 0.438 | 0.459 / 0.457 | 0.471 / 0.470 | 0.462 / 0.461 | 0.469; 0.461 |
+| control at 0.120, bit 0 | speed | 0.333 / 0.284 | 0.327 / 0.316 | 0.346 / 0.344 | 0.325 / 0.324 | 0.344; 0.324 |
+| control at 0.120, bit 1 | wave | 0.497 / 0.481 | 0.492 / 0.492 | 0.501 / 0.501 | 0.493 / 0.492 | 0.498; 0.489 |
+| control at 0.120, bit 1 | speed | 0.264 / 0.251 | 0.261 / 0.260 | 0.268 / 0.268 | 0.262 / 0.261 | 0.270; 0.263 |
+
+
+TEXT OF TABLE B11 (caption and the lines under the table)
+
+  (1) "The largest fluid speed is read at the grid points in the first code ..."
+      1a  place of the first centre in the second code                                            0.7 nm
+
+  (2) "In the rows "place alone" and "place and stress" the fluid of the second code's control is faster at x = 0 itself ..."
+      2a  largest speed at x = 0 itself; at the first centre                                      0.366; 0.346
+      2b  the two entries of the second column with the speed at x = 0                            1.5; -1.0
+      2c  change of the other entries with the density at x = 0: at most                          0.2
+
+  (3) "The number alone was set in two ways in the second code ..."
+      3a  number alone, the two ways: waves, at most                                              0.7 %
+      3b  place alone, the two ways: waves, at most                                               1.0 %
+      3c  place alone, the two ways: speeds, at most                                              2.4 %
+
+
+TEXT OF TABLE B12 (caption and the lines under the table)
+
+  (4) "In this column the fluid of the second code's control with bit 0 is faster at x = 0 itself ..."
+      4a  clock 0.140: at x = 0 itself; at the first centre                                       0.366; 0.346
+      4b  clock 0.120: at x = 0 itself; at the first centre                                       0.328; 0.316
+
+  (5) "With every end put right the wave for unequal bits of the final design is ..."
+      5a  final design, density kept: first code / second code                                    0.398 / 0.395
+      5b  final design, pressure kept: first code / second code                                   0.392 / 0.387
+      5c  final design, published ends: first code / second code                                  0.397 / 0.373
+      5d  control at 0.140, density kept: first code / second code                                0.294 / 0.292
+      5e  control at 0.140, pressure kept: first code / second code                               0.288 / 0.286
+      5f  control at 0.140, published ends: first code / second code                              0.293 / 0.267
+
+  (6) "The angles between the two bit states are ..."
+      6a  final design, density kept, in degrees                                                  60.0 / 60.2
+      6b  control at 0.140, density kept, in degrees                                              31.2 / 31.0
+      6c  final design, published ends, in degrees                                                60.5 / 57.6
+      6d  control at 0.140, published ends, in degrees                                            31.3 / 29.6
+
+
+SECTION 6.11, paragraph "After the study the orchestrating session looked for the cause"
+
+  (7) "Most of it comes from the source end of the model; in the final design ..."
+      7a  share of the drain end in the wave for unequal bits, on both pairs of grids             10 to 15 %
+
+
+SECTION 6.11, paragraph "There both codes impose two conditions at all times"
+
+  (8) "The second code sets the density in a grid cell whose centre lies half a cell ..."
+      8a  half a cell of the second code, on 240 cells                                            0.7 nm
+
+  (9) "It shows most in the control of Section 7.9, for bit 0 ..."
+      9a  drain wave                                                                              7.4 %
+      9b  largest fluid speed                                                                     21 %
+
+  (10) "In the final design the same quantities differ by at most ..."
+      10a drain waves and largest speeds of both bits                                             4.3 %
+
+
+SECTION 6.11, paragraph "The test is to run both codes with the right number of conditions at every moment"
+
+  (11) "With either choice the two codes agree to about ..."
+      11a wave for unequal bits, final design and control at 0.140: at most                       2.8 %
+
+
+SECTION 6.11, paragraph "The test thus changes two things"
+
+  (12) "In the control the published codes differ by ..."
+      12a wave of bit 0                                                                           7.4 %
+      12b largest fluid speed                                                                     21 %
+
+  (13) "If both set the same two conditions exactly at x = 0, still one too many ..."
+      13a wave of bit 0                                                                           0.7 %
+
+  (14) "In the speed ... are left if the second code is read at the centres of its grid cells ..."
+      14a largest fluid speed, read at the centres                                                4.7 %
+      14b place of the first centre                                                               0.7 nm
+
+  (15) "At x = 0 itself, where the first code has a grid point, the fluid of the second code is then faster ..."
+      15a largest speed at x = 0 itself; at the first centre                                      0.366; 0.346
+      15b first code minus second code, with the speed at x = 0                                   -1.0 %
+
+  (16) "If both set the right number, and the second code's density stays half a cell outside ..."
+      16a density kept: wave of bit 0; largest fluid speed                                        0.6; 1.5 %
+      16b pressure kept: wave of bit 0; largest fluid speed                                       0.4; 1.4 %
+
+  (17) "With both changes, and with the smaller errors named below put right ..."
+      17a density kept: wave of bit 0; largest fluid speed                                        0.2; 0.1 %
+      17b pressure kept: wave of bit 0; largest fluid speed                                       0.2; 0.2 %
+
+  (18) "In the final design's wave for unequal bits the same four numbers are ..."
+      18a published ends                                                                          6.6 %
+      18b the same two conditions at x = 0                                                        2.6 %
+      18c density kept: right number, density half a cell outside; every end put right            1.8; 0.9 %
+      18d pressure kept: right number, density half a cell outside; every end put right           3.2; 1.3 %
+
+  (19) "So in the control either change alone closes most of the gap, and the two are not independent ..."
+      19a one condition too many: the place moves the wave of bit 0 by                            4.5 %
+      19b the speed at the centres by                                                             12 %
+      19c the speed, with that at x = 0 itself counted, by                                        19 %
+      19d right number, all three designs: the place moves a wave by at most                      1.1 %
+      19e right number, all three designs: a speed by at most                                     0.6 %
+
+  (20) "Averaged over the orders in which the errors can be put right, the number of conditions accounts for ..."
+      20a control's wave of bit 0: number                                                         48 to 49 %
+      20b control's wave of bit 0: place                                                          30 %
+
+  (21) "In the final design's wave for unequal bits it is ..."
+      21a density kept: number and place                                                          39 and 19 %
+      21b pressure kept: number and place                                                         26 and 24 %
+
+  (22) "In the control's fluid speed the shares depend on where the second code is read ..."
+      22a density kept, read at the centres: number and place                                     56 and 31 %
+      22b density kept, with the speed at x = 0 where it was stored: number and place             41 and 47 %
+
+  (23) "Such a share also depends strongly on the order ..."
+      23a control's wave of bit 0, density kept: number                                           2 to 93 %
+
+
+SECTION 6.11, paragraph "The smaller errors are these"
+
+  (24) "The first code keeps the stress at x = 0 small but not at zero ..."
+      24a share in the three gaps, density kept                                                   13, 7, 8 %
+      24b the same on 199 and 480 cells                                                           14, 9, 8 %
+
+  (25) "The second code sets the drift current half a grid cell outside the drain end ..."
+      25a share in the final design's wave for unequal bits                                       13 to 15 %
+      25b the same on 199 and 480 cells, density kept                                             10 %
+
+  (26) "The first code mirrors the current evenly about x = 0, which the mass balance there does not allow ..."
+      26a share in the three gaps: at most                                                        9 %
+
+  (27) "These last two shrink with the grid ..."
+      27a drain end, final design's wave for unequal bits: these grids; the finer ones            15; 10 %
+      27b mirror, the same                                                                        8; 6 %
+
+  (28) "In the runs of Tables B9 and B10 the second code also takes its state at x = 0 at the start of a time step ..."
+      28a waves, at most                                                                          0.4 %
+
+  (29) "With every end put right the two codes agree within ..."
+      29a final design and control: waves                                                         1.3 %
+      29b final design and control: fluid speeds                                                  0.9 %
+      29c all 32 held states: waves                                                               2.1 %
+      29d all 32 held states: fluid speeds                                                        1.8 %
+
+  (30) "On 199 and 480 grid cells the same three gaps are ..."
+      30a published ends                                                                          7.4, 21, 5.0 %
+      30b every end put right, density kept                                                       0.2, 0.2, 0.3 %
+      30c every end put right, pressure kept                                                      0.2, 0.3, 1.0 %
+
+
+SECTION 6.11, paragraph "For the published numbers this means the following"
+
+  (31) "The first code's values lie within ..."
+      31a all 32 held states: waves                                                               1.7 %
+      31b all 32 held states: fluid speeds                                                        3.8 %
+      31c final design: waves                                                                     1.5 %
+      31d final design: fluid speeds                                                              1.6 %
+
+  (32) "The second code's values are too low ..."
+      32a final design, sizes of the waves: by up to                                              2 %
+      32b final design, wave for unequal bits                                                     4 to 6 %
+      32c final design, largest fluid speed                                                       3 to 4 %
+      32d control at 0.140, waves                                                                 3 to 9 %
+      32e control at 0.140, largest fluid speed                                                   14 to 20 %
+      32f ten grid points of Table 2, margin without noise                                        3 to 7 %
+      32g ten grid points of Table 2, largest fluid speed                                         2 to 4 %
+
+
+SECTION 6.11, paragraph "On 23 December 2026 both codes ran the rows of the final design and of the control once more"
+
+  (33) "On 23 December 2026 both codes ran the rows of the final design and of the control once more ..."
+      33a pairs of rows at thermal noise; at twice                                                64; 64
+
+  (34) "The margin of SUM of the final design is then ..."
+      34a first and second code                                                                   0.199 and 0.197
+      34b their difference                                                                        1 %
+
+  (35) "No output was wrong up to twice thermal noise ..."
+      35a final design, wrong at thermal noise                                                    0 and 0 of 1024
+      35b final design, wrong at twice                                                            0 and 0 of 1024
+      35c final design, wrong at three times                                                      0 and 1 of 512
+      35d final design, wrong at four times                                                       5 and 5 of 512
+      35e largest fluid speed at four times                                                       0.438 and 0.433
+
+  (36) "The largest fluid speed at thermal noise is ..."
+      36a final design                                                                            0.381 and 0.377
+      36b room under the ceiling                                                                  11 and 12 %
+
+  (37) "In the control the tuning rows at the clock 0.140 are over the rule's limit ..."
+      37a clock 0.140                                                                             0.401 and 0.406
+      37b clock 0.120                                                                             0.360 and 0.357
+
+  (38) "Only these two clocks were run in this form ..."
+      38a clocks under the limit: first code; second code                                         0.120; 0.120
+
+  (39) "There the margin of SUM is ..."
+      39a control at 0.120: first and second code                                                 0.140 and 0.139
+      39b wrong at thermal noise                                                                  0 and 0 of 1024
+      39c wrong at twice                                                                          0 and 0 of 1024
+      39d wrong at three times                                                                    0 and 0 of 512
+      39e wrong at four times                                                                     1 and 0 of 512
+      39f largest fluid speed at four times                                                       0.417 and 0.419
+
+
+SECTION 8, "What a wave leaves in its own cell", and the caption of Figure 12
+
+  (40) "With every end of the cell put right (Section 6.11) the two codes agree ..."
+      40a clock 0.0197: steady shift, both codes and both choices                                 0.0166 to 0.0168
+      40b clock 0.040: the same                                                                   0.0350 to 0.0354
+      40c steady shift over the clock                                                             0.84 to 0.89
+
+  (41) "the second code's published values were ..."
+      41a published ends run again, clock 0.0197; 0.040: steady shift                             0.0157; 0.0337
+      41b these lie below the second code's values with every end put right by                    4.3 to 5.9 %
+
+
+SECTION 8, "What a wave of port size leaves in a following cell", and the caption of Figure 12
+
+  (42) "In the published runs, with both conditions at the source end at all times, the largest steady shift ..."
+      42a this case run again (amplitude 0.20 at 0.3 of the threshold): shift; speed              0.126; 0.385
+
+  (43) "If the source end keeps the pressure while fluid flows out, the largest usable shift is still ..."
+      43a shift; speed                                                                            0.126; 0.423
+      43b amplitude; bias in units of the threshold                                               0.20; 0.3
+
+  (44) "If it keeps the density, the amplitude 0.20 passes the ceiling ..."
+      44a speed at 0, 0.3 and 0.5 of the threshold                                                0.449, 0.459, 0.490
+      44b largest usable shift                                                                    0.115
+      44c amplitude; bias in units of the threshold                                               0.18; 0.3
+
+  (45) "At 0.7 of the threshold the run with the amplitude 0.20 ..."
+      45a the run broke down, density kept; pressure kept                                         yes; yes
+
+  (46) "The final design's swing is 0.60, so the wave falls ..."
+      46a 0.60 over the largest usable shift, pressure and density kept                           4.8 and 5.2
+      46b 0.45, the swing of the alternative design, over it                                      3.6 and 3.9
+
+  (47) "In volts, the largest usable steady potential at the drain is ..."
+      47a shift x 0.361032 x 0.634 V                                                              26 to 29 mV
+
+
+OTHER PLACES THAT REPEAT THESE NUMBERS
+
+  (48) "With the right number, and with every condition set at the end itself, the waves and the fluid speeds of the two codes agree ..."
+      48a abstract: all 32 held states, waves and fluid speeds: at most                           2 %
+      48b abstract: wrong outputs up to twice thermal noise: final design; control at 0.120       0; 0
+
+  (49) "The largest steady density shift that a wave left in a following cell ..."
+      49a abstract                                                                                0.11 to 0.13
+
+  (50) "With every end of the cell put right and the density kept, the speed on the tuning rows at 0.140 is ..."
+      50a Section 7.9                                                                             0.401 and 0.406
+
+  (51) "At its clock the drain waves reach about half the rest density ..."
+      51a Section 7.9: control at 0.140, every end put right                                      0.51 to 0.56
+
+  (52) "The half adder runs in compression ..."
+      52a Section 9: room under the ceiling, every end put right, density kept                    11 and 12 %
+
+  (53) "This makes a few percent in the final design ..."
+      53a Section 9: control, published ends, sizes of the waves: up to                           7 %
+      53b Section 9: control, published ends, largest fluid speed                                 21 %
+
+  (54) "With the right number of conditions, set at the ends themselves, they agree to about ..."
+      54a Section 9: all 32 held states                                                           2 %
+      54b Section 9: final design and control                                                     1 %
+
+  (55) "The model's target: a shift of the source-side density ..."
+      55a Section 11: control at 0.140, angle in degrees                                          31
+      55b Section 11: change of the size in dB                                                    0.74 to 0.76
+
+  (56) "The second code sets h and q in grid cells whose centres lie half a cell ..."
+      56a Appendix A.1                                                                            0.74 nm
+
+  (57) "In these runs the second code takes its state at x = 0 at the start of a time step ..."
+      57a Appendix A.1: waves, at most                                                            0.4 %
+
+  (58) "Held states of these two ways differ by at most ..."
+      58a Appendix A.1: first code, waves and fluid speeds                                        0.2 %
+
+
+README.md, "What this folder alone does not give", names the numbers of these places that need other stored results as well.

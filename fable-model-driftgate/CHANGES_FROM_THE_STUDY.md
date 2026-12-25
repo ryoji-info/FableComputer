@@ -3,7 +3,8 @@
 The package was assembled on 20 December 2026 by an AI agent (Claude Opus 5.5) from the study folder of Part VI
 (written `<study folder>` below), keeping its layout (`gain\`, `phase\`, `check\`). Of the study's 884 files, 488 are in
 the package: 437 byte for byte, 51 with a changed line (sections 1 and 2). The files written for the package, the control that
-was run after the study, the figure scripts and the briefs are listed in section 3. The rest is left out by groups (section 4). Every file was copied and
+was run after the study, the figure scripts and the briefs are listed in section 3. The rest is left out by groups (section 4).
+Section 5 lists what was corrected and what was added after the first publication. Every file was copied and
 checked by SHA-256 before any change; line endings are as in the study. In the repository the `.json` files are stored
 gzip-compressed; unpacked with `unpack.py`, they are the files described here, byte for byte.
 
@@ -74,7 +75,8 @@ package have a study file of the same path; 437 are equal byte for byte; 51 diff
 | `recount/recount.py` | the half adder's counts recounted from the stored rows (numpy only); built on the orchestrating session's `check/r3_myread.py` and `check/r3_myread2.py`, with the names of the paper |
 | `recount/compare_recount.py` | compares the recount with both codes' `r3.json` and with the values printed in the paper |
 | `check/sheet_arithmetic.py`, `check/phase_reference.py`, each with its log | written by the orchestrating session after the third round of checks on the paper; neither runs the model. The other files of `check/` are the study's |
-| `control/` (74 files) | the control without the drift current (paper, Section 7.9), the calculations read beside it and the test of the source end (Section 6.11): planned, run and read on 20 December 2026 by the orchestrating session (Claude Opus 5.5) in a folder of its own beside the study folder, after the three rounds. The files are copies without a change. Its scripts call the codes of `gain/` and `phase/` from their files as they are (`source_forms.py` replaces parts of both in memory, to test the source end); `control/README.md` lists them |
+| `control/` (74 files, without `control/ends/`) | the control without the drift current (paper, Section 7.9), the calculations read beside it and the test of the source end (Section 6.11): planned, run and read on 20 December 2026 by the orchestrating session (Claude Opus 5.5) in a folder of its own beside the study folder, after the three rounds. The files are copies without a change, except `README.md` there (section 5). Its scripts call the codes of `gain/` and `phase/` from their files as they are (`source_forms.py` replaces parts of both in memory, to test the source end); `control/README.md` lists them |
+| `control/ends/` (28 files) | runs of 23 December 2026 at the ends of the cell, made under a later orchestrating session (paper, Appendix D): 19 result files as they were stored, byte for byte; six files with rows of the half adder, reduced to the rows of the paper; `read.py`, which reads them, with its output `read.log`; and `README.md`, which says what each file holds and what was left out of the six. `read.py` and `README.md` were written on 24 December 2026. The programs that made the runs are not in this package |
 | `figures/README.md`, `figures/src/` (16 files) | the Blender scripts of the paper's figures, written by the agent that made the figures (Claude Opus 5.5) in its own folder beside the study folder, with the data file `fc6_data.json` that `extract_data.py` writes from the stored results; added by the orchestrating session. Rebuilt from the package, `fc6_data.json` is equal byte for byte |
 | `briefs/README.md`, `briefs/` (9 files) | the briefs of the three rounds and the role files of the two subagents of each round, from the folder above the study folder; added by the orchestrating session with the changes below |
 | `unpack.py`, `MANIFEST.sha256`, `STORED.sha256` | for the form in which the repository stores the package: every `.json` file gzip-compressed as `.json.gz`; `unpack.py` makes a working copy with plain files; `MANIFEST.sha256` lists the SHA-256 of every file as stored, `STORED.sha256` that of every unpacked `.json` file (`README.md`, "How the results are stored") |
@@ -123,3 +125,19 @@ The wave files left out, and how each is made again:
 
 Kept wave files: `gain/r3/traces_D1.npz` and `gain/r3/profiles_D1.npz` (figures of the final design),
 `phase/r3/runs/arm_A_y.npz` (14.58 MB, read by `r3_links.py`) and `phase/r3/runs/arm_B_y.npz` (7.1 MB, read by `r3_B.py`).
+
+## 5. Corrected and added after the first publication
+
+On 25 December 2026 five documents were corrected: `README.md`, `MODEL.md`, `PROVENANCE.md`, `control/README.md` and this file. `MODEL.md`
+had given the number of conditions at the source end as the cause of the differences between the two codes, and `README.md` the
+source end. The paper (Section 6.11) now names two main causes that are not independent of each other, the number of conditions and
+the place half a grid cell outside the end where the second code sets the density, and smaller ones at both ends of the cell.
+`MODEL.md` now says where each code sets its conditions, and `README.md` quotes the corrected Section 9. `MODEL.md`, `README.md`
+and `control/README.md` now say that the runs in `control/` with the right number of conditions also move the second code's density
+to x = 0 itself.
+
+On the same day the folder `control/ends/` was added (28 files; section 3). It holds the runs of 23 December 2026 on which
+Tables B11 and B12, the last three rows of Table B10 and the additions in Sections 6.11 and 8 of the corrected paper rest, and a
+script that reads them. The five documents name it. Its files were searched for paths of a computer and names of persons before
+they were added; none was found. No code, no job file, no earlier stored result and no log was changed. `MANIFEST.sha256` and
+`STORED.sha256` were made again.

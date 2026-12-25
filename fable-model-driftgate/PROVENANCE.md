@@ -10,7 +10,7 @@ is left out here. "not recorded" means that the fields and the kinds of lines na
 Eighteen of these values stand elsewhere in the files and logs. The lists `rows` of `grG0`, `grG0b`, `grG1`, `grG1b`,
 `grGI`, `grGI400`, `grGIb`, `map/G0grow` and `map/G1grow` hold 12, 22, 12, 22, 14, 4, 18, 289 and 289 rows; the logs of
 `d3c_chain`, `d3map_a1_G1`, `d4_nf`, `d4_noisy_a1`, `d4_noisy_a197`, `d56_td`, `matrix_td_G1` and `matrix_td_GI_G0` name
-12, 81, 20, 52, 52, 6, 9 and 18; and `matrix_td_G1` ran for 1,143 s.
+12, 81, 20, 52, 52, 6, 9 and 18; and `matrix_td_G1` ran for 1,143 s. Section 5 was added on 25 December 2026.
 
 Machine: the author's workstation (Windows 11, one NVIDIA graphics processor with 12 GB; Python 3.11.6, numpy 2.4.6,
 PyTorch 2.6.0+cu124 at the time this package was made; the logs do not record the versions used on 19 and 20 December
@@ -18,7 +18,8 @@ PyTorch 2.6.0+cu124 at the time this package was made; the logs do not record th
 
 Dates: round 1 ran on the evening of 19 December 2026 (from about 20:40), round 2 from about 22:13 the same evening,
 round 3 from about 23:53 on 19 December into 20 December 2026 (local time, UTC+9). The control of section 4 is not part of the
-study; it ran on 20 December 2026 from 07:14 to 08:18, and the test of the source end from 08:40 to 11:41. The second code's regression jobs
+study; it ran on 20 December 2026 from 07:14 to 08:18, and the test of the source end from 08:40 to 11:41. The runs
+of section 5 were made on 23 December 2026. The second code's regression jobs
 (`va_circ.py`) and `d1check2.py` (both log through Part V's `va_h_core.py`) write their log times in UTC; they are given here in local time with the logged time beside them.
 
 The first code ran every job on the processor except those marked cuda (in the study round 1 only; its `pids.txt` records the device
@@ -215,8 +216,9 @@ results, and so does `source_rows.py read`. The results were written at these ti
 | `control/source_closure_second.json` | second | `source_closure.py second` | 09:36 |
 | `control/source_third.json` | a third program | `source_third.py` | 10:09 |
 
-The half adder's rows with the right number of conditions at the source end (paper, Section 6.11 and Table B10) ran on the graphics
-processor, two jobs at a time, so that their run times are longer than those of the control:
+The half adder's rows with the right number of conditions at the source end (paper, Section 6.11 and Table B10 without its last
+three rows, which are from the runs of 23 December 2026 in section 5) ran on the graphics processor, two jobs at a time, so
+that their run times are longer than those of the control:
 
 | result | code | script | device | rows | steps | run time (s) | started (20 December 2026) |
 |---|---|---|---|---|---|---|---|
@@ -226,3 +228,39 @@ processor, two jobs at a time, so that their run times are longer than those of 
 | `control/source_rows/second_next.json` | second | `control/source_rows.py second next` (`control/second_rows.py`, engine `phase/code/r3core.py`) | cuda, CUDA graph | 402 | 863,520 | 2,749 | 09:44:47 |
 | `control/source_rows/first_pressure.json` | first | `control/source_rows.py first pressure` (`gain/code/ha/g3_row.py`) | cuda | 412 | not recorded (400 per half carrier period) | 2,689 | 10:42:15 |
 | `control/source_rows/second_pressure.json` | second | `control/source_rows.py second pressure` (`control/second_rows.py`, engine `phase/code/r3core.py`) | cuda, CUDA graph | 804 | 863,520 | 3,514 | 10:42:16 |
+
+## 5. The runs at the ends of the cell (`control/ends/`)
+
+Made on 23 December 2026 on the same machine by subagents on Claude Opus 5.6 under a later orchestrating session (Claude Fable 5.2;
+paper, Appendix D, "A correction, 23 December 2026"). The programs that made them are not in this package; `control/ends/README.md` says
+what each of them does. The values come from the stored result files or, where it is said, from the program or its log; the devices of
+`raw_third_400.json` and of the files `raw_table2_*`, `raw_fig4_*` and `section8_*` are also from the programs. The last column is the
+time at which the file was written (UTC+9). The files do not record the versions of Python, numpy and PyTorch.
+
+| result in `control/ends/` | code | device | rows | steps | run time (s) | written (23 December 2026) |
+|---|---|---|---|---|---|---|
+| `raw_first_99.json` | first | cpu | 84 | 400 per half carrier period | 391 | 13:17 |
+| `raw_first_199.json` | first | cpu | 84 | 800 per half carrier period | 709 | 13:29 |
+| `raw_second_ghost_240.json` | second | cpu | 54 | 148,992 | 837 | 13:10 |
+| `raw_second_ghost_480.json` | second | cpu | 36 | 297,280 | 1,030 | 13:36 |
+| `raw_second_ghostp_240.json` | second | cpu | 12 | 148,992 | 291 | 13:39 |
+| `raw_second_ghostp_480.json` | second | cpu | 12 | 297,280 | 657 | 14:09 |
+| `raw_second_x0_240.json` | second | cpu | 58 | 148,992 | 1,273 | 13:18 |
+| `raw_second_x0_480.json` | second | cpu | 27 | 297,280 | 1,350 | 13:58 |
+| `t2_240.json` | second | cuda | 32 | 148,992 | 193 | 09:19 |
+| `t2_480.json` | second | cuda | 24 | 297,280 | 426 | 09:29 |
+| `raw_third_400.json` | the third program (`control/source_third.py`) | cpu | 18 | 5,740 per carrier period | 1,293 | 14:39 |
+| `raw_table2_first_99.json` | first | cpu | 63 | 400 per half carrier period | 138 | 14:28 |
+| `raw_table2_second_240.json` | second | cpu | 63 | 1,751 per half carrier period | 976 | 14:44 |
+| `raw_fig4_first_99.json` | first | cpu | 21 | 400 per half carrier period | 124 | 14:43 |
+| `raw_fig4_second_240.json` | second | cpu | 21 | 1,727 per half carrier period | 827 | 14:57 |
+| `section8_first.json` | first | cpu | 6 | 400 per half carrier period | 152 | 14:13 |
+| `section8_second.json` | second | cpu | 24 | 1,751 per half carrier period (from the program) | 1,220 (from its log) | 14:10 |
+| `section8_more.json` | second | cpu | 11 | 1,751 per half carrier period (from the program) | 767 | 14:26 |
+| `section8_small.json` | second | cpu | 16 | 1,751 per half carrier period (from the program) | 785 | 14:57 |
+| `first/tune_0.json` | first | cuda | 54 | 400 per half carrier period | not given: the job held other rows too | 12:24 |
+| `first/test_0.json` | first | cuda | 666 | 400 per half carrier period | 388 | 13:11 |
+| `first/test_1.json` | first | cuda | 102 | 400 per half carrier period | not given: the job held other rows too | 13:30 |
+| `second/tune_01.json` | second | cuda | 54 | 863,520 | not given: the job held other rows too | 12:38 |
+| `second/test_01.json` | second | cuda | 554 | 863,520 | 737 | 13:24 |
+| `second/test_02.json` | second | cuda | 214 | 863,520 | not given: the job held other rows too | 13:43 |

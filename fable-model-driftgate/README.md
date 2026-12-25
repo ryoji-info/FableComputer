@@ -7,10 +7,14 @@ Graphene-Plasmon Cells with Segment Gates Below the Sheet".
 has been built or measured, and no field-level or device model was run. The package holds the study of 19 and
 20 December 2026 as it was run: the two codes, their job files, the stored results of the three rounds, the reports
 and tables read from them, the orchestrating session's check scripts, and a recount of the half adder's counts from the
-stored rows. It also holds two pieces of work made after the study (`control/`): a control, the same half adder without
-its drift current, and a test of the model's source end. It was assembled on 20 December 2026 by an AI agent (Claude
-Opus 5.5) from the study folder, and the orchestrating session added `control/`; what was changed and what was left out
-is listed in `CHANGES_FROM_THE_STUDY.md`. The equations and values, as the code has them, are in `MODEL.md`; where and on which device each stored result was computed is in `PROVENANCE.md`.
+stored rows. It also holds three pieces of work made after the study (`control/`): a control, the same half adder without
+its drift current; a test of the model's source end; and, in `control/ends/`, the stored results of the runs of
+23 December 2026 that put every error at the ends of the cell right, alone and together, with a script that reads them.
+The programs that made those runs are not in this package. The package was assembled on 20 December 2026 by an AI
+agent (Claude Opus 5.5) from the study folder, and the orchestrating session added `control/`; what was changed and what was
+left out is listed in `CHANGES_FROM_THE_STUDY.md`. On 25 December 2026 five documents were corrected in what they say about the
+ends of the cell, and `control/ends/` was added (section 5 there). The equations and values, as the code has them, are in
+`MODEL.md`; where and on which device each stored result was computed is in `PROVENANCE.md`.
 
 The two codes are copies of the two codes of Part V's package `fable-model-dualgate/` with the drift current, the
 shifts of the rest density under the S gates and the mass factor added. The first code (folder `gain/`) is Part V's
@@ -21,18 +25,20 @@ form of the plasmon speed.
 
 Python 3.11 with numpy and PyTorch (double precision; the processor is enough for every command below). Tested on
 20 December 2026 with Python 3.11.6, numpy 2.4.6 and PyTorch 2.6.0+cu124 on Windows 11, on the processor. The recount
-(`recount/`) and the reading of the control (`control/run_control.py read`) need numpy only; one check script of the
-first code, `gain/code/chk/lin_j0.py`, and two analysis scripts of the second, `phase/code/d3_analyze.py` and
-`phase/code/r2_f2.py`, also need scipy. Paths inside the scripts use the Windows separator `\` in a few places (stored
+(`recount/`) and the reading of the control (`control/run_control.py read`) need numpy only, and `control/ends/read.py`
+needs only Python's standard library; one check script of the first code, `gain/code/chk/lin_j0.py`, and two analysis
+scripts of the second, `phase/code/d3_analyze.py` and `phase/code/r2_f2.py`, also need scipy.
+Paths inside the scripts use the Windows separator `\` in a few places (stored
 job names such as `gain\r2\runs\grid\gridC.json`); run on Windows, or replace the separator.
 
 ## How the results are stored
 
-In the repository every `.json` file of this package (job files, configurations, results, records and tables, 345
-files) is stored gzip-compressed as `.json.gz`: about 17.4 MB instead of about 61.6 MB; with the other files the package
-takes about 41.4 MB in the repository. Parts IV and V store their runs in the same way. One more reason applies here as
+In the repository every `.json` file of this package (job files, configurations, results, records and tables, 370
+files) is stored gzip-compressed as `.json.gz`: about 20.3 MB instead of about 68.9 MB; with the other files the package
+takes about 44.4 MB in the repository. Parts IV and V store their runs in the same way. One more reason applies here as
 there: the repository's sweep for retired claims (`ledger_sweep.py`) reads every plain `.json` file as text, and one of its patterns, a group of four digits, occurs by accident in long lists of
-stored numbers. The codes, the check scripts and the recount read plain `.json` files, so they are run in a working copy:
+stored numbers. The codes, the check scripts and the recount read plain `.json` files, so they are run in a working copy
+(only `control/ends/read.py` reads the packed files as well):
 
     python unpack.py ../../driftgate-work     # a new or empty folder outside the repository
     cd ../../driftgate-work
@@ -46,8 +52,8 @@ files are stored as they are.
 ## Tested commands
 
 Run from the top folder of a working copy unless a command says otherwise. Every command below was run on
-20 December 2026; the results are stated with each. Some scripts write their output next to the stored results; a
-working copy is the place for that, and a fresh one can always be made.
+20 December 2026, and `control/ends/read.py` on 24 December 2026; the results are stated with each. Some scripts write
+their output next to the stored results; a working copy is the place for that, and a fresh one can always be made.
 
 (a) Recount of the counts from the stored rows, and its comparison (numpy only, about 2 s):
 
@@ -144,10 +150,14 @@ the test rows at the chosen clock (1,504 slots of the first code and 3,072 of th
 the noise-free pair of the final design, run again with the control, equal to the stored rows of round 3 (largest difference
 of a phasor 1.7e-15 in the first code, 0 in the second). `python control/read_phase.py` reads the same rows with a wrong phase
 reference. `python control/source_closure.py read` and `python control/source_rows.py read` print the test of the source end
-(paper, Section 6.11, Tables B9 and B10): both codes with the right number of conditions there, for held bit states and for the
-half adder's own rows. `python control/source_third.py 100` solves the same held states with a third program, written from the
-paper alone (numpy only, about a minute; it writes `source_third.json` anew, so run it in a copy). `control/README.md`
-says what the other scripts of that folder do; they run the model and need PyTorch.
+(paper, Section 6.11, Tables B9 and B10): both codes with the right number of conditions there, and the second code with the
+density at x = 0 itself instead of half a grid cell outside, for held bit states and for the half adder's own rows.
+`python control/source_third.py 100` solves the same held states with a third program, written from the paper alone (numpy
+only, about a minute; it writes `source_third.json` anew, so run it in a copy). `python control/ends/read.py` prints Tables
+B11 and B12, the last three rows of Table B10 and the additions in Sections 6.11 and 8 from the runs of 23 December 2026
+(`control/ends/`; standard library only, about a second). On 24 December 2026 its numbers were compared with those of the
+paper: 168 cells of the four tables and 217 numbers in sentences, 0 differences.
+`control/README.md` says what the other scripts of that folder do; they run the model and need PyTorch.
 
 ## Which checks can be repeated from this package
 
@@ -165,7 +175,8 @@ says what the other scripts of that folder do; they run the model and need PyTor
 | the second code's graphics processor against its processor | script and stored output are in the package (`phase/code/t_r2gpu.py`, `phase/r2/runs/t_r2gpu.json`); repeating it needs a graphics processor |
 | the figures draw the stored values | yes: `python figures/src/extract_data.py` writes the figures' data file again from the stored results (`figures/README.md`) |
 | the control without the drift current: its clocks and counts follow from its stored rows | yes: command (f). The rows themselves are made again by `python control/run_control.py` in a copy from which the stored `tune.json` and `test.json` of `control/first/` and `control/second/` are taken away (64 min in all on a graphics processor) |
-| the differences between the two codes come from the source end of the model | yes: `control/source_closure.py` runs the held bit states again on the processor, `control/source_third.py` does so with a third program that needs only numpy, and `control/source_rows.py` runs the half adder's rows on a graphics processor; their stored results are beside them: `source_closure.py read` and `source_rows.py read` print them, and `source_third.log` holds what the third program printed |
+| most of the difference between the two codes comes from the source end of the model | yes: `python control/ends/read.py` prints it from the stored runs of 23 December 2026 that put each error at the ends of the cell right alone and together (paper, Table B11); the programs of these runs are not in this package. The test of 20 December 2026 can also be run again: `control/source_closure.py` runs the held bit states again on the processor, `control/source_third.py` does so with a third program that needs only numpy, and `control/source_rows.py` runs the half adder's rows on a graphics processor; their stored results are beside them: `source_closure.py read` and `source_rows.py read` print them, and `source_third.log` holds what the third program printed. In the second code this test changes two things at once, the number of conditions and the place of the density |
+| the half adder with every end of the cell put right (Table B10, last three rows): its margins, F and counts follow from its stored rows | yes: `python control/ends/read.py`. The rows themselves cannot be made again from this package |
 | the model, the matrix, the grid and the read rules were fixed before the runs they govern | in part: the briefs are in `briefs/`; the file times and the record of the session are not in the package |
 | neither code's subagent saw the other code's numbers of a round before it reported its own (rounds 1 to 3) | **no**: this rests on the subagents' reports and on the orchestrating session's record |
 
@@ -186,7 +197,7 @@ Where the right column names only a script and its stored output, the script was
 | `phase/runs/`, `phase/r2/`, `phase/r3/` | rounds 1, 2 and 3 of the second code: configurations (`cfg_*.json`), results (`arm_*.json` and others), reports, records (`r3.json`); `phase/r3/runs/arm_A_y.npz` and `arm_B_y.npz` hold the drain traces that `r3_links.py` and `r3_B.py` read |
 | `check/` | the orchestrating session's check scripts with their logs |
 | `recount/` | `recount.py` (numpy only) and `compare_recount.py`, written for the package |
-| `control/` | the control without the drift current, run after the study: its plan, its scripts with their logs, the jobs and stored results of both codes, the small calculations read beside them, and the test of the source end (`control/README.md`) |
+| `control/` | the control without the drift current, run after the study: its plan, its scripts with their logs, the jobs and stored results of both codes, the small calculations read beside them, the test of the source end (`control/README.md`), and the runs of 23 December 2026 at the ends of the cell, stored results with a script that reads them (`control/ends/`, `control/ends/README.md`) |
 | `figures/` | the Blender scripts of the paper's twelve figures, the script that reads their numbers from the stored results, and the list of the stored files they read (`figures/README.md`) |
 | `briefs/` | the task descriptions of the three rounds (`BRIEF3.md`, `BRIEF4.md`, `BRIEF5.md`) and the role files of the two subagents of each round, which the reports and code comments cite; local paths removed (`briefs/README.md`) |
 
@@ -203,7 +214,8 @@ Where the right column names only a script and its stored output, the script was
 | G09, D1 | the final design |
 | C1 ... C6 | the candidates of the first code's step E1 in round 2; C6 = D2 = the alternative design |
 | C1 ... C5, T, REG in `control/` | the five clocks of the control without the drift current (0.060, 0.080, 0.100, 0.120, 0.140), its test rows, and the final design's noise-free pair that was run again beside them |
-| D, C, N in `control/source_rows/` | the final design, the control at the clock 0.140 and the control at 0.120, run with the right number of conditions at the source end (`*_pressure`: with the pressure kept while fluid flows out; the others: with the density kept) |
+| D, C, N in `control/source_rows/` | the final design, the control at the clock 0.140 and the control at 0.120, run with the right number of conditions at the source end, in the second code with the density at x = 0 itself (`*_pressure`: with the pressure kept while fluid flows out; the others: with the density kept) |
+| D, N in `control/ends/` | the final design, and the control without the drift current at the clock that each file or row names (0.120 or 0.140) |
 | G1L101 | arm B 1 % longer (Section 7.1) |
 | E6, E3, EH | switching edge 6 units wide (design), 3 units wide, and the second code's abrupt edge of round 2 |
 | Q1 ... Q8 | the items of the common matrix of round 1 (`briefs/BRIEF3.md`, Section 5) |
@@ -226,6 +238,13 @@ in `control/` alone, with both codes unchanged. The agent that assembled this pa
 commands (a) to (d) above from the package and wrote `recount/`. The orchestrating session then added the figure
 scripts and the briefs, ran command (a) again after the paper's five values were corrected, and rebuilt the figures'
 data file from the package (`figures/README.md`).
+
+The runs of 23 December 2026 in `control/ends/` were directed by a later session (an orchestrating session on Claude Fable
+5.2). Subagents on Claude Opus 5.6 wrote and ran them: one most of the held states and the cases of Section 8, with both codes;
+two others, one for each code, the rows with noise. Two more read the rows with noise again with programs of their own and got
+every count again (paper, Appendix D). On 24 December 2026 one subagent checked the corrected text of the paper against the
+stored runs, and another put `control/ends/` together, wrote `read.py` there and compared what it prints with the paper, number
+by number; none differed.
 
 ## The defect of the second code's edge and its repair
 
@@ -256,9 +275,9 @@ Quoted from the paper, Section 9 ("What the model leaves out"), without its sub-
 > - The drift gain of a Dyakonov–Shur graphene cell at room temperature has never been demonstrated in an experiment (external; README; Part I, Section 2).
 > - The model's drift law is the Galilean law of the released solver. Graphene's electron fluid does not follow it. Part I's single-rate kinetic run finds no threshold at 353 K when the electrons shed their drift heat (for A ≤ 1; Section 1.3), and whether graphene's own electron fluid has one is open (external; Part I, Sections 5 and 7.5; in-model there). The study carried this limit and did not change the model for it (design).
 > - The half adder was also run without this gain (Section 7.9). In the model one stage with voltage inputs does not need it. That says nothing about a chain of such stages, and nothing was run that would (in-model, two codes; open).
-> - The model's large-signal nonlinearity is that of the released solver. The half adder runs in compression, with drain waves of about 40 % of the rest density and fluid speeds within 11 to 17 % of the ceiling at thermal noise (in-model, two codes). Its results lean on that nonlinearity (inferred).
+> - The model's large-signal nonlinearity is that of the released solver. The half adder runs in compression, with drain waves of about 40 % of the rest density and fluid speeds within 11 to 14 % of the ceiling at thermal noise with the right number of conditions at the source end (11 and 12 % with every end put right and the density kept; 12 and 17 % in the published runs; in-model, two codes; Section 6.11). Its results lean on that nonlinearity (inferred).
 > - The model holds the drift by a constant force folded into its friction term, as the released solver does, and it does not feed the voltage that this force stands for back into the rest density (design). With the model's lifetime of 0.85 ps, the carriers' mass at the rest density (0.0205 electron masses) and the final design's drift of 0.139 of the Fermi velocity, that voltage is about 6.8 mV along the 357.4 nm of the cell. Between two gates 5 nm away and held at fixed voltages it would tilt the rest density by about 3.4 % from one end of the cell to the other (5 % by the parallel-plate rule), in both arms alike (this paper's arithmetic; inferred; not modelled).
-> - One-dimensional cell model; single cells with ideal ends: the density imposed at the source end, the current imposed at the drain end (design). No contact with a finite impedance. The source contact is also taken as free of viscous stress, as in Part V (design; external, Part V, Section 8). That is one condition too many while fluid flows out there, and the two codes settle it differently: by a few percent in the final design, and in the control by up to 7 % in the waves and 21 % in the largest fluid speed. With the right number of conditions they agree to about 2 %, and the half adder works in the model as before (in-model, two codes; Section 6.11). Which condition a real contact keeps while fluid leaves is open.
+> - One-dimensional cell model; single cells with ideal ends: the density imposed at the source end, the current imposed at the drain end (design). No contact with a finite impedance. The source contact is also taken as free of viscous stress, as in Part V (design; external, Part V, Section 8). That is one condition too many while fluid flows out there, and the two codes settle it differently: the second sets the density half a grid cell outside the end, the first keeps the stress there small but not at zero. This makes a few percent in the final design, and in the control up to 7 % in the waves and 21 % in the largest fluid speed. With the right number of conditions, set at the ends themselves, they agree to about 2 % (to about 1 % in the two designs), and the half adder works in the model as before (in-model, two codes; Section 6.11). Which condition a real contact keeps while fluid leaves is open.
 > - One cell model, two codes. No run at the field level or in any device model (design; open).
 > - The wave speed is that of Part I's Eq. (1), the form without collisions between the electrons. If such collisions are frequent, the same gates give a wave that is 6 to 8 % slower on this stack (this paper's arithmetic). Part I's single-rate kinetic run puts the wave of Part I's own cell about 11 % below Eq. (1) at 353 K (external; Part I, Section 7.5; in-model there). On the other side, plasmons measured over a metal gate 5.5 nm from the sheet, close to the 5 nm of this stack, were faster than local theory (external [8]; Part V, Section 3.3). The resonance of the cell is narrow: about 7 % of the carrier wide at 0.7 of the threshold (Section 5.1), and about 12 % at the final design's 0.5 and 24 % without drift (in-model, second code; linear, the unshifted cell). The lengths of Section 3.1 are therefore the model's lengths, and a built cell would have to be cut or trimmed by measurement (inferred). The codes contain neither the nonlocal answer of the sheet nor the Landau damping of a wave near the Fermi velocity (design; as Part V, Section 8, says of its own codes).
 > - The lattice of top gates is the author's layout; the model has no coupling between neighbouring cells, and no field-level calculation of the stack 5/5/5 was made (design; open).
