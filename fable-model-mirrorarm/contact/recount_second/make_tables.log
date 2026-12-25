@@ -1,0 +1,156 @@
+﻿
+===== sets
+| set | result | chosen clock, read end | F of the tuning rows, S / C / O | wrong of 128, tuning | wrong of 1,024 at the plain noise size | wrong of 1,024 at twice | other noise sizes | works |
+|---|---|---|---|---|---|---|---|---|
+| `N_0` | confirmed | 0.120, 38.864 | 13.71 / 13.34 / 13.35 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 3 x: 0 / 0 / 0 of 512; 4 x: 0 / 0 / 0 of 512 | yes |
+| `D_0` | confirmed; the note differs, see 2 c | 0.060, 42.864 (only clock) | 12.17 / 10.99 / 10.96 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 3 x: 1 / 0 / 0 of 512; 4 x: 2 / 0 / 3 of 512 | yes |
+| `N_20` | confirmed | 0.200, 42.864 | 7.54 / 6.90 / 6.89 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | none | yes |
+| `N_57.2` | confirmed | 0.320, 42.864 | 4.25 / 4.07 / 4.06 | 0 / 0 / 0 | 0 / 0 / 0 | 38 / 25 / 21 | none | yes |
+| `N_100` | confirmed | 0.400, 38.864 (last clock of the list) | 2.85 / 2.80 / 2.79 | 1 / 0 / 1 | 9 / 2 / 3 | 144 / 65 / 69 | 0.5 x: 0 / 0 / 0; 0.25 x: 0 / 0 / 0 | no |
+| `N_150` | confirmed | 0.400, 42.864 (last clock of the list) | 2.03 / 2.04 / 2.04 | 3 / 3 / 1 | 31 / 10 / 11 | 224 / 94 / 116 | 0.5 x: 0 / 0 / 0; 0.25 x: 0 / 0 / 0 | no |
+| `N_200` | confirmed | 0.400, 42.864 (last clock of the list) | 1.95 / 1.91 / 1.91 | 6 / 4 / 4 | 44 / 16 / 25 | 265 / 143 / 116 | 0.5 x: 0 / 0 / 0; 0.25 x: 0 / 0 / 0 | no |
+| `N_65_law0.5` | confirmed | 0.400, 38.864 (last clock of the list) | 7.46 / 6.62 / 6.63 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 1 / 0 | none | yes |
+| `N_150_law0.26` | confirmed | 0.400, 42.864 (last clock of the list) | 2.32 / 2.56 / 2.55 | 4 / 0 / 0 | 11 / 9 / 9 | 177 / 89 / 93 | 0.5 x: 0 / 0 / 0; 0.25 x: 0 / 0 / 0 | no |
+| `D_57.2` | confirmed | 0.260, 42.864 (last clock of the list) | 3.55 / 3.76 / 3.76 | 0 / 0 / 0 | 0 / 0 / 0 | 59 / 41 / 43 | none | yes |
+| `D_150` | confirmed | 0.320, 42.864 (last clock of the list) | 1.81 / 1.74 / 1.73 | 5 / 3 / 4 | 77 / 37 / 45 | 316 / 158 / 151 | 0.5 x: 0 / 0 / 0; 0.25 x: 0 / 0 / 0 | no |
+| `D_65_law0.5` | confirmed | 0.260, 38.864 (last clock of the list) | 3.55 / 3.55 / 3.56 | 0 / 0 / 0 | 0 / 0 / 0 | 37 / 28 / 34 | none | yes |
+| `N_57.2_ruleA` | confirmed | 0.320, 42.864 | 9.15 / 9.23 / 9.23 | 0 / 0 / 0 | not run | not run | none | no test rows |
+| `N_100_ruleA` | confirmed | 0.400, 42.864 (last clock of the list) | 10.27 / 9.76 / 9.74 | 0 / 0 / 0 | not run | not run | none | no test rows |
+
+===== means
+| set, clock | size, bit 0: recount / driver | size, bit 1 | angle, degrees | wave for unequal bits | wave, difference |
+|---|---|---|---|---|---|
+| `N_0`, 0.120 | 0.47003 / 0.47006 | 0.50007 / 0.50006 | 33.098 / 33.097 | 0.27782 / 0.27781 | +0.01 % |
+| `D_0`, 0.060 | 0.42365 / 0.42360 | 0.35468 / 0.35462 | 60.076 / 60.084 | 0.39418 / 0.39415 | +0.01 % |
+| `N_20`, 0.200 | 0.50956 / 0.50948 | 0.50046 / 0.50049 | 17.791 / 17.798 | 0.15637 / 0.15649 | -0.08 % |
+| `N_57.2`, 0.320 | 0.56172 / 0.56166 | 0.52459 / 0.52461 | 7.674 / 7.682 | 0.08155 / 0.08162 | -0.08 % |
+| `N_100`, 0.400 | 0.58215 / 0.58218 | 0.53793 / 0.53791 | 3.395 / 3.392 | 0.05526 / 0.05529 | -0.05 % |
+| `N_150`, 0.400 | 0.52340 / 0.52339 | 0.48430 / 0.48430 | 1.394 / 1.397 | 0.04097 / 0.04097 | -0.01 % |
+| `N_200`, 0.400 | 0.49341 / 0.49341 | 0.45884 / 0.45884 | 0.693 / 0.695 | 0.03504 / 0.03504 | -0.00 % |
+| `N_65_law0.5`, 0.400 | 0.63722 / 0.63725 | 0.65843 / 0.65838 | 11.156 / 11.151 | 0.12776 / 0.12762 | +0.11 % |
+| `N_150_law0.26`, 0.400 | 0.51656 / 0.51656 | 0.49396 / 0.49396 | 4.253 / 4.256 | 0.04376 / 0.04379 | -0.09 % |
+| `D_57.2`, 0.260 | 0.50908 / 0.50904 | 0.43927 / 0.43927 | 7.089 / 7.094 | 0.09105 / 0.09106 | -0.01 % |
+| `D_150`, 0.320 | 0.41154 / 0.41154 | 0.37608 / 0.37607 | -0.320 / -0.320 | 0.03552 / 0.03553 | -0.02 % |
+| `D_65_law0.5`, 0.260 | 0.45331 / 0.45333 | 0.44800 / 0.44799 | 10.691 / 10.690 | 0.08413 / 0.08413 | +0.01 % |
+| `N_57.2_ruleA`, 0.320 | 0.56172 / 0.56166 | 0.52459 / 0.52461 | 7.674 / 7.682 | 0.08155 / 0.08162 | -0.08 % |
+| `N_100_ruleA`, 0.400 | 0.58212 / 0.58209 | 0.53795 / 0.53796 | 3.401 / 3.407 | 0.05526 / 0.05527 | -0.02 % |
+
+===== largest
+| number | clocks at which it differs | largest difference | where; recount / driver | largest relative difference | typical (median) relative difference |
+|---|---|---|---|---|---|
+| size of the wave, bit 0 | 63 of 63 | 0.00037 | `N_20`, clock 0.400; 0.8023174 / 0.8019445 | 0.047 % (`N_20`, 0.400) | 0.0015 % |
+| size of the wave, bit 1 | 63 of 63 | 0.00051 | `N_20`, clock 0.400; 0.8475125 / 0.8480217 | 0.06 % (`N_20`, 0.400) | 0.00065 % |
+| angle between the bits, degrees | 63 of 63 | 0.026 | `N_20`, clock 0.400; 12.88894 / 12.86304 | 0.26 % (`N_200`, 0.400) | 0.031 % |
+| wave for unequal bits | 63 of 63 | 0.00037 | `N_20`, clock 0.320; 0.1861826 / 0.1865568 | 0.2 % (`N_20`, 0.320) | 0.01 % |
+| slowest wave against the drift | 63 of 63 | 2.2e-07 | `D_65_law0.5`, clock 0.260; 0.5078224 / 0.5078227 | 4.3e-05 % (`D_0`, 0.060) | 3.8e-05 % |
+
+===== equal
+| set | margins S / C / O | thermal tuning rows: largest speed | wrong without noise | test rows, plain noise size: F S / C / O | lowest right level S / C / O | largest speed | twice: F S / C / O | lowest right level S / C / O | largest speed |
+|---|---|---|---|---|---|---|---|---|---|
+| `N_0` | 0.1388 / 0.1386 / 0.1386 | 0.3574 | 0 / 0 / 0 | 13.27 / 13.27 / 13.28 | 0.7349 / 0.7802 / 0.7554 | 0.3661 | 6.50 / 6.80 / 6.81 | 0.4864 / 0.4886 / 0.4097 | 0.3789 |
+| `D_0` | 0.1969 / 0.1970 / 0.1968 | 0.3727 | 0 / 0 / 0 | 11.81 / 12.06 / 12.03 | 0.7067 / 0.7712 / 0.7578 | 0.3766 | 5.54 / 6.13 / 6.12 | 0.4225 / 0.4899 / 0.4363 | 0.3976 |
+| `N_20` | 0.0781 / 0.0781 / 0.0780 | 0.3690 | 0 / 0 / 0 | 7.66 / 7.27 / 7.26 | 0.5505 / 0.5787 / 0.5287 | 0.3705 | 3.57 / 3.47 / 3.46 | 0.0101 / 0.1239 / 0.0738 | 0.3950 |
+| `N_57.2` | 0.0407 / 0.0407 / 0.0406 | 0.3509 | 0 / 0 / 0 | 3.75 / 3.85 / 3.85 | 0.0728 / 0.2851 / 0.0802 | 0.3534 | 1.94 / 1.95 / 1.95 | 0.0002 / 0.0331 / 0.0008 | 0.3762 |
+| `N_100` | 0.0276 / 0.0276 / 0.0275 | 0.2964 | 0 / 0 / 0 | 2.65 / 2.75 / 2.74 | 0.0058 / 0.0193 / 0.0243 | 0.2985 | 1.32 / 1.33 / 1.33 | 0.0057 / 0.0007 / 0.0088 | 0.3297 |
+| `N_150` | 0.0205 / 0.0204 / 0.0204 | 0.2134 | 0 / 0 / 0 | 2.02 / 2.16 / 2.16 | 0.0085 / 0.0135 / 0.0032 | 0.2196 | 1.04 / 1.08 / 1.08 | 0.0013 / 0.0042 / 0.0094 | 0.2454 |
+| `N_200` | 0.0175 / 0.0175 / 0.0175 | 0.1686 | 0 / 0 / 0 | 1.91 / 1.95 / 1.94 | 0.0003 / 0.0118 / 0.0010 | 0.1711 | 0.90 / 0.93 / 0.93 | 0.0019 / 0.0007 / 0.0105 | 0.1923 |
+| `N_65_law0.5` | 0.0638 / 0.0632 / 0.0635 | 0.3679 | 0 / 0 / 0 | 7.34 / 7.07 / 7.09 | 0.6071 / 0.6220 / 0.4948 | 0.3744 | 3.49 / 3.33 / 3.34 | 0.0424 / 0.0564 / 0.0925 | 0.3980 |
+| `N_150_law0.26` | 0.0219 / 0.0219 / 0.0218 | 0.2033 | 0 / 0 / 0 | 2.35 / 2.29 / 2.29 | 0.0018 / 0.0081 / 0.0293 | 0.2075 | 1.15 / 1.16 / 1.16 | 0.0005 / 0.0016 / 0.0059 | 0.2290 |
+| `D_57.2` | 0.0455 / 0.0455 / 0.0454 | 0.3789 | 0 / 0 / 0 | 3.55 / 3.55 / 3.55 | 0.0555 / 0.2152 / 0.1254 | 0.3832 | 1.81 / 1.67 / 1.67 | 0.0070 / 0.0102 / 0.0253 | 0.4028 |
+| `D_150` | 0.0178 / 0.0177 / 0.0177 | 0.2578 | 0 / 0 / 0 | 1.62 / 1.62 / 1.62 | 0.0012 / 0.0065 / 0.0021 | 0.2601 | 0.83 / 0.84 / 0.84 | 0.0095 / 0.0190 / 0.0022 | 0.2818 |
+| `D_65_law0.5` | 0.0420 / 0.0419 / 0.0420 | 0.3340 | 0 / 0 / 0 | 3.45 / 3.49 / 3.51 | 0.0342 / 0.0425 / 0.1477 | 0.3386 | 1.81 / 1.74 / 1.74 | 0.0031 / 0.0039 / 0.0223 | 0.3575 |
+| `N_57.2_ruleA` | 0.0407 / 0.0407 / 0.0406 | 0.3366 | 0 / 0 / 0 | - | - | - | - | - | - |
+| `N_100_ruleA` | 0.0276 / 0.0276 / 0.0275 | 0.2803 | 0 / 0 / 0 | - | - | - | - | - | - |
+
+===== other_sizes
+| set | noise | wrong S / C / O | F S / C / O | lowest right level S / C / O | largest speed |
+|---|---|---|---|---|---|
+| `N_0` | 3 x | 0 / 0 / 0 of 512 | 4.28 / 4.36 / 4.37 | 0.2554 / 0.4504 / 0.4209 | 0.3971 |
+| `N_0` | 4 x | 0 / 0 / 0 of 512 | 3.45 / 3.31 / 3.31 | 0.1200 / 0.0832 / 0.0006 | 0.4186 |
+| `D_0` | 3 x | 1 / 0 / 0 of 512 | 3.88 / 3.66 / 3.66 | 0.2212 / 0.2660 / 0.1123 | 0.4062 |
+| `D_0` | 4 x | 2 / 0 / 3 of 512 | 2.97 / 2.92 / 2.91 | 0.0003 / 0.2480 / 0.0813 | 0.4332 |
+| `N_100` | 0.5 x | 0 / 0 / 0 of 1,024 | 5.31 / 5.48 / 5.47 | 0.4125 / 0.4842 / 0.3734 | 0.2880 |
+| `N_100` | 0.25 x | 0 / 0 / 0 of 1,024 | 10.85 / 10.97 / 10.95 | 0.7028 / 0.6661 / 0.7196 | 0.2809 |
+| `N_150` | 0.5 x | 0 / 0 / 0 of 1,024 | 4.30 / 4.31 / 4.31 | 0.1895 / 0.3574 / 0.2152 | 0.2058 |
+| `N_150` | 0.25 x | 0 / 0 / 0 of 1,024 | 8.58 / 8.23 / 8.23 | 0.6551 / 0.6837 / 0.5833 | 0.2004 |
+| `N_200` | 0.5 x | 0 / 0 / 0 of 1,024 | 3.91 / 3.87 / 3.86 | 0.1142 / 0.1627 / 0.1540 | 0.1611 |
+| `N_200` | 0.25 x | 0 / 0 / 0 of 1,024 | 7.77 / 7.69 / 7.69 | 0.5454 / 0.6396 / 0.5638 | 0.1566 |
+| `N_150_law0.26` | 0.5 x | 0 / 0 / 0 of 1,024 | 4.71 / 4.54 / 4.53 | 0.1758 / 0.1740 / 0.2646 | 0.1972 |
+| `N_150_law0.26` | 0.25 x | 0 / 0 / 0 of 1,024 | 9.03 / 9.67 / 9.65 | 0.6004 / 0.6832 / 0.7200 | 0.1909 |
+| `D_150` | 0.5 x | 0 / 0 / 0 of 1,024 | 3.33 / 3.21 / 3.21 | 0.1147 / 0.0932 / 0.0884 | 0.2504 |
+| `D_150` | 0.25 x | 0 / 0 / 0 of 1,024 | 6.59 / 6.54 / 6.53 | 0.5502 / 0.4550 / 0.4644 | 0.2484 |
+
+===== not_admissible
+| set | clock | largest speed of the thermal tuning rows | wrong of 128, S / C / O |
+|---|---|---|---|
+| `N_0` | 0.140 | 0.4057 | 0 / 0 / 0 |
+| `N_20` | 0.260 | 0.4614 | 0 / 0 / 0 |
+| `N_20` | 0.320 | 0.5550 | 0 / 0 / 0 |
+| `N_20` | 0.400 | 0.6936 | 0 / 0 / 0 |
+| `N_57.2` | 0.400 | 0.4299 | 0 / 0 / 0 |
+| `N_57.2_ruleA` | 0.400 | 0.4176 | 0 / 0 / 0 |
+
+===== admissible
+57 of 63 clocks admissible in both readings
+
+===== tests
+| no. | test | result | detail |
+|---|---|---|---|
+| 1 | hashes of the row files | passed | 11 files, SHA-256 as in ROWS.md |
+| 2 | rows as asked for | passed | 5742 rows; every stored row carries the values of the job file, 0 differ; all batches 240 cells, 1751 steps per half period, step short enough |
+| 3 | order in time | passed | last tuning file finished 2026-12-23 12:52:15, choice.json written 2026-12-23 12:52:35, first test file finished 2026-12-23 13:24:40, last one 2026-12-23 14:57:46, first file of step 4b 2026-12-23 15:13:55 |
+| 4 | no row twice | passed | 5742 rows, 5742 different names |
+| 5 | rows of the plan | passed | 5742 rows expected (tuning 1134, test 3328, step 4b 1280), 5742 stored; missing 0, not in the plan 0; the test rows stand at the clock that my own reading chooses, step 4b at exactly the 5 sets with a wrong output at the plain noise size |
+| 6 | seed of every row | passed | 5616 noisy rows against the formulas of the plan or the package's stored seeds, 0 differ |
+| 7 | noise size of every row | passed | 5742 rows against scale x A_n of plan_values.json, 0 differ |
+| 8 | drift of every row | passed | J = 0 or 0.059611, 0 differ |
+| 9 | rows per set, clock and noise scale | passed | less 0.25 x: 128 rows in each of 5 groups; less 0.5 x: 128 rows in each of 5 groups; test 1 x: 128 rows in each of 12 groups; test 2 x: 128 rows in each of 12 groups; test 3 x: 64 rows in each of 2 groups; test 4 x: 64 rows in each of 2 groups; tune 0 x: 2 rows in each of 63 groups; tune 1 x: 16 rows in each of 63 groups |
+| 10 | every seed once | passed | 5616 noisy rows, 5616 different seeds; the 126 rows without noise have none |
+| 11 | tuning and test seeds apart | passed | 1008 tuning seeds, 4608 seeds of test rows and step 4b, common: 0 |
+| 12 | new seeds are new | passed | 4800 seeds of rows with a contact against every whole number of 100,000 or more in the 345 .json files of the package (5727 numbers): 0 common; against the 144 seeds of step 2: 0 common |
+| 13 | failed rows | passed | 0 rows marked as failed; all numbers finite: True; smallest density of any row 0.2606 (N_20, clock 0.400, noise 1 x) |
+| 14 | largest fluid speed of a row | passed | equals the largest of its 17 slots in all rows (largest difference 0.0e+00); the short piece after slot 16 raises it in 0 rows |
+| 15 | bits of the noise-free rows | passed | 126 rows: the wave of every counted slot lies at the mean wave of its own bit; largest distance 0.023 of the distance between the two bit states (read ends 38.864 and 42.864) |
+| 16 | arms of the noisy rows | passed | 0 of 5616 noisy rows lie nearer to the noise-free wave of the other arm; mean of (distance to the other arm - to the own arm) over the distance between the arms 1.000 (expected 1), smallest 0.14 |
+| 17 | contact of the noise-free rows | passed | 124 rows compared with the held states of the same code (2 without a held state at the clock): the held state with the nearest waves among 20 contacts and laws is the row's own in 124; largest distance to it 0.0039 of the wave (('N', 20, 0, 'B', 0.4, 'B')); the second nearest is at least 25.8 times as far |
+| 18 | contact of the noisy rows | passed | 5616 noisy rows: largest mean deviation of a bit state from the noise-free pair of the same set and clock is 3.38 times its chance (about 3.05 expected as the largest of so many) |
+| 19 | noise of the single rows | passed | size of the noise in the wave, row by row, over that of its group: 0.60 to 1.46 |
+| 20 | noise in the wave against the noise size | passed | wave noise per unit of source noise at the chosen clock, over all noise scales of a set: largest over smallest at most 1.074 (('N', 65, 0.5, 'B')) |
+| 21 | noise rule A against rule B | passed | wave noise per unit of source noise on the tuning rows, rule A over rule B: 57.2 ohm um 1.027, 100 ohm um 0.958 |
+| 22 | noise-free pairs of rule A and rule B | passed | the same contact and clock run twice: largest difference of a phasor 0.0e+00 |
+| 23 | no noise used twice | passed | 5616 noisy rows, every two compared (15766920 pairs): largest overlap of their noise in the wave 0.548 (1 = the same noise); arm A against arm B of one pair: mean 0.130, largest 0.402 in 2808 pairs |
+| 24 | rows without a contact | passed | 816 noisy rows against the package's rows with the same seed (source_rows, density kept): overlap of the noise in the wave 0.9972 to 1.0000; same noise size, bits, levels and drift; largest fluid speed +0.13 to +0.81 %; largest difference of a phasor 0.0098 |
+| 25 | test rows read with the frozen axes | passed | 38 batches of test rows: the driver's wrong outputs, F and lowest right levels come out with the axes, thresholds and read end of the tuning rows in 38, with those of another read end in 0 of 152 tries |
+
+===== expected
+| set | noise | counted S / C / O | expected S / C / O | expected, sum | chance that no output at all is wrong |
+|---|---|---|---|---|---|
+| `N_57.2` | 1 x | 0 / 0 / 0 | 0.13 / 0.04 / 0.04 | 0.22 | about 80 % |
+| `N_100` | 1 x | 9 / 2 / 3 | 6.20 / 2.25 / 2.26 | 10.71 | under 1 % |
+| `N_150` | 1 x | 31 / 10 / 11 | 33.16 / 11.76 / 11.77 | 56.69 | under 1 % |
+| `N_200` | 1 x | 44 / 16 / 25 | 43.39 / 19.75 / 19.76 | 82.90 | under 1 % |
+| `N_200` | 0.5 x | 0 / 0 / 0 | 0.07 / 0.04 / 0.04 | 0.15 | about 86 % |
+| `N_150_law0.26` | 1 x | 11 / 9 / 9 | 14.57 / 8.29 / 8.35 | 31.21 | under 1 % |
+| `D_57.2` | 1 x | 0 / 0 / 0 | 0.29 / 0.14 / 0.14 | 0.57 | about 56 % |
+| `D_150` | 1 x | 77 / 37 / 45 | 80.06 / 40.18 / 40.15 | 160.39 | under 1 % |
+| `D_150` | 0.5 x | 0 / 0 / 0 | 0.67 / 0.49 / 0.49 | 1.66 | about 19 % |
+| `D_65_law0.5` | 1 x | 0 / 0 / 0 | 0.43 / 0.18 / 0.17 | 0.78 | about 46 % |
+
+===== rerun
+| set | clock | row | noise | pair, arm | seed | largest difference of a phasor | of a speed |
+|---|---|---|---|---|---|---|---|
+| `N_0` | 0.120 | test | 4 x | 311, B | 6203111 | 4.2e-11 | 4.5e-13 |
+| `D_0` | 0.060 | test | 3 x | 213, B | 3102131 | 3.9e-11 | 6.3e-13 |
+| `N_20` | 0.200 | test | 1 x | 18, B | 10022181 | 2.4e-11 | 4.9e-13 |
+| `N_57.2` | 0.320 | test | 1 x | 27, A | 10052270 | 4.1e-11 | 6.0e-14 |
+| `N_100` | 0.400 | less | 0.25 x | 52, B | 22062521 | 4.1e-11 | 4.3e-13 |
+| `N_150` | 0.400 | less | 0.25 x | 61, A | 22072610 | 3.9e-11 | 1.9e-13 |
+| `N_200` | 0.400 | less | 0.5 x | 22, B | 16082221 | 3.4e-11 | 4.4e-14 |
+| `N_65_law0.5` | 0.400 | test | 2 x | 7, A | 50094070 | 4.8e-11 | 2.2e-14 |
+| `N_150_law0.26` | 0.400 | less | 0.25 x | 15, A | 102072150 | 3.8e-11 | 1.8e-13 |
+| `D_57.2` | 0.260 | test | 2 x | 24, A | 10154240 | 3.6e-11 | 2.5e-12 |
+| `D_150` | 0.320 | less | 0.25 x | 24, A | 22172240 | 3.1e-11 | 1.9e-13 |
+| `D_65_law0.5` | 0.260 | test | 2 x | 13, B | 50194131 | 3.0e-11 | 4.8e-13 |
+| `N_57.2_ruleA` | 0.140 | tune | 1 x | 7, B | 9152071 | 1.6e-11 | 5.2e-14 |
+
+differences.csv: 315 lines

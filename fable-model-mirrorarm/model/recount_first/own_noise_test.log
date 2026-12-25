@@ -1,0 +1,6 @@
+﻿plain flux                                  28 s  failed 2 of 16 at [23.6, 39.7]; noise-free speed 0.3090 lowest 0.560; with noise 0.445, 0.241; spread over rest [1.09, 0.98, 1.0, 1.12, 1.01]
+plain flux, half the time step              49 s  failed 2 of 16 at [23.7, 39.7]; noise-free speed 0.3818 lowest 0.527; with noise 0.478, 0.229; spread over rest [1.09, 1.01, 0.99, 1.14, 1.02]
+energy flux                                 29 s  failed 0 of 16 at []; noise-free speed 0.3101 lowest 0.561; with noise 0.465, 0.342; spread over rest [1.11, 0.95, 0.99, 1.12, 0.99]
+energy flux, half the time step             55 s  failed 0 of 16 at []; noise-free speed 0.3909 lowest 0.506; with noise 0.501, 0.282; spread over rest [1.11, 0.96, 0.98, 1.13, 1.0]
+energy flux, noise on every 4th cell        27 s  failed 0 of 16 at []; noise-free speed 0.3101 lowest 0.561; with noise 0.403, 0.475; spread over rest [1.0, 0.92, 0.88, 0.92, 0.84]
+energy flux, noise on every 8th cell        28 s  failed 0 of 16 at []; noise-free speed 0.3101 lowest 0.561; with noise 0.366, 0.494; spread over rest [0.75, 0.94, 0.84, 0.77, 1.05]

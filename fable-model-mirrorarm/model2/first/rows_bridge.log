@@ -1,0 +1,4 @@
+﻿with_gpu: first_bridge leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+bridge_M220-M-85.json 04:39:34
+bridge_MC2-M-85.json 04:39:57
+with_gpu: first_bridge held the graphics processor for 50 s, exit code 0

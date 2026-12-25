@@ -1,0 +1,8 @@
+﻿  final design (drift 0.5 of the threshold), clock 0.060: read end 42.864, F 12.04 / 10.89 / 10.86, fluid speed 0.3706, admissible True; 56 numbers, largest difference from the package's reading 0.0e+00
+  no drift, clock 0.140: read end 42.864, F 15.11 / 15.54 / 15.51, fluid speed 0.4048, admissible False; 56 numbers, largest difference from the package's reading 3.6e-15
+  no drift, clock 0.120: read end 38.864, F 13.68 / 13.27 / 13.28, fluid speed 0.3561, admissible True; 56 numbers, largest difference from the package's reading 0.0e+00
+1  reader against control/source_rows/read.json: 168 numbers, largest difference 3.6e-15
+   rule 9 on these rows chooses the clock 0.120 without drift; slowest wave against the drift in the final design 1.184 and 1.262 times the Fermi velocity (Part VI: 1.184 and 1.262)
+2  row builder without a contact against the package's stored jobs: 1206 rows, 1206 stored, the same
+3  seeds of the whole plan: 2656 noisy rows, 2656 different seeds
+passed

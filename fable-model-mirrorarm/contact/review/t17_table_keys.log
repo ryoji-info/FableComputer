@@ -1,0 +1,2 @@
+﻿test_pairs 0.5 and 0.25 in the table of the first driver -> ValueError invalid literal for int() with base 10: '0.5'
+A_n with the key 65 law 0.5 -> ValueError could not convert string to float: '65 law 0.5'

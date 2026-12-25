@@ -1,0 +1,4 @@
+﻿dx 4.0 M 24: bit 0 2.3836 at 167.4, bit 1 4.5272 at 136.5 ; unequal bits, sum of both ends 0.7596 at 6.9 ; |y1 - y0| 2.7651   43 s
+dx 3.0 M 32: bit 0 2.3822 at 167.2, bit 1 4.5156 at 136.3 ; unequal bits, sum of both ends 0.7599 at 6.8 ; |y1 - y0| 2.7569   117 s
+dx 2.0 M 48: bit 0 2.3827 at 167.2, bit 1 4.5192 at 136.3 ; unequal bits, sum of both ends 0.7608 at 6.8 ; |y1 - y0| 2.7600   370 s
+linear program (abrupt edges): bit 0 2.3759 at 167.6, bit 1 4.4214 at 136.5 ; D 2.6823

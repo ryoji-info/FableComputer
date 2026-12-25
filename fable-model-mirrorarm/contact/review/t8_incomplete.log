@@ -1,0 +1,11 @@
+﻿second driver, set N 100 (right choice: 0.40, at the end of the list, 8 pairs, 128 slots)
+  all rows:                        chooses 0.40, F 1.58, end_of_list True, marked '', pairs 8, slots 128; test rows [(1, 1024, [89, 31, 47]), (2, 1024, [324, 171, 188])]
+  clock 0.40 not stored:           chooses 0.32, F 1.34, end_of_list True, marked '', pairs 8, slots 128; test rows none | a word about it: none
+  4 of 8 pairs of 0.40 not stored: chooses 0.40, F 1.57, end_of_list True, marked '', pairs 4, slots 64; test rows [(1, 1024, [89, 31, 47]), (2, 1024, [324, 171, 188])] | a word about it: none
+  24 of 64 test pairs not stored:  chooses 0.40, F 1.58, end_of_list True, marked '', pairs 8, slots 128; test rows [(1, 640, [57, 21, 33]), (2, 640, [212, 116, 118])] | a word about it: none
+second driver, set N 150 (no clock admissible, best one 0.40), one tuning row of a clock holds NaN and bad = true
+  NaN at clock 0.14: chooses 0.14, F nan, end_of_list False, marked 'no clock of the list is admissible; best one anyway', pairs 8, slots 128; test rows none
+  NaN at clock 0.32: chooses 0.40, F 1.58, end_of_list True, marked 'no clock of the list is admissible; best one anyway', pairs 8, slots 128; test rows [(1, 1024, [86, 43, 57]), (2, 1024, [316, 163, 191])]
+  NaN at clock 0.40: chooses 0.32, F 1.35, end_of_list False, marked 'no clock of the list is admissible; best one anyway', pairs 8, slots 128; test rows none
+first driver, a tuning row is missing
+  stops: KeyError 'N_R100_B_c0.400_A_t5'

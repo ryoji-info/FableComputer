@@ -1,0 +1,16 @@
+﻿| set | chosen clock, read end | F SUM / CARRY, tuning rows | thermal noise, wrong of 1,024 | F SUM / CARRY, test rows | twice thermal, driver, of 1,024 | twice thermal, mine, only slots with a valid read | half thermal, wrong of 1,024 |
+|---|---|---|---|---|---|---|---|
+| QB0 | 0.120, 42.864 | 10.84 / 10.55 | 0 / 0 / 0 | 9.88 / 10.15 | 7 / 3 / 3, 1 of 128 rows failed | 0 / 0 / 0 of 1,014 | not run |
+| QB150 | 0.400, 38.864 | 2.21 / 2.09 | 32 / 19 / 22 | 2.07 / 2.03 | 248 / 115 / 127, 0 of 128 rows failed | the same | 0 / 0 / 0 |
+| QV150 | 0.400, 42.864 | 1.09 / 1.12 | 241 / 130 / 121 | 1.03 / 1.02 | 448 / 278 / 245, 0 of 128 rows failed | the same | 29 / 16 / 11 |
+| M50 | 0.100, 46.864 | 4.51 / 4.30 | 0 / 0 / 0 | 4.08 / 4.34 | 13 / 12 / 10, 1 of 128 rows failed | 11 / 10 / 10 of 1,021 | not run |
+| M220 | 0.140, 38.864 | 6.59 / 6.74 | 0 / 0 / 0 | 6.70 / 6.51 | 20 / 10 / 12, 3 of 128 rows failed | 1 / 0 / 3 of 997 | not run |
+| MC1 | 0.155, 38.864 | 24.59 / 26.22 | 0 / 0 / 0 | 25.66 / 24.69 | 495 / 255 / 746, 128 of 128 rows failed | 0 / 0 / 0 of 4 | not run |
+| MC2 | 0.150, 38.864 | 14.19 / 15.69 | 0 / 0 / 0 | 14.47 / 14.25 | 18 / 10 / 8, 3 of 128 rows failed | 0 / 0 / 0 of 993 | not run |
+| QB0p | 0.120, 42.864 | 9.53 / 9.26 | 0 / 0 / 0 | 10.26 / 9.80 | 8 / 4 / 4, 1 of 128 rows failed | 0 / 0 / 0 of 1,011 | not run |
+| QB150p | 0.400, 38.864 | 2.24 / 2.20 | 27 / 21 / 16 | 2.08 / 2.04 | 243 / 137 / 125, 0 of 128 rows failed | the same | 0 / 0 / 0 |
+| QV150p | 0.400, 38.864 | 1.02 / 1.07 | 232 / 127 / 117 | 1.05 / 1.06 | 445 / 258 / 246, 0 of 128 rows failed | the same | 29 / 15 / 18 |
+DIFFERS in REPORT.md, set QB0p, column "F SUM / CARRY, tuning rows": the report has "9.68 / 9.26", the files give "9.53 / 9.26"
+DIFFERS in REPORT.md, set QB150p, column "F SUM / CARRY, tuning rows": the report has "2.27 / 2.20", the files give "2.24 / 2.20"
+DIFFERS in REPORT.md, set QV150p, column "F SUM / CARRY, tuning rows": the report has "1.02 / 1.08", the files give "1.02 / 1.07"
+cells of REPORT.md that differ from the files: 3

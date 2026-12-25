@@ -1,0 +1,104 @@
+﻿frozen files (time of the file on the disk) against the first row file that uses them
+  c2_choice_ACC-40.json    12:46:53   first rows: c2_loop_ACC-40_01.json, begun not before 12:47:15 (finished 12:47:38)   frozen before: True
+      keys ['set', 'what', 'clock', 'read_ends', 'written']
+      sets of thresholds in it: 6, of these equal to one of mine: 6
+  c2_choice_ACC-85.json    12:46:52   first rows: c2_loop_ACC-85_01.json, begun not before 12:47:15 (finished 12:47:38)   frozen before: True
+      keys ['set', 'what', 'clock', 'read_ends', 'written']
+      sets of thresholds in it: 6, of these equal to one of mine: 6
+  c2_choice_SER-40.json    12:46:53   first rows: c2_loop_SER-40_01.json, begun not before 12:47:53 (finished 12:48:09)   frozen before: True
+      keys ['set', 'what', 'clock', 'read_ends', 'written']
+      sets of thresholds in it: 6, of these equal to one of mine: 6
+  c2_choice_SER-85.json    12:46:53   first rows: c2_loop_SER-85_01.json, begun not before 12:47:53 (finished 12:48:09)   frozen before: True
+      keys ['set', 'what', 'clock', 'read_ends', 'written']
+      sets of thresholds in it: 6, of these equal to one of mine: 6
+  choice_G3-40.json        11:29:38   first rows: test_G3-40_01.json, begun not before 11:29:40 (finished 11:32:34)   frozen before: True
+      keys ['set', 'what', 'nominal_clock', 'clocks', 'written']
+      sets of thresholds in it: 6, of these equal to one of mine: 6
+  choice_G3-85.json        11:15:29   first rows: test_G3-85_01.json, begun not before 11:15:33 (finished 11:18:27)   frozen before: True
+      keys ['set', 'what', 'nominal_clock', 'clocks', 'written']
+      sets of thresholds in it: 6, of these equal to one of mine: 6
+  choice_G7-40.json        11:55:23   first rows: test_G7-40_01.json, begun not before 11:55:24 (finished 11:58:19)   frozen before: True
+      keys ['set', 'what', 'nominal_clock', 'clocks', 'written']
+      sets of thresholds in it: 3, of these equal to one of mine: 3
+  choice_G7-85.json        11:40:30   first rows: test_G7-85_01.json, begun not before 11:40:32 (finished 11:43:26)   frozen before: True
+      keys ['set', 'what', 'nominal_clock', 'clocks', 'written']
+      sets of thresholds in it: 3, of these equal to one of mine: 3
+  choice_HS-40.json        12:20:42   first rows: test_HS-40_01.json, begun not before 12:20:44 (finished 12:23:41)   frozen before: True
+      keys ['set', 'what', 'nominal_clock', 'clocks', 'written']
+      sets of thresholds in it: 18, of these equal to one of mine: 18
+  choice_HS-85.json        12:06:23   first rows: test_HS-85_01.json, begun not before 12:16:37 (finished 12:19:33)   frozen before: True
+      keys ['set', 'what', 'nominal_clock', 'clocks', 'written']
+      sets of thresholds in it: 18, of these equal to one of mine: 18
+c2_cases.json 12:38:14 SHA-256 badd8794fe9fd8a0ebaedb116a469c6e33896868128c32f9b685fc572d8267d9 ; in the result file: badd8794fe9fd8a0ebaedb116a469c6e33896868128c32f9b685fc572d8267d9 2026-12-24 12:38:14
+   cases in it: 16
+c2_tables.json file time 12:34:31 SHA-256 e72a16be5aaba3b161cb806c16befc91c5300de822626484481bf9792d44c364 ; in the result file: [('c2_tables.json', 'e72a16be5aaba3b161cb806c16befc91c5300de822626484481bf9792d44c364', '2026-12-24 12:34:31')]
+c2_tables_A85S.json file time 12:34:31 SHA-256 605ebcad46b533d6517884e8c136c02eb6c210bb4de100e4709dfb30bd61fdd2 ; in the result file: [('c2_tables_A85S.json', '605ebcad46b533d6517884e8c136c02eb6c210bb4de100e4709dfb30bd61fdd2', '2026-12-24 12:34:31')]
+first analogue row files: ['c2_Q3-85_01.json', 'c2_Q3-85_02.json', 'c2_Q3-85_03.json'] ; the first was begun not before 12:38:17 and finished 12:41:11
+c2_zero_01.json: begun not before 12:37:44 finished 12:38:14
+c2_table_A85_01.json finished 12:33:54
+c2_table_A85S_01.json finished 12:34:08
+
+compared, and largest difference:
+  sizes, angles, wave for unequal bits                                       72  1.42e-14
+  first slots after a change, wrong level                                     8  (no broken numbers)
+  admissible (plan 2, rule 1.6)                                               6  (no broken numbers)
+  spread with the stage's number                                             56  1.49e-11
+  errors in units of v_unit: mean, std, largest                             210  5.55e-16
+  reads planned                                                              70  (no broken numbers)
+  T and G                                                                    70  0.00e+00
+  per point: number, mean, std                                            16290  9.99e-16
+  spread about the noise-free read                                           46  2.78e-17
+  wrong reads expected from the noise-free read and the spread               46  1.28e-13
+  nearest point to a threshold                                               34  0.00e+00
+  Q1: largest |u - x|, reads on the wrong side, thresholds                   96  5.55e-17
+  frozen cases                                                              126  5.55e-17
+differ: 0
+
+wrong reads: counted, and expected from the noise-free read and the spread (my sum)
+  Q2 0.85 0.7 1 corrected 1                                                   counted   6 expected    7.09  spread 0.0209
+  Q2 0.85 0.7 1 uncorrected 1                                                 counted  23 expected   22.67  spread 0.0218
+  Q2 0.85 0.7 -1 corrected 1                                                  counted   7 expected    6.46  spread 0.0216
+  Q2 0.85 0.7 -1 uncorrected 1                                                counted  26 expected   22.37  spread 0.0207
+  Q2 0.85 0.5 1 corrected 1                                                   counted   0 expected    0.00  spread 0.0211
+  Q2 0.85 0.5 1 uncorrected 1                                                 counted  18 expected   19.63  spread 0.0222
+  Q2 0.4 0.7 1 corrected 1                                                    counted  14 expected    8.92  spread 0.0296
+  Q2 0.4 0.7 1 uncorrected 1                                                  counted  17 expected   14.06  spread 0.0291
+  Q2 0.4 0.7 -1 corrected 1                                                   counted   5 expected    9.93  spread 0.0297
+  Q2 0.4 0.7 -1 uncorrected 1                                                 counted  14 expected   14.45  spread 0.0300
+  Q2 0.4 0.5 1 corrected 1                                                    counted   0 expected    0.00  spread 0.0290
+  Q2 0.4 0.5 1 uncorrected 1                                                  counted   0 expected    0.68  spread 0.0305
+  Q2 0.85 0.7 1 corrected 2                                                   counted  14 expected   14.05  spread 0.0428
+  Q2 0.85 0.7 1 uncorrected 2                                                 counted  28 expected   26.71  spread 0.0424
+  Q2 0.85 0.7 -1 corrected 2                                                  counted  13 expected   14.46  spread 0.0437
+  Q2 0.85 0.7 -1 uncorrected 2                                                counted  25 expected   26.53  spread 0.0420
+  Q2 0.85 0.5 1 corrected 2                                                   counted   0 expected    0.05  spread 0.0415
+  Q2 0.85 0.5 1 uncorrected 2                                                 counted  19 expected   21.25  spread 0.0440
+  Q2 0.4 0.7 1 corrected 2                                                    counted  24 expected   21.24  spread 0.0603
+  Q2 0.4 0.7 1 uncorrected 2                                                  counted  28 expected   24.12  spread 0.0606
+  Q2 0.4 0.7 -1 corrected 2                                                   counted  18 expected   21.92  spread 0.0603
+  Q2 0.4 0.7 -1 uncorrected 2                                                 counted  18 expected   23.23  spread 0.0583
+  Q2 0.4 0.5 1 corrected 2                                                    counted   1 expected    1.71  spread 0.0614
+  Q2 0.4 0.5 1 uncorrected 2                                                  counted   7 expected    4.47  spread 0.0592
+  Q3 0.85 0.7 5x5 A85 corrected 1                                             counted   3 expected    1.45  spread 0.0214
+  Q3 0.85 0.7 5x5 A85 uncorrected 1                                           counted 153 expected  154.18  spread 0.0207
+  Q3 0.85 0.5 5x5 A85 corrected 1                                             counted   0 expected    0.00  spread 0.0203
+  Q3 0.85 0.5 5x5 A85 uncorrected 1                                           counted  20 expected   24.42  spread 0.0207
+  Q3 0.85 0.7 9x9 A85 corrected 1                                             counted   3 expected    2.68  spread 0.0215
+  Q3 0.85 0.7 5x5 A85S corrected 1                                            counted   3 expected    1.58  spread 0.0220
+  Q3 0.4 0.7 5x5 A85 corrected 1                                              counted   4 expected    4.50  spread 0.0275
+  Q3 0.4 0.7 5x5 A85 uncorrected 1                                            counted  64 expected   64.69  spread 0.0298
+  Q3 0.4 0.5 5x5 A85 corrected 1                                              counted   0 expected    0.00  spread 0.0280
+  Q3 0.4 0.5 5x5 A85 uncorrected 1                                            counted   3 expected    1.28  spread 0.0295
+  Q3 0.4 0.7 9x9 A85 corrected 1                                              counted   6 expected    4.60  spread 0.0292
+  Q3 0.4 0.7 5x5 A85S corrected 1                                             counted   8 expected    4.96  spread 0.0293
+  Q3 0.85 0.7 5x5 A85 corrected 2                                             counted   3 expected    2.49  spread 0.0405
+  Q3 0.85 0.7 5x5 A85 uncorrected 2                                           counted  33 expected   28.88  spread 0.0425
+  Q3 0.85 0.5 5x5 A85 corrected 2                                             counted   1 expected    0.28  spread 0.0451
+  Q3 0.85 0.5 5x5 A85 uncorrected 2                                           counted   5 expected    7.49  spread 0.0415
+  Q3 0.85 0.7 5x5 A85S corrected 2                                            counted   1 expected    3.83  spread 0.0491
+  Q3 0.4 0.7 5x5 A85 corrected 2                                              counted   5 expected    6.15  spread 0.0622
+  Q3 0.4 0.7 5x5 A85 uncorrected 2                                            counted  16 expected   14.67  spread 0.0606
+  Q3 0.4 0.5 5x5 A85 corrected 2                                              counted   5 expected    1.96  spread 0.0628
+  Q3 0.4 0.5 5x5 A85 uncorrected 2                                            counted   5 expected    3.93  spread 0.0605
+  Q3 0.4 0.7 5x5 A85S corrected 2                                             counted   7 expected    5.54  spread 0.0600
+2026-12-24 19:59:22

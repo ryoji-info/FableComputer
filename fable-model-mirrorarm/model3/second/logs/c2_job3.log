@@ -1,0 +1,35 @@
+[17:47:50] start: loop4.py
+[17:48:16]    A85: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 305344 steps, 8 s, 0 rows lost; largest speed 0.3858, lowest density 0.4323
+[17:48:24] A85 loop: 8 s for 16 rows; in one go: 8 s
+[17:48:33]    A85S: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 305344 steps, 8 s, 0 rows lost; largest speed 0.4050, lowest density 0.3891
+[17:48:41] A85S loop: 8 s for 16 rows; in one go: 8 s
+[17:48:41] loop against one go: largest difference of an output, a read inside the loop, a speed or a density: 0.0e+00: PASSED (limit 1e-9)
+[17:48:41] end: loop4.py, exit code 0, 52 s
+[17:48:41] start: c2_go.py 830 ACC-85 SER-85 Q3-40 Q2-85 Q2-40 ACC-40 SER-40 Q1-85 Q1-40 Q3G-85 Q3G-40 Q3S-85 Q3S-40 replay
+[17:48:42] ACC-85 2:0, 48 groups: 0 s gone, about 104 s
+[17:50:23]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4221, lowest density 0.3305
+[17:50:23]    stored c2_ACC-85_03.json, 96 rows, SHA-256 f252d5ab22769b2654ae595800749fe6a3a952149ba169feb626d5d631add52c
+[17:50:23] ACC-85 2:0, 48 groups done in 101 s
+[17:50:23] ACC-85 2:1, 48 groups: 102 s gone, about 104 s
+[17:52:02]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4235, lowest density 0.3336
+[17:52:02]    stored c2_ACC-85_04.json, 96 rows, SHA-256 0871f10381f44fec911a9d0ec927742bab0abf7538c16747aaf218100128c180
+[17:52:02] ACC-85 2:1, 48 groups done in 99 s
+[17:52:02] ACC-85 hold_96, 10 groups: 201 s gone, about 132 s
+[17:54:12]    loop: 10 groups, 20 arm rows of 97 slots, 130 s, 0 rows lost; largest speed 0.4220, lowest density 0.3191
+[17:54:12]    stored c2_ACC-85_05.json, 20 rows, SHA-256 d226f0d88036f4c0c43f6dbbf7213d52f9042986401f969856ccec728dd0a047
+[17:54:12] ACC-85 hold_96, 10 groups done in 130 s
+[17:54:12] SER-85 1:0, 64 groups: 331 s gone, about 139 s
+[17:56:25]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.3908, lowest density 0.4086
+[17:56:25]    stored c2_SER-85_01.json, 192 rows, SHA-256 1832513cb0d94dc114436e4d157b80f83f32f3706f51b570a5b02c1d7ae3a8ad
+[17:56:25] SER-85 1:0, 64 groups done in 133 s
+[17:56:26] SER-85 1:1, 64 groups: 464 s gone, about 139 s
+[17:58:38]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.3953, lowest density 0.4037
+[17:58:38]    stored c2_SER-85_02.json, 192 rows, SHA-256 cc56eeae583cae0fc17898451e363cd85b8b042d8dd11bc34497428dbb9b1cb8
+[17:58:38] SER-85 1:1, 64 groups done in 133 s
+[17:58:38] SER-85 2:0, 64 groups: 597 s gone, about 139 s
+[18:00:51]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.4228, lowest density 0.3213
+[18:00:51]    stored c2_SER-85_03.json, 192 rows, SHA-256 e4ed508f959ee1aa0e311e90f8386eb26ec177cfe629d6ebc6eb999517646ba1
+[18:00:51] SER-85 2:0, 64 groups done in 133 s
+[18:00:51] SER-85 2:1, 64 groups: 730 s gone, the part needs about 139 s: left for the next job
+[18:00:52] end: c2_go.py 830 ACC-85 SER-85 Q3-40 Q2-85 Q2-40 ACC-40 SER-40 Q1-85 Q1-40 Q3G-85 Q3G-40 Q3S-85 Q3S-40 replay, exit code 0, 731 s
+with_gpu: second_c2_3 held the graphics processor for 782 s, exit code 0

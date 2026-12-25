@@ -1,0 +1,10 @@
+﻿model    2 x 0.900 THz: AP 0.0000: decay 0.7632, even wave 0.000  AP 0.0125: decay 0.7691, even wave 0.057  AP 0.0250: decay 0.8058, even wave 0.124  AP 0.0500: decay 0.7114, even wave 0.310   20 s
+model    2 x 0.920 THz: AP 0.0000: decay 0.7632, even wave 0.000  AP 0.0125: decay 0.7744, even wave 0.065  AP 0.0250: decay 0.8951, even wave 0.150  AP 0.0500: decay 0.7146, even wave 0.315   38 s
+model    2 x 0.940 THz: AP 0.0000: decay 0.7631, even wave 0.000  AP 0.0125: decay 0.7691, even wave 0.075  AP 0.0250: decay 0.6433, even wave 0.186  AP 0.0500: decay 0.7116, even wave 0.314   56 s
+model    2 x 0.960 THz: AP 0.0000: decay 0.7631, even wave 0.000  AP 0.0125: decay 0.7903, even wave 0.088  AP 0.0250: decay 0.6553, even wave 0.192  AP 0.0500: decay 0.7282, even wave 0.306   74 s
+model    2 x 0.980 THz: AP 0.0000: decay 0.7630, even wave 0.000  AP 0.0125: decay 0.6440, even wave 0.101  AP 0.0250: decay 0.6803, even wave 0.185  AP 0.0500: decay 0.7309, even wave 0.293   92 s
+model    2 x 1.000 THz: AP 0.0000: decay 0.7630, even wave 0.000  AP 0.0125: decay 0.6846, even wave 0.100  AP 0.0250: decay 0.6892, even wave 0.171  AP 0.0500: decay 0.6960, even wave 0.276   109 s
+model    2 x 1.020 THz: AP 0.0000: decay 0.7629, even wave 0.000  AP 0.0125: decay 0.7481, even wave 0.090  AP 0.0250: decay 0.7226, even wave 0.158  AP 0.0500: decay 0.6932, even wave 0.259   127 s
+model    2 x 1.040 THz: AP 0.0000: decay 0.7629, even wave 0.000  AP 0.0125: decay 0.9409, even wave 0.081  AP 0.0250: decay 0.7410, even wave 0.145  AP 0.0500: decay 0.7189, even wave 0.275   146 s
+model    2 x 1.060 THz: AP 0.0000: decay 0.7628, even wave 0.000  AP 0.0125: decay 0.9584, even wave 0.073  AP 0.0250: decay 0.8382, even wave 0.135  AP 0.0500: decay 0.7059, even wave 0.299   164 s
+model    2 x 1.080 THz: AP 0.0000: decay 0.7628, even wave 0.000  AP 0.0125: decay 0.8965, even wave 0.073  AP 0.0250: decay 0.9328, even wave 0.152  AP 0.0500: decay 0.7251, even wave 0.318   181 s

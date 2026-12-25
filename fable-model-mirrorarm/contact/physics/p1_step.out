@@ -1,0 +1,14 @@
+﻿first prediction for the step (failed): 6.8 ohm um (0.8 | 1.0), 8.9 ohm um (1.4 | 1.0)
+flux balance with drift on both sides (written afterwards): 2.6 and 4.1 ohm um; used below
+electron-electron time 0.004 ps, zero temperature, no contact, 1 THz
+   n1 = 0.8: kinetic -2.870+2.513i | fluid without step resistance -3.028+2.511i (size ratio 0.970) | with the predicted one -2.775+2.525i (size ratio 1.017, angle +1.1 deg) | best fit 1.6 ohm um
+   n1 = 1.4: kinetic -1.550+5.136i | fluid without step resistance -1.860+5.707i (size ratio 0.894) | with the predicted one -1.395+4.890i (size ratio 1.055, angle +0.9 deg) | best fit 2.7 ohm um
+electron-electron time 0.020 ps, zero temperature, no contact, 1 THz
+   n1 = 0.8: kinetic -2.702+2.531i | fluid without step resistance -2.851+2.580i (size ratio 0.963) | with the predicted one -2.609+2.575i (size ratio 1.010, angle +1.5 deg) | best fit 1.6 ohm um
+   n1 = 1.4: kinetic -1.434+4.953i | fluid without step resistance -1.554+5.434i (size ratio 0.912) | with the predicted one -1.182+4.681i (size ratio 1.068, angle +2.0 deg) | best fit 2.2 ohm um
+electron-electron time 0.083 ps, zero temperature, no contact, 1 THz
+   n1 = 0.8: kinetic -2.222+2.705i | fluid without step resistance -2.355+2.966i (size ratio 0.924) | with the predicted one -2.136+2.893i (size ratio 0.973, angle +3.0 deg) | best fit 2.4 ohm um
+   n1 = 1.4: kinetic -0.953+4.556i | fluid without step resistance -0.507+4.934i (size ratio 0.938) | with the predicted one -0.406+4.292i (size ratio 1.080, angle +6.4 deg) | best fit 1.8 ohm um
+effect on the model's own line (speeds 1.401 and 1.530 v_F), 1 THz, no contact: sizes 5.32 4.78, D 3.53  ->  with the step's resistance 4.92 4.28, D 2.93
+   the same with a contact of 57.2 ohm um: D 0.306 -> 0.295
+   the same with a contact of 150.0 ohm um: D 0.109 -> 0.108

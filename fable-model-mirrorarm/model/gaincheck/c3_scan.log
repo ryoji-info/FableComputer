@@ -1,0 +1,19 @@
+﻿476 rows, 135 s
+speed up to 0.386: 419 rows; growing 1-THz waves: 0; growing 0.5-THz waves: 0
+   best 1 THz    run B  -0.648 (turn 70, lengths x 1.2, Si 0.00, speed 0.000); -0.649 (turn 71, lengths x 1.2, So 0.15, speed 0.028)
+   best 1 THz    U      -0.690 (turn 88, lengths x 1.3, Si 0.00, speed 0.000); -0.704 (turn 64, lengths x 1.2, Si 0.00, speed 0.000)
+   best 1 THz    5/5/5  -0.702 (turn 83, lengths x 1.3, Si 0.00, speed 0.000); -0.703 (turn 83, lengths x 1.3, T 0.15, speed 0.005)
+   best 1 THz    2/2/2  -0.763 (turn 82, lengths x 1.3, Si 0.00, speed 0.000); -0.765 (turn 82, lengths x 1.3, T 0.15, speed 0.004)
+   best 0.5 THz  run B  -0.641 (turn 93, lengths x 1.3, Si 0.00, speed 0.000); -0.642 (turn 94, lengths x 1.3, So 0.15, speed 0.035)
+   best 0.5 THz  U      -0.792 (turn 105, lengths x 0.8, Si 0.00, speed 0.000); -0.792 (turn 105, lengths x 0.8, So 0.15, speed 0.014)
+   best 0.5 THz  5/5/5  -0.750 (turn 94, lengths x 1.3, So 0.30, speed 0.139); -0.767 (turn 96, lengths x 1.3, Si-So 0.15, speed 0.124)
+   best 0.5 THz  2/2/2  -0.819 (turn 91, lengths x 1.3, So 0.30, speed 0.106); -0.841 (turn 92, lengths x 1.3, Si-So 0.15, speed 0.095)
+speed up to 0.429: 423 rows; growing 1-THz waves: 0; growing 0.5-THz waves: 0
+   best 1 THz    run B  -0.648 (turn 70, lengths x 1.2, Si 0.00, speed 0.000); -0.649 (turn 71, lengths x 1.2, So 0.15, speed 0.028)
+   best 1 THz    U      -0.690 (turn 88, lengths x 1.3, Si 0.00, speed 0.000); -0.704 (turn 64, lengths x 1.2, Si 0.00, speed 0.000)
+   best 1 THz    5/5/5  -0.702 (turn 83, lengths x 1.3, Si 0.00, speed 0.000); -0.703 (turn 83, lengths x 1.3, T 0.15, speed 0.005)
+   best 1 THz    2/2/2  -0.763 (turn 82, lengths x 1.3, Si 0.00, speed 0.000); -0.765 (turn 82, lengths x 1.3, T 0.15, speed 0.004)
+   best 0.5 THz  run B  -0.641 (turn 93, lengths x 1.3, Si 0.00, speed 0.000); -0.642 (turn 94, lengths x 1.3, So 0.15, speed 0.035)
+   best 0.5 THz  U      -0.792 (turn 105, lengths x 0.8, Si 0.00, speed 0.000); -0.792 (turn 105, lengths x 0.8, So 0.15, speed 0.014)
+   best 0.5 THz  5/5/5  -0.750 (turn 94, lengths x 1.3, So 0.30, speed 0.139); -0.767 (turn 96, lengths x 1.3, Si-So 0.15, speed 0.124)
+   best 0.5 THz  2/2/2  -0.819 (turn 91, lengths x 1.3, So 0.30, speed 0.106); -0.841 (turn 92, lengths x 1.3, Si-So 0.15, speed 0.095)

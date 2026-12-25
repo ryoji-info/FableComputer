@@ -1,0 +1,13 @@
+﻿with_gpu: second_noise480 waits for the graphics processor, held by first_shift1
+[18:27:04]     21 %, 60 s
+[18:28:04]     42 %, 120 s
+[18:29:04]     63 %, 180 s
+[18:30:04]     85 %, 240 s
+[18:30:50] t5f_density: 480 rows on 480 cells, 813664 steps of 5.772e-04, 284 s, finite True, largest speed 0.2336, 40-fs average 0.0633, smallest density 0.687
+[18:31:50]     18 %, 60 s
+[18:32:50]     36 %, 120 s
+[18:33:50]     55 %, 180 s
+[18:34:50]     73 %, 240 s
+[18:35:50]     91 %, 300 s
+[18:36:23] t5f_pressure: 480 rows on 480 cells, 813664 steps of 5.772e-04, 329 s, finite True, largest speed 0.2226, 40-fs average 0.0626, smallest density 0.698
+with_gpu: second_noise480 held the graphics processor for 624 s, exit code 0

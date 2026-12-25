@@ -1,0 +1,17 @@
+﻿end checks 2026-12-24 10:52:24
+part6 package: 601 files listed, 601 found; missing 0, new 0, changed 0; __pycache__ folders 0 [] [] []
+part5 package: 665 files listed, 665 found; missing 0, new 0, changed 0; __pycache__ folders 0 [] [] []
+round 1 (part7\model): 1900 files, 0 with a modification time after 24 December 2026 03:50 JST []
+__pycache__ folders under model : 0
+__pycache__ folders under contact : 0
+__pycache__ folders under model3\design : 0
+programs taken over equal to round 2's: {'par.py': True, 'rules.py': True, 'lin.py': True, 'core.py': True, 'core2.py': True, 'lin2.py': True}
+strip_choice.json a742ea7de90e5be23169c015cd0c7305771611a808e36a1a7398e8789785d97b 09:57:50 status READY has NaN or Infinity: False 10522 bytes
+analogue_reference.json 76444154f65d51f77d8bc1250a890eb370c8a595560eb00bc3257c36565ef5c1 09:56:42 status READY has NaN or Infinity: False 174853 bytes
+predictions3_early.json 8c26566b719639b559094c861a27dc10470784934443d083fbdb5d8ba3cfff2e 09:58:18 status EARLY has NaN or Infinity: False 12551 bytes
+predictions3.json dd923d29ce737ed6c7839d6aa98ceb10c7cb2a89b0b67941f56d09c37ae0b744 10:38:28 status READY has NaN or Infinity: False 197347 bytes
+predictions3_strip.json 7ac72958596eba55f0987117d0066abdef26da948c462c54c23039601352b9fb 10:43:21 status READY has NaN or Infinity: False 18661 bytes
+one_read_limits.json 5f1eec68c455de99f8849e94a17f8e5e83b142ead20cc1670473d246cd7e874a 10:43:03 status READY has NaN or Infinity: False 32104 bytes
+improvement.json 7b1882085adddc34634b82a4d4e608cfef364f350aad31ca6441208978acd072 10:52:03 status READY has NaN or Infinity: False 26588 bytes
+names in model3: ['PLAN3.md', 'common', 'design', 'merge', 'round3_main.js']
+done 10:52:26

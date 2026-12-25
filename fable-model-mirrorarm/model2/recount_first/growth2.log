@@ -1,0 +1,315 @@
+﻿one carrier period = 1.0000000 ps
+
+B2  law M, 0.85 ps, R = 0 ohm um, source end 'density'
+   p 0.00  line -0.8582 (points within 0.0432)  other start -0.8608  two powers -0.8578 (turns 0.014, misfit 2.4e-11)  three powers -0.8578  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -0.2670 (points within 0.0000)  other start -0.2670  two powers -0.2670 (turns 0.000, misfit 2.8e-11)  three powers -0.2670  from rest -0.2864 (periods 20-36)   umax 0.0809  lost (False, False)
+   p 0.13  line -0.0824 (points within 0.0000)  other start -0.0824  two powers -0.0824 (turns 0.000, misfit 3.1e-11)  three powers -0.0824  from rest -0.0036 (periods 20-78)   umax 0.1046  lost (False, False)
+   p 0.16  line +0.1079 (points within 0.0000)  other start +0.1079  two powers +0.1079 (turns 0.000, misfit 4.3e-11)  three powers +0.1079  from rest -   umax 0.1291  lost (False, False)
+   p 0.20  line +0.3628 (points within 0.0000)  other start +0.3628  two powers +0.3628 (turns 0.000, misfit 3.4e-11)  three powers +0.3628  from rest -   umax 0.1633  lost (False, False)
+   p 0.24  line +0.5971 (points within 0.0000)  other start +0.5971  two powers +0.5971 (turns 0.000, misfit 3.9e-11)  three powers +0.5971  from rest -   umax 0.1964  lost (False, False)
+   p 0.28  line +0.8185 (points within 0.0000)  other start +0.8185  two powers +0.8185 (turns 0.000, misfit 4.6e-11)  three powers +0.8185  from rest -   umax 0.2341  lost (False, False)
+   p 0.32  line +1.1626 (points within 0.0000)  other start +1.1626  two powers +1.1626 (turns 0.000, misfit 5.6e-11)  three powers +1.1626  from rest -   umax 0.2696  lost (False, False)
+   p 0.36  line +1.1067 (points within 0.0000)  other start +1.1067  two powers +1.1067 (turns 0.000, misfit 5.8e-11)  three powers +1.1067  from rest -   umax 0.3289  lost (False, True)
+   onset at p = 0.1431 (cubic through four points), 0.1430 (straight line); speed there 0.1152
+
+B2  law M, 0.85 ps, R = 20 ohm um, source end 'density'
+   p 0.00  line -1.8811 (points within 0.0074)  other start -1.8784  two powers -1.8781 (turns 0.004, misfit 7.4e-12)  three powers -1.8781  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -1.1872 (points within 0.0000)  other start -1.1872  two powers -1.1872 (turns 0.000, misfit 6.5e-12)  three powers -1.1872  from rest -   umax 0.0816  lost (False, False)
+   p 0.13  line -0.9635 (points within 0.0000)  other start -0.9635  two powers -0.9635 (turns 0.000, misfit 1.1e-11)  three powers -0.9635  from rest +0.0000 (periods 20-78)   umax 0.1078  lost (False, False)
+   p 0.16  line -0.7368 (points within 0.0000)  other start -0.7368  two powers -0.7368 (turns 0.000, misfit 1.4e-11)  three powers -0.7368  from rest -   umax 0.1344  lost (False, False)
+   p 0.20  line -0.4645 (points within 0.0000)  other start -0.4645  two powers -0.4645 (turns 0.000, misfit 2.6e-11)  three powers -0.4645  from rest -   umax 0.1713  lost (False, False)
+   p 0.24  line -0.2278 (points within 0.0000)  other start -0.2278  two powers -0.2278 (turns 0.000, misfit 3.6e-11)  three powers -0.2278  from rest -0.2188 (periods 20-54)   umax 0.2066  lost (False, False)
+   p 0.28  line -0.0140 (points within 0.0000)  other start -0.0140  two powers -0.0140 (turns 0.000, misfit 6.6e-11)  three powers -0.0140  from rest -0.0130 (periods 20-78)   umax 0.2612  lost (False, False)
+   p 0.32  line +0.2586 (points within 0.0000)  other start +0.2586  two powers +0.2586 (turns 0.000, misfit 4.9e-11)  three powers +0.2586  from rest -   umax 0.3190  lost (False, False)
+   p 0.36  line +0.3603 (points within 0.0000)  other start +0.3603  two powers +0.3603 (turns 0.000, misfit 5.7e-11)  three powers +0.3603  from rest -   umax 0.3668  lost (False, False)
+   onset at p = 0.2820 (cubic through four points), 0.2821 (straight line); speed there 0.2641
+
+B2  law M, 0.85 ps, R = 57.2 ohm um, source end 'density'
+   p 0.00  line -4.5558 (points within 0.4047)  other start -4.5708  two powers -4.5729 (turns 0.028, misfit 1.6e-12)  three powers -4.5734  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -3.2009 (points within 0.0000)  other start -3.2009  two powers -3.2009 (turns 0.000, misfit 3.7e-12)  three powers -3.2009  from rest -   umax 0.0820  lost (False, False)
+   p 0.13  line -3.0703 (points within 0.0002)  other start -3.0703  two powers -3.0703 (turns 0.000, misfit 6.2e-12)  three powers -3.0703  from rest -   umax 0.1120  lost (False, False)
+   p 0.16  line -2.9592 (points within 0.0005)  other start -2.9593  two powers -2.9593 (turns 0.000, misfit 7.4e-12)  three powers -2.9593  from rest -   umax 0.1458  lost (False, False)
+   p 0.20  line -2.8851 (points within 1.4085)  other start -2.8890  two powers -2.8793 (turns 0.042, misfit 1.9e-11)  three powers -2.8793  from rest -   umax 0.1982  lost (False, False)
+   p 0.24  line -2.1723 (points within 0.0000)  other start -2.1723  two powers -2.1723 (turns 0.000, misfit 1.1e-11)  three powers -2.1723  from rest -   umax 0.2530  lost (False, False)
+   p 0.28  line -2.3214 (points within 0.0000)  other start -2.3214  two powers -2.3214 (turns 0.000, misfit 1.1e-11)  three powers -2.3214  from rest -   umax 0.2971  lost (False, False)
+   p 0.32  line -2.8356 (points within 0.0000)  other start -2.8356  two powers -2.8356 (turns 0.000, misfit 8.9e-12)  three powers -2.8356  from rest -   umax 0.3323  lost (False, False)
+   p 0.36  line -1.3271 (points within 0.0000)  other start -1.3271  two powers -1.3271 (turns 0.000, misfit 2.4e-11)  three powers -1.3271  from rest -   umax 0.3557  lost (False, False)
+   no onset up to p = 0.36; largest rate -1.3271 at p = 0.36, speed there 0.3557
+
+B2  law M, 0.85 ps, R = 150 ohm um, source end 'density'
+   p 0.00  line -2.2611 (points within 0.0000)  other start -2.2611  two powers -2.3823 (turns 0.000, misfit 2.2e-03)  three powers -2.2611  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -2.3038 (points within 0.0000)  other start -2.3038  two powers -2.3042 (turns 0.000, misfit 1.2e-04)  three powers -2.3038  from rest -   umax 0.1096  lost (False, False)
+   p 0.13  line -2.3272 (points within 0.0000)  other start -2.3272  two powers -2.3272 (turns 0.000, misfit 2.3e-10)  three powers -2.3272  from rest -   umax 0.1418  lost (False, False)
+   p 0.16  line -2.3596 (points within 0.0000)  other start -2.3596  two powers -2.3596 (turns 0.000, misfit 6.8e-10)  three powers -2.3596  from rest -   umax 0.1733  lost (False, False)
+   p 0.20  line -1.3677 (points within 0.0000)  other start -1.3677  two powers -1.3677 (turns 0.000, misfit 6.6e-07)  three powers -1.3677  from rest -   umax 0.2148  lost (False, False)
+   p 0.24  line -4.1998 (points within 0.0000)  other start -4.3427  two powers -4.1998 (turns 0.000, misfit 7.5e-12)  three powers -4.1998  from rest -   umax 0.2536  lost (False, False)
+   p 0.28  line -4.3292 (points within 0.0000)  other start -4.3280  two powers -4.3292 (turns 0.000, misfit 1.4e-11)  three powers -4.3292  from rest -   umax 0.2887  lost (False, False)
+   p 0.32  line -4.4436 (points within 0.0000)  other start -4.4506  two powers -5.1899 (turns 0.130, misfit 1.7e-06)  three powers -4.4436  from rest -   umax 0.3211  lost (False, False)
+   p 0.36  line -4.5950 (points within 0.0043)  other start -4.6266  two powers -4.6266 (turns 0.000, misfit 3.3e-12)  three powers -4.6005  from rest -   umax 0.3576  lost (False, False)
+   no onset up to p = 0.36; largest rate -1.3677 at p = 0.20, speed there 0.2148
+
+B2  law M, 0.85 ps, R = 0 ohm um, source end 'both'
+   p 0.00  line -0.8582 (points within 0.0432)  other start -0.8608  two powers -0.8578 (turns 0.014, misfit 1.9e-11)  three powers -0.8578  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -0.2915 (points within 0.0000)  other start -0.2915  two powers -0.2915 (turns 0.000, misfit 2.3e-11)  three powers -0.2915  from rest -0.2915 (periods 20-35)   umax 0.0807  lost (False, False)
+   p 0.13  line -0.0997 (points within 0.0000)  other start -0.0997  two powers -0.0997 (turns 0.000, misfit 3.0e-11)  three powers -0.0997  from rest -0.0997 (periods 20-78)   umax 0.1045  lost (False, False)
+   p 0.16  line +0.0960 (points within 0.0000)  other start +0.0960  two powers +0.0960 (turns 0.000, misfit 3.1e-11)  three powers +0.0960  from rest -   umax 0.1289  lost (False, False)
+   p 0.20  line +0.3526 (points within 0.0000)  other start +0.3526  two powers +0.3526 (turns 0.000, misfit 4.3e-11)  three powers +0.3526  from rest -   umax 0.1629  lost (False, False)
+   p 0.24  line +0.5853 (points within 0.0000)  other start +0.5853  two powers +0.5853 (turns 0.000, misfit 2.8e-11)  three powers +0.5853  from rest -   umax 0.1966  lost (False, False)
+   p 0.28  line +0.8037 (points within 0.0000)  other start +0.8037  two powers +0.8037 (turns 0.000, misfit 5.5e-11)  three powers +0.8037  from rest -   umax 0.2313  lost (False, False)
+   p 0.32  line +1.1262 (points within 0.0000)  other start +1.1262  two powers +1.1262 (turns 0.000, misfit 4.8e-11)  three powers +1.1262  from rest -   umax 0.2615  lost (False, False)
+   p 0.36  line +1.1348 (points within 0.0000)  other start +1.1348  two powers +1.1348 (turns 0.000, misfit 4.7e-11)  three powers +1.1348  from rest -   umax 0.3197  lost (False, True)
+   onset at p = 0.1453 (cubic through four points), 0.1453 (straight line); speed there 0.1168
+
+B2  law M, 0.85 ps, R = 20 ohm um, source end 'both'
+   p 0.00  line -1.8810 (points within 0.0068)  other start -1.8784  two powers -1.8785 (turns 0.004, misfit 8.3e-12)  three powers -1.8785  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -1.1980 (points within 0.0000)  other start -1.1980  two powers -1.1980 (turns 0.000, misfit 9.3e-12)  three powers -1.1980  from rest -   umax 0.0811  lost (False, False)
+   p 0.13  line -0.9662 (points within 0.0000)  other start -0.9662  two powers -0.9662 (turns 0.000, misfit 9.5e-12)  three powers -0.9662  from rest -   umax 0.1071  lost (False, False)
+   p 0.16  line -0.7410 (points within 0.0000)  other start -0.7410  two powers -0.7410 (turns 0.000, misfit 1.3e-11)  three powers -0.7410  from rest -   umax 0.1337  lost (False, False)
+   p 0.20  line -0.4714 (points within 0.0000)  other start -0.4714  two powers -0.4714 (turns 0.000, misfit 2.2e-11)  three powers -0.4714  from rest -   umax 0.1699  lost (False, False)
+   p 0.24  line -0.2361 (points within 0.0000)  other start -0.2361  two powers -0.2361 (turns 0.000, misfit 3.3e-11)  three powers -0.2361  from rest -0.2361 (periods 20-50)   umax 0.2052  lost (False, False)
+   p 0.28  line -0.0139 (points within 0.0000)  other start -0.0139  two powers -0.0139 (turns 0.000, misfit 5.0e-11)  three powers -0.0139  from rest -0.0155 (periods 20-78)   umax 0.2613  lost (False, False)
+   p 0.32  line +0.2466 (points within 0.0000)  other start +0.2466  two powers +0.2466 (turns 0.000, misfit 7.1e-11)  three powers +0.2466  from rest -   umax 0.3149  lost (False, False)
+   p 0.36  line +0.3544 (points within 0.0000)  other start +0.3544  two powers +0.3544 (turns 0.000, misfit 6.4e-11)  three powers +0.3544  from rest -   umax 0.3607  lost (False, False)
+   onset at p = 0.2820 (cubic through four points), 0.2821 (straight line); speed there 0.2641
+
+B2  law M, 0.85 ps, R = 57.2 ohm um, source end 'both'
+   p 0.00  line -4.5656 (points within 0.4255)  other start -4.5627  two powers -4.5769 (turns 0.027, misfit 8.0e-13)  three powers -4.5776  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -3.1544 (points within 0.0000)  other start -3.1544  two powers -3.1544 (turns 0.000, misfit 3.2e-12)  three powers -3.1544  from rest -   umax 0.0815  lost (False, False)
+   p 0.13  line -2.9661 (points within 0.0000)  other start -2.9661  two powers -2.9661 (turns 0.000, misfit 5.7e-12)  three powers -2.9661  from rest -   umax 0.1114  lost (False, False)
+   p 0.16  line -2.8059 (points within 0.0000)  other start -2.8059  two powers -2.8059 (turns 0.000, misfit 7.0e-12)  three powers -2.8059  from rest -   umax 0.1448  lost (False, False)
+   p 0.20  line -2.5578 (points within 0.0000)  other start -2.5578  two powers -2.5578 (turns 0.000, misfit 9.1e-12)  three powers -2.5578  from rest -   umax 0.1970  lost (False, False)
+   p 0.24  line -2.0553 (points within 0.0000)  other start -2.0553  two powers -2.0553 (turns 0.000, misfit 1.0e-11)  three powers -2.0553  from rest -   umax 0.2513  lost (False, False)
+   p 0.28  line -2.0688 (points within 0.0000)  other start -2.0688  two powers -2.0688 (turns 0.000, misfit 1.3e-11)  three powers -2.0688  from rest -   umax 0.2954  lost (False, False)
+   p 0.32  line -3.1941 (points within 0.0000)  other start -3.1941  two powers -3.1941 (turns 0.000, misfit 8.2e-12)  three powers -3.1941  from rest -   umax 0.3294  lost (False, False)
+   p 0.36  line -3.8546 (points within 0.0000)  other start -3.8546  two powers -3.8546 (turns 0.000, misfit 8.8e-12)  three powers -3.8546  from rest -   umax 0.3527  lost (False, False)
+   no onset up to p = 0.36; largest rate -2.0553 at p = 0.24, speed there 0.2513
+
+B2  law M, 0.85 ps, R = 150 ohm um, source end 'both'
+   p 0.00  line -2.2603 (points within 0.0000)  other start -2.2603  two powers -2.3116 (turns 0.000, misfit 1.3e-03)  three powers -2.2603  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -2.2988 (points within 0.0000)  other start -2.2988  two powers -2.2991 (turns 0.000, misfit 8.7e-05)  three powers -2.2988  from rest -   umax 0.1093  lost (False, False)
+   p 0.13  line -2.3243 (points within 0.0000)  other start -2.3243  two powers -2.3243 (turns 0.000, misfit 1.2e-06)  three powers -2.3243  from rest -   umax 0.1415  lost (False, False)
+   p 0.16  line -2.3537 (points within 0.0000)  other start -2.3537  two powers -2.3537 (turns 0.000, misfit 2.8e-06)  three powers -2.3537  from rest -   umax 0.1730  lost (False, False)
+   p 0.20  line -2.3722 (points within 0.0000)  other start -2.3722  two powers -2.3722 (turns 0.000, misfit 5.7e-06)  three powers -2.3722  from rest -   umax 0.2146  lost (False, False)
+   p 0.24  line -2.3800 (points within 0.0000)  other start -2.3800  two powers -2.3803 (turns 0.000, misfit 9.7e-05)  three powers -2.3800  from rest -   umax 0.2536  lost (False, False)
+   p 0.28  line -2.3868 (points within 0.0000)  other start -2.3868  two powers -2.3873 (turns 0.000, misfit 1.3e-04)  three powers -2.3868  from rest -   umax 0.2890  lost (False, False)
+   p 0.32  line -2.3740 (points within 0.0000)  other start -2.3740  two powers -2.3743 (turns 0.000, misfit 8.6e-05)  three powers -2.3740  from rest -   umax 0.3221  lost (False, False)
+   p 0.36  line -2.3605 (points within 0.0000)  other start -2.3605  two powers -2.3605 (turns 0.000, misfit 1.3e-10)  three powers -2.3605  from rest -   umax 0.3554  lost (False, False)
+   no onset up to p = 0.36; largest rate -2.2603 at p = 0.00, speed there 0.0000
+
+B2  law M, 0.40 ps, R = 0 ohm um, source end 'density'
+   p 0.00  line -1.5528 (points within 0.0073)  other start -1.5502  two powers -1.5493 (turns 0.004, misfit 1.0e-11)  three powers -1.5493  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -0.9362 (points within 0.0000)  other start -0.9362  two powers -0.9362 (turns 0.000, misfit 1.0e-11)  three powers -0.9362  from rest -   umax 0.0800  lost (False, False)
+   p 0.13  line -0.7495 (points within 0.0000)  other start -0.7495  two powers -0.7495 (turns 0.000, misfit 1.6e-11)  three powers -0.7495  from rest -   umax 0.1037  lost (False, False)
+   p 0.16  line -0.5669 (points within 0.0000)  other start -0.5669  two powers -0.5669 (turns 0.000, misfit 1.9e-11)  three powers -0.5669  from rest -   umax 0.1273  lost (False, False)
+   p 0.20  line -0.3146 (points within 0.0000)  other start -0.3146  two powers -0.3146 (turns 0.000, misfit 3.2e-11)  three powers -0.3146  from rest -0.3164 (periods 20-36)   umax 0.1586  lost (False, False)
+   p 0.24  line -0.0785 (points within 0.0000)  other start -0.0785  two powers -0.0785 (turns 0.000, misfit 4.0e-11)  three powers -0.0785  from rest -0.0795 (periods 20-78)   umax 0.1900  lost (False, False)
+   p 0.28  line +0.1407 (points within 0.0000)  other start +0.1407  two powers +0.1407 (turns 0.000, misfit 6.0e-11)  three powers +0.1407  from rest -   umax 0.2236  lost (False, False)
+   p 0.32  line +0.4151 (points within 0.0000)  other start +0.4151  two powers +0.4151 (turns 0.000, misfit 3.6e-11)  three powers +0.4151  from rest -   umax 0.2636  lost (False, False)
+   p 0.36  line +0.5156 (points within 0.0000)  other start +0.5156  two powers +0.5156 (turns 0.000, misfit 4.5e-11)  three powers +0.5156  from rest -   umax 0.3177  lost (False, False)
+   onset at p = 0.2547 (cubic through four points), 0.2543 (straight line); speed there 0.2018
+
+B2  law M, 0.40 ps, R = 0 ohm um, source end 'both'
+   p 0.00  line -1.5528 (points within 0.0073)  other start -1.5502  two powers -1.5493 (turns 0.004, misfit 1.1e-11)  three powers -1.5493  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -0.9630 (points within 0.0000)  other start -0.9630  two powers -0.9630 (turns 0.000, misfit 1.0e-11)  three powers -0.9630  from rest -   umax 0.0792  lost (False, False)
+   p 0.13  line -0.7731 (points within 0.0000)  other start -0.7731  two powers -0.7731 (turns 0.000, misfit 1.1e-11)  three powers -0.7731  from rest -   umax 0.1029  lost (False, False)
+   p 0.16  line -0.5807 (points within 0.0000)  other start -0.5807  two powers -0.5807 (turns 0.000, misfit 1.7e-11)  three powers -0.5807  from rest -   umax 0.1263  lost (False, False)
+   p 0.20  line -0.3296 (points within 0.0000)  other start -0.3296  two powers -0.3296 (turns 0.000, misfit 2.4e-11)  three powers -0.3296  from rest -0.3296 (periods 20-35)   umax 0.1574  lost (False, False)
+   p 0.24  line -0.0967 (points within 0.0000)  other start -0.0967  two powers -0.0967 (turns 0.000, misfit 4.7e-11)  three powers -0.0967  from rest -0.0967 (periods 20-78)   umax 0.1891  lost (False, False)
+   p 0.28  line +0.1221 (points within 0.0000)  other start +0.1221  two powers +0.1221 (turns 0.000, misfit 4.0e-11)  three powers +0.1221  from rest -   umax 0.2202  lost (False, False)
+   p 0.32  line +0.3737 (points within 0.0000)  other start +0.3737  two powers +0.3737 (turns 0.000, misfit 3.9e-11)  three powers +0.3737  from rest -   umax 0.2586  lost (False, False)
+   p 0.36  line +0.4973 (points within 0.0000)  other start +0.4973  two powers +0.4973 (turns 0.000, misfit 4.3e-11)  three powers +0.4973  from rest -   umax 0.3090  lost (False, False)
+   onset at p = 0.2579 (cubic through four points), 0.2577 (straight line); speed there 0.2026
+
+B2  law G, 0.85 ps, R = 0 ohm um, source end 'density'
+   p 0.00  line -0.8582 (points within 0.0432)  other start -0.8608  two powers -0.8578 (turns 0.014, misfit 3.0e-11)  three powers -0.8578  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -0.5889 (points within 0.0000)  other start -0.5889  two powers -0.5889 (turns 0.000, misfit 2.1e-11)  three powers -0.5889  from rest -   umax 0.0808  lost (False, False)
+   p 0.13  line -0.5011 (points within 0.0000)  other start -0.5011  two powers -0.5011 (turns 0.000, misfit 1.8e-11)  three powers -0.5011  from rest -   umax 0.1048  lost (False, False)
+   p 0.16  line -0.4044 (points within 0.0000)  other start -0.4044  two powers -0.4044 (turns 0.000, misfit 1.7e-11)  three powers -0.4044  from rest -   umax 0.1287  lost (False, False)
+   p 0.20  line -0.2701 (points within 0.0000)  other start -0.2701  two powers -0.2701 (turns 0.000, misfit 2.6e-11)  three powers -0.2701  from rest -0.2891 (periods 20-38)   umax 0.1603  lost (False, False)
+   p 0.24  line -0.1241 (points within 0.0000)  other start -0.1241  two powers -0.1241 (turns 0.000, misfit 2.8e-11)  three powers -0.1241  from rest -0.1358 (periods 20-78)   umax 0.1914  lost (False, False)
+   p 0.28  line +0.0516 (points within 0.0000)  other start +0.0516  two powers +0.0516 (turns 0.000, misfit 3.8e-11)  three powers +0.0516  from rest -   umax 0.2222  lost (False, False)
+   p 0.32  line +0.2724 (points within 0.0000)  other start +0.2724  two powers +0.2724 (turns 0.000, misfit 4.1e-11)  three powers +0.2724  from rest -   umax 0.2526  lost (False, False)
+   p 0.36  line +0.5469 (points within 0.0000)  other start +0.5469  two powers +0.5469 (turns 0.000, misfit 3.1e-11)  three powers +0.5469  from rest -   umax 0.2829  lost (False, False)
+   onset at p = 0.2691 (cubic through four points), 0.2683 (straight line); speed there 0.2139
+
+B2  law G, 0.85 ps, R = 20 ohm um, source end 'density'
+   p 0.00  line -1.8811 (points within 0.0074)  other start -1.8784  two powers -1.8781 (turns 0.004, misfit 7.1e-12)  three powers -1.8781  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -1.5802 (points within 0.0000)  other start -1.5802  two powers -1.5802 (turns 0.000, misfit 7.7e-12)  three powers -1.5802  from rest -   umax 0.0794  lost (False, False)
+   p 0.13  line -1.4769 (points within 0.0000)  other start -1.4769  two powers -1.4769 (turns 0.000, misfit 7.4e-12)  three powers -1.4769  from rest -   umax 0.1041  lost (False, False)
+   p 0.16  line -1.3735 (points within 0.0000)  other start -1.3735  two powers -1.3735 (turns 0.000, misfit 9.0e-12)  three powers -1.3735  from rest -   umax 0.1291  lost (False, False)
+   p 0.20  line -1.2141 (points within 0.0000)  other start -1.2141  two powers -1.2141 (turns 0.000, misfit 7.2e-12)  three powers -1.2141  from rest -   umax 0.1625  lost (False, False)
+   p 0.24  line -1.0158 (points within 0.0000)  other start -1.0158  two powers -1.0158 (turns 0.000, misfit 1.0e-11)  three powers -1.0158  from rest -   umax 0.1957  lost (False, False)
+   p 0.28  line -0.7705 (points within 0.0000)  other start -0.7705  two powers -0.7705 (turns 0.000, misfit 1.9e-11)  three powers -0.7705  from rest -   umax 0.2285  lost (False, False)
+   p 0.32  line -0.4850 (points within 0.0000)  other start -0.4850  two powers -0.4850 (turns 0.000, misfit 2.7e-11)  three powers -0.4850  from rest -   umax 0.2605  lost (False, False)
+   p 0.36  line -0.2870 (points within 0.0005)  other start -0.2871  two powers -0.2871 (turns 0.000, misfit 5.6e-11)  three powers -0.2871  from rest -0.2489 (periods 20-51)   umax 0.2929  lost (False, False)
+   no onset up to p = 0.36; largest rate -0.2870 at p = 0.36, speed there 0.2929
+
+B2  law G, 0.85 ps, R = 57.2 ohm um, source end 'density'
+   p 0.00  line -4.5558 (points within 0.4047)  other start -4.5708  two powers -4.5729 (turns 0.028, misfit 1.0e-12)  three powers -4.5734  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -4.1013 (points within 0.0000)  other start -4.1013  two powers -4.1013 (turns 0.000, misfit 1.2e-12)  three powers -4.1013  from rest -   umax 0.0775  lost (False, False)
+   p 0.13  line -3.8240 (points within 0.0000)  other start -3.8240  two powers -3.8240 (turns 0.000, misfit 1.7e-12)  three powers -3.8240  from rest -   umax 0.1041  lost (False, False)
+   p 0.16  line -3.5277 (points within 0.0000)  other start -3.5277  two powers -3.5277 (turns 0.000, misfit 1.3e-12)  three powers -3.5277  from rest -   umax 0.1320  lost (False, False)
+   p 0.20  line -3.0552 (points within 0.0000)  other start -3.0552  two powers -3.0552 (turns 0.000, misfit 4.9e-12)  three powers -3.0552  from rest -   umax 0.1713  lost (False, False)
+   p 0.24  line -3.0494 (points within 1.2906)  other start -3.0575  two powers -3.0551 (turns 0.036, misfit 2.0e-11)  three powers -3.0551  from rest -   umax 0.2126  lost (False, False)
+   p 0.28  line -2.9050 (points within 0.7588)  other start -2.9208  two powers -2.9250 (turns 0.074, misfit 1.7e-11)  three powers -2.9250  from rest -0.0000 (periods 20-78)   umax 0.2573  lost (False, False)
+   p 0.32  line -2.8918 (points within 1.6482)  other start -2.8708  two powers -2.8730 (turns 0.038, misfit 1.1e-11)  three powers -2.8730  from rest -   umax 0.3029  lost (False, False)
+   p 0.36  line -1.5721 (points within 0.0000)  other start -1.5721  two powers -1.5721 (turns 0.000, misfit 1.5e-11)  three powers -1.5721  from rest -   umax 0.3371  lost (False, False)
+   no onset up to p = 0.36; largest rate -1.5721 at p = 0.36, speed there 0.3371
+
+B2  law G, 0.85 ps, R = 150 ohm um, source end 'density'
+   p 0.00  line -2.2611 (points within 0.0000)  other start -2.2611  two powers -2.3797 (turns 0.000, misfit 2.0e-03)  three powers -2.2611  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -2.2844 (points within 0.0000)  other start -2.2844  two powers -2.2980 (turns 0.000, misfit 5.9e-04)  three powers -2.2844  from rest -   umax 0.1114  lost (False, False)
+   p 0.13  line -2.3168 (points within 0.0000)  other start -2.3168  two powers -2.3168 (turns 0.000, misfit 1.8e-06)  three powers -2.3168  from rest -   umax 0.1458  lost (False, False)
+   p 0.16  line -2.3154 (points within 0.0000)  other start -2.3154  two powers -2.3154 (turns 0.000, misfit 4.8e-06)  three powers -2.3154  from rest -   umax 0.1797  lost (False, False)
+   p 0.20  line -2.3323 (points within 0.0000)  other start -2.3323  two powers -2.3323 (turns 0.000, misfit 4.3e-05)  three powers -2.3323  from rest -0.0000 (periods 20-78)   umax 0.2239  lost (False, False)
+   p 0.24  line -2.3831 (points within 0.0000)  other start -2.3831  two powers -2.3836 (turns 0.000, misfit 7.1e-05)  three powers -2.3831  from rest -   umax 0.2684  lost (False, False)
+   p 0.28  line -2.4108 (points within 0.0000)  other start -2.4108  two powers -2.4148 (turns 0.000, misfit 3.0e-04)  three powers -2.4108  from rest -   umax 0.3113  lost (False, False)
+   p 0.32  line -2.4393 (points within 0.0000)  other start -2.4393  two powers -2.4518 (turns 0.000, misfit 4.3e-04)  three powers -2.4393  from rest -   umax 0.3487  lost (False, False)
+   p 0.36  line -1.9376 (points within 0.0000)  other start -1.9376  two powers -1.9912 (turns 0.000, misfit 2.9e-03)  three powers -1.9376  from rest -   umax 0.3779  lost (False, False)
+   no onset up to p = 0.36; largest rate -1.9376 at p = 0.36, speed there 0.3779
+
+B2  law G, 0.85 ps, R = 0 ohm um, source end 'both'
+   p 0.00  line -0.8582 (points within 0.0432)  other start -0.8608  two powers -0.8578 (turns 0.014, misfit 2.4e-11)  three powers -0.8578  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -0.6089 (points within 0.0000)  other start -0.6089  two powers -0.6089 (turns 0.000, misfit 1.4e-11)  three powers -0.6089  from rest -   umax 0.0800  lost (False, False)
+   p 0.13  line -0.5209 (points within 0.0000)  other start -0.5209  two powers -0.5209 (turns 0.000, misfit 1.5e-11)  three powers -0.5209  from rest -   umax 0.1037  lost (False, False)
+   p 0.16  line -0.4291 (points within 0.0000)  other start -0.4291  two powers -0.4291 (turns 0.000, misfit 2.0e-11)  three powers -0.4291  from rest -   umax 0.1271  lost (False, False)
+   p 0.20  line -0.2959 (points within 0.0000)  other start -0.2959  two powers -0.2959 (turns 0.000, misfit 2.7e-11)  three powers -0.2959  from rest -0.2959 (periods 20-37)   umax 0.1577  lost (False, False)
+   p 0.24  line -0.1441 (points within 0.0000)  other start -0.1441  two powers -0.1441 (turns 0.000, misfit 2.8e-11)  three powers -0.1441  from rest -0.1441 (periods 20-77)   umax 0.1877  lost (False, False)
+   p 0.28  line +0.0344 (points within 0.0000)  other start +0.0344  two powers +0.0344 (turns 0.000, misfit 4.3e-11)  three powers +0.0344  from rest -   umax 0.2169  lost (False, False)
+   p 0.32  line +0.2507 (points within 0.0000)  other start +0.2507  two powers +0.2507 (turns 0.000, misfit 3.2e-11)  three powers +0.2507  from rest -   umax 0.2453  lost (False, False)
+   p 0.36  line +0.5179 (points within 0.0000)  other start +0.5179  two powers +0.5179 (turns 0.000, misfit 3.0e-11)  three powers +0.5179  from rest -   umax 0.2728  lost (False, False)
+   onset at p = 0.2728 (cubic through four points), 0.2723 (straight line); speed there 0.2118
+
+B2  law G, 0.85 ps, R = 20 ohm um, source end 'both'
+   p 0.00  line -1.8810 (points within 0.0068)  other start -1.8784  two powers -1.8785 (turns 0.004, misfit 8.6e-12)  three powers -1.8785  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -1.5880 (points within 0.0000)  other start -1.5880  two powers -1.5880 (turns 0.000, misfit 5.8e-12)  three powers -1.5880  from rest -   umax 0.0789  lost (False, False)
+   p 0.13  line -1.4878 (points within 0.0000)  other start -1.4878  two powers -1.4878 (turns 0.000, misfit 5.4e-12)  three powers -1.4878  from rest -   umax 0.1035  lost (False, False)
+   p 0.16  line -1.3782 (points within 0.0000)  other start -1.3782  two powers -1.3782 (turns 0.000, misfit 5.9e-12)  three powers -1.3782  from rest -   umax 0.1283  lost (False, False)
+   p 0.20  line -1.2123 (points within 0.0000)  other start -1.2123  two powers -1.2123 (turns 0.000, misfit 8.5e-12)  three powers -1.2123  from rest -   umax 0.1615  lost (False, False)
+   p 0.24  line -1.0139 (points within 0.0000)  other start -1.0139  two powers -1.0139 (turns 0.000, misfit 1.2e-11)  three powers -1.0139  from rest -   umax 0.1945  lost (False, False)
+   p 0.28  line -0.7709 (points within 0.0000)  other start -0.7709  two powers -0.7709 (turns 0.000, misfit 1.5e-11)  three powers -0.7709  from rest -   umax 0.2272  lost (False, False)
+   p 0.32  line -0.5027 (points within 0.0000)  other start -0.5027  two powers -0.5027 (turns 0.000, misfit 3.0e-11)  three powers -0.5027  from rest -   umax 0.2594  lost (False, False)
+   p 0.36  line -0.2927 (points within 0.0000)  other start -0.2927  two powers -0.2927 (turns 0.000, misfit 3.8e-11)  three powers -0.2927  from rest -0.2927 (periods 20-43)   umax 0.2923  lost (False, False)
+   no onset up to p = 0.36; largest rate -0.2927 at p = 0.36, speed there 0.2923
+
+B2  law G, 0.85 ps, R = 57.2 ohm um, source end 'both'
+   p 0.00  line -4.5656 (points within 0.4255)  other start -4.5627  two powers -4.5769 (turns 0.027, misfit 1.2e-12)  three powers -4.5776  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -3.9935 (points within 0.0000)  other start -3.9935  two powers -3.9935 (turns 0.000, misfit 8.1e-13)  three powers -3.9935  from rest -   umax 0.0770  lost (False, False)
+   p 0.13  line -3.7380 (points within 0.0000)  other start -3.7380  two powers -3.7380 (turns 0.000, misfit 1.1e-12)  three powers -3.7380  from rest -   umax 0.1034  lost (False, False)
+   p 0.16  line -3.4457 (points within 0.0000)  other start -3.4457  two powers -3.4457 (turns 0.000, misfit 1.0e-12)  three powers -3.4457  from rest -   umax 0.1312  lost (False, False)
+   p 0.20  line -3.0190 (points within 0.0000)  other start -3.0190  two powers -3.0190 (turns 0.000, misfit 3.7e-12)  three powers -3.0190  from rest -   umax 0.1703  lost (False, False)
+   p 0.24  line -2.8925 (points within 0.0000)  other start -2.8925  two powers -2.8925 (turns 0.000, misfit 5.8e-12)  three powers -2.8925  from rest -   umax 0.2116  lost (False, False)
+   p 0.28  line -3.1017 (points within 1.6002)  other start -3.0116  two powers -3.0547 (turns 0.030, misfit 1.5e-11)  three powers -3.0547  from rest -   umax 0.2562  lost (False, False)
+   p 0.32  line -2.6286 (points within 0.0000)  other start -2.6286  two powers -2.6286 (turns 0.000, misfit 1.0e-11)  three powers -2.6286  from rest -   umax 0.3021  lost (False, False)
+   p 0.36  line -1.5582 (points within 0.0000)  other start -1.5582  two powers -1.5582 (turns 0.000, misfit 1.5e-11)  three powers -1.5582  from rest -   umax 0.3354  lost (False, False)
+   no onset up to p = 0.36; largest rate -1.5582 at p = 0.36, speed there 0.3354
+
+B2  law G, 0.85 ps, R = 150 ohm um, source end 'both'
+   p 0.00  line -2.2603 (points within 0.0000)  other start -2.2603  two powers -2.3108 (turns 0.000, misfit 1.3e-03)  three powers -2.2603  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -2.2720 (points within 0.0000)  other start -2.2720  two powers -2.3176 (turns 0.000, misfit 1.2e-03)  three powers -2.2720  from rest -   umax 0.1103  lost (False, False)
+   p 0.13  line -2.2809 (points within 0.0000)  other start -2.2809  two powers -2.2828 (turns 0.000, misfit 2.4e-04)  three powers -2.2809  from rest -   umax 0.1445  lost (False, False)
+   p 0.16  line -2.2930 (points within 0.0000)  other start -2.2930  two powers -2.3342 (turns 0.000, misfit 1.2e-03)  three powers -2.2930  from rest -   umax 0.1783  lost (False, False)
+   p 0.20  line -2.3158 (points within 0.0000)  other start -2.3158  two powers -2.3235 (turns 0.000, misfit 5.1e-04)  three powers -2.3158  from rest -   umax 0.2225  lost (False, False)
+   p 0.24  line -2.3516 (points within 0.0000)  other start -2.3516  two powers -2.3516 (turns 0.000, misfit 4.4e-06)  three powers -2.3516  from rest -   umax 0.2668  lost (False, False)
+   p 0.28  line -2.3889 (points within 0.0000)  other start -2.3889  two powers -2.3891 (turns 0.000, misfit 9.1e-05)  three powers -2.3889  from rest -   umax 0.3100  lost (False, False)
+   p 0.32  line -2.4183 (points within 0.0000)  other start -2.4183  two powers -2.4217 (turns 0.000, misfit 2.9e-04)  three powers -2.4183  from rest -   umax 0.3477  lost (False, False)
+   p 0.36  line -2.4551 (points within 0.0000)  other start -2.4551  two powers -2.4571 (turns 0.000, misfit 1.7e-04)  three powers -2.4551  from rest -   umax 0.3772  lost (False, False)
+   no onset up to p = 0.36; largest rate -2.2603 at p = 0.00, speed there 0.0000
+
+B2  law G, 0.40 ps, R = 0 ohm um, source end 'density'
+   p 0.00  line -1.5528 (points within 0.0073)  other start -1.5502  two powers -1.5493 (turns 0.004, misfit 8.5e-12)  three powers -1.5493  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -1.2506 (points within 0.0001)  other start -1.2506  two powers -1.2506 (turns 0.000, misfit 9.2e-12)  three powers -1.2506  from rest -   umax 0.0789  lost (False, False)
+   p 0.13  line -1.1788 (points within 0.0000)  other start -1.1788  two powers -1.1788 (turns 0.000, misfit 9.5e-12)  three powers -1.1788  from rest -   umax 0.1023  lost (False, False)
+   p 0.16  line -1.0878 (points within 0.0000)  other start -1.0878  two powers -1.0878 (turns 0.000, misfit 1.0e-11)  three powers -1.0878  from rest -   umax 0.1255  lost (False, False)
+   p 0.20  line -0.9664 (points within 0.0000)  other start -0.9664  two powers -0.9664 (turns 0.000, misfit 1.3e-11)  three powers -0.9664  from rest -   umax 0.1562  lost (False, False)
+   p 0.24  line -0.8292 (points within 0.0000)  other start -0.8292  two powers -0.8292 (turns 0.000, misfit 1.2e-11)  three powers -0.8292  from rest -   umax 0.1866  lost (False, False)
+   p 0.28  line -0.6618 (points within 0.0000)  other start -0.6618  two powers -0.6618 (turns 0.000, misfit 1.4e-11)  three powers -0.6618  from rest -   umax 0.2167  lost (False, False)
+   p 0.32  line -0.4606 (points within 0.0000)  other start -0.4606  two powers -0.4606 (turns 0.000, misfit 1.8e-11)  three powers -0.4606  from rest -   umax 0.2466  lost (False, False)
+   p 0.36  line -0.2198 (points within 0.0000)  other start -0.2198  two powers -0.2198 (turns 0.000, misfit 3.0e-11)  three powers -0.2198  from rest -0.2205 (periods 20-56)   umax 0.2765  lost (False, False)
+   no onset up to p = 0.36; largest rate -0.2198 at p = 0.36, speed there 0.2765
+
+B2  law G, 0.40 ps, R = 0 ohm um, source end 'both'
+   p 0.00  line -1.5528 (points within 0.0073)  other start -1.5502  two powers -1.5493 (turns 0.004, misfit 1.0e-11)  three powers -1.5493  from rest -   umax 0.0000  lost (False, False)
+   p 0.10  line -1.2853 (points within 0.0000)  other start -1.2853  two powers -1.2853 (turns 0.000, misfit 8.5e-12)  three powers -1.2853  from rest -   umax 0.0778  lost (False, False)
+   p 0.13  line -1.2020 (points within 0.0000)  other start -1.2020  two powers -1.2020 (turns 0.000, misfit 1.0e-11)  three powers -1.2020  from rest -   umax 0.1008  lost (False, False)
+   p 0.16  line -1.1149 (points within 0.0000)  other start -1.1149  two powers -1.1149 (turns 0.000, misfit 8.8e-12)  three powers -1.1149  from rest -   umax 0.1235  lost (False, False)
+   p 0.20  line -0.9893 (points within 0.0000)  other start -0.9893  two powers -0.9893 (turns 0.000, misfit 1.0e-11)  three powers -0.9893  from rest -   umax 0.1532  lost (False, False)
+   p 0.24  line -0.8484 (points within 0.0000)  other start -0.8484  two powers -0.8484 (turns 0.000, misfit 1.5e-11)  three powers -0.8484  from rest -   umax 0.1820  lost (False, False)
+   p 0.28  line -0.6857 (points within 0.0000)  other start -0.6857  two powers -0.6857 (turns 0.000, misfit 1.6e-11)  three powers -0.6857  from rest -   umax 0.2098  lost (False, False)
+   p 0.32  line -0.4929 (points within 0.0000)  other start -0.4929  two powers -0.4929 (turns 0.000, misfit 1.9e-11)  three powers -0.4929  from rest -   umax 0.2366  lost (False, False)
+   p 0.36  line -0.2614 (points within 0.0000)  other start -0.2614  two powers -0.2614 (turns 0.000, misfit 2.1e-11)  three powers -0.2614  from rest -0.2614 (periods 20-47)   umax 0.2632  lost (False, False)
+   no onset up to p = 0.36; largest rate -0.2614 at p = 0.36, speed there 0.2632
+
+B3  run_B, law M
+   rate at scale 0.00: line -0.6674 (points within 0.0565), other start -0.6674, two powers -0.6684 (turns 0.034, misfit 1.6e-10), three powers -0.6684; umax 0.0000
+   rate at scale 0.90: line -0.1361 (points within 0.0000), other start -0.1361, two powers -0.1361 (turns 0.000, misfit 1.8e-09), three powers -0.1361; umax 0.2998
+   rate at scale 1.00: line -0.0985 (points within 0.0000), other start -0.0985, two powers -0.0985 (turns 0.000, misfit 1.5e-09), three powers -0.0985; umax 0.3415
+   one slot at scale 0.00: gains 1.3710 and 1.3705 (read end 38.864), umax 0.0074, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.90: gains 4.3904 and 0.6380 (read end 38.864), umax 0.3260, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 1.00: gains 4.9044 and 0.5906 (read end 38.864), umax 0.3780, lost False, |Y - odd part of the ends| 0.0e+00
+
+B3  run_B, law G
+   rate at scale 0.00: line -0.6674 (points within 0.0565), other start -0.6674, two powers -0.6684 (turns 0.034, misfit 1.9e-10), three powers -0.6684; umax 0.0000
+   rate at scale 0.90: line -0.6914 (points within 0.7098), other start -0.6597, two powers -0.6683 (turns 0.031, misfit 5.7e-11), three powers -0.6683; umax 0.2149
+   rate at scale 1.00: line -0.6794 (points within 0.8626), other start -0.6689, two powers -0.6685 (turns 0.032, misfit 5.9e-11), three powers -0.6685; umax 0.2352
+   one slot at scale 0.00: gains 1.3710 and 1.3705 (read end 38.864), umax 0.0074, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.90: gains 2.0178 and 0.9139 (read end 38.864), umax 0.2489, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 1.00: gains 2.0818 and 0.8698 (read end 38.864), umax 0.2711, lost False, |Y - odd part of the ends| 0.0e+00
+
+B3  cell_W, law M
+   rate at scale 0.85: line -0.0602 (points within 0.0000), other start -0.0602, two powers -0.0602 (turns 0.000, misfit 1.9e-10), three powers -0.0602; umax 0.3191
+   rate at scale 0.90: line -0.0200 (points within 0.0000), other start -0.0200, two powers -0.0200 (turns 0.000, misfit 3.3e-10), three powers -0.0200; umax 0.3478
+   rate at scale 0.95: line +0.0182 (points within 0.0000), other start +0.0182, two powers +0.0182 (turns 0.000, misfit 3.2e-10), three powers +0.0182; umax 0.3660
+   rate at scale 1.00: line +0.0539 (points within 0.0000), other start +0.0539, two powers +0.0539 (turns 0.000, misfit 3.2e-10), three powers +0.0539; umax 0.3842
+   one slot at scale 0.00: gains 2.0416 and 2.0411 (read end 38.864), umax 0.0064, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.80: gains 8.0303 and 0.9722 (read end 38.864), umax 0.3381, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.90: gains 10.5981 and 0.8896 (read end 38.864), umax 0.3844, lost False, |Y - odd part of the ends| 0.0e+00
+
+B3  cell_W, law G
+   rate at scale 0.85: line -0.4349 (points within 0.0000), other start -0.4349, two powers -0.4349 (turns 0.000, misfit 4.4e-11), three powers -0.4349; umax 0.2111
+   rate at scale 0.90: line -0.4185 (points within 0.0000), other start -0.4185, two powers -0.4185 (turns 0.000, misfit 4.8e-11), three powers -0.4185; umax 0.2230
+   rate at scale 0.95: line -0.4028 (points within 0.0000), other start -0.4028, two powers -0.4028 (turns 0.000, misfit 4.6e-11), three powers -0.4028; umax 0.2352
+   rate at scale 1.00: line -0.3884 (points within 0.0000), other start -0.3884, two powers -0.3884 (turns 0.000, misfit 4.3e-11), three powers -0.3884; umax 0.2484
+   one slot at scale 0.00: gains 2.0417 and 2.0413 (read end 38.864), umax 0.0064, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.80: gains 3.2796 and 1.4475 (read end 38.864), umax 0.2400, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.90: gains 3.5490 and 1.3708 (read end 38.864), umax 0.2730, lost False, |Y - odd part of the ends| 0.0e+00
+
+B3  law_G_closed, law M
+   rate at scale 0.00: line -0.6809 (points within 0.0806), other start -0.6810, two powers -0.6806 (turns 0.134, misfit 1.6e-10), three powers -0.6806; umax 0.0000
+   rate at scale 1.00: line -0.4431 (points within 0.0000), other start -0.4431, two powers -0.4431 (turns 0.000, misfit 6.3e-10), three powers -0.4431; umax 0.3207
+   one slot at scale 0.00: gains 3.4660 and 3.4641 (read end 38.864), umax 0.0180, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.80: gains 8.6015 and 2.3276 (read end 38.864), umax 0.2848, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.90: gains 9.0512 and 2.1308 (read end 38.864), umax 0.3246, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 1.00: gains 8.9113 and 1.9376 (read end 38.864), umax 0.3617, lost False, |Y - odd part of the ends| 0.0e+00
+
+B3  law_G_closed, law G
+   rate at scale 0.00: line -0.6809 (points within 0.0806), other start -0.6810, two powers -0.6806 (turns 0.134, misfit 2.1e-10), three powers -0.6806; umax 0.0000
+   rate at scale 1.00: line -0.4668 (points within 0.0000), other start -0.4668, two powers -0.4668 (turns 0.000, misfit 2.3e-10), three powers -0.4668; umax 0.2662
+   one slot at scale 0.00: gains 3.4666 and 3.4646 (read end 38.864), umax 0.0180, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.80: gains 5.3021 and 3.0284 (read end 38.864), umax 0.2749, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 0.90: gains 6.4155 and 2.8823 (read end 38.864), umax 0.3168, lost False, |Y - odd part of the ends| 0.0e+00
+   one slot at scale 1.00: gains 7.9343 and 2.6074 (read end 38.864), umax 0.3545, lost False, |Y - odd part of the ends| 0.0e+00
+
+B3, the loaded cell of lane D's file
+   law G one_slot_with_load             scale 0.00 input 0.002: gains 0.8069 and 0.8068, umax 0.0013
+   law G one_slot_with_load             scale 0.90 input 0.002: gains 3.1482 and 0.6456, umax 0.3309
+   law G one_slot_with_load             scale 1.00 input 0.002: gains 3.4781 and 0.5586, umax 0.3577
+   law G one_slot_with_load             scale 1.05 input 0.002: gains 3.2091 and 0.5714, umax 0.3688
+   law G one_slot_with_load_input_0_01  scale 0.00 input 0.010: gains 0.8069 and 0.8068, umax 0.0067
+   law G one_slot_with_load_input_0_01  scale 0.90 input 0.010: gains 3.1243 and 0.6456, umax 0.3422
+   law G one_slot_with_load_input_0_01  scale 1.00 input 0.010: gains 3.4257 and 0.5660, umax 0.3661
+   law G one_slot_with_load_input_0_01  scale 1.05 input 0.010: gains 3.1734 and 0.5691, umax 0.3772
+   law G one_slot_closed_ends           scale 0.00 input 0.002: gains 0.4761 and 0.4757, umax 0.0011
+   law G one_slot_closed_ends           scale 1.00 input 0.002: gains 0.4905 and 0.4745, umax 0.1425
+   law M one_slot_with_load             scale 0.00 input 0.002: gains 0.8069 and 0.8068, umax 0.0013
+   law M one_slot_with_load             scale 0.90 input 0.002: gains 5.0937 and 0.4751, umax 0.3384
+   law M one_slot_with_load             scale 1.00 input 0.002: gains 5.0913 and 0.4043, umax 0.3861
+   law M one_slot_with_load             scale 1.05 input 0.002: gains 4.5312 and 0.3865, umax 0.4089
+   law M one_slot_with_load_input_0_01  scale 0.00 input 0.010: gains 0.8068 and 0.8068, umax 0.0067
+   law M one_slot_with_load_input_0_01  scale 0.90 input 0.010: gains 4.8549 and 0.4691, umax 0.3632
+   law M one_slot_with_load_input_0_01  scale 1.00 input 0.010: gains 4.7800 and 0.3967, umax 0.4034
+   law M one_slot_with_load_input_0_01  scale 1.05 input 0.010: gains 4.3709 and 0.3742, umax 0.4249
+   law M one_slot_closed_ends           scale 0.00 input 0.002: gains 0.4761 and 0.4757, umax 0.0011
+   law M one_slot_closed_ends           scale 1.00 input 0.002: gains 0.5211 and 0.4447, umax 0.1450
+
+written stageB_recount.json 10:01:21

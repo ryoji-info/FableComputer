@@ -1,0 +1,22 @@
+﻿E_F over (e n v_F): 72.8 ohm um; perfect contact by arithmetic 0.785 of it = 57.2
+ideal end, collisions 0.0830 ps, current 0.30: drift in the sheet 0.300 to 0.323 v_F, density at the source 1.000, at the drain 0.928 ; 0.995 THz, rate -0.449 per ps ; next wave 3.166 THz -1.296
+ideal end, collisions 0.0830 ps, current 0.35: drift in the sheet 0.349 to 0.382 v_F, density at the source 1.000, at the drain 0.914 ; 0.978 THz, rate -0.424 per ps ; next wave 3.139 THz -1.348
+ideal end, collisions 0.0830 ps, current 0.40: drift in the sheet 0.399 to 0.444 v_F, density at the source 0.999, at the drain 0.900 ; 0.957 THz, rate -0.412 per ps ; next wave 3.108 THz -1.446
+python.exe : model\physics\p3_contact.py:98: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:666
++ ... l\physics'; & "python" -B ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  cP = self.c * np.sqrt(2 * w)
+collisions 0.0830 ps: the runs at (0.45, 0.5) fail
+collisions 0.0830 ps: the runs at (0.55, 0.6) fail
+ideal end, collisions 0.0083 ps, current 0.30: drift in the sheet 0.290 to 0.321 v_F, density at the source 1.000, at the drain 0.932 ; 0.959 THz, rate -0.173 per ps ; next wave 2.884 THz -0.536
+ideal end, collisions 0.0083 ps, current 0.35: drift in the sheet 0.367 to 0.375 v_F, density at the source 1.000, at the drain 0.933 ; 0.934 THz, rate -0.111 per ps ; next wave 2.816 THz -0.508
+ideal end, collisions 0.0083 ps, current 0.40: drift in the sheet 0.415 to 0.471 v_F, density at the source 0.999, at the drain 0.849 ; 0.900 THz, rate -0.053 per ps ; next wave 2.700 THz -0.644
+ideal end, collisions 0.0083 ps, current 0.45: drift in the sheet 0.403 to 0.462 v_F, density at the source 1.000, at the drain 0.973 ; 0.842 THz, rate -0.003 per ps ; next wave 2.515 THz -0.292
+ideal end, collisions 0.0083 ps, current 0.50: drift in the sheet 0.435 to 0.706 v_F, density at the source 0.999, at the drain 0.707 ; 0.779 THz, rate +0.067 per ps ; next wave 2.416 THz +0.029
+collisions 0.0083 ps: the runs at (0.55, 0.6) fail
+time 128 s

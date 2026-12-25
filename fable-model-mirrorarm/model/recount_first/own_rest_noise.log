@@ -1,0 +1,31 @@
+﻿python.exe : site-packages\scipy\_lib\_util.py:1181: RuntimeWarning: Input "a" has 
+an eigenvalue pair whose sum is very close to or exactly zero. The solution is obtained via perturbing the 
+coefficients.
+At line:1 char:672
++ ... unt_first"; & "python" -B ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...e coefficients.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return f(*arrays, *other_args, **kwargs)
+thermal noise of the read at rest, W = 1 um, per quadrature: arm output, right end alone, even part of the two ends (theta 8.320734e-06)
+M0   none  bit 0  198 cells: 0.005617 0.006060 0.002276
+M0   none  bit 0  396 cells: 0.008497 0.010874 0.006786
+M0   none  bit 1  198 cells: 0.005681 0.006143 0.002338
+M0   none  bit 1  396 cells: 0.008521 0.010941 0.006862
+M0   c50   bit 0  198 cells: 0.005617 0.006167 0.002546
+M0   c50   bit 0  396 cells: 0.008499 0.010935 0.006881
+M0   c50   bit 1  198 cells: 0.005681 0.006234 0.002566
+M0   c50   bit 1  396 cells: 0.008522 0.010990 0.006939
+M0   c220  bit 0  198 cells: 0.005605 0.006430 0.003151
+M0   c220  bit 0  396 cells: 0.008495 0.011089 0.007127
+M0   c220  bit 1  198 cells: 0.005660 0.006458 0.003110
+M0   c220  bit 1  396 cells: 0.008513 0.011116 0.007148
+MC1  c250  bit 0  230 cells: 0.004635 0.005895 0.003642
+MC1  c250  bit 0  460 cells: 0.007970 0.010940 0.007494
+MC1  c250  bit 1  230 cells: 0.005122 0.006034 0.003189
+MC1  c250  bit 1  460 cells: 0.008248 0.010996 0.007271
+MC2  c250  bit 0  230 cells: 0.005108 0.006314 0.003711
+MC2  c250  bit 0  460 cells: 0.008159 0.011109 0.007540
+MC2  c250  bit 1  230 cells: 0.005349 0.006312 0.003351
+MC2  c250  bit 1  460 cells: 0.008305 0.010943 0.007125

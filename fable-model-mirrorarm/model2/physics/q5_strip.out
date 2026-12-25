@@ -1,0 +1,8 @@
+﻿e n0/C0 = 272.5 mV ; both gates held, plates, no edges: 136.3 mV of electric potential per unit of density
+strip over the last l1 nm; voltage of the strip per unit of density swing under it, for three loads; share of the clock gate's voltage that appears on the strip (sheet's charge kept)
+   l1  20 nm: 72.4 mV open, 27.9 mV with 0.2 fF, 14.5 mV with 0.5 fF, 8.1 mV with 1 fF ; sheet itself 129.1 mV (strip held: 99.1) ; strip's capacitance 0.164 fF, as a source 0.126 fF = 1266 ohm at 1 THz ; clock gate 0.239
+   l1  40 nm: 117.6 mV open, 53.7 mV with 0.2 fF, 29.6 mV with 0.5 fF, 16.9 mV with 1 fF ; sheet itself 167.7 mV (strip held: 114.8) ; strip's capacitance 0.246 fF, as a source 0.168 fF = 946 ohm at 1 THz ; clock gate 0.181
+   l1  60 nm: 145.9 mV open, 74.8 mV with 0.2 fF, 43.2 mV with 0.5 fF, 25.3 mV with 1 fF ; sheet itself 189.0 mV (strip held: 121.1) ; strip's capacitance 0.328 fF, as a source 0.210 fF = 758 ohm at 1 THz ; clock gate 0.146
+   l1  73 nm: 159.3 mV open, 86.4 mV with 0.2 fF, 51.2 mV with 0.5 fF, 30.5 mV with 1 fF ; sheet itself 198.5 mV (strip held: 123.6) ; strip's capacitance 0.381 fF, as a source 0.237 fF = 671 ohm at 1 THz ; clock gate 0.130
+   l1  85 nm: 169.2 mV open, 96.0 mV with 0.2 fF, 58.2 mV with 0.5 fF, 35.1 mV with 1 fF ; sheet itself 205.5 mV (strip held: 125.2) ; strip's capacitance 0.430 fF, as a source 0.262 fF = 608 ohm at 1 THz ; clock gate 0.118
+time 20 s

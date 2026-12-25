@@ -1,0 +1,79 @@
+﻿rows read 5998
+ok      tune_0: hash and number of rows as ROWS.md says (568 rows)
+ok      tune_0: the job file equals the job stored in the result
+ok      tune_0: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      tune_0: no failed row
+        job file 12:11:19, result 12:24:05, run time 344 s, device cuda
+ok      tune_1: hash and number of rows as ROWS.md says (566 rows)
+ok      tune_1: the job file equals the job stored in the result
+ok      tune_1: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      tune_1: no failed row
+        job file 12:11:19, result 12:58:35, run time 359 s, device cuda
+ok      test_0: hash and number of rows as ROWS.md says (666 rows)
+ok      test_0: the job file equals the job stored in the result
+ok      test_0: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      test_0: no failed row
+        job file 12:58:52, result 13:11:16, run time 388 s, device cuda
+ok      test_1: hash and number of rows as ROWS.md says (666 rows)
+ok      test_1: the job file equals the job stored in the result
+ok      test_1: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      test_1: no failed row
+        job file 12:58:52, result 13:30:18, run time 333 s, device cuda
+ok      test_2: hash and number of rows as ROWS.md says (666 rows)
+ok      test_2: the job file equals the job stored in the result
+ok      test_2: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      test_2: no failed row
+        job file 12:58:52, result 13:49:05, run time 333 s, device cuda
+ok      test_3: hash and number of rows as ROWS.md says (666 rows)
+ok      test_3: the job file equals the job stored in the result
+ok      test_3: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      test_3: no failed row
+        job file 12:58:52, result 14:07:53, run time 334 s, device cuda
+ok      test_4: hash and number of rows as ROWS.md says (664 rows)
+ok      test_4: the job file equals the job stored in the result
+ok      test_4: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      test_4: no failed row
+        job file 12:58:52, result 14:26:35, run time 328 s, device cuda
+ok      quarter_0: hash and number of rows as ROWS.md says (512 rows)
+ok      quarter_0: the job file equals the job stored in the result
+ok      quarter_0: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      quarter_0: no failed row
+        job file 14:26:57, result 14:44:41, run time 291 s, device cuda
+ok      quarter_1: hash and number of rows as ROWS.md says (512 rows)
+ok      quarter_1: the job file equals the job stored in the result
+ok      quarter_1: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      quarter_1: no failed row
+        job file 14:26:57, result 15:02:44, run time 290 s, device cuda
+ok      quarter_2: hash and number of rows as ROWS.md says (512 rows)
+ok      quarter_2: the job file equals the job stored in the result
+ok      quarter_2: cell G1, 99 cells, 400 steps per half period, 17 slots, clock through the top gate
+ok      quarter_2: no failed row
+        job file 14:26:57, result 15:18:40, run time 277 s, device cuda
+ok      every phasor and fluid speed is a finite number
+ok      every row: bits as the plan says
+ok      every row: levels as the plan says
+ok      every row: bias as the plan says
+ok      every row: clock as the plan says
+ok      the groups of rows (set, clock, kind, noise scale) are exactly those of the plan, with the clock that my recount chose and step 4b exactly where my recount counts a wrong output at thermal noise: 166 groups
+ok      every group has the number of pairs of the plan, numbered from 0, each with an arm A and an arm B
+ok      number of rows of the plan 5998, number of rows read 5998
+ok      noise size of every row = scale x size of plan_values.json (largest difference 0.0e+00)
+ok      contact value, law and rule of every row belong to a set of the plan
+ok      seed of every new noisy row (5448) by the formulas of the plan
+ok      rows that repeat a row of the package (424 noisy ones) only without a contact
+ok      every seed is used once: 5872 noisy rows, 5872 different seeds
+        package: 151 json files with seeds; keys {'seed': 4551, 'seedbase': 1027, 'seed0': 19, 'seeds': 120}; 4570 different numbers
+ok      no seed of a new row stands under a key "seed..." in any json file of the package
+ok      every repeated row has the seed, noise size, bias, bits and levels of the package row named in "src" (424 rows)
+         40 ('D', 0.06, 'test', 1, 'clock of the package row 0.06', 'gain\\r3\\runs\\p1\\p1.json')
+         20 ('D', 0.06, 'test', 2, 'clock of the package row 0.06', 'gain\\r3\\runs\\p1\\p1.json')
+         64 ('D', 0.06, 'test', 3, 'clock of the package row 0.06', 'gain\\r3\\runs\\p2\\p2.json')
+         64 ('D', 0.06, 'test', 4, 'clock of the package row 0.06', 'gain\\r3\\runs\\p2\\p2.json')
+         16 ('D', 0.06, 'tune', 1, 'clock of the package row 0.06', 'gain\\r2\\runs\\grid\\gridC.json')
+         40 ('N', 0.12, 'test', 1, 'clock of the package row 0.14', 'control\\first\\test.json')
+         20 ('N', 0.12, 'test', 2, 'clock of the package row 0.14', 'control\\first\\test.json')
+         64 ('N', 0.12, 'test', 3, 'clock of the package row 0.14', 'control\\first\\test.json')
+         64 ('N', 0.12, 'test', 4, 'clock of the package row 0.14', 'control\\first\\test.json')
+         16 ('N', 0.12, 'tune', 1, 'clock of the package row 0.12', 'control\\first\\tune.json')
+         16 ('N', 0.14, 'tune', 1, 'clock of the package row 0.14', 'control\\first\\tune.json')
+PROBLEMS: 0

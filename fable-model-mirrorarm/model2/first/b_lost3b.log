@@ -1,0 +1,13 @@
+﻿P6N-G_c0.120_B_fn1_36: 198 cells, 800 steps, run to t = 1094.72 in 327 s; largest speed so far 0.3636
+   bit in this slot 0, rest density at the source 0.80; outflow at the source first above the critical speed at t = 1098.807; lost at 1098.9690721649483; largest ratio outflow / critical nan at t = 1098.969 (speed nan, critical 0.4290, density at the end nan)
+   t 1098.565 density at the end 0.681, next node 0.685; speed at the end -0.3345, critical 0.3678; lowest density in the cell 0.681
+   t 1098.605 density at the end 0.680, next node 0.688; speed at the end -0.3433, critical 0.3678; lowest density in the cell 0.680
+   t 1098.646 density at the end 0.680, next node 0.683; speed at the end -0.3435, critical 0.3678; lowest density in the cell 0.680
+   t 1098.686 density at the end 0.680, next node 0.685; speed at the end -0.3459, critical 0.3678; lowest density in the cell 0.680
+   t 1098.727 density at the end 0.681, next node 0.688; speed at the end -0.3535, critical 0.3678; lowest density in the cell 0.681
+   t 1098.767 density at the end 0.682, next node 0.692; speed at the end -0.3636, critical 0.3678; lowest density in the cell 0.682
+   t 1098.807 density at the end 0.684, next node 0.695; speed at the end -0.3722, critical 0.3679; lowest density in the cell 0.684
+   t 1098.848 density at the end 0.686, next node 0.674; speed at the end -0.3912, critical 0.3679; lowest density in the cell 0.674
+   t 1098.888 density at the end 0.688, next node 0.601; speed at the end -0.3897, critical 0.3680; lowest density in the cell 0.601
+   t 1098.929 density at the end 0.691, next node 0.499; speed at the end -0.3864, critical 0.3680; lowest density in the cell 0.499
+   t 1098.969 density at the end nan, next node nan; speed at the end +nan, critical 0.4290; lowest density in the cell nan

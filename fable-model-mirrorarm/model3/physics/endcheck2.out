@@ -1,0 +1,11 @@
+2026-12-24 19:19:47
+part6_package_before.sha256: 601 files in the list, 601 found, 0 changed, 0 missing, 0 not in the list
+part5_package_before.sha256: 665 files in the list, 665 found, 0 changed, 0 missing, 0 not in the list
+round 1 folder: 1921 entries, 0 files later than 24 December 2026, 03:50 ; newest file RESULT_ROUND1.md 12/24/2026 03:39:11
+__pycache__ folders in round 1, both packages, round 2's physics folder and this folder: 0
+files copied from round 2: 16 of 16 equal to the originals
+files in round 2's physics folder changed after 12:10 (my start): 0
+files in the contact test's folder later than 24 December 2026, 03:50: 0
+files in round 2's physics folder changed after 17:46 (start of the second subagent): 0
+files of the first subagent changed by the second (of 40 looked at): 0 
+2026-12-24 19:19:51

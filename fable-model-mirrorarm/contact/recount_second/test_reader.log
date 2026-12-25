@@ -1,0 +1,16 @@
+﻿passed   bit order: pairs of Section 6.1 against the two bit rows of ROWS.md
+passed   16 changes: 16 different changes of the input pair in the 16 counted slots
+passed   truth: ones among the 16 slots: SUM 8, CARRY 4, OR 12
+passed   axis of SUM: angle 109.7815 deg (is 109.7815), margin 0.198271 (is 0.198271)
+passed   axis of CARRY: 0.218 deg from the direction of z1 - z0, margin 0.198269, expected 0.198269
+passed   axis of OR: 0.218 deg from the direction of z1 - z0, margin 0.198269, expected 0.198269
+passed   sizes: {'size0': 0.426, 'size1': 0.352, 'angle_deg': 60.4, 'wave_unequal': 0.396541}
+passed   no wrong: exact states, no noise
+passed   wrong SUM: [{'row': 1, 'slot': 4, 'inputs': [1, 0], 'output': 'SUM', 'beyond': 0.6}]
+passed   wrong OR: sum port at 0.2 instead of 1 step above (0,0): OR wrong 1, CARRY wrong 0
+passed   spread: one slot of 32 moved by 0.8 |d|: spread 0.056079, expected 0.056079
+passed   lowest: the wrong slot does not count for the lowest right level: 1.000000
+passed   margin below 0: margin of SUM -0.0050, wrong slots without noise 9
+passed   second version: 60 readings of random rows, 1071 wrong decisions in all, counts equal, largest difference of any other number 1.8e-15
+passed   slowest wave: 1.1837 and 1.2617 (text 1.184 and 1.262); at 0.7 of the threshold 1.2061 (text 1.206)
+failed tests: 0

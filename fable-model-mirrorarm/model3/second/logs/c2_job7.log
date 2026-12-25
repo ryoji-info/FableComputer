@@ -1,0 +1,35 @@
+with_gpu: second_c2_7 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+[19:05:35] Q2-40 part 1, 272 rows: 3 s gone, about 181 s
+[19:06:40]     35 %, 60 s
+[19:07:40]     69 %, 120 s
+[19:08:36]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4236, lowest density 0.3429
+[19:08:37]    stored c2_Q2-40_05.json, 272 rows, SHA-256 6cdac3a9fa9713dd3b936d29d17390874a505848cc72d48d6e48ab91cca2c82d
+[19:08:37] Q2-40 part 1, 272 rows done in 182 s
+[19:08:37] Q2-40 part 1, 200 rows: 185 s gone, about 138 s
+[19:09:38]     46 %, 60 s
+[19:10:38]     91 %, 120 s
+[19:10:51]    A85: 200 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 131 s, 0 rows lost; largest speed 0.4214, lowest density 0.3728
+[19:10:51]    stored c2_Q2-40_06.json, 200 rows, SHA-256 35c1999fc30c0e1b658480e36719bdf093f534aecb32c046fd88dbf83a553a62
+[19:10:51] Q2-40 part 1, 200 rows done in 134 s
+[19:10:53] ACC-40 1:0, 48 groups: 321 s gone, about 104 s
+[19:12:32]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4081, lowest density 0.4218
+[19:12:32]    stored c2_ACC-40_01.json, 96 rows, SHA-256 3581e8f19fd2bd4e122900609914ffe5bd9ebe29c2d113e7902f5e0140ce449d
+[19:12:32] ACC-40 1:0, 48 groups done in 99 s
+[19:12:32] ACC-40 1:1, 48 groups: 420 s gone, about 104 s
+[19:14:10]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4052, lowest density 0.4216
+[19:14:10]    stored c2_ACC-40_02.json, 96 rows, SHA-256 7770cded4796573d9be196f6181f92ae053435371217459f2cfe30747e64225f
+[19:14:10] ACC-40 1:1, 48 groups done in 98 s
+[19:14:10] ACC-40 2:0, 48 groups: 518 s gone, about 104 s
+[19:15:49]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4277, lowest density 0.2300
+[19:15:49]    stored c2_ACC-40_03.json, 96 rows, SHA-256 c9b8e481090f1e0cc8000d80556b003809ed9e60a47eb944d8c522827541b82e
+[19:15:49] ACC-40 2:0, 48 groups done in 98 s
+[19:15:49] ACC-40 2:1, 48 groups: 617 s gone, about 104 s
+[19:17:27]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4290, lowest density 0.0124
+[19:17:27]    stored c2_ACC-40_04.json, 96 rows, SHA-256 bc02639a2a17de9d83181d5821cb5942a1ffac7e72e65de60af67a1491d5f889
+[19:17:27] ACC-40 2:1, 48 groups done in 98 s
+[19:17:27] ACC-40 hold_96, 10 groups: 715 s gone, about 132 s
+[19:19:36]    loop: 10 groups, 20 arm rows of 97 slots, 129 s, 0 rows lost; largest speed 0.4288, lowest density 0.0637
+[19:19:36]    stored c2_ACC-40_05.json, 20 rows, SHA-256 f48fc4cfbc15af2f79d2ac33168d3e77c85aea9009c082b0ae6e2c0cfef59a39
+[19:19:36] ACC-40 hold_96, 10 groups done in 129 s
+[19:19:36] SER-40 1:0, 64 groups: 844 s gone, the part needs about 139 s: left for the next job
+with_gpu: second_c2_7 held the graphics processor for 845 s, exit code 0

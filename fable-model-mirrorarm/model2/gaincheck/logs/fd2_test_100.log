@@ -1,0 +1,17 @@
+﻿2026-12-24 12:28:53 N 100 per half, filter 0
+   law M 5/5/5 main, law M    free odd wave -0.76297 per ps, turn 2.484
+   law M 2/2/2 Part V         free odd wave -0.85733 per ps, turn 5.055
+   law M run B                free odd wave -0.66780 per ps, turn 12.175
+   law M lane D best          free odd wave -0.66862 per ps, turn 42.758
+   law M lane D loaded        free odd wave -0.71267 per ps, turn 139.438
+   law G 5/5/5 main, law M    free odd wave -0.76297 per ps, turn 2.484
+   law G 2/2/2 Part V         free odd wave -0.85733 per ps, turn 5.055
+   law G run B                free odd wave -0.66780 per ps, turn 12.182
+   law G lane D best          free odd wave -0.66861 per ps, turn 42.764
+   law G lane D loaded        free odd wave -0.71270 per ps, turn 139.440
+   law M run B x 0.9 rate -0.0286 (mean -0.0288, turn 0.0), speed 0.3539, density 0.862   (round 1, elements, 10 nm: -0.12 at 0.9, -0.072 (0.325) at 1.0)
+   law M run B x 1.0 rate -0.1416 (mean -0.1416, turn 0.0), speed 0.4039, density 0.821   (round 1, elements, 10 nm: -0.12 at 0.9, -0.072 (0.325) at 1.0)
+   law M run B x 0.0                              gain 1.371 / 1.370   largest speed 0.0074, lowest density 1.211 
+   law M run B x 0.9                              gain 4.647 / 0.700   largest speed 0.3834, lowest density 0.838 
+   law M run B x 1.0                              gain 5.103 / 0.761   largest speed 0.4365, lowest density 0.769 
+   (round 1: 1.37;  4.66 / 0.64 (0.308);  5.30 / 0.58 (0.358))   steps per period 736, 9 s

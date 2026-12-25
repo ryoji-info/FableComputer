@@ -1,0 +1,5 @@
+﻿force old, 166 cells, 400 steps, x 0.30: rate -0.5603, speed 0.0799, largest step from node to node 0.036; 25 s
+force old, 166 cells, 400 steps, x 0.50: rate -0.3345, speed 0.1499, largest step from node to node 0.066; 25 s
+force old, 166 cells, 400 steps, x 0.70: rate -0.2319, speed 0.2323, largest step from node to node 0.126; 25 s
+force old, 166 cells, 400 steps, x 0.90: rate -0.1294, speed 0.3069, largest step from node to node 0.178; 25 s
+force old, 166 cells, 400 steps, x 1.00: rate -0.0931, speed 0.3395, largest step from node to node 0.165; 25 s

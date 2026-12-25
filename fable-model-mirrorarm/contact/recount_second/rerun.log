@@ -1,0 +1,39 @@
+﻿13 rows drawn
+   N_0 0.12 test 4 311 B 6203111
+   D_0 0.06 test 3 213 B 3102131
+   N_20 0.2 test 1 18 B 10022181
+   N_57.2 0.32 test 1 27 A 10052270
+   N_100 0.4 less 0.25 52 B 22062521
+   N_150 0.4 less 0.25 61 A 22072610
+   N_200 0.4 less 0.5 22 B 16082221
+   N_65_law0.5 0.4 test 2 7 A 50094070
+   N_150_law0.26 0.4 less 0.25 15 A 102072150
+   D_57.2 0.26 test 2 24 A 10154240
+   D_150 0.32 less 0.25 24 A 22172240
+   D_65_law0.5 0.26 test 2 13 B 50194131
+   N_57.2_ruleA 0.14 tune 1 7 B 9152071
+[15:57:58]    run   0 %, 0 s
+[15:58:40]    run  10 %, 42 s
+[15:59:22]    run  20 %, 84 s
+[16:00:04]    run  30 %, 126 s
+[16:00:46]    run  40 %, 168 s
+[16:01:28]    run  50 %, 209 s
+[16:02:09]    run  60 %, 251 s
+[16:02:51]    run  70 %, 293 s
+[16:03:33]    run  80 %, 334 s
+[16:04:15]    run  90 %, 376 s
+[16:04:56]    run 100 %, 418 s
+  N_0            clock 0.120, test, noise 4 x, pair 311, arm B, seed 6203111: difference of a phasor 4.2e-11, of the largest speed of a slot 4.5e-13 (largest part of the noise in these phasors 0.0907)
+  D_0            clock 0.060, test, noise 3 x, pair 213, arm B, seed 3102131: difference of a phasor 3.9e-11, of the largest speed of a slot 6.3e-13 (largest part of the noise in these phasors 0.1123)
+  N_20           clock 0.200, test, noise 1 x, pair 18, arm B, seed 10022181: difference of a phasor 2.4e-11, of the largest speed of a slot 4.9e-13 (largest part of the noise in these phasors 0.0173)
+  N_57.2         clock 0.320, test, noise 1 x, pair 27, arm A, seed 10052270: difference of a phasor 4.1e-11, of the largest speed of a slot 6.0e-14 (largest part of the noise in these phasors 0.0143)
+  N_100          clock 0.400, less, noise 0.25 x, pair 52, arm B, seed 22062521: difference of a phasor 4.1e-11, of the largest speed of a slot 4.3e-13 (largest part of the noise in these phasors 0.0061)
+  N_150          clock 0.400, less, noise 0.25 x, pair 61, arm A, seed 22072610: difference of a phasor 3.9e-11, of the largest speed of a slot 1.9e-13 (largest part of the noise in these phasors 0.0043)
+  N_200          clock 0.400, less, noise 0.5 x, pair 22, arm B, seed 16082221: difference of a phasor 3.4e-11, of the largest speed of a slot 4.4e-14 (largest part of the noise in these phasors 0.0070)
+  N_65_law0.5    clock 0.400, test, noise 2 x, pair 7, arm A, seed 50094070: difference of a phasor 4.8e-11, of the largest speed of a slot 2.2e-14 (largest part of the noise in these phasors 0.0377)
+  N_150_law0.26  clock 0.400, less, noise 0.25 x, pair 15, arm A, seed 102072150: difference of a phasor 3.8e-11, of the largest speed of a slot 1.8e-13 (largest part of the noise in these phasors 0.0043)
+  D_57.2         clock 0.260, test, noise 2 x, pair 24, arm A, seed 10154240: difference of a phasor 3.6e-11, of the largest speed of a slot 2.5e-12 (largest part of the noise in these phasors 0.0684)
+  D_150          clock 0.320, less, noise 0.25 x, pair 24, arm A, seed 22172240: difference of a phasor 3.1e-11, of the largest speed of a slot 1.9e-13 (largest part of the noise in these phasors 0.0045)
+  D_65_law0.5    clock 0.260, test, noise 2 x, pair 13, arm B, seed 50194131: difference of a phasor 3.0e-11, of the largest speed of a slot 4.8e-13 (largest part of the noise in these phasors 0.0281)
+  N_57.2_ruleA   clock 0.140, tune, noise 1 x, pair 7, arm B, seed 9152071: difference of a phasor 1.6e-11, of the largest speed of a slot 5.2e-14 (largest part of the noise in these phasors 0.0071)
+largest differences: phasor 4.8e-11, speed 2.5e-12: passed (limit 1e-6); 13 rows, slots 0 to 2, 419 s, finished 2026-12-23 16:04:57

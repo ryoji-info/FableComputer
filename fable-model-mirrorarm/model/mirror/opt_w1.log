@@ -1,0 +1,10 @@
+w1 gen 5, sigma 0.64, 183 s, best score of this generation 83.44
+    best so far            A 0.138 T+1.00 So+0.02         Si -0.46/+0.98 So +0.74/-0.01 len 243.0 116.7  83.9 gc 0.874 | 0.405 0.617 at  40.8 D 0.4076 u 0.342 0.343 sig 0.00503 D/sig 81.1 | 2f mid 0.021 0.107 end 0.056 0.175 hmin 0.41 at [318. 318.]
+w1 gen 10, sigma 0.66, 373 s, best score of this generation 84.27
+    best so far            A 0.159 T+1.00 So-0.09         Si -0.46/+1.00 So +0.87/+0.18 len 263.4  79.0  88.5 gc 1.040 | 0.439 0.629 at  43.6 D 0.4339 u 0.354 0.353 sig 0.00515 D/sig 84.3 | 2f mid 0.013 0.128 end 0.065 0.184 hmin 0.39 at [-339. -339.]
+w1 gen 15, sigma 0.59, 603 s, best score of this generation 84.87
+    best so far            A 0.160 T+1.00 So-0.10         Si -0.50/+1.00 So +0.80/+0.30 len 257.6  67.2 111.9 gc 0.995 | 0.400 0.632 at  40.9 D 0.4207 u 0.354 0.352 sig 0.00494 D/sig 85.1 | 2f mid 0.007 0.110 end 0.051 0.171 hmin 0.35 at [  -5. -311.]
+w1 gen 20, sigma 0.44, 779 s, best score of this generation 86.52
+    best so far            A 0.168 T+1.00 So-0.12         Si -0.50/+1.00 So +0.97/+0.18 len 261.1  64.9 114.8 gc 1.053 | 0.414 0.639 at  40.2 D 0.4196 u 0.356 0.355 sig 0.00490 D/sig 85.6 | 2f mid 0.006 0.110 end 0.049 0.177 hmin 0.34 at [ -6. 314.]
+w1 gen 24, sigma 0.41, 891 s, best score of this generation 87.77
+    best so far            A 0.168 T+1.00 So-0.12         Si -0.50/+1.00 So +0.97/+0.18 len 261.1  64.9 114.8 gc 1.053 | 0.414 0.639 at  40.2 D 0.4196 u 0.356 0.355 sig 0.00490 D/sig 85.6 | 2f mid 0.006 0.110 end 0.049 0.177 hmin 0.34 at [ -6. 314.]

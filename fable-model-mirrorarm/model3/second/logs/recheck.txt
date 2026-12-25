@@ -1,0 +1,27 @@
+﻿G3-85  random          scale 1:  64 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.8750: same
+G3-85  random          scale 2:  64 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.7891: same
+G3-85  program_mode_1  scale 1:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.8664, AND 0 OR 0, first slots 512 wrong 0: same
+G3-85  program_mode_1  scale 2:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.7280, AND 0 OR 0, first slots 512 wrong 0: same
+G3-85  program_mode_2  scale 1:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.9004, AND 0 OR 0, first slots 128 wrong 0: same
+G3-85  program_mode_2  scale 2:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.8042, AND 0 OR 0, first slots 128 wrong 0: same
+G3-85  thresholds, margins, spread: largest difference 2.8e-17; wrong levels without noise 0
+G3-40  random          scale 1:  64 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.8400: same
+G3-40  random          scale 2:  64 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.6849: same
+G3-40  program_mode_1  scale 1:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.8494, AND 0 OR 0, first slots 512 wrong 0: same
+G3-40  program_mode_1  scale 2:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.6229, AND 0 OR 0, first slots 512 wrong 0: same
+G3-40  program_mode_2  scale 1:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.8645, AND 0 OR 0, first slots 128 wrong 0: same
+G3-40  program_mode_2  scale 2:  32 groups, wrong level 0, wrong {'MAJ': 0, 'SUM': 0, 'CARRY': 0}, lost rows 0, lowest right 0.7208, AND 0 OR 0, first slots 128 wrong 0: same
+G3-40  thresholds, margins, spread: largest difference 5.6e-17; wrong levels without noise 0
+G7-85  random          scale 1:  64 groups, wrong level 0, wrong {'bit0': 0, 'bit1': 0, 'bit2': 0}, lost rows 0, lowest right 0.8199: same
+G7-85  random          scale 2:  64 groups, wrong level 0, wrong {'bit0': 0, 'bit1': 0, 'bit2': 0}, lost rows 0, lowest right 0.5904: same
+G7-85  thresholds, margins, spread: largest difference 1.1e-16; wrong levels without noise 0
+G7-40  random          scale 1:  64 groups, wrong level 0, wrong {'bit0': 0, 'bit1': 0, 'bit2': 0}, lost rows 0, lowest right 0.7579: same
+G7-40  random          scale 2:  64 groups, wrong level 0, wrong {'bit0': 0, 'bit1': 0, 'bit2': 0}, lost rows 0, lowest right 0.5199: same
+G7-40  thresholds, margins, spread: largest difference 3.5e-18; wrong levels without noise 0
+HS-85  random          scale 1:  64 groups, wrong level 0, wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}, lost rows 0, lowest right 0.9056: same
+HS-85  random          scale 2:  64 groups, wrong level 0, wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}, lost rows 0, lowest right 0.8145: same
+HS-85  thresholds, margins, spread: largest difference 5.6e-17; wrong levels without noise 0
+HS-40  random          scale 1:  64 groups, wrong level 0, wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}, lost rows 0, lowest right 0.8927: same
+HS-40  random          scale 2:  64 groups, wrong level 0, wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}, lost rows 0, lowest right 0.7499: same
+HS-40  thresholds, margins, spread: largest difference 5.6e-17; wrong levels without noise 0
+arm rows used 4352; differences found: 0

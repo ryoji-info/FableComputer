@@ -1,0 +1,4 @@
+﻿zero-frequency theory: potential at the edge 1/sqrt(2) x 72.817 = 51.5, extrapolated from the sheet 0.8183 x 72.817 = 59.6, Landauer count pi/4 x 72.817 = 57.2
+t = 1.0: z = 0.6222-0.0527i | (a) 63.5-5.4i | (b) 60.0-1.2i | (c) 51.1+1.2i ohm um
+t = 0.7: z = 1.1456-0.1011i | (a) 116.9-10.3i | (b) 110.5-2.6i | (c) 97.6+2.7i ohm um
+t = 0.4: z = 2.4458-0.2251i | (a) 249.5-23.0i | (b) 236.1-6.5i | (c) 216.2+6.9i ohm um

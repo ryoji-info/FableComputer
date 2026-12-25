@@ -1,0 +1,77 @@
+﻿=== friction 0.85 ps ; lev_076_85_p1 ; lengths x 0.76 ; collision law power 1.0 ; output = wall read of the last period before 10.6 ps
+  lambda                     0.000  0.125  0.250  0.375  0.500  0.625  0.750  0.875  1.000
+  fluid   u                 -1.000 -0.881 -0.689 -0.430 -0.119 +0.214 +0.535 +0.807 +1.000   M 0.3066, axis 33.8 deg
+          across            -0.000 +0.240 +0.442 +0.584 +0.647 +0.614 +0.484 +0.270 -0.000
+  held at 353 K   size       0.545  0.565  0.569  0.558  0.537  0.508  0.475  0.441  0.409   mean T 353 353 353 353 353 353 353 353 353 K
+                  phase      120.6  109.2   98.7   89.1   80.6   73.1   66.6   61.3   56.9
+                  u         -1.000 -0.714 -0.366 -0.010 +0.315 +0.583 +0.782 +0.916 +1.000   M 0.2583, axis -14.1 deg, rises everywhere: True
+                  across    -0.000 +0.329 +0.531 +0.605 +0.573 +0.466 +0.316 +0.154 -0.000
+                  - fluid   +0.000 +0.167 +0.323 +0.420 +0.434 +0.368 +0.246 +0.109 +0.000   largest 0.217, rms 0.140 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 0.810, turn -56.5 deg ; left over: largest 0.126, rms 0.073 of the step, along the axis at most 0.112
+  cooling 1.00 ps size       0.568  0.605  0.625  0.626  0.609  0.578  0.537  0.491  0.446   mean T 488 506 519 525 524 516 502 484 467 K
+                  phase      130.1  120.7  111.2  101.5   91.8   82.5   73.8   66.4   60.5
+                  u         -1.000 -0.830 -0.563 -0.228 +0.130 +0.463 +0.729 +0.905 +1.000   M 0.2937, axis -4.5 deg, rises everywhere: True
+                  across    +0.000 +0.306 +0.539 +0.669 +0.683 +0.588 +0.412 +0.202 +0.000
+                  - fluid   +0.000 +0.051 +0.126 +0.201 +0.249 +0.249 +0.194 +0.097 +0.000   largest 0.125, rms 0.080 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 0.978, turn -43.5 deg ; left over: largest 0.073, rms 0.043 of the step, along the axis at most 0.057
+  cooling 2.50 ps size       0.545  0.585  0.614  0.628  0.629  0.617  0.591  0.553  0.506   mean T 567 596 619 636 646 650 645 633 612 K
+                  phase      138.8  131.9  124.5  116.6  108.1   99.2   89.9   80.6   72.1
+                  u         -1.000 -0.879 -0.682 -0.416 -0.101 +0.235 +0.558 +0.824 +1.000   M 0.2897, axis 12.3 deg, rises everywhere: True
+                  across    -0.000 +0.246 +0.451 +0.592 +0.651 +0.615 +0.480 +0.262 -0.000
+                  - fluid   +0.000 +0.002 +0.007 +0.013 +0.018 +0.021 +0.023 +0.017 +0.000   largest 0.011, rms 0.007 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 0.950, turn -21.9 deg ; left over: largest 0.008, rms 0.004 of the step, along the axis at most 0.007
+  cooling 5.00 ps size       0.520  0.559  0.588  0.607  0.615  0.611  0.595  0.568  0.531   mean T 613 645 670 689 703 710 712 707 694 K
+                  phase      143.4  137.6  131.3  124.3  116.8  108.7  100.1   91.2   82.3
+                  u         -1.000 -0.882 -0.699 -0.453 -0.158 +0.165 +0.488 +0.779 +1.000   M 0.2672, axis 23.9 deg, rises everywhere: True
+                  across    +0.000 +0.220 +0.406 +0.540 +0.603 +0.582 +0.469 +0.268 -0.000
+                  - fluid   +0.000 -0.001 -0.010 -0.023 -0.039 -0.050 -0.047 -0.029 +0.000   largest 0.025, rms 0.015 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 0.857, turn -9.1 deg ; left over: largest 0.017, rms 0.010 of the step, along the axis at most 0.017
+  -- read with axis, zero and size of cooling 2.5 ps (set once):
+     held at 353 K   shift of u +0.528 +0.766 +0.926 +0.975 +0.907 +0.741 +0.518 +0.294 +0.124   (in margins of a one-bit threshold, M = 1)
+                     best map from 2.5 ps: scale 0.854, turn -34.7 deg ; left over: largest 0.109 of the step, along the axis at most 0.109 ; each curve on its own two bits: largest difference 0.2084 of the step
+                     ladders, largest shift of a level in units of the margin (smallest margin that is left; below 0 = a wrong level without noise): 1 arms 0.53 (0.47) ; 2 arms 1.06 (-0.06) ; 3 arms 1.58 (-0.58) ; 4 arms 2.11 (-1.11) ; 7 arms 3.69 (-2.69) ; one arm, 3 levels 1.71 (-0.71) ; one arm, 4 levels 2.87 (-1.87) ; one arm, 8 levels 6.81 (-5.81)
+     cooling 1.00 ps shift of u +0.205 +0.338 +0.469 +0.566 +0.603 +0.562 +0.446 +0.288 +0.146   (in margins of a one-bit threshold, M = 1)
+                     best map from 2.5 ps: scale 1.030, turn -21.6 deg ; left over: largest 0.066 of the step, along the axis at most 0.049 ; each curve on its own two bits: largest difference 0.1157 of the step
+                     ladders, largest shift of a level in units of the margin (smallest margin that is left; below 0 = a wrong level without noise): 1 arms 0.20 (0.80) ; 2 arms 0.41 (0.59) ; 3 arms 0.61 (0.39) ; 4 arms 0.82 (0.18) ; 7 arms 1.43 (-0.43) ; one arm, 3 levels 1.18 (-0.18) ; one arm, 4 levels 1.73 (-0.73) ; one arm, 8 levels 4.19 (-3.19)
+     cooling 5.00 ps shift of u -0.061 -0.116 -0.182 -0.250 -0.310 -0.352 -0.361 -0.328 -0.254   (in margins of a one-bit threshold, M = 1)
+                     best map from 2.5 ps: scale 0.902, turn 12.9 deg ; left over: largest 0.023 of the step, along the axis at most 0.023 ; each curve on its own two bits: largest difference 0.0352 of the step
+                     ladders, largest shift of a level in units of the margin (smallest margin that is left; below 0 = a wrong level without noise): 1 arms 0.25 (0.75) ; 2 arms 0.51 (0.49) ; 3 arms 0.76 (0.24) ; 4 arms 1.01 (-0.01) ; 7 arms 1.78 (-0.78) ; one arm, 3 levels 0.65 (0.35) ; one arm, 4 levels 1.06 (-0.06) ; one arm, 8 levels 2.50 (-1.50)
+=== friction 0.40 ps ; lev_076_40_p1 ; lengths x 0.76 ; collision law power 1.0 ; output = wall read of the last period before 10.6 ps
+  lambda                     0.000  0.125  0.250  0.375  0.500  0.625  0.750  0.875  1.000
+  fluid   u                 -1.000 -0.786 -0.531 -0.249 +0.044 +0.331 +0.594 +0.820 +1.000   M 0.2098, axis 41.3 deg
+          across            -0.000 +0.233 +0.400 +0.494 +0.515 +0.466 +0.356 +0.196 +0.000
+  held at 353 K   size       0.583  0.599  0.605  0.601  0.589  0.571  0.549  0.524  0.498   mean T 353 353 353 353 353 353 353 353 353 K
+                  phase      129.7  121.2  113.5  106.5  100.1   94.2   89.0   84.3   80.2
+                  u         -1.000 -0.707 -0.388 -0.072 +0.222 +0.481 +0.698 +0.870 +1.000   M 0.2295, axis 5.3 deg, rises everywhere: True
+                  across    +0.000 +0.250 +0.405 +0.469 +0.459 +0.389 +0.279 +0.144 +0.000
+                  - fluid   +0.000 +0.079 +0.143 +0.177 +0.178 +0.150 +0.104 +0.049 -0.000   largest 0.089, rms 0.059 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 1.077, turn -39.1 deg ; left over: largest 0.052, rms 0.032 of the step, along the axis at most 0.050
+  cooling 1.00 ps size       0.578  0.603  0.618  0.624  0.622  0.612  0.595  0.573  0.546   mean T 518 538 554 566 574 578 577 573 565 K
+                  phase      137.5  131.0  124.7  118.6  112.6  106.7  101.0   95.5   90.3
+                  u         -1.000 -0.775 -0.513 -0.229 +0.061 +0.342 +0.600 +0.822 +1.000   M 0.2252, axis 20.2 deg, rises everywhere: True
+                  across    +0.000 +0.221 +0.377 +0.462 +0.479 +0.432 +0.328 +0.179 -0.000
+                  - fluid   -0.000 +0.011 +0.018 +0.020 +0.016 +0.011 +0.006 +0.002 +0.000   largest 0.010, rms 0.006 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 1.064, turn -21.4 deg ; left over: largest 0.011, rms 0.007 of the step, along the axis at most 0.008
+  cooling 2.50 ps size       0.559  0.583  0.601  0.611  0.615  0.612  0.603  0.589  0.570   mean T 609 637 659 677 690 699 704 706 705 K
+                  phase      143.6  138.5  133.5  128.4  123.4  118.3  113.2  108.1  103.1
+                  u         -1.000 -0.787 -0.543 -0.277 +0.001 +0.278 +0.544 +0.788 +1.000   M 0.1955, axis 34.9 deg, rises everywhere: True
+                  across    +0.000 +0.193 +0.333 +0.415 +0.438 +0.404 +0.315 +0.178 +0.000
+                  - fluid   -0.000 -0.001 -0.012 -0.028 -0.044 -0.053 -0.050 -0.033 +0.000   largest 0.027, rms 0.016 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 0.910, turn -5.6 deg ; left over: largest 0.025, rms 0.015 of the step, along the axis at most 0.022
+  cooling 5.00 ps size       0.540  0.563  0.581  0.592  0.598  0.598  0.593  0.583  0.569   mean T 661 690 713 731 745 755 761 765 766 K
+                  phase      147.0  142.6  138.2  133.6  129.0  124.4  119.8  115.1  110.5
+                  u         -1.000 -0.787 -0.546 -0.284 -0.010 +0.265 +0.532 +0.780 +1.000   M 0.1742, axis 43.2 deg, rises everywhere: True
+                  across    +0.000 +0.178 +0.309 +0.387 +0.412 +0.382 +0.301 +0.171 -0.000
+                  - fluid   +0.000 -0.001 -0.015 -0.035 -0.054 -0.065 -0.062 -0.040 +0.000   largest 0.033, rms 0.020 of the step between the bits
+                  best map of the fluid's outputs onto these: scale 0.805, turn 2.9 deg ; left over: largest 0.033, rms 0.020 of the step, along the axis at most 0.028
+  -- read with axis, zero and size of cooling 2.5 ps (set once):
+     held at 353 K   shift of u +0.668 +0.899 +1.069 +1.163 +1.180 +1.127 +1.017 +0.871 +0.708   (in margins of a one-bit threshold, M = 1)
+                     best map from 2.5 ps: scale 1.180, turn -33.2 deg ; left over: largest 0.075 of the step, along the axis at most 0.074 ; each curve on its own two bits: largest difference 0.1108 of the step
+                     ladders, largest shift of a level in units of the margin (smallest margin that is left; below 0 = a wrong level without noise): 1 arms 0.71 (0.33) ; 2 arms 1.42 (-0.38) ; 3 arms 2.12 (-1.08) ; 4 arms 2.83 (-1.79) ; 7 arms 4.95 (-3.91) ; one arm, 3 levels 2.36 (-1.36) ; one arm, 4 levels 3.43 (-2.43) ; one arm, 8 levels 8.20 (-7.20)
+     cooling 1.00 ps shift of u +0.273 +0.375 +0.468 +0.543 +0.594 +0.616 +0.607 +0.567 +0.501   (in margins of a one-bit threshold, M = 1)
+                     best map from 2.5 ps: scale 1.168, turn -15.7 deg ; left over: largest 0.025 of the step, along the axis at most 0.024 ; each curve on its own two bits: largest difference 0.0322 of the step
+                     ladders, largest shift of a level in units of the margin (smallest margin that is left; below 0 = a wrong level without noise): 1 arms 0.50 (0.73) ; 2 arms 1.00 (0.23) ; 3 arms 1.50 (-0.27) ; 4 arms 2.00 (-0.77) ; 7 arms 3.50 (-2.28) ; one arm, 3 levels 1.19 (-0.19) ; one arm, 4 levels 1.84 (-0.84) ; one arm, 8 levels 4.28 (-3.28)
+     cooling 5.00 ps shift of u -0.126 -0.174 -0.222 -0.267 -0.306 -0.336 -0.357 -0.366 -0.362   (in margins of a one-bit threshold, M = 1)
+                     best map from 2.5 ps: scale 0.886, turn 8.5 deg ; left over: largest 0.008 of the step, along the axis at most 0.004 ; each curve on its own two bits: largest difference 0.0060 of the step
+                     ladders, largest shift of a level in units of the margin (smallest margin that is left; below 0 = a wrong level without noise): 1 arms 0.36 (0.64) ; 2 arms 0.72 (0.28) ; 3 arms 1.09 (-0.09) ; 4 arms 1.45 (-0.45) ; 7 arms 2.53 (-1.53) ; one arm, 3 levels 0.72 (0.28) ; one arm, 4 levels 1.09 (-0.09) ; one arm, 8 levels 2.54 (-1.54)
+written p1_levels.json 2026-12-24 12:41:48

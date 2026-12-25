@@ -1,0 +1,8 @@
+﻿P6D-M: 120 cells, 720 steps per period, steady state found, 120 s
+  read end 38.864 bit 0: |y| 0.4233 | per quadrature, 0.686 um: plan's strength nan (directions nan, nan), a tenth of it, times ten 0.01413 (0.01173, 0.01617), chance error 4.4 %; the two differ row by row by nan; mean shift nan
+  read end 38.864 bit 1: |y| 0.3579 | per quadrature, 0.686 um: plan's strength 0.01043 (directions 0.00932, 0.01143), a tenth of it, times ten 0.01047 (0.00919, 0.01160), chance error 4.4 %; the two differ row by row by 0.00118; mean shift 0.00153
+  read end 42.864 bit 0: |y| 0.4233 | per quadrature, 0.686 um: plan's strength nan (directions nan, nan), a tenth of it, times ten 0.01337 (0.01075, 0.01556), chance error 4.4 %; the two differ row by row by nan; mean shift nan
+  read end 42.864 bit 1: |y| 0.3578 | per quadrature, 0.686 um: plan's strength 0.01143 (directions 0.01024, 0.01251), a tenth of it, times ten 0.01145 (0.01006, 0.01270), chance error 4.4 %; the two differ row by row by 0.00114; mean shift 0.00362
+  read end 46.864 bit 0: |y| 0.3796 | per quadrature, 0.686 um: plan's strength nan (directions nan, nan), a tenth of it, times ten 0.01453 (0.01103, 0.01734), chance error 4.4 %; the two differ row by row by nan; mean shift nan
+  read end 46.864 bit 1: |y| 0.3228 | per quadrature, 0.686 um: plan's strength 0.01061 (directions 0.00951, 0.01161), a tenth of it, times ten 0.01060 (0.00930, 0.01176), chance error 4.4 %; the two differ row by row by 0.00111; mean shift 0.00263
+2026-12-24 10:14:21  972 s

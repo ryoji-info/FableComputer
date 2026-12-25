@@ -1,0 +1,42 @@
+﻿run B, step of K 0 nm: lengths   (elements (5, 4, 3) degree 4, steps per period 2240, 50 s)
+   base                                     rate  -0.0895 turn    0 speed 0.345 | slot: gain 4.922 / 0.557 speed 0.368 at -323 nm, t 10.7 
+   all lengths x 0.98                       rate  -0.1361 turn    0 speed 0.384 | slot: gain 4.423 / 0.484 speed 0.393 at  316 nm, t 12.6 
+   all lengths x 1.02                       rate  -0.1448 turn    0 speed 0.308 | slot: gain 4.276 / 0.611 speed 0.339 at  329 nm, t  8.7 
+   all lengths x 0.96                       rate  -0.2607 turn    0 speed 0.408 | slot: gain 3.446 / 0.449 speed 0.418 at -356 nm, t 26.7 
+   all lengths x 1.04                       rate  -0.2491 turn    0 speed 0.262 | slot: gain 3.390 / 0.626 speed 0.313 at  336 nm, t  8.7 
+   length 1 x 0.98                          rate  -0.0999 turn    0 speed 0.368 | slot: gain 4.890 / 0.521 speed 0.383 at -316 nm, t 10.6 
+   length 1 x 1.02                          rate  -0.1108 turn    0 speed 0.319 | slot: gain 4.531 / 0.581 speed 0.349 at -329 nm, t 10.7 
+   length 2 x 0.98                          rate  -0.0834 turn    0 speed 0.357 | slot: gain 4.948 / 0.532 speed 0.377 at -323 nm, t 10.6 
+   length 2 x 1.02                          rate  -0.1000 turn    0 speed 0.333 | slot: gain 4.793 / 0.580 speed 0.357 at -323 nm, t 10.7 
+   length 3 x 0.98                          rate  -0.0900 turn    0 speed 0.348 | slot: gain 4.796 / 0.540 speed 0.368 at -323 nm, t 10.7 
+   length 3 x 1.02                          rate  -0.0900 turn    0 speed 0.341 | slot: gain 5.027 / 0.574 speed 0.367 at -323 nm, t 10.7 
+run B, step of K 20 nm: lengths   (elements (5, 4, 3) degree 4, steps per period 2240, 50 s)
+   base                                     rate  -0.0850 turn    0 speed 0.340 | slot: gain 4.952 / 0.566 speed 0.357 at  312 nm, t 12.7 
+   all lengths x 0.98                       rate  -0.1469 turn    0 speed 0.379 | slot: gain 4.281 / 0.500 speed 0.403 at  363 nm, t 16.7 
+   all lengths x 1.02                       rate  -0.1251 turn    0 speed 0.299 | slot: gain 4.482 / 0.619 speed 0.331 at -318 nm, t 10.7 
+   all lengths x 0.96                       rate  -0.2902 turn    0 speed 0.422 | slot: gain 3.230 / 0.465 speed 0.431 at -356 nm, t 28.7 
+   all lengths x 1.04                       rate  -0.2192 turn    0 speed 0.261 | slot: gain 3.628 / 0.632 speed 0.302 at  324 nm, t  8.7 
+   length 1 x 0.98                          rate  -0.1099 turn    0 speed 0.364 | slot: gain 4.767 / 0.536 speed 0.388 at  364 nm, t 12.7 
+   length 1 x 1.02                          rate  -0.1011 turn    0 speed 0.312 | slot: gain 4.658 / 0.590 speed 0.341 at -318 nm, t 10.7 
+   length 2 x 0.98                          rate  -0.0870 turn    0 speed 0.353 | slot: gain 4.913 / 0.542 speed 0.367 at  323 nm, t 12.7 
+   length 2 x 1.02                          rate  -0.0926 turn    0 speed 0.327 | slot: gain 4.870 / 0.589 speed 0.348 at  312 nm, t 12.7 
+   length 3 x 0.98                          rate  -0.0888 turn    0 speed 0.342 | slot: gain 4.789 / 0.549 speed 0.357 at  312 nm, t 12.6 
+   length 3 x 1.02                          rate  -0.0832 turn    0 speed 0.337 | slot: gain 5.089 / 0.583 speed 0.357 at -312 nm, t 10.6 
+run B: friction, viscosity, step width, form of the voltage   (elements (5, 4, 3) degree 4, steps per period 2176, 67 s)
+   friction 0.40 ps                         rate  -0.8796 turn    0 speed 0.217 | slot: gain 1.094 / 0.526 speed 0.223 at -312 nm, t 10.6 
+   friction 0.60 ps                         rate  -0.3758 turn    0 speed 0.284 | slot: gain 2.213 / 0.558 speed 0.297 at  323 nm, t 12.7 
+   friction 1.00 ps                         rate   0.0203 turn    0 speed 0.360 | slot: gain 7.391 / 0.562 speed 0.387 at -371 nm, t 10.7 
+   friction 0.40 ps, no pump                rate  -1.3381 turn   16 speed 0.000 | slot: gain 0.755 / 0.755 speed 0.004 at    0 nm, t 31.5 
+   viscosity x 0.5                          rate  -0.0134 turn    0 speed 0.349 | slot: gain 6.450 / 0.552 speed 0.384 at -312 nm, t 10.6 
+   viscosity x 2.0                          rate  -0.2352 turn    0 speed 0.309 | slot: gain 3.149 / 0.579 speed 0.316 at  323 nm, t 16.7 
+   step of K over 10 nm                     rate  -0.0807 turn    0 speed 0.341 | slot: gain 5.142 / 0.582 speed 0.362 at -323 nm, t 10.7 
+   step of K over 40 nm                     rate  -0.1208 turn    0 speed 0.342 | slot: gain 4.247 / 0.528 speed 0.361 at -371 nm, t 12.7 
+   step of K over 60 nm                     rate  -0.1811 turn    0 speed 0.341 | slot: gain 3.387 / 0.479 speed 0.360 at  371 nm, t 16.7 
+   form P (sharp step)                      rate  -0.0776 turn    0 speed 0.355 | slot: gain 5.223 / 0.581 speed 0.374 at -323 nm, t 10.7 
+   form P (20 nm)                           rate  -0.0686 turn    0 speed 0.373 | slot: gain 5.430 / 0.556 speed 0.390 at  312 nm, t 12.6 
+   density level 0.200                      rate  -0.0826 turn    0 speed 0.338 | slot: gain 4.989 / 0.570 speed 0.357 at -312 nm, t 10.6 
+   density level 0.250                      rate  -0.0907 turn    0 speed 0.343 | slot: gain 4.877 / 0.561 speed 0.357 at  312 nm, t 12.6 
+   top gate at 26.6 nm                      rate  -0.0981 turn    0 speed 0.324 | slot: gain 4.753 / 0.588 speed 0.345 at -312 nm, t 10.6 
+   top gate at 29.4 nm                      rate  -0.0836 turn    0 speed 0.355 | slot: gain 5.004 / 0.544 speed 0.370 at  312 nm, t 12.6 
+   S gates at 5.7 nm                        rate  -0.0977 turn    0 speed 0.309 | slot: gain 4.833 / 0.604 speed 0.337 at -323 nm, t 10.7 
+   S gates at 6.3 nm                        rate  -0.1109 turn    0 speed 0.371 | slot: gain 4.615 / 0.524 speed 0.391 at  371 nm, t 12.7 

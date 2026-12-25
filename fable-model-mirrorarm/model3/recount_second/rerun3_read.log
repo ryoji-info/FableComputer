@@ -1,0 +1,4 @@
+﻿2026-12-24 20:34:55 64 rows of A85, first three slots, both ends: largest difference between my read of my own run and the stored output
+  swing with 2,000 points (rerun3.py)            38.864: 6.6e-13 (384 outputs); 42.864: 7.0e-13 (384 outputs); 46.864: 2.6e-06 (384 outputs)
+  swing with 1,200 points (the driver's number)  38.864: 6.6e-13 (384 outputs); 42.864: 7.0e-13 (384 outputs); 46.864: 7.0e-13 (384 outputs)
+  swing with 200,000 points (the integral itself) 38.864: 6.6e-13 (384 outputs); 42.864: 7.0e-13 (384 outputs); 46.864: 6.5e-06 (384 outputs)

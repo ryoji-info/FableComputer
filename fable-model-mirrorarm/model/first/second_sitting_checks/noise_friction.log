@@ -1,0 +1,21 @@
+﻿theta/dx on the base grid 0.00194; friction rate of the model 1/tau = 0.2910
+mean force on a sheet at rest (every interval of held numbers starts with a forward step, so left and right are not quite alike): +2.92e-05 on the base grid, +2.81e-05 with twice the cells
+| case | dx (nm) | time step | hold | friction rate r made by the noise in the scheme | over 1/tau | half of it comes from wavelengths below (nm) |
+|---|---|---|---|---|---|---|
+| base             | 3.610 | 0.00505 |  8 | +0.002422 | +0.832 % | 8.1 |
+| base_hold2       | 3.610 | 0.00505 |  2 | +0.003048 | +1.047 % | 8.1 |
+| base_hold32      | 3.610 | 0.00505 | 32 | +0.003589 | +1.233 % | 8.8 |
+| base_dt2         | 3.610 | 0.00253 | 16 | +0.000028 | +0.010 % | 7.2 |
+| base_dt4         | 3.610 | 0.00126 | 32 | -0.001142 | -0.393 % | 15.6 |
+| fine_own         | 1.805 | 0.00253 | 16 | +0.016617 | +5.709 % | 4.4 |
+| fine_own_hold8   | 1.805 | 0.00253 |  8 | +0.014100 | +4.845 % | 4.3 |
+| fine_own_hold32  | 1.805 | 0.00253 | 32 | +0.016583 | +5.698 % | 4.5 |
+| fine_own_dt2     | 1.805 | 0.00126 | 32 | +0.007478 | +2.569 % | 4.4 |
+| fine_own_dt4     | 1.805 | 0.00063 | 64 | +0.002976 | +1.022 % | 4.7 |
+| three_own        | 1.203 | 0.00168 | 24 | +0.039392 | +13.535 % | 3.0 |
+| three_own_dt2    | 1.203 | 0.00084 | 48 | +0.018679 | +6.418 % | 3.0 |
+| base_force       | 3.610 | 0.00505 |  8 | -0.000646 | -0.222 % | 12.0 |
+| base_stress      | 3.610 | 0.00505 |  8 | +0.003068 | +1.054 % | 8.2 |
+| fine_force       | 1.805 | 0.00253 | 16 | -0.000501 | -0.172 % | 4.4 |
+| fine_stress      | 1.805 | 0.00253 | 16 | +0.017118 | +5.882 % | 4.4 |
+linear in U: r at U = 0.02, 0.1, 0.3 on the base grid: +0.002422, +0.002533, +0.003608

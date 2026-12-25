@@ -1,0 +1,11 @@
+﻿2026-12-24 18:41:01 len 200 0.004
+N 200 per half, filter 0.004
+   gate +2 %                                      gain 3.001 / 0.539   largest speed 0.3504, lowest density 0.660 
+   gate -2 %                                      gain 3.448 / 0.529   largest speed 0.3689, lowest density 0.658 
+   gap +2 %                                       gain 3.188 / 0.540   largest speed 0.3572, lowest density 0.658 
+   gap -2 %                                       gain 3.341 / 0.524   largest speed 0.3619, lowest density 0.655 
+   outer +2 %                                     gain 3.126 / 0.549   largest speed 0.3576, lowest density 0.658 
+   outer -2 %                                     gain 3.395 / 0.514   largest speed 0.3612, lowest density 0.658 
+   all +2 %                                       gain 2.834 / 0.569   largest speed 0.3471, lowest density 0.672 
+   all -2 %                                       gain 3.450 / 0.524   largest speed 0.3703, lowest density 0.660 
+   2976 steps per period, 126 s

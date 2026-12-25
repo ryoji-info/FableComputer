@@ -1,0 +1,26 @@
+﻿with_gpu: second_g385_1 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+[11:14:12] ref: 0 s gone, part 1 of 1, 32 rows, about 31 s
+[11:14:33]    A85: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 15 s, 0 rows lost; largest speed 0.3485, lowest density 0.4667
+[11:14:50]    A85S: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 15 s, 0 rows lost; largest speed 0.3548, lowest density 0.4630
+[11:14:50]    stored ref_01.json, 32 rows, SHA-256 2e9f3180260ad58ccdf442a0be190d98cf07d2badf37439af3f6927d65fa340b
+[11:14:50] tune:G3-85: 38 s gone, part 1 of 1, 48 rows, about 52 s
+[11:15:29]    A85: 48 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 37 s, 0 rows lost; largest speed 0.3892, lowest density 0.4031
+[11:15:29]    stored tune_G3-85_01.json, 48 rows, SHA-256 74dee83335f4dc79651c88ecfb0d953f9d74fc759d632a6a2e050617a74af16c
+[11:15:29] G3-85 frozen at the clock 0.185: axis 326.0 deg, thresholds ['-0.4185', '0.1939', '0.8063'], margins ['0.3053', '0.3046', '0.3040'], spread 0.01050, F ['29.07', '29.00', '28.94']; SHA-256 f401b0218f72c4512b530a932ec854ab7bd6cf0f75049e92148dbff14bad4309
+[11:15:30] test:G3-85: 78 s gone, part 1 of 3, 272 rows, about 182 s
+[11:16:30]     35 %, 60 s
+[11:17:30]     69 %, 120 s
+[11:18:26]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4237, lowest density 0.3446
+[11:18:27]    stored test_G3-85_01.json, 272 rows, SHA-256 2faa93c8a4bf3f55cc2820e9bf9c84483cafd56b98f167b27ead17cacc569f34
+[11:18:27] test:G3-85: 256 s gone, part 2 of 3, 272 rows, about 182 s
+[11:19:28]     34 %, 60 s
+[11:20:28]     69 %, 120 s
+[11:21:24]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4212, lowest density 0.3232
+[11:21:25]    stored test_G3-85_02.json, 272 rows, SHA-256 a9f1b632287dbe3d3f78b85da128b335b04ccde6aa3f254de23f98ff022a7f40
+[11:21:25] test:G3-85: 433 s gone, part 3 of 3, 224 rows, about 160 s
+[11:22:25]     39 %, 60 s
+[11:23:26]     79 %, 120 s
+[11:23:59]    A85: 224 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 152 s, 0 rows lost; largest speed 0.4200, lowest density 0.3462
+[11:23:59]    stored test_G3-85_03.json, 224 rows, SHA-256 fecc4a5456e7ade6ca8e4dcbc3cce3c5f152fb8e28d1a2b1a050bac15ed419a2
+[11:23:59] all steps done, 587 s
+with_gpu: second_g385_1 held the graphics processor for 588 s, exit code 0

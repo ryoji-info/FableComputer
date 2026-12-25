@@ -1,0 +1,6 @@
+﻿2026-12-24 12:32:21 f main [100.0] X = 0.240807
+   no pump                                        gain 0.805 / 0.805   largest speed 0.0013, lowest density 1.305 
+   x 0.9                                          gain 3.098 / 0.645   largest speed 0.3333, lowest density 0.727 
+   x 1.0                                          gain 3.849 / 0.540   largest speed 0.3720, lowest density 0.638 
+   x 1.05                                         gain 3.555 / 0.560   largest speed 0.3842, lowest density 0.580 
+   cells per half 100, steps per period 1456, 24 s

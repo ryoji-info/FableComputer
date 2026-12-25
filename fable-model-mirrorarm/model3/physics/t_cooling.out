@@ -1,0 +1,2 @@
+contact True : mean T by period (bit 0) 675 628 587 551 ; (bit 1) 674 632 595 562 K ; heat left after 4 ps 0.351 / 0.442, that is a time constant of 3.8 / 4.9 ps ; by the cooling time alone 0.670 ; 36 s
+contact False: mean T by period (bit 0) 687 666 646 628 ; (bit 1) 685 661 639 618 K ; heat left after 4 ps 0.641 / 0.622, that is a time constant of 9.0 / 8.4 ps ; by the cooling time alone 0.670 ; 36 s

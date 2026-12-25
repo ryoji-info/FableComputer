@@ -1,0 +1,11 @@
+﻿A85G1036    120 phasors: own read against the stored ones, largest 3.1e-06, rms 1.3e-06; with a third harmonic in the fit 4.4e-04, 1.1e-04; h_s and K at the walls differ by 5.6e-17
+A85G        690 phasors: own read against the stored ones, largest 4.6e-06, rms 1.4e-06; with a third harmonic in the fit 6.3e-04, 2.0e-04; h_s and K at the walls differ by 5.6e-17
+M220M0       90 phasors: own read against the stored ones, largest 2.5e-06, rms 1.0e-06; with a third harmonic in the fit 7.5e-04, 3.7e-04; h_s and K at the walls differ by 5.6e-17
+M220MR       30 phasors: own read against the stored ones, largest 2.5e-06, rms 1.0e-06; with a third harmonic in the fit 7.2e-04, 4.4e-04; h_s and K at the walls differ by 5.6e-17
+MC2G        600 phasors: own read against the stored ones, largest 5.4e-06, rms 1.6e-06; with a third harmonic in the fit 4.5e-04, 1.3e-04; h_s and K at the walls differ by 5.6e-17
+MC2M0        90 phasors: own read against the stored ones, largest 2.3e-06, rms 9.3e-07; with a third harmonic in the fit 6.0e-04, 2.1e-04; h_s and K at the walls differ by 5.6e-17
+MC2MR        30 phasors: own read against the stored ones, largest 2.3e-06, rms 9.3e-07; with a third harmonic in the fit 6.3e-04, 2.7e-04; h_s and K at the walls differ by 5.6e-17
+MC2M        450 phasors: own read against the stored ones, largest 2.6e-06, rms 9.8e-07; with a third harmonic in the fit 6.9e-04, 2.5e-04; h_s and K at the walls differ by 5.6e-17
+QG          150 phasors: own read against the stored ones, largest 2.2e-06, rms 7.0e-07; with a third harmonic in the fit 4.3e-04, 1.4e-04; h_s and K at the walls differ by 5.6e-17
+QM          150 phasors: own read against the stored ones, largest 2.2e-06, rms 7.0e-07; with a third harmonic in the fit 6.8e-04, 2.5e-04; h_s and K at the walls differ by 5.6e-17
+2026-12-24 11:15:54

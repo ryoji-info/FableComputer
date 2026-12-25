@@ -1,0 +1,9 @@
+﻿== A40-G-40 clock 0.255, sigma 15.0 nm, 32 own rows, 128 stored rows, 769 s, 11:50:08
+   read end 38.864: rms per quadrature x 1000, bit 0 / 1: own 5.619 / 5.773, first code 5.923 / 5.729; own over first 0.949 / 1.008
+   read end 42.864: rms per quadrature x 1000, bit 0 / 1: own 5.896 / 5.693, first code 5.595 / 5.695; own over first 1.054 / 1.000
+   read end 46.864: rms per quadrature x 1000, bit 0 / 1: own 6.100 / 5.801, first code 6.050 / 5.808; own over first 1.008 / 0.999
+   read end 50.864: rms per quadrature x 1000, bit 0 / 1: own 6.572 / 6.128, first code 6.197 / 6.138; own over first 1.060 / 0.998
+   read end 54.864: rms per quadrature x 1000, bit 0 / 1: own 6.584 / 6.201, first code 6.302 / 6.099; own over first 1.045 / 1.017
+   lowest density of a row with noise, min median max: own 0.4212 0.4440 0.4572 | first code 0.4251 0.4476 0.4586
+   largest speed of a row with noise, min median max: own 0.3820 0.3916 0.4043 | first code 0.3780 0.3864 0.3994
+   F SUM/CARRY/OR at read end 42.864, own 16 pairs: 24.13 / 24.47 / 24.50, wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} of 256 (chance of F about 4.4 %)

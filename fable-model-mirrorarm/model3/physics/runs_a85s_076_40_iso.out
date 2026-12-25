@@ -1,0 +1,5 @@
+﻿runs_a85s_076_40_iso: A85S, lengths x 0.760, friction 0.40 ps, electrons held at 353 K, collision time 0.083 ps, W 686 nm, dx 4.96 nm, dt 0.0050 ps, dp 0.250 ; strip 45.6 nm, slit 7.6 nm ; 38 s, written 2026-12-24 12:43:13
+   cool 0.00 clock 0.3750 lam 0.000: wall 0.5427 at  134.3 deg, strip mean 0.5389 at  134.2 deg ; T 353 (hottest 353) K ; 31.06 uW ; gate 150.6 mV 0.606 mA ; speed 0.72, density 0.47 to 2.59, even 2 THz 0.092 ; wall by period 0.359 0.528 0.537 0.540 0.541 0.542 0.542 0.542 0.543 0.543
+   cool 0.00 clock 0.3750 lam 1.000: wall 0.4645 at   82.6 deg, strip mean 0.4623 at   82.1 deg ; T 353 (hottest 353) K ; 38.17 uW ; gate 150.6 mV 0.874 mA ; speed 0.50, density 0.46 to 2.69, even 2 THz 0.093 ; wall by period 0.354 0.493 0.468 0.465 0.465 0.465 0.465 0.465 0.465 0.465
+   cool 0.00 clock 0.3750, wall read: wave for unequal bits 0.4454 at 9.4 deg ; by period 0.2244 0.4317 0.4514 0.4488 0.4474 0.4466 0.4461 0.4458 0.4456 0.4454
+   cool 0.00 clock 0.3750, strip read: wave for unequal bits 0.4446 at 9.3 deg ; by period 0.2251 0.4309 0.4505 0.4480 0.4466 0.4458 0.4453 0.4450 0.4448 0.4446

@@ -1,0 +1,34 @@
+with_gpu: second_c2_5 waits for the graphics processor, held by first_c2_run2
+with_gpu: second_c2_5 waits for the graphics processor, held by first_c2_run2
+[18:32:24] Q2-85 part 1, 272 rows: 2 s gone, about 181 s
+[18:33:29]     35 %, 60 s
+[18:34:29]     69 %, 120 s
+[18:35:25]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4170, lowest density 0.3478
+[18:35:26]    stored c2_Q2-85_02.json, 272 rows, SHA-256 7499c590f7401d47635181bde7600a8e5c5a5b8e21da98f66a6aed9a6b39e83c
+[18:35:26] Q2-85 part 1, 272 rows done in 182 s
+[18:35:26] Q2-85 part 1, 272 rows: 184 s gone, about 181 s
+[18:36:27]     34 %, 60 s
+[18:37:27]     69 %, 120 s
+[18:38:24]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 175 s, 0 rows lost; largest speed 0.4156, lowest density 0.3578
+[18:38:24]    stored c2_Q2-85_03.json, 272 rows, SHA-256 5b2501867af30721799a700ad6a7afd13b94e468067a18a3ceb2013e3b894476
+[18:38:24] Q2-85 part 1, 272 rows done in 178 s
+[18:38:25] Q2-85 part 1, 272 rows: 363 s gone, about 181 s
+[18:39:25]     34 %, 60 s
+[18:40:25]     69 %, 120 s
+[18:41:22]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 175 s, 0 rows lost; largest speed 0.4208, lowest density 0.3447
+[18:41:23]    stored c2_Q2-85_04.json, 272 rows, SHA-256 b53b302143f004019872e41f7139155a77839d917a013958c749df545baea3bb
+[18:41:23] Q2-85 part 1, 272 rows done in 178 s
+[18:41:23] Q2-85 part 1, 272 rows: 542 s gone, about 181 s
+[18:42:24]     34 %, 60 s
+[18:43:24]     69 %, 120 s
+[18:44:21]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 175 s, 0 rows lost; largest speed 0.4176, lowest density 0.3410
+[18:44:22]    stored c2_Q2-85_05.json, 272 rows, SHA-256 c561d9fc3c8bf045bf08997f33aec5b17471d460b1dfcff389221b3cacefc105
+[18:44:22] Q2-85 part 1, 272 rows done in 178 s
+[18:44:22] Q2-85 part 1, 200 rows: 720 s gone, about 138 s
+[18:45:23]     46 %, 60 s
+[18:46:23]     91 %, 120 s
+[18:46:36]    A85: 200 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 132 s, 0 rows lost; largest speed 0.4161, lowest density 0.3492
+[18:46:36]    stored c2_Q2-85_06.json, 200 rows, SHA-256 279bdf3810ff580921774a8279185e2a4132637bcef8bd67600cfa13b799537f
+[18:46:36] Q2-85 part 1, 200 rows done in 134 s
+[18:46:37] Q2-40 part 1, 272 rows: 855 s gone, the part needs about 181 s: left for the next job
+with_gpu: second_c2_5 held the graphics processor for 856 s, exit code 0

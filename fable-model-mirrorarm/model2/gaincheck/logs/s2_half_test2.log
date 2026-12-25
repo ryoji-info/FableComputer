@@ -1,0 +1,4 @@
+﻿no filter                          after 3 periods: density 2.8e-14, momentum 3.9e-14, odd wave (relative) 5.2e-13, 2.2e-13
+filter 0.004, fd2 as it is         after 3 periods: density 1.2e-03, momentum 2.8e-03, odd wave (relative) 1.6e-02, 1.4e-02
+filter 0.004, exact mirror image   after 3 periods: density 3.7e-15, momentum 8.3e-15, odd wave (relative) 5.9e-14, 6.3e-14
+96 cells, N 48, 14 + 6 periods, two threads: 36.6 s; rate -0.0034 (with 22 + 10 periods -0.0034)

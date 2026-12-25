@@ -1,0 +1,5 @@
+﻿grid 0: elements (7, 10, 4) degree 5, smallest 3.34, largest 64.0 nm, 18736 steps per period
+223 s
+   0 nm x 1.00        rate  -0.2211 speed 0.348 lowest density 0.58
+   0 nm x 1.10        rate  -0.0939 speed 0.392 lowest density 0.50
+   0 nm x 1.20        rate   0.0211 speed 0.428 lowest density 0.45

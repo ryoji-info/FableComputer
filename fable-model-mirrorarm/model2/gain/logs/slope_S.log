@@ -1,0 +1,27 @@
+12 starts: Si+So, Si+So, Si+So, Si, Si, Si, So, So, So, T, T, T
+w0 round  0,     5 s: Si+So -0.2224 (u 0.361, h 0.99, box 0.040)  Si+So -0.2836 (u 0.354, h 0.77, box 0.040)  Si -0.2854 (u 0.355, h 0.54, box 0.040)  So -0.2229 (u 0.347, h 1.03, box 0.040)  So -0.2807 (u 0.362, h 0.88, box 0.040)  T -0.2454 (u 0.300, h 0.68, box 0.040)
+w1 round  0,     5 s: Si+So -0.2408 (u 0.356, h 0.67, box 0.040)  Si -0.2298 (u 0.358, h 0.93, box 0.040)  Si -0.3675 (u 0.349, h 0.32, box 0.040)  So -0.2450 (u 0.363, h 0.45, box 0.040)  T -0.2406 (u 0.358, h 0.67, box 0.040)  T -0.3034 (u 0.345, h 0.68, box 0.040)
+w1 round  1,    29 s: Si+So -0.2408 (u 0.356, h 0.67, box 0.010)  Si -0.1909 (u 0.362, h 0.93, box 0.020)  Si -0.3678 (u 0.344, h 0.32, box 0.010)  So -0.2252 (u 0.341, h 0.49, box 0.040)  T -0.2060 (u 0.361, h 0.69, box 0.020)  T -0.3034 (u 0.346, h 0.68, box 0.010)
+w0 round  1,    30 s: Si+So -0.1870 (u 0.362, h 0.98, box 0.020)  Si+So -0.2100 (u 0.332, h 0.75, box 0.080)  Si -0.1912 (u 0.333, h 0.71, box 0.080)  So -0.1793 (u 0.362, h 0.99, box 0.020)  So -0.2820 (u 0.358, h 0.88, box 0.020)  T -0.2455 (u 0.300, h 0.68, box 0.010)
+w0 round  2,    54 s: Si+So -0.1870 (u 0.362, h 0.98, box 0.005)  Si+So -0.1966 (u 0.339, h 0.79, box 0.040)  Si -0.1546 (u 0.348, h 0.55, box 0.040)  So -0.1809 (u 0.361, h 0.98, box 0.010)  So -0.2518 (u 0.362, h 0.86, box 0.010)  T -0.2455 (u 0.300, h 0.68, box 0.003)
+w1 round  2,    54 s: Si+So -0.2028 (u 0.361, h 0.67, box 0.010)  Si -0.1785 (u 0.356, h 0.84, box 0.040)  Si -0.3668 (u 0.351, h 0.32, box 0.003)  So -0.1662 (u 0.363, h 0.47, box 0.020)  T -0.2061 (u 0.362, h 0.70, box 0.005)  T -0.2831 (u 0.361, h 0.67, box 0.005)
+w1 round  4,    99 s: Si+So -0.1951 (u 0.360, h 0.64, box 0.005)  Si -0.1524 (u 0.361, h 0.82, box 0.005)  Si -0.3649 (u 0.355, h 0.31, box 0.001)  So -0.1683 (u 0.362, h 0.47, box 0.003)  T -0.2061 (u 0.360, h 0.69, box 0.001)  T -0.2832 (u 0.360, h 0.67, box 0.001)
+w0 round  4,   100 s: Si+So -0.1870 (u 0.362, h 0.98, box 0.001)  Si+So -0.1274 (u 0.360, h 0.65, box 0.040)  Si -0.1267 (u 0.356, h 0.56, box 0.005)  So -0.1785 (u 0.359, h 0.97, box 0.005)  So -0.2651 (u 0.360, h 0.87, box 0.001)  T -0.2402 (u 0.329, h 0.64, box 0.001)
+w1 round  6,   125 s: Si+So -0.1988 (u 0.361, h 0.63, box 0.002)  Si -0.1519 (u 0.360, h 0.82, box 0.003)  Si -0.3649 (u 0.355, h 0.31, box 0.001)  So -0.1683 (u 0.361, h 0.47, box 0.001)  T -0.2061 (u 0.360, h 0.69, box 0.001)  T -0.2832 (u 0.360, h 0.67, box 0.001)
+w0 round  6,   130 s: Si+So -0.1870 (u 0.362, h 0.98, box 0.001)  Si+So -0.1274 (u 0.360, h 0.65, box 0.003)  Si -0.1268 (u 0.356, h 0.56, box 0.001)  So -0.1775 (u 0.358, h 0.99, box 0.003)  So -0.2651 (u 0.360, h 0.87, box 0.001)  T -0.2402 (u 0.329, h 0.64, box 0.001)
+w0 round  8,   142 s: Si+So -0.1870 (u 0.362, h 0.98, box 0.001)  Si+So -0.1274 (u 0.360, h 0.65, box 0.001)  Si -0.1268 (u 0.356, h 0.56, box 0.001)  So -0.1775 (u 0.358, h 0.99, box 0.001)  So -0.2651 (u 0.360, h 0.87, box 0.001)  T -0.2402 (u 0.329, h 0.64, box 0.001)
+w1 round  8,   143 s: Si+So -0.1987 (u 0.360, h 0.63, box 0.001)  Si -0.1514 (u 0.359, h 0.81, box 0.003)  Si -0.3649 (u 0.355, h 0.31, box 0.001)  So -0.1683 (u 0.361, h 0.47, box 0.001)  T -0.2061 (u 0.360, h 0.69, box 0.001)  T -0.2832 (u 0.360, h 0.67, box 0.001)
+w1 round 10,   150 s: Si+So -0.1987 (u 0.360, h 0.63, box 0.001)  Si -0.1514 (u 0.359, h 0.81, box 0.001)  Si -0.3649 (u 0.355, h 0.31, box 0.001)  So -0.1683 (u 0.361, h 0.47, box 0.001)  T -0.2061 (u 0.360, h 0.69, box 0.001)  T -0.2832 (u 0.360, h 0.67, box 0.001)
+Si         -0.1268 per ps, speed 0.356, density 0.56, turn 0.0 deg | stack 77.8/5.0/18.3, half lengths 290/311/23, lev {'T': 0.42}, Si 0.278@0
+Si+So      -0.1274 per ps, speed 0.360, density 0.65, turn 0.0 deg | stack 80.0/5.0/20.7, half lengths 314/278/25, lev {'T': 0.37}, Si 0.199@0 So 0.222@153
+Si         -0.1514 per ps, speed 0.359, density 0.81, turn -0.0 deg | stack 16.8/5.0/120.0, half lengths 302/230/31, lev {'T': 0.64}, Si 0.289@0
+So         -0.1775 per ps, speed 0.358, density 0.99, turn 0.0 deg | stack 15.3/5.0/120.0, half lengths 280/243/39, lev {'T': 0.69}, So 0.800@0
+So         -0.1683 per ps, speed 0.361, density 0.47, turn -0.0 deg | stack 75.2/6.1/95.7, half lengths 309/173/76, lev {'T': -0.12}, So 0.255@0
+Si+So      -0.1987 per ps, speed 0.360, density 0.63, turn 0.0 deg | stack 13.9/5.0/113.3, half lengths 290/217/38, lev {'T': 0.74}, Si 0.538@0 So 0.552@1
+T          -0.2061 per ps, speed 0.360, density 0.69, turn 0.0 deg | stack 13.5/5.0/103.5, half lengths 290/209/39, lev {'T': 0.77}, T 0.226@0
+Si+So      -0.1870 per ps, speed 0.362, density 0.98, turn -0.0 deg | stack 14.3/5.0/112.4, half lengths 303/209/37, lev {'T': 0.77}, Si 0.235@0 So 0.235@182
+T          -0.2402 per ps, speed 0.329, density 0.64, turn 0.0 deg | stack 49.8/7.5/83.4, half lengths 27/128/309, lev {'T': 0.13}, T 0.247@0
+So         -0.2651 per ps, speed 0.360, density 0.87, turn -0.0 deg | stack 74.3/12.1/81.7, half lengths 410/172/115, lev {'T': 0.3}, So 0.195@0
+T          -0.2832 per ps, speed 0.360, density 0.67, turn 0.0 deg | stack 76.1/12.4/76.8, half lengths 418/170/111, lev {'T': 0.29}, T 0.241@0
+Si         -0.3649 per ps, speed 0.355, density 0.31, turn -0.0 deg | stack 42.2/8.4/27.2, half lengths 47/417/79, lev {'T': -0.25}, Si 0.221@0
+153 s

@@ -1,0 +1,3 @@
+﻿E_F over (e n v_F): 72.8 ohm um; perfect contact by arithmetic 0.785 of it = 57.2
+closed cell of twice the length (kin_nl2.py), odd wave:  ['1.032 THz -0.7954 per ps (1.6e-03)', '3.233 THz -1.4046 per ps (2.2e-06)']
+quarter cell with the ideal end, no drift:               ['1.032 THz -0.7952 per ps (1.6e-03)', '3.133 THz -2.1727 per ps (3.2e-06)']  9 s

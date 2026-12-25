@@ -1,0 +1,14 @@
+﻿with_gpu: second_held waits for the graphics processor, held by first_test_a
+[04:30:43] t1_M220: law M, 2 rows on 480 cells (1 blocks per row), m 1751 (needed 1587), 863520 steps, 10 s; lost 0; largest speed 0.3046, lowest density 0.5289
+[04:30:54] t1_MC2: law M, 2 rows on 480 cells (1 blocks per row), m 1751 (needed 1378), 863520 steps, 10 s; lost 0; largest speed 0.3064, lowest density 0.5209
+[04:30:57] t2q_M: law M, 3 rows on 240 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 2 s; lost 0; largest speed 0.0071, lowest density 0.7953
+[04:31:00] t2m_M: law M, 6 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 2 s; lost 0; largest speed 0.0071, lowest density 0.7952
+[04:31:04] t3_M: law M, 12 rows on 240 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 3 s; lost 0; largest speed 0.3576, lowest density 0.5186
+[04:31:06] t4_M: law M, 2 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 2 s; lost 0; largest speed 0.1542, lowest density 0.7286
+[04:31:10] t4f_M: law M, 2 rows on 960 cells (2 blocks per row), m 3083 (needed 3083), 268064 steps, 4 s; lost 0; largest speed 0.1542, lowest density 0.7288
+[04:31:16] t2q_G: law G, 3 rows on 240 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 4 s; lost 0; largest speed 0.0071, lowest density 0.7953
+[04:31:18] t2m_G: law G, 6 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 2 s; lost 0; largest speed 0.0071, lowest density 0.7952
+[04:31:25] t3_G: law G, 12 rows on 240 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 4 s; lost 0; largest speed 0.3367, lowest density 0.4755
+[04:31:28] t4_G: law G, 2 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 152256 steps, 2 s; lost 0; largest speed 0.1706, lowest density 0.7052
+[04:31:33] t4f_G: law G, 2 rows on 960 cells (2 blocks per row), m 3083 (needed 3083), 268064 steps, 5 s; lost 0; largest speed 0.1706, lowest density 0.7053
+with_gpu: second_held held the graphics processor for 66 s, exit code 0

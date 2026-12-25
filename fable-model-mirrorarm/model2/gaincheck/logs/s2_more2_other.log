@@ -1,0 +1,8 @@
+﻿2026-12-24 19:16:31 other 150
+   two voltages x 0             0.733 / 0.733, largest speed 0.002, lowest density 0.852
+   two voltages x 0.95          4.457 / 0.396, largest speed 0.370, lowest density 0.386
+   two voltages x 1             4.898 / 0.372, largest speed 0.411, lowest density 0.358
+   loaded cell, law M, x 0      0.806 / 0.806, largest speed 0.001, lowest density 1.305
+   loaded cell, law M, x 0.8    2.274 / 0.523, largest speed 0.280, lowest density 0.831
+   loaded cell, law M, x 1      3.270 / 0.378, largest speed 0.374, lowest density 0.672
+138 s

@@ -1,0 +1,6 @@
+﻿T4 plan  law G: clock 0.002: odd 0.01143 even 0.000124 R2 0.9474  clock 0.020: odd 0.11247 even 0.011564 R2 0.9142  clock 0.060: odd 0.30685 even 0.066567 R2 0.7070  clock 0.100: odd 0.46014 even 0.121038 R2 0.5717   18 s
+T4 plan  law M: clock 0.002: odd 0.01142 even 0.000279 R2 2.1400  clock 0.020: odd 0.10699 even 0.020347 R2 1.7776  clock 0.060: odd 0.25774 even 0.075148 R2 1.1312  clock 0.100: odd 0.36006 even 0.117596 R2 0.9071   33 s
+T4 nu10  law G: clock 0.002: odd 0.01437 even 0.000271 R2 1.3129  clock 0.020: odd 0.13872 even 0.021681 R2 1.1267  clock 0.060: odd 0.35968 even 0.096811 R2 0.7483  clock 0.100: odd 0.52945 even 0.162837 R2 0.5809   48 s
+T4 nu10  law M: clock 0.002: odd 0.01435 even 0.000590 R2 2.8678  clock 0.020: odd 0.12645 even 0.031038 R2 1.9413  clock 0.060: odd 0.28566 even 0.094995 R2 1.1642  clock 0.100: odd 0.39439 even 0.143706 R2 0.9239   60 s
+T4 hyd   law G: clock 0.002: odd 0.01160 even 0.000062 R2 0.4619  clock 0.020: odd 0.11551 even 0.006150 R2 0.4609  clock 0.060: odd 0.33313 even 0.048920 R2 0.4408  clock 0.100: odd 0.51789 even 0.103186 R2 0.3847   79 s
+T4 hyd   law M: clock 0.002: odd 0.01161 even 0.000139 R2 1.0355  clock 0.020: odd 0.11569 even 0.014671 R2 1.0961  clock 0.060: odd 0.30306 even 0.080778 R2 0.8795  clock 0.100: odd 0.43179 even 0.137928 R2 0.7398   100 s

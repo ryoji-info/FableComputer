@@ -1,0 +1,81 @@
+﻿other reading: contact\second2\result_second.json SHA-256 7019c407c9f8e46525dbce2e28244751561d33f747aebc618d6b3f28b926ceea read 2026-12-23 15:52:32
+top keys, other: {'code': 'second', 'made_by': 'driver', 'written': '2026-12-23 15:41:56', 'row_files': 'list of 11', 'sets': 'list of 14'}
+
+compared: {'texts': 107, 'whole numbers': 782, 'other numbers': 1321, 'truth values or null': 77}
+
+whole numbers, truth values, null that differ: 0
+texts that differ: 8
+   made_by                                                     
+        mine  'recount'
+        other 'driver'
+   sets/N_0/clocks/clock 0.140/why_not                         
+        mine  'largest fluid speed of the thermal tuning rows 0.4057, limit 0.386'
+        other 'fluid speed 0.4057 above 0.386'
+   sets/D_0/chosen_note                                        
+        mine  'at the end of the list'
+        other ''
+   sets/N_20/clocks/clock 0.260/why_not                        
+        mine  'largest fluid speed of the thermal tuning rows 0.4614, limit 0.386'
+        other 'fluid speed 0.4614 above 0.386'
+   sets/N_20/clocks/clock 0.320/why_not                        
+        mine  'largest fluid speed of the thermal tuning rows 0.5550, limit 0.386'
+        other 'fluid speed 0.5550 above 0.386'
+   sets/N_20/clocks/clock 0.400/why_not                        
+        mine  'largest fluid speed of the thermal tuning rows 0.6936, limit 0.386'
+        other 'fluid speed 0.6936 above 0.386'
+   sets/N_57.2/clocks/clock 0.400/why_not                      
+        mine  'largest fluid speed of the thermal tuning rows 0.4299, limit 0.386'
+        other 'fluid speed 0.4299 above 0.386'
+   sets/N_57.2_ruleA/clocks/clock 0.400/why_not                
+        mine  'largest fluid speed of the thermal tuning rows 0.4176, limit 0.386'
+        other 'fluid speed 0.4176 above 0.386'
+in mine only: 0
+in the other only (field, how often):
+   sets/clocks/spread                                 63
+   sets/clocks/lowest_right                           63
+   sets/clocks/speed_thermal_x0                       63
+   sets/clocks/density_min                            63
+   sets/clocks/failed                                 63
+   sets/clocks/axes                                   63
+   sets/test/spread                                   38
+   sets/test/speed_x0                                 38
+   sets/test/density_min                              38
+   sets/test/wrong_slots                              38
+   sets/test/failed                                   38
+   sets/set                                           14
+   sets/J                                             14
+   sets/chosen_is_last_of_list                        14
+   written                                            1
+   row_files                                          1
+
+other numbers, per field: how many, how many differ by more than 1e-12, largest difference (place, mine, other), largest relative difference
+   sets/R_bit0                    14    0   0.000e+00  at sets/N_65_law0.5/R_bit0                        72.672209  72.672209   relative 0.00e+00
+   sets/R_bit1                    14    0   0.000e+00  at sets/N_65_law0.5/R_bit1                        54.935027  54.935027   relative 0.00e+00
+   sets/A_n                       14    0   0.000e+00  at sets/N_65_law0.5/A_n                           0.009966  0.009966   relative 0.00e+00
+   sets/clocks/clock              63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/clock      0.4  0.4   relative 0.00e+00
+   sets/clocks/read_end           63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/read_end   38.864  38.864   relative 0.00e+00
+   sets/clocks/size0              63   63   3.730e-04  at sets/N_20/clocks/clock 0.400/size0             0.80231742  0.80194446   relative 4.65e-04
+   sets/clocks/size1              63   63   5.093e-04  at sets/N_20/clocks/clock 0.400/size1             0.84751248  0.84802174   relative 6.01e-04
+   sets/clocks/angle_deg          63   63   2.590e-02  at sets/N_20/clocks/clock 0.400/angle_deg         12.888944  12.863042   relative 2.57e-03
+   sets/clocks/wave_unequal       63   63   3.742e-04  at sets/N_20/clocks/clock 0.320/wave_unequal      0.18618259  0.18655679   relative 2.01e-03
+   sets/clocks/margin/SUM         63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/margin/SUM 0.063815347  0.063815347   relative 0.00e+00
+   sets/clocks/margin/CARRY       63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/margin/CARRY 0.063244086  0.063244086   relative 0.00e+00
+   sets/clocks/margin/OR          63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/margin/OR  0.063525053  0.063525053   relative 0.00e+00
+   sets/clocks/F/SUM              63    0   1.776e-15  at sets/N_57.2_ruleA/clocks/clock 0.400/F/SUM     11.392146  11.392146   relative 2.19e-16
+   sets/clocks/F/CARRY            63    0   1.776e-15  at sets/N_20/clocks/clock 0.320/F/CARRY           11.056951  11.056951   relative 2.24e-16
+   sets/clocks/F/OR               63    0   1.776e-15  at sets/N_20/clocks/clock 0.400/F/OR              11.193929  11.193929   relative 2.58e-16
+   sets/clocks/speed_thermal      63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/speed_thermal 0.3679103  0.3679103   relative 0.00e+00
+   sets/clocks/speed_noise_free   63    0   0.000e+00  at sets/N_65_law0.5/clocks/clock 0.400/speed_noise_free 0.35012767  0.35012767   relative 0.00e+00
+   sets/clocks/slowest_wave       63   63   2.195e-07  at sets/D_65_law0.5/clocks/clock 0.260/slowest_wave 0.50782244  0.50782266   relative 4.32e-07
+   sets/chosen_clock              14    0   0.000e+00  at sets/N_65_law0.5/chosen_clock                  0.4  0.4   relative 0.00e+00
+   sets/test/A_n                  38    0   0.000e+00  at sets/N_65_law0.5/test/noise 2 x/A_n            0.019932  0.019932   relative 0.00e+00
+   sets/test/lowest_right/SUM     38    0   1.980e-16  at sets/N_200/test/noise 2 x/lowest_right/SUM     0.0019268619  0.0019268619   relative 1.03e-13
+   sets/test/lowest_right/CARRY   38    0   0.000e+00  at sets/N_65_law0.5/test/noise 2 x/lowest_right/CARRY 0.056379966  0.056379966   relative 0.00e+00
+   sets/test/lowest_right/OR      38    0   0.000e+00  at sets/N_65_law0.5/test/noise 2 x/lowest_right/OR 0.092522123  0.092522123   relative 0.00e+00
+   sets/test/F/SUM                38    0   1.776e-15  at sets/N_150/test/noise 0.25 x/F/SUM             8.5771191  8.5771191   relative 2.46e-16
+   sets/test/F/CARRY              38    0   1.776e-15  at sets/D_0/test/noise 1 x/F/CARRY                12.055846  12.055846   relative 3.41e-16
+   sets/test/F/OR                 38    0   3.553e-15  at sets/D_0/test/noise 1 x/F/OR                   12.033266  12.033266   relative 2.95e-16
+   sets/test/speed                38    0   0.000e+00  at sets/N_65_law0.5/test/noise 2 x/speed          0.39801475  0.39801475   relative 0.00e+00
+   sets/R                          3    0   0.000e+00  at sets/N_57.2_ruleA/R                            57.2  57.2   relative 0.00e+00
+   sets/test/noise_scale          10    0   0.000e+00  at sets/N_200/test/noise 0.5 x/noise_scale        0.5  0.5   relative 0.00e+00
+   sets/law                        3    0   0.000e+00  at sets/N_65_law0.5/law                           0.5  0.5   relative 0.00e+00

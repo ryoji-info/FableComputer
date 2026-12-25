@@ -1,0 +1,4 @@
+﻿no contact, L 300 nm, d 10 nm, 32 angles: 2-D 1.4842+3.7262i, 1-D kinetic 1.4749+3.7256i, difference 0.23 % ; uniform over the width to 2.2e-16   29 s
+no contact, L 300 nm, d 5 nm, 48 angles: 2-D 1.4847+3.7270i, 1-D kinetic 1.4749+3.7256i, difference 0.25 % ; uniform over the width to 4.4e-16   207 s
+contact along the whole length, d 10 nm, 32 angles: 2-D 0.5562+1.7796i (largest over mean across the width 1.10), 1-D with the strip's X 0.1758+1.7375i ; X that matches -0.352+0.338i (strip 0.317-0.031i)   234 s
+contact along the whole length, d 5 nm, 48 angles: 2-D 0.5561+1.7797i (largest over mean across the width 1.10), 1-D with the strip's X 0.1758+1.7375i ; X that matches -0.352+0.338i (strip 0.317-0.031i)   419 s

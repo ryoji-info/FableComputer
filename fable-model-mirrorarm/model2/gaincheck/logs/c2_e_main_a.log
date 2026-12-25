@@ -1,0 +1,6 @@
+﻿2026-12-24 12:32:52 e main [5.0, 4.0, 4.0, 2.0] X = 0.240807
+   no pump                                        gain 0.807 / 0.807   largest speed 0.0013 at 0 nm, t 10.6, lowest density 1.305 
+   x 0.9                                          gain 2.679 / 0.630   largest speed 0.3294 at -350 nm, t 37.2, lowest density 0.737 
+   x 1.0                                          gain 3.294 / 0.536   largest speed 0.3774 at -156 nm, t 37.0, lowest density 0.653 
+   x 1.05                                         gain 3.105 / 0.542   largest speed 0.3897 at 121 nm, t 18.7, lowest density 0.585 
+   points 120, steps per period 2992, 314 s

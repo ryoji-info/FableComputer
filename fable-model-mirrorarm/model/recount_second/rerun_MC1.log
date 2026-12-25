@@ -1,0 +1,27 @@
+﻿K of the time step (driver's kwide.py): (0.5, 2.0, 8.389213855708455e-06)
+MC1: 13 rows on 480 cells, m needed 1421
+[20:34:55]      0 %, 0 s
+[20:35:18]     10 %, 23 s
+[20:35:42]     20 %, 48 s
+[20:36:09]     30 %, 75 s
+[20:36:36]     40 %, 102 s
+[20:37:02]     50 %, 127 s
+[20:37:24]     60 %, 149 s
+[20:37:43]     70 %, 169 s
+[20:38:00]     80 %, 186 s
+[20:38:20]     90 %, 206 s
+[20:38:48]    100 %, 233 s
+   ('MC1', 'tune', 0, 0.14, 0, 'A')                 15 phasors compared, largest difference 4.4e-13; failed at None (stored None)
+   ('MC1', 'tune', 0, 0.14, 0, 'B')                 15 phasors compared, largest difference 2.4e-03; failed at None (stored None)
+   ('MC1', 'tune', 1, 0.14, 3, 'A')                 15 phasors compared, largest difference 4.3e-13; failed at None (stored None)
+   ('MC1', 'test', 1, 0.14, 17, 'B')                15 phasors compared, largest difference 6.6e-04; failed at None (stored None)
+   ('MC1', 'test', 2, 0.14, 40, 'A')                 0 phasors compared, largest difference -; failed at 5.5413 (stored 5.5413)
+   ('MC1', 'test', 2, 0.14, 41, 'B')                 0 phasors compared, largest difference -; failed at 2.9923 (stored 2.9923)
+   ('MC1', 'tune', 0, 0.155, 0, 'B')                15 phasors compared, largest difference 2.6e-03; failed at None (stored None)
+   ('MC1', 'tune', 1, 0.155, 5, 'A')                15 phasors compared, largest difference 4.1e-13; failed at None (stored None)
+   other cell MC1        0.140 arm B with {'form': 'P'}                                               : distance from the stored noise-free row in slots 0, 1 (bit 0), 2 (bit 1): 0.0082 0.0082 0.0204
+   other cell MC1        0.140 arm B with {'contact': 'none'}                                         : distance from the stored noise-free row in slots 0, 1 (bit 0), 2 (bit 1): 0.0161 0.0161 0.3362
+   other cell MC1        0.140 arm B with {'electrodes': {'TR': 1.0}}                                 : distance from the stored noise-free row in slots 0, 1 (bit 0), 2 (bit 1): 0.1227 0.1227 0.1593
+   other cell MC1        0.140 arm B with {'electrodes': {'TL': -1.0, 'TR': 1.0, 'SoL': -1.0, 'SoR': 1.0}}: distance from the stored noise-free row in slots 0, 1 (bit 0), 2 (bit 1): 0.1074 0.1075 0.1042
+   other cell MC1        0.140 arm B with {'levels': {'Si': [-0.5, -0.5, 1.0]}}                       : distance from the stored noise-free row in slots 0, 1 (bit 0), 2 (bit 1): 0.0249 0.0248 0.0104
+236 s

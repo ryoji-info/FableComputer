@@ -1,0 +1,2 @@
+﻿second program, run B, x 0.9, 332 cells, 2400 steps, filter 0.002: largest change of the density from cell to cell 0.2789 (times cells / 332: 0.2789), at |x| = 551 nm; repeats within 1.1e-13; 53 s
+second program, run B, x 1.0, 332 cells, 2400 steps, filter 0.002: largest change of the density from cell to cell 0.3869 (times cells / 332: 0.3869), at |x| = 27 nm; repeats within 6.3e-11; 53 s

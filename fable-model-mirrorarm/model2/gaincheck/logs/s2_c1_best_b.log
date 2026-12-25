@@ -1,0 +1,9 @@
+﻿2026-12-24 17:49:45 best degree 5 elements (9, 12, 2), settling 24 periods, Arnoldi 6
+   best cell x 0.00, 0.85 ps                            rate  -0.6695 per ps, turn    42.7, speed 0.0000 (run 0.0000), density 0.969, drift 2e+00, residual 3e-05 
+   best cell x 0.95, 0.85 ps                            rate  -0.0518 per ps, turn     0.0, speed 0.3573 (run 0.3968), density 0.326, drift 6e-08, residual 1e-10 
+   best cell x 1.00, 0.85 ps                            rate  -0.0190 per ps, turn     0.0, speed 0.3653 (run 0.4289), density 0.313, drift 1e-08, residual 2e-10 
+   best cell x 1.00, 0.86 ps                            rate  -0.0101 per ps, turn     0.0, speed 0.3657 (run 0.4252), density 0.312, drift 2e-08, residual 4e-10 
+   best cell x 1.00, 1.00 ps                            rate      nan per ps, turn     nan, speed 0.4290 (run 0.0000), density 0.969, drift nan, residual nan DEAD
+   best cell x 1.00, 0.60 ps                            rate  -0.3279 per ps, turn     0.0, speed 0.3385 (run 0.3661), density 0.367, drift 1e-10, residual 5e-12 
+   best cell x 1.00, 0.40 ps                            rate  -0.8998 per ps, turn     0.0, speed 0.2954 (run 0.3009), density 0.461, drift 3e-14, residual 6e-11 
+   steps per period 5984, points 276, 236 s

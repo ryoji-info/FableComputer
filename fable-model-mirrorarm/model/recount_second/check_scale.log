@@ -1,0 +1,54 @@
+﻿   M220    x 1  :  208 rows, noise of a complete row over scale: 1.003 +- 0.074, smallest 0.82, largest 1.21
+   M220    x 2  :  106 rows, noise of a complete row over scale: 1.006 +- 0.074, smallest 0.87, largest 1.16; 71 rows that failed: 0.66 to 1.33
+   M50     x 1  :  208 rows, noise of a complete row over scale: 0.998 +- 0.075, smallest 0.80, largest 1.21
+   M50     x 2  :  128 rows, noise of a complete row over scale: 1.025 +- 0.080, smallest 0.83, largest 1.27; 11 rows that failed: 0.78 to 1.26
+   MC1     x 1  :  208 rows, noise of a complete row over scale: 0.991 +- 0.071, smallest 0.81, largest 1.16
+   MC2     x 1  :  208 rows, noise of a complete row over scale: 0.997 +- 0.073, smallest 0.80, largest 1.21
+   MC2     x 2  :  121 rows, noise of a complete row over scale: 1.014 +- 0.067, smallest 0.85, largest 1.17; 15 rows that failed: 0.77 to 1.32
+   QB0     x 1  :  144 rows, noise of a complete row over scale: 0.999 +- 0.066, smallest 0.86, largest 1.16
+   QB0     x 2  :  126 rows, noise of a complete row over scale: 1.029 +- 0.075, smallest 0.84, largest 1.22; 42 rows that failed: 0.79 to 1.26
+   QB0p    x 1  :  144 rows, noise of a complete row over scale: 1.007 +- 0.082, smallest 0.83, largest 1.31
+   QB0p    x 2  :  126 rows, noise of a complete row over scale: 1.042 +- 0.081, smallest 0.86, largest 1.28; 18 rows that failed: 0.75 to 1.23
+   QB150   x 0.5:  128 rows, noise of a complete row over scale: 0.999 +- 0.072, smallest 0.84, largest 1.20
+   QB150   x 1  :  144 rows, noise of a complete row over scale: 0.995 +- 0.068, smallest 0.84, largest 1.16
+   QB150   x 2  :  128 rows, noise of a complete row over scale: 0.994 +- 0.066, smallest 0.81, largest 1.14; 1 rows that failed: 0.95 to 0.95
+   QB150p  x 0.5:  128 rows, noise of a complete row over scale: 0.995 +- 0.072, smallest 0.79, largest 1.15
+   QB150p  x 1  :  144 rows, noise of a complete row over scale: 0.992 +- 0.068, smallest 0.83, largest 1.17
+   QB150p  x 2  :  128 rows, noise of a complete row over scale: 0.998 +- 0.074, smallest 0.79, largest 1.16
+   QV150   x 0.5:  128 rows, noise of a complete row over scale: 1.006 +- 0.063, smallest 0.82, largest 1.18
+   QV150   x 1  :  144 rows, noise of a complete row over scale: 0.993 +- 0.064, smallest 0.82, largest 1.14
+   QV150   x 2  :  127 rows, noise of a complete row over scale: 1.016 +- 0.073, smallest 0.82, largest 1.20; 1 rows that failed: 0.96 to 0.96
+   QV150p  x 0.5:  128 rows, noise of a complete row over scale: 1.003 +- 0.069, smallest 0.86, largest 1.17
+   QV150p  x 1  :  144 rows, noise of a complete row over scale: 1.006 +- 0.067, smallest 0.85, largest 1.18
+   QV150p  x 2  :  128 rows, noise of a complete row over scale: 1.006 +- 0.075, smallest 0.83, largest 1.20
+ok      every complete row has the noise of its label: noise of a row over that of its label: 0.79 to 1.31; a row with half or twice the noise would show 0.5 or 2
+form, contact and electrodes in the rows with noise (batch means, arm A, slots 1 to 3)
+   M50     x 1   on the way to 'M0 c220 P': t = +0.081 +- 0.028
+   M50     x 1   on the way to 'M0 c220 V': t = +0.094 +- 0.055
+   M50     x 1   on the way to 'M0 c50 P': t = +0.214 +- 0.051
+   M50     x 1   on the way to 'M0 none P': t = +0.035 +- 0.017
+   M50     x 1   on the way to 'M0 none V': t = +0.025 +- 0.019
+   M220    x 1   on the way to 'M0 c220 P': t = +0.345 +- 0.044
+   M220    x 1   on the way to 'M0 c50 P': t = +0.777 +- 0.093
+   M220    x 1   on the way to 'M0 c50 V': t = -0.630 +- 0.086
+   M220    x 1   on the way to 'M0 none P': t = +0.016 +- 0.010
+   M220    x 1   on the way to 'M0 none V': t = +0.004 +- 0.010
+   QB150   x 1   on the way to 'quarter 150 V density': t = -0.031 +- 0.037
+   QB150   x 1   on the way to 'quarter 150 V pressure': t = -0.025 +- 0.039
+   QB150   x 0.5 on the way to 'quarter 150 V density': t = +0.015 +- 0.021
+   QB150   x 0.5 on the way to 'quarter 150 V pressure': t = +0.020 +- 0.023
+   QB150p  x 1   on the way to 'quarter 150 V density': t = -0.055 +- 0.037
+   QB150p  x 1   on the way to 'quarter 150 V pressure': t = -0.056 +- 0.041
+   QB150p  x 0.5 on the way to 'quarter 150 V density': t = -0.002 +- 0.017
+   QB150p  x 0.5 on the way to 'quarter 150 V pressure': t = +0.001 +- 0.018
+   QV150   x 1   on the way to 'quarter 150 P density': t = +0.011 +- 0.042
+   QV150   x 1   on the way to 'quarter 150 P pressure': t = +0.024 +- 0.038
+   QV150   x 0.5 on the way to 'quarter 150 P density': t = +0.030 +- 0.021
+   QV150   x 0.5 on the way to 'quarter 150 P pressure': t = +0.034 +- 0.018
+   QV150p  x 1   on the way to 'quarter 150 P density': t = +0.010 +- 0.043
+   QV150p  x 1   on the way to 'quarter 150 P pressure': t = +0.030 +- 0.039
+   QV150p  x 0.5 on the way to 'quarter 150 P density': t = -0.009 +- 0.023
+   QV150p  x 0.5 on the way to 'quarter 150 P pressure': t = -0.002 +- 0.021
+   In M50 and M220 this cannot decide: the noise itself moves the mean wave by 0.002 to 0.003 (noise.log, part 1), forms P and V differ there by 0.005 only.  First run: check_scale_v1.log, failed.  Proof there: rerun.py.
+ok      rows with noise of the quarter-cell sets at 150 ohm um ran the form of their label: 16 comparisons of batch means with the held states of other forms and contacts: t between -0.06 and 0.03 (0 = own, 1 = the other); t = 1 is at least 23.1 standard deviations away
+2 tests, 0 failed

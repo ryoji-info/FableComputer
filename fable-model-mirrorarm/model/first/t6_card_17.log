@@ -1,0 +1,9 @@
+======== 2026-12-23 18:57:19   t6_card_against_processor.py card 17
+quarter: 8 rows of 17 slots, processor 1074 s, card 3.02 s; same failed rows: True (0); largest distances: Zr 8.9e-16, Zl 4.5e-16, Zc 7.1e-16, umax 1.4e-15, umean 3.3e-16, hmin 1.4e-15; charge in 0.0e+00
+   per row, output phasors: q0 8.9e-16 q1 7.4e-16 q2 4.0e-16 q3 5.6e-16 q4 4.0e-16 q5 4.3e-16 q6 6.2e-16 q7 7.1e-16
+   largest speed, node by node [0.346  0.4145 0.2801 0.2749 0.385  0.3087 0.1928 0.3656] mean over 32 steps [0.3445 0.3745 0.2317 0.2299 0.2899 0.264  0.1919 0.344 ] lowest density [0.517 0.384 0.535 0.533 0.377 0.531 0.661 0.47 ]
+mirror: 8 rows of 17 slots, processor 482 s, card 1.83 s; same failed rows: True (0); largest distances: Zr 3.3e-15, Zl 3.4e-15, Zc 9.6e-16, umax 1.5e-14, umean 7.2e-16, hmin 1.3e-15; charge in 1.4e-14
+   per row, output phasors: m0 3.1e-15 m1 3.3e-15 m2 7.9e-16 m3 5.1e-16 m4 5.7e-16 m5 7.4e-16 m6 5.0e-16 m7 8.6e-16
+   largest speed, node by node [0.3267 0.4061 0.4096 0.5187 0.7122 0.5875 0.2337 0.2083] mean over 32 steps [0.3025 0.3585 0.3666 0.4438 0.4809 0.5345 0.2325 0.1888] lowest density [0.353 0.183 0.323 0.281 0.182 0.124 0.611 0.583]
+test 6 (17 slots): passed
+======== exit code 0, 9 s

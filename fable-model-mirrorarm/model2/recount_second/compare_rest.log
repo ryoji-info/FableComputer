@@ -1,0 +1,20 @@
+﻿held states of B1 (34 entries of the driver): 236 numbers, largest difference 1.4e-14, 0 differ
+     held states in the recount: 32; law G with 150 ohm um: N 0.01274, D 0.00696 = 1/26.0 and 1/46.2 of the ideal end's 0.3308, 0.3211
+bridge runs, table in REPORT.md (8 lines; differences in units of the last digit printed, 0.5 = rounding): 80 numbers, largest difference 5.0e-01, 0 differ
+rows of stage A with the read Z_plan: 172 numbers, largest difference 3.4e-01, 6 differ
+      MC2-G-85 0.19 1  F SUM 23.35359546114202 23.144892242487554
+      MC2-G-85 0.19 1  F CARRY 22.42975917350139 22.734615802659857
+      MC2-G-85 0.19 1  F OR 22.494509239968913 22.79191319489988
+      MC2-G-85 0.19 2  F SUM 11.420726202926769 11.08082601379125
+      MC2-G-85 0.19 2  F CARRY 11.053670102157671 11.154620530585255
+      MC2-G-85 0.19 2  F OR 11.085579757017912 11.182733196898923
+     M220-M-85, read Z_part6, clock 0.14, noise x 2 : 1 wrong CARRY at (pair, slot) [(43, 14)]; driver 1
+rows of stage A with the read Z_part6: 172 numbers, largest difference 5.6e-01, 6 differ
+      M220-G-85 0.14 1  F SUM 13.519715179318874 13.421125067353252
+      M220-G-85 0.14 1  F CARRY 13.295687340993332 12.78465303774241
+      M220-G-85 0.14 1  F OR 13.310470040942153 12.747284881508554
+      M220-G-85 0.14 2  F SUM 6.87632191187463 6.856853612217481
+      M220-G-85 0.14 2  F CARRY 6.602829287622551 6.588802160100731
+      M220-G-85 0.14 2  F OR 6.615017180390261 6.56954380496307
+176 whole numbers among them
+2026-12-24 09:23:10

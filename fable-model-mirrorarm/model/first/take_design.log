@@ -1,0 +1,5 @@
+﻿MC1 bit 0: 230 cells of 3.609 nm; rest density at x = 0, middle of the gap, end: [0.5 1.  2. ]; K there [0.6013 0.4309 0.224 ]; charge at rest 1.39124; largest wave speed 0.686, times dt/dx 0.554
+MC1 bit 1: 230 cells of 3.609 nm; rest density at x = 0, middle of the gap, end: [2.  1.  1.1]; K there [0.224  0.4309 0.3375]; charge at rest 2.36892; largest wave speed 0.692, times dt/dx 0.559
+MC2 bit 0: 230 cells of 3.609 nm; rest density at x = 0, middle of the gap, end: [0.7 1.  1.5]; K there [0.4674 0.4309 0.272 ]; charge at rest 1.37424; largest wave speed 0.672, times dt/dx 0.543
+MC2 bit 1: 230 cells of 3.609 nm; rest density at x = 0, middle of the gap, end: [1.5  1.   1.05]; K there [0.272  0.4309 0.3487]; charge at rest 1.90730; largest wave speed 0.675, times dt/dx 0.545
+written: ['MC1', 'MC2']

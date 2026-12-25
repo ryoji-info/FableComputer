@@ -1,0 +1,5 @@
+1. no coupling, plate capacitor: against ghalf.py's own load after 3 periods: fields differ by 0.0e+00 0.0e+00 0.0e+00 1.9e-16 3.3e-16 4.2e-17 (sizes 1.70 0.08 0.13 0.19 0.30 0.04) | 8 s
+   first program: start Si -0.0675, 194 s
+   first program: start Si, no pump -0.3578, 346 s
+   first program: start T -0.3480, 517 s
+   first program: loaded cell, zeta 1 -0.1488, 1000 s

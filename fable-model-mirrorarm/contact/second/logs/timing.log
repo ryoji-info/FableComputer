@@ -1,0 +1,21 @@
+﻿with_gpu: second_timing waits for the graphics processor, held by second_t2
+with_gpu: second_timing waits for the graphics processor, held by second_t1_held
+with_gpu: second_timing waits for the graphics processor, held by first_b2
+with_gpu: second_timing waits for the graphics processor, held by second_rest_t6
+with_gpu: second_timing waits for the graphics processor, held by second_rest_t6
+with_gpu: second_timing waits for the graphics processor, held by second_tune_01
+with_gpu: second_timing waits for the graphics processor, held by second_test_01
+with_gpu: second_timing waits for the graphics processor, held by first_small
+fast         16 rows: 0.410 ms per step over 6400 steps; 17 slots 354 s = 5.9 min, 22.10 s per row; setting up 0.3 s; memory 2 MB
+fast         64 rows: 0.416 ms per step over 6400 steps; 17 slots 359 s = 6.0 min, 5.61 s per row; setting up 0.2 s; memory 6 MB
+fast        128 rows: 0.464 ms per step over 6400 steps; 17 slots 400 s = 6.7 min, 3.13 s per row; setting up 0.3 s; memory 13 MB
+fast        256 rows: 0.553 ms per step over 6400 steps; 17 slots 478 s = 8.0 min, 1.87 s per row; setting up 0.6 s; memory 26 MB
+fast        384 rows: 0.677 ms per step over 6400 steps; 17 slots 584 s = 9.7 min, 1.52 s per row; setting up 0.9 s; memory 39 MB
+fast        512 rows: 0.786 ms per step over 6400 steps; 17 slots 679 s = 11.3 min, 1.33 s per row; setting up 1.1 s; memory 52 MB
+fast        768 rows: 1.068 ms per step over 6400 steps; 17 slots 923 s = 15.4 min, 1.20 s per row; setting up 1.5 s; memory 79 MB
+fast       1024 rows: 1.419 ms per step over 6400 steps; 17 slots 1226 s = 20.4 min, 1.20 s per row; setting up 2.1 s; memory 104 MB
+fast       1536 rows: 2.117 ms per step over 6400 steps; 17 slots 1828 s = 30.5 min, 1.19 s per row; setting up 3.2 s; memory 157 MB
+reference    16 rows: 0.996 ms per step over 6400 steps; 17 slots 860 s = 14.3 min, 53.74 s per row; setting up 0.1 s; memory 2 MB
+reference   128 rows: 1.122 ms per step over 6400 steps; 17 slots 969 s = 16.1 min, 7.57 s per row; setting up 0.4 s; memory 13 MB
+reference   512 rows: 1.974 ms per step over 6400 steps; 17 slots 1705 s = 28.4 min, 3.33 s per row; setting up 1.2 s; memory 54 MB
+with_gpu: second_timing held the graphics processor for 348 s, exit code 0

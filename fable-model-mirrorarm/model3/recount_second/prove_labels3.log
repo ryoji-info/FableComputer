@@ -1,0 +1,124 @@
+﻿2026-12-24 20:03:16 12644 rows
+labels with noise-free whole-bit rows: ['A85 W1.0000 0.40ps 0.255', 'A85 W1.0000 0.85ps 0.185', 'A85S W1.0000 0.40ps 0.338', 'A85S W1.0000 0.40ps 0.375', 'A85S W1.0000 0.40ps 0.380', 'A85S W1.0000 0.85ps 0.236', 'A85S W1.0000 0.85ps 0.260', 'A85S W1.0000 0.85ps 0.267'] ; largest deviation of one slot from the mean of its (bit now, bit before): 0.00124
+labels with a table: ['A85S W1.2088 0.85ps 0.260', 'A85S W0.7912 0.85ps 0.260', 'A85S W1.2088 0.40ps 0.375', 'A85S W0.7912 0.40ps 0.375', 'A85 W1.0000 0.85ps 0.185', 'A85 W1.2088 0.85ps 0.185', 'A85 W0.7912 0.85ps 0.185', 'A85 W1.0000 0.40ps 0.255', 'A85 W1.2088 0.40ps 0.255', 'A85 W0.7912 0.40ps 0.255']
+noise-free analogue rows (levels change in every slot) against the held curve of their label: largest difference 0.00269
+noise-free rows: 744, own label nearest in 744
+   ACC   closest call: next label A85 W1.2088 0.85ps 0.185 is 9.3 times as far (0.00517 against 0.00056)
+   G3    closest call: next label A85 W1.2088 0.40ps 0.255 is 16.0 times as far (0.00339 against 0.00021)
+   G7    closest call: next label A85 W1.2088 0.40ps 0.255 is 15.5 times as far (0.00333 against 0.00022)
+   HS    closest call: next label A85S W1.2088 0.40ps 0.375 is 11.4 times as far (0.00275 against 0.00024)
+   Q1    closest call: next label A85 W1.2088 0.40ps 0.255 is 6.4 times as far (0.00346 against 0.00054)
+   Q2    closest call: next label A85 W1.0000 0.40ps 0.255 is 3.5 times as far (0.00369 against 0.00105)
+   Q3    closest call: next label A85 W1.0000 0.40ps 0.255 is 3.5 times as far (0.00386 against 0.00111)
+   Q3G   closest call: next label A85 W1.0000 0.40ps 0.255 is 3.8 times as far (0.00374 against 0.00098)
+   Q3S   closest call: next label A85S W0.7912 0.40ps 0.375 is 6.3 times as far (0.00692 against 0.00109)
+   SER   closest call: next label A85 W1.2088 0.85ps 0.185 is 15.0 times as far (0.00527 against 0.00035)
+   ref   closest call: next label A85S W1.2088 0.40ps 0.375 is 11.8 times as far (0.00280 against 0.00024)
+   zero  closest call: next label A85 W1.2088 0.85ps 0.185 is 7.5 times as far (0.00567 against 0.00075)
+
+A. rows with noise: difference of the squared distances, in units of the noise (log-likelihood ratio), own label against each other label
+  ACC-40  x1 A85 W1.0000 0.40ps 0.255     rows  216, own label nearest in  188; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios      1133 (expected       898)
+  ACC-40  x2 A85 W1.0000 0.40ps 0.255     rows  200, own label nearest in  116; weakest rival over the whole batch: A85 W0.7912 0.40ps 0.255     sum of the log ratios       242 (expected       483)
+  ACC-85  x1 A85 W1.0000 0.85ps 0.185     rows  216, own label nearest in  214; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      3092 (expected      2565)
+  ACC-85  x2 A85 W1.0000 0.85ps 0.185     rows  200, own label nearest in  162; weakest rival over the whole batch: A85 W0.7912 0.85ps 0.185     sum of the log ratios       714 (expected      1314)
+  G3-40   x1 A85 W1.0000 0.40ps 0.255     rows  408, own label nearest in  336; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios      1256 (expected      1069)
+  G3-40   x2 A85 W1.0000 0.40ps 0.255     rows  384, own label nearest in  190; weakest rival over the whole batch: A85 W0.7912 0.40ps 0.255     sum of the log ratios       228 (expected       543)
+  G3-85   x1 A85 W1.0000 0.85ps 0.185     rows  408, own label nearest in  399; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      3383 (expected      2877)
+  G3-85   x2 A85 W1.0000 0.85ps 0.185     rows  384, own label nearest in  273; weakest rival over the whole batch: A85 W0.7912 0.85ps 0.185     sum of the log ratios       688 (expected      1435)
+  G7-40   x1 A85 W1.0000 0.40ps 0.255     rows  504, own label nearest in  414; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios      1624 (expected      1325)
+  G7-40   x2 A85 W1.0000 0.40ps 0.255     rows  448, own label nearest in  210; weakest rival over the whole batch: A85 W0.7912 0.40ps 0.255     sum of the log ratios       256 (expected       632)
+  G7-85   x1 A85 W1.0000 0.85ps 0.185     rows  504, own label nearest in  493; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      4055 (expected      3554)
+  G7-85   x2 A85 W1.0000 0.85ps 0.185     rows  448, own label nearest in  320; weakest rival over the whole batch: A85 W0.7912 0.85ps 0.185     sum of the log ratios      1024 (expected      1675)
+  HS-40   x1 A85S W1.0000 0.40ps 0.338    rows   16, own label nearest in   16; weakest rival over the whole batch: A85S W0.7912 0.40ps 0.375    sum of the log ratios      6730 (expected      6534)
+  HS-40   x1 A85S W1.0000 0.40ps 0.375    rows  144, own label nearest in  103; weakest rival over the whole batch: A85S W1.2088 0.40ps 0.375    sum of the log ratios       299 (expected       264)
+  HS-40   x1 A85S W1.0000 0.40ps 0.380    rows   16, own label nearest in   14; weakest rival over the whole batch: A85S W1.2088 0.40ps 0.375    sum of the log ratios        80 (expected        74)
+  HS-40   x2 A85S W1.0000 0.40ps 0.375    rows  128, own label nearest in   43; weakest rival over the whole batch: A85S W0.7912 0.40ps 0.375    sum of the log ratios        68 (expected       108)
+  HS-85   x1 A85S W1.0000 0.85ps 0.236    rows   16, own label nearest in   16; weakest rival over the whole batch: A85S W0.7912 0.85ps 0.260    sum of the log ratios      4750 (expected      4528)
+  HS-85   x1 A85S W1.0000 0.85ps 0.260    rows  144, own label nearest in  137; weakest rival over the whole batch: A85S W1.2088 0.85ps 0.260    sum of the log ratios       936 (expected       768)
+  HS-85   x1 A85S W1.0000 0.85ps 0.267    rows   16, own label nearest in   16; weakest rival over the whole batch: A85S W1.2088 0.85ps 0.260    sum of the log ratios       271 (expected       269)
+  HS-85   x2 A85S W1.0000 0.85ps 0.260    rows  128, own label nearest in   88; weakest rival over the whole batch: A85S W0.7912 0.85ps 0.260    sum of the log ratios       169 (expected       359)
+  Q1-40   x1 A85 W1.0000 0.40ps 0.255     rows  128, own label nearest in  111; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios       488 (expected       400)
+  Q1-40   x2 A85 W1.0000 0.40ps 0.255     rows   64, own label nearest in   35; weakest rival over the whole batch: A85 W0.7912 0.40ps 0.255     sum of the log ratios        69 (expected       110)
+  Q1-85   x1 A85 W1.0000 0.85ps 0.185     rows  128, own label nearest in  125; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      1020 (expected      1083)
+  Q1-85   x2 A85 W1.0000 0.85ps 0.185     rows   64, own label nearest in   50; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios       156 (expected       135)
+  Q2-40   x1 A85 W0.7912 0.40ps 0.255     rows  244, own label nearest in  239; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios      1440 (expected      1307)
+  Q2-40   x1 A85 W1.0000 0.40ps 0.255     rows  244, own label nearest in  209; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios       777 (expected       748)
+  Q2-40   x1 A85 W1.2088 0.40ps 0.255     rows  244, own label nearest in  212; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios       818 (expected       908)
+  Q2-40   x2 A85 W0.7912 0.40ps 0.255     rows  244, own label nearest in  219; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios       498 (expected       327)
+  Q2-40   x2 A85 W1.0000 0.40ps 0.255     rows  244, own label nearest in  137; weakest rival over the whole batch: A85 W0.7912 0.40ps 0.255     sum of the log ratios       247 (expected       413)
+  Q2-40   x2 A85 W1.2088 0.40ps 0.255     rows  244, own label nearest in  165; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios       113 (expected       227)
+  Q2-85   x1 A85 W0.7912 0.85ps 0.185     rows  244, own label nearest in  243; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios      3597 (expected      3521)
+  Q2-85   x1 A85 W1.0000 0.85ps 0.185     rows  244, own label nearest in  238; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      2039 (expected      2045)
+  Q2-85   x1 A85 W1.2088 0.85ps 0.185     rows  244, own label nearest in  241; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios      2573 (expected      2484)
+  Q2-85   x2 A85 W0.7912 0.85ps 0.185     rows  244, own label nearest in  237; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios      1203 (expected       881)
+  Q2-85   x2 A85 W1.0000 0.85ps 0.185     rows  244, own label nearest in  200; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios       706 (expected       511)
+  Q2-85   x2 A85 W1.2088 0.85ps 0.185     rows  244, own label nearest in  205; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios       501 (expected       621)
+  Q3-40   x1 A85 W0.7912 0.40ps 0.255     rows  126, own label nearest in  118; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios       674 (expected       655)
+  Q3-40   x1 A85 W1.0000 0.40ps 0.255     rows  252, own label nearest in  217; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios       831 (expected       749)
+  Q3-40   x1 A85 W1.2088 0.40ps 0.255     rows  126, own label nearest in  114; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios       415 (expected       455)
+  Q3-40   x2 A85 W0.7912 0.40ps 0.255     rows   26, own label nearest in   23; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios        54 (expected        34)
+  Q3-40   x2 A85 W1.0000 0.40ps 0.255     rows   52, own label nearest in   27; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios        57 (expected        39)
+  Q3-40   x2 A85 W1.2088 0.40ps 0.255     rows   26, own label nearest in   15; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios         9 (expected        24)
+  Q3-85   x1 A85 W0.7912 0.85ps 0.185     rows  126, own label nearest in  126; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios      1945 (expected      1764)
+  Q3-85   x1 A85 W1.0000 0.85ps 0.185     rows  252, own label nearest in  248; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      2057 (expected      2042)
+  Q3-85   x1 A85 W1.2088 0.85ps 0.185     rows  126, own label nearest in  122; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios      1192 (expected      1246)
+  Q3-85   x2 A85 W0.7912 0.85ps 0.185     rows   26, own label nearest in   25; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios       123 (expected        91)
+  Q3-85   x2 A85 W1.0000 0.85ps 0.185     rows   52, own label nearest in   45; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios       150 (expected       105)
+  Q3-85   x2 A85 W1.2088 0.85ps 0.185     rows   26, own label nearest in   20; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios        38 (expected        64)
+  Q3G-40  x1 A85 W0.7912 0.40ps 0.255     rows   21, own label nearest in   21; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios       110 (expected       112)
+  Q3G-40  x1 A85 W1.2088 0.40ps 0.255     rows   21, own label nearest in   20; weakest rival over the whole batch: A85 W1.0000 0.40ps 0.255     sum of the log ratios        86 (expected        79)
+  Q3G-85  x1 A85 W0.7912 0.85ps 0.185     rows   21, own label nearest in   21; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios       324 (expected       302)
+  Q3G-85  x1 A85 W1.2088 0.85ps 0.185     rows   21, own label nearest in   21; weakest rival over the whole batch: A85 W1.0000 0.85ps 0.185     sum of the log ratios       233 (expected       213)
+  Q3S-40  x1 A85S W0.7912 0.40ps 0.375    rows   63, own label nearest in   63; weakest rival over the whole batch: A85S W1.2088 0.40ps 0.375    sum of the log ratios       679 (expected       566)
+  Q3S-40  x1 A85S W1.2088 0.40ps 0.375    rows   63, own label nearest in   63; weakest rival over the whole batch: A85S W0.7912 0.40ps 0.375    sum of the log ratios       774 (expected       870)
+  Q3S-40  x2 A85S W0.7912 0.40ps 0.375    rows   13, own label nearest in   13; weakest rival over the whole batch: A85S W1.2088 0.40ps 0.375    sum of the log ratios        49 (expected        29)
+  Q3S-40  x2 A85S W1.2088 0.40ps 0.375    rows   13, own label nearest in   12; weakest rival over the whole batch: A85S W0.7912 0.40ps 0.375    sum of the log ratios        29 (expected        45)
+  Q3S-85  x1 A85S W0.7912 0.85ps 0.260    rows   63, own label nearest in   63; weakest rival over the whole batch: A85S W1.2088 0.85ps 0.260    sum of the log ratios      2026 (expected      1890)
+  Q3S-85  x1 A85S W1.2088 0.85ps 0.260    rows   63, own label nearest in   63; weakest rival over the whole batch: A85S W0.7912 0.85ps 0.260    sum of the log ratios      2820 (expected      2951)
+  Q3S-85  x2 A85S W0.7912 0.85ps 0.260    rows   13, own label nearest in   13; weakest rival over the whole batch: A85S W1.2088 0.85ps 0.260    sum of the log ratios       140 (expected        98)
+  Q3S-85  x2 A85S W1.2088 0.85ps 0.260    rows   13, own label nearest in   13; weakest rival over the whole batch: A85S W0.7912 0.85ps 0.260    sum of the log ratios       121 (expected       152)
+  SER-40  x1 A85 W1.0000 0.40ps 0.255     rows  408, own label nearest in  327; weakest rival over the whole batch: A85 W1.2088 0.40ps 0.255     sum of the log ratios      1356 (expected      1066)
+  SER-40  x2 A85 W1.0000 0.40ps 0.255     rows  384, own label nearest in  169; weakest rival over the whole batch: A85 W0.7912 0.40ps 0.255     sum of the log ratios       259 (expected       543)
+  SER-85  x1 A85 W1.0000 0.85ps 0.185     rows  408, own label nearest in  400; weakest rival over the whole batch: A85 W1.2088 0.85ps 0.185     sum of the log ratios      3474 (expected      2922)
+  SER-85  x2 A85 W1.0000 0.85ps 0.185     rows  384, own label nearest in  278; weakest rival over the whole batch: A85 W0.7912 0.85ps 0.185     sum of the log ratios       835 (expected      1455)
+  total: 11428 rows, own label nearest in 9274
+  smallest batch sum of log ratios against any rival: 9
+
+B. noise per quadrature (root mean square of output - noise-free output), unit 1e-3
+  whole bits, by the bit held
+   A85 W1.0000 0.40ps 0.255     x1  bit 0: 5.793 +- 0.024 (14448 outputs, mean shift 0.92); bit 1: 5.847 +- 0.026 (12304 outputs, mean shift 0.45)
+   A85 W1.0000 0.40ps 0.255     x2  bit 0: 11.639 +- 0.050 (13530 outputs, mean shift 3.25); bit 1: 11.626 +- 0.055 (11302 outputs, mean shift 1.83)
+   A85 W1.0000 0.85ps 0.185     x1  bit 0: 5.879 +- 0.024 (14429 outputs, mean shift 1.03); bit 1: 5.842 +- 0.026 (12323 outputs, mean shift 0.58)
+   A85 W1.0000 0.85ps 0.185     x2  bit 0: 11.745 +- 0.050 (13522 outputs, mean shift 3.67); bit 1: 11.700 +- 0.055 (11310 outputs, mean shift 2.38)
+   A85S W1.0000 0.40ps 0.338    x1  bit 0: 6.433 +- 0.310 (108 outputs, mean shift 1.82); bit 1: 5.747 +- 0.236 (148 outputs, mean shift 0.30)
+   A85S W1.0000 0.40ps 0.375    x1  bit 0: 5.736 +- 0.084 (1165 outputs, mean shift 0.94); bit 1: 5.482 +- 0.081 (1139 outputs, mean shift 0.57)
+   A85S W1.0000 0.40ps 0.375    x2  bit 0: 11.232 +- 0.176 (1019 outputs, mean shift 3.30); bit 1: 11.551 +- 0.180 (1029 outputs, mean shift 1.17)
+   A85S W1.0000 0.40ps 0.380    x1  bit 0: 5.652 +- 0.253 (125 outputs, mean shift 0.70); bit 1: 5.713 +- 0.250 (131 outputs, mean shift 1.03)
+   A85S W1.0000 0.85ps 0.236    x1  bit 0: 5.533 +- 0.239 (134 outputs, mean shift 2.13); bit 1: 6.364 +- 0.288 (122 outputs, mean shift 0.62)
+   A85S W1.0000 0.85ps 0.260    x1  bit 0: 5.933 +- 0.088 (1124 outputs, mean shift 1.38); bit 1: 5.833 +- 0.085 (1180 outputs, mean shift 0.42)
+   A85S W1.0000 0.85ps 0.260    x2  bit 0: 11.931 +- 0.185 (1041 outputs, mean shift 3.96); bit 1: 11.554 +- 0.182 (1007 outputs, mean shift 2.11)
+   A85S W1.0000 0.85ps 0.267    x1  bit 0: 5.882 +- 0.254 (134 outputs, mean shift 0.80); bit 1: 5.552 +- 0.251 (122 outputs, mean shift 0.62)
+  ratio scale 2 / scale 1 (2 expected): {'A85 W1.0000 0.40ps 0.255 bit 0': 2.009, 'A85 W1.0000 0.40ps 0.255 bit 1': 1.988, 'A85 W1.0000 0.85ps 0.185 bit 0': 1.998, 'A85 W1.0000 0.85ps 0.185 bit 1': 2.003, 'A85S W1.0000 0.40ps 0.375 bit 0': 1.958, 'A85S W1.0000 0.40ps 0.375 bit 1': 2.107, 'A85S W1.0000 0.85ps 0.260 bit 0': 2.011, 'A85S W1.0000 0.85ps 0.260 bit 1': 1.981}
+  analogue rows, by the level (five classes of lambda), and the ratio to the standard arm at scale 1
+   A85 W1.0000 0.85 ps x1  5.931 6.171 6.177 6.173 5.875 | over the standard arm: 1.0000 +- 0.0000, expected 1.0000, 0.00 deviations
+   A85 W1.0000 0.85 ps x2  11.637 12.293 12.423 12.302 12.040 | over the standard arm: 2.0031 +- 0.0166, expected 2.0000, 0.19 deviations
+   A85 W1.2088 0.85 ps x1  5.389 5.666 5.840 5.663 5.451 | over the standard arm: 0.9238 +- 0.0075, expected 0.9095, 1.92 deviations
+   A85 W1.2088 0.85 ps x2  10.645 10.865 11.037 11.130 10.647 | over the standard arm: 1.7917 +- 0.0163, expected 1.8191, -1.68 deviations
+   A85 W0.7912 0.85 ps x1  6.657 6.944 7.059 6.811 6.616 | over the standard arm: 1.1236 +- 0.0091, expected 1.1242, -0.07 deviations
+   A85 W0.7912 0.85 ps x2  13.565 13.713 14.056 13.518 13.432 | over the standard arm: 2.2511 +- 0.0205, expected 2.2485, 0.13 deviations
+   A85 W1.0000 0.40 ps x1  5.737 6.107 6.091 6.106 5.816 | over the standard arm: 1.0000 +- 0.0000, expected 1.0000, 0.00 deviations
+   A85 W1.0000 0.40 ps x2  11.846 12.269 11.883 11.862 12.004 | over the standard arm: 2.0080 +- 0.0166, expected 2.0000, 0.48 deviations
+   A85 W1.2088 0.40 ps x1  5.394 5.619 5.587 5.516 5.354 | over the standard arm: 0.9204 +- 0.0074, expected 0.9095, 1.46 deviations
+   A85 W1.2088 0.40 ps x2  10.683 11.259 11.264 10.860 10.512 | over the standard arm: 1.8282 +- 0.0167, expected 1.8191, 0.55 deviations
+   A85 W0.7912 0.40 ps x1  6.365 6.954 6.812 6.877 6.601 | over the standard arm: 1.1261 +- 0.0091, expected 1.1242, 0.21 deviations
+   A85 W0.7912 0.40 ps x2  13.171 13.663 13.413 13.607 13.128 | over the standard arm: 2.2444 +- 0.0204, expected 2.2485, -0.20 deviations
+   A85S 0.85 ps x1: wide arm 5.315 5.740 5.305 5.682 5.490, narrow arm 6.577 7.043 6.950 6.789 6.599 | wide over narrow 0.8111 +- 0.0181, expected 0.8090, 0.11 deviations
+       W1.2088: scale 2 over scale 1 2.0752 +- 0.0790
+       W0.7912: scale 2 over scale 1 1.9367 +- 0.0737
+   A85S 0.40 ps x1: wide arm 5.209 5.244 5.354 5.258 4.997, narrow arm 6.308 6.691 6.568 6.274 6.382 | wide over narrow 0.8092 +- 0.0180, expected 0.8090, 0.01 deviations
+       W1.2088: scale 2 over scale 1 1.8790 +- 0.0716
+       W0.7912: scale 2 over scale 1 2.0691 +- 0.0788
+  noise of single rows over its expected strength (unit of the standard arm, 32 to 192 numbers per row): smallest (0.5636276170319594, 'G3-85', 'random', 37, 'b', 1, 0.43915622702945156, 16)
+     largest five: [(1.4777537429127754, 'HS-40', 'tune', 6, 'a', 1, 0.4639929859834428, 16), (1.4852641816408327, 'G7-85', 'random', 32, 'e', 1, 0.42785548365330933, 16), (1.4940051078414502, 'Q2-85', 'analogue', 43, 'B', 2, 0.402396664507431, 16), (1.5122760511640492, 'Q2-85', 'analogue', 55, 'B', 1, 0.43945559641562915, 16), (1.5825015650901366, 'G7-85', 'random', 37, 'b', 2, 0.3829476848776753, 16)]
+     a row of scale 1 that had scale 2 would show 2, a row of scale 2 that had scale 1 would show 0.5: scale 1 rows 0.56 to 1.51, scale 2 rows 0.57 to 1.58
+2026-12-24 20:03:22

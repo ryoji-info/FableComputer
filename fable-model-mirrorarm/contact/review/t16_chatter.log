@@ -1,0 +1,21 @@
+﻿  second code, m 1751, dead band 0e+00: 51616 steps, 110 s
+  second code, m 3502, dead band 0e+00: 103232 steps, 202 s
+  second code, m 1751, dead band 1e-04: 51616 steps, 111 s
+  second code, m 1751, dead band 1e-03: 51616 steps, 115 s
+
+second code, one slot; phasors at the five read ends
+| row | turns of the switch: as it is / half the step / dead band 1e-4 / 1e-3 | size of the phasors (rms) | change (rms): half the step | dead band 1e-4 | dead band 1e-3 | largest speed, four runs |
+| noise alone, 0 ohm um | 219 / 343 / 29 / 27 | 0.0132 | 3.7e-05 (0.28 %) | 3.9e-06 (0.03 %) | 5.1e-05 (0.38 %) | 0.01521 0.01520 0.01521 0.01522 |
+| noise alone, 57.2 | 129 / 173 / 29 / 27 | 0.0088 | 8.5e-06 (0.10 %) | 2.2e-07 (0.00 %) | 1.6e-06 (0.02 %) | 0.01529 0.01529 0.01529 0.01529 |
+| noise alone, 200 | 126 / 236 / 34 / 31 | 0.0089 | 8.6e-06 (0.10 %) | 1.9e-06 (0.02 %) | 1.0e-05 (0.12 %) | 0.01324 0.01324 0.01324 0.01324 |
+| clock 0.02, 57.2 | 106 / 164 / 30 / 30 | 0.0391 | 3.8e-05 (0.10 %) | 9.2e-07 (0.00 %) | 6.6e-06 (0.02 %) | 0.03804 0.03803 0.03804 0.03804 |
+| clock 0.32, 57.2 | 244 / 372 / 192 / 64 | 0.3990 | 1.2e-04 (0.03 %) | 1.2e-05 (0.00 %) | 1.6e-05 (0.00 %) | 0.33225 0.33220 0.33224 0.33225 |
+| drift, clock 0.20, 57.2 | 138 / 262 / 120 / 34 | 0.3016 | 1.2e-04 (0.04 %) | 4.7e-06 (0.00 %) | 9.0e-06 (0.00 %) | 0.31430 0.31438 0.31430 0.31430 |
+
+first code with the same tones (17727 steps, 47 s): turns of the switch, and difference of the phasors from the second code (rms)
+| noise alone, 0 ohm um | 69 | 8.7e-05 (0.66 %) |
+| noise alone, 57.2 | 42 | 1.4e-05 (0.16 %) |
+| noise alone, 200 | 55 | 2.0e-05 (0.22 %) |
+| clock 0.02, 57.2 | 47 | 9.4e-05 (0.24 %) |
+| clock 0.32, 57.2 | 78 | 1.3e-03 (0.32 %) |
+| drift, clock 0.20, 57.2 | 36 | 2.3e-03 (0.76 %) |

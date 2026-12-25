@@ -1,0 +1,9 @@
+﻿level +0.4 drift 0.05975, finer step 0.0006: gal p 0.0 growing waves 0 phase step at most 0.07
+level +0.4 drift 0.05975, finer step 0.0006: gal p 57.2 growing waves 0 phase step at most 0.02
+level +0.4 drift 0.05975, finer step 0.0006: gal p 150.0 growing waves 0 phase step at most 0.02
+level +0.4 drift 0.05975, finer step 0.0006: dirac p 0.0 growing waves 0 phase step at most 0.06
+level +0.4 drift 0.05975, finer step 0.0006: dirac p 57.2 growing waves 0 phase step at most 0.01
+level +0.4 drift 0.05975, finer step 0.0006: dirac p 150.0 growing waves 0 phase step at most 0.02
+level +0.4 drift 0.05975, finer step 0.0006: dirac v 0.0 growing waves 0 phase step at most 0.06
+level +0.4 drift 0.05975, finer step 0.0006: dirac v 57.2 growing waves 0 phase step at most 0.01
+level +0.4 drift 0.05975, finer step 0.0006: dirac v 150.0 growing waves 0 phase step at most 0.02

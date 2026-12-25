@@ -1,0 +1,14 @@
+﻿fast program with load, 100 cells: rate [-0.8995 -0.7359 -0.263 ], turn [57.  0.  0.], speed [0.     0.2814 0.3502], density [1.309 0.825 0.657] | 58 s
+whole cell s2_fd3.py, 100 cells: rate [-0.8993, -0.7358, -0.2631], turn [57.0, 0.0, 0.0], speed [0.     0.2814 0.3503] | 104 s
+python.exe : model2\gaincheck\s2_halfload.py:28: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:727
++ ... gaincheck"; & $py -B -X utf8 "$d\s2_halfload.py" *> "$d\logs\s2_halfl ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rH = np.sqrt(H)
+model2\gaincheck\s2_halfload.py:37: RuntimeWarning: invalid value encountered in sqrt
+  rh = np.sqrt(h)
+load x 0.0001 against the closed cell (lane D's best): nan, -0.0145

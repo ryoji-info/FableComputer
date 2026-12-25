@@ -1,0 +1,5 @@
+tuning rows, Part VI's noise size everywhere                     rows  664  m 1751, needed 1704, Newton 1.0e-15, setting up 27.8 s
+tuning rows, rule B with sigma_T(R)/sigma_T(0) = 1.0             rows  664  m 1751, needed 1704, Newton 1.0e-15, setting up 27.6 s
+test rows at the strongest clocks, the same noise                rows 2048  m 1751, needed 1704, Newton 1.0e-15, setting up 93.4 s
+tuning rows, rule B with sigma_T(R)/sigma_T(0) = 1.5             rows  664  m 1751, needed 1704, Newton 1.0e-15, setting up 30.4 s
+test rows at the strongest clocks, the same noise                rows 2048  m 1751, needed 1704, Newton 1.0e-15, setting up 93.3 s

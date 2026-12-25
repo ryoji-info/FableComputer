@@ -40,9 +40,11 @@ preferred-citation:
     (three rows outstanding, opened 3 November 2026, on Part I's own citations). For the quantum extension
     cite Part II, for the ternary-model embedding Part III, for the RTD-pair
     parametron, a fork in the device, Part IV, for the pumped graphene cell
-    between two gate layers and its half adder Part V, and for the drift-gain
+    between two gate layers and its half adder Part V, for the drift-gain
     cell with segment gates below the sheet and its half adder by phase control
-    Part VI (see references).
+    Part VI, and for the mirrored cell with metal contacts at the node of its
+    wave and its half adder without drift current and without pump Part VII
+    (see references).
 references:
   - type: report
     title: >-
@@ -129,3 +131,23 @@ references:
       one of the released chains of Parts I to III; the two codes of that
       model, their job files and the stored runs are fable-model-driftgate/ in
       this repository.
+  - type: report
+    title: >-
+      The Fable Computer, Part VII: A Half Adder of Mirrored Graphene-Plasmon
+      Cells with Metal Contacts, Without Drift Current and Without Pump
+    authors:
+      - family-names: Furui
+        given-names: Ryoji
+    year: 2026
+    month: 12
+    version: v1.0
+    url: https://github.com/ryoji-info/FableComputer/blob/main/papers/Fable-Computer-Part-VII.pdf
+    notes: >-
+      Draft, not yet deposited on Zenodo. A graphene-plasmon cell mirrored
+      about its middle, with metal contacts at the node of the wave and a
+      1-THz clock on the two halves of its top gate, without drift current and
+      without pump; gate voltages turn the phase of the wave. Its claims are
+      results of a one-dimensional cell model that is not one of the released
+      chains of Parts I to III; the two codes of that model, the study's other
+      programs, their job files and the stored runs are fable-model-mirrorarm/
+      in this repository.

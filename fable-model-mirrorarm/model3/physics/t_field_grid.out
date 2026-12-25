@@ -1,0 +1,5 @@
+grid 1.0 nm: 122.31 / 59.30 / 33.45 / 19.38 mV per unit of density with 0 / 0.2 / 0.5 / 1 fF ; source 0.1882 fF ; clock 0.1956 ; share of the sheet's charge on the held strip 0.4554 ; 0 s
+grid 0.5 nm: 125.92 / 60.67 / 34.14 / 19.75 mV per unit of density with 0 / 0.2 / 0.5 / 1 fF ; source 0.1860 fF ; clock 0.1961 ; share of the sheet's charge on the held strip 0.4632 ; 1 s
+grid 0.2 nm: 127.38 / 61.22 / 34.41 / 19.89 mV per unit of density with 0 / 0.2 / 0.5 / 1 fF ; source 0.1851 fF ; clock 0.1963 ; share of the sheet's charge on the held strip 0.4663 ; 8 s
+0.50 nm over 1 nm: 1.029 / 1.023 / 1.020 / 1.019 ; held current 1.017 ; clock 1.002
+0.25 nm over 1 nm: 1.041 / 1.032 / 1.029 / 1.027 ; held current 1.024 ; clock 1.004

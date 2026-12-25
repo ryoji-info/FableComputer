@@ -1,0 +1,55 @@
+﻿lost rows, from the row files (tag, time of the loss, slots of the pair that were read at the read end of the test):
+   driver: P6N-G '' [['P6N-G_c0.120_B_n1_14', 161.016777845]]
+   driver: P6N-G 'twice the cells' [['P6N-G_c0.120_B_fn1_36', 1098.96907216]]
+   mine:   fine_P6N-G.json P6N-G_c0.120_B_fn1_36 lost at 1098.9691 = 11.689 units after the start of slot 16; hmin 0.0764907914416 umax 0.428909065165
+   mine:   finehalf_P6N-G.json P6N-G_c0.120_A_fn1_39 lost at 233.5153 = 24.935 units after the start of slot 1; hmin 0.509510635906 umax 0.374093707038
+   mine:   finehalf_P6N-G.json P6N-G_c0.120_B_fn1_36 lost at 1098.9261 = 11.646 units after the start of slot 16; hmin 0.0737722838577 umax 0.428950571342
+   mine:   test_P6N-G_c0.120.json P6N-G_c0.120_B_n1_14 lost at 161.0168 = 11.017 units after the start of slot 0; hmin 0.0953528101767 umax 0.428918976512
+   bridge M220-M-85 'round 1'                                             wave 0.1352 margin of SUM 0.0676 speed 0.3062 density 0.5294 read end 42.864
+   bridge M220-M-85 '+ 10-nm edge of K and of the share'                  wave 0.1363 margin of SUM 0.0681 speed 0.3057 density 0.5302 read end 42.864
+   bridge M220-M-85 '+ what leaving and entering fluid carries'           wave 0.1433 margin of SUM 0.0716 speed 0.3011 density 0.5309 read end 42.864
+   bridge M220-M-85 '+ exchange, kappa 0.45 (the model of round 2, law M)' wave 0.1397 margin of SUM 0.0698 speed 0.2855 density 0.5465 read end 42.864
+   bridge M220-M-85 'kappa 1 in place of 0.45'                            wave 0.1351 margin of SUM 0.0675 speed 0.2682 density 0.5646 read end 42.864
+   bridge M220-M-85 'law G in place of law M, kappa 0.45'                 wave 0.2523 margin of SUM 0.1262 speed 0.3131 density 0.4944 read end 42.864
+   bridge MC2-M-85 'round 1'                                              wave 0.2515 margin of SUM 0.1257 speed 0.2850 density 0.5198 read end 42.864
+   bridge MC2-M-85 '+ 10-nm edge of K and of the share'                   wave 0.2534 margin of SUM 0.1266 speed 0.2792 density 0.5199 read end 42.864
+   bridge MC2-M-85 '+ what leaving and entering fluid carries'            wave 0.2478 margin of SUM 0.1238 speed 0.2739 density 0.5224 read end 42.864
+   bridge MC2-M-85 '+ exchange, kappa 0.45 (the model of round 2, law M)' wave 0.2313 margin of SUM 0.1156 speed 0.2575 density 0.5320 read end 42.864
+   bridge MC2-M-85 'kappa 1 in place of 0.45'                             wave 0.2135 margin of SUM 0.1067 speed 0.2367 density 0.5424 read end 42.864
+   bridge MC2-M-85 'law G in place of law M, kappa 0.45'                  wave 0.2521 margin of SUM 0.1260 speed 0.2217 density 0.5213 read end 42.864
+
+610 numbers compared; largest differences:
+   equal: number of wrong slots listed                  0   at M220-M-85   (0, 0)
+   wave_unequal (definition)                            6.34e-05   at P6D-G twice the cells  (0.322231379132, 0.32229473504692985)
+   margin                                               4.87e-13   at P6D-M twice the cells  (0.197665731524, 0.19766573152351327)
+   speed_noise_free                                     0   at A85-G-85 kappa 1  (0.333110872843, 0.333110872843)
+   density_min_noise_free                               0   at A85-G-85 kappa 1  (0.486465389298, 0.486465389298)
+   axis                                                 0   at A85-G-85 kappa 1  (0.0, 0.0)
+   threshold                                            0   at A85-G-85 kappa 1  (0.2879095831016044, 0.2879095831016044)
+   equal: clock                                         0   at A85-G-85 twice the cells  (0.185, 0.185)
+   equal: read_end                                      0   at A85-G-85 twice the cells  (42.864, 42.864)
+   equal: slots_tuning                                  0   at A85-G-85 twice the cells  (128, 128)
+   equal: rows_lost_tuning                              0   at A85-G-85 twice the cells  (0, 0)
+   equal: admissible                                    0   at A85-G-85 twice the cells  (True, True)
+   equal: wrong_tuning                                  0   at A85-G-85 twice the cells  (0, 0)
+   equal: wrong_noise_free                              0   at A85-G-85 twice the cells  (0, 0)
+   F                                                    4.91e-11   at fine_P6N-G.json  (13.6745722895, 13.674572289450854)
+   speed_with_noise                                     0   at A85-G-85 twice the cells  (0.384856290312, 0.384856290312)
+   density_min_with_noise                               0   at A85-G-85 twice the cells  (0.410187044243, 0.410187044243)
+   size0 (definition)                                   4.42e-06   at P6D-G twice the cells  (0.365473794017, 0.3654782184990257)
+   size1 (definition)                                   8.13e-06   at P6N-G half the time step  (0.551508092345, 0.5514999603567188)
+   angle_deg (definition)                               0.0033   at P6D-G twice the cells  (54.7787923907, 54.78209398165236)
+   equal: pairs                                         0   at fine_P6N-G.json  (64, 64)
+   equal: slots_planned                                 0   at fine_P6N-G.json  (1024, 1024)
+   equal: slots_read                                    0   at fine_P6N-G.json  (1023, 1023)
+   equal: rows_lost                                     0   at fine_P6N-G.json  (1, 1)
+   equal: slots_lost                                    0   at fine_P6N-G.json  (1, 1)
+   equal: wrong                                         0   at fine_P6N-G.json  (0, 0)
+   lowest_right                                         4.39e-13   at finehalf_P6N-G.json  (0.699103628722, 0.6991036287215613)
+   spread                                               4.29e-14   at finehalf_P6N-G.json  (0.0121087946371, 0.012108794637057078)
+   wave by Part VI's read, definition 'mean'            4.96e-05   at P6D-G 0.060  (0.324980594354, 0.32503022401297715)
+   wave by Part VI's read, definition 'arm B'           4.87e-13   at MC2-G-85 0.170  (0.30236297774, 0.3023629777395126)
+
+largest difference of the driver's sizes from each definition: {'mean of the sizes, both arms (mine)': 8e-06, 'size of the mean phasor, both arms': 8e-06, 'mean of the sizes, arm A': 1.6e-05, 'size of the mean phasor, arm A': 1.6e-05, 'mean of the sizes, arm B': 6e-07, 'size of the mean phasor, arm B': 5e-13}
+largest difference of the driver's wave from each definition: {'mean |Z_A - Z_B| over unequal bits (mine)': 5.3e-05, 'distance of the mean phasors, both arms': 1.8e-05, 'distance of the mean phasors, arm A': 3.6e-05, 'distance of the mean phasors, arm B': 5e-13, '|mean of Z_D signed|': 5.3e-05}
+largest difference of the driver's angle from each definition: {'both arms (mine)': 0.0029, 'arm A': 0.0057, 'arm B': 4.9e-11}

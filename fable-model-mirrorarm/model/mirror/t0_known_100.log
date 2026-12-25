@@ -1,0 +1,15 @@
+﻿quarter cell, no drift, 100 cells, 957 steps per period, 118 s
+form P R   0.0 clock 0.14: sizes 0.5170 0.5652 (ref 0.5159 0.5619), unequal 0.29527 (ref 0.29233, ratio 1.0101), speed 0.3854 (ref 0.3867), phase0 -124.33 (-124.09)
+form P R  57.2 clock 0.14: sizes 0.2578 0.2319 (ref 0.2573 0.2312), unequal 0.03759 (ref 0.03749, ratio 1.0026), speed 0.1453 (ref 0.1453), phase0 -133.43 (-133.50)
+form P R 150.0 clock 0.14: sizes 0.1837 0.1693 (ref 0.1837 0.1692), unequal 0.01483 (ref 0.01481, ratio 1.0010), speed 0.0669 (ref 0.0670), phase0 -151.41 (-151.47)
+form P R 150.0 clock 0.40: sizes 0.5229 0.4838 (ref 0.5232 0.4840), unequal 0.04109 (ref 0.04103, ratio 1.0016), speed 0.1952 (ref 0.1957), phase0 -152.19 (-152.30)
+form P R  57.2 clock 0.32: sizes 0.5620 0.5249 (ref 0.5615 0.5240), unequal 0.08262 (ref 0.08178, ratio 1.0103), speed 0.3274 (ref 0.3286), phase0 -136.88 (-136.95)
+form P R   0.0 clock 0.10: sizes 0.4176 0.4322 (ref 0.4162 0.4275), unequal 0.25773 (ref 0.25459, ratio 1.0123), speed 0.3018 (ref 0.3017), phase0 -121.12 (-120.89)
+form V R  57.2 clock 0.14: sizes 0.2629 0.2426 (ref 0.2630 0.2427), unequal 0.03162 (ref 0.03166, ratio 0.9986), speed 0.1467 (ref 0.1468), phase0 -133.24 (nan)
+form V R  57.2 clock 0.40: sizes 0.6960 0.6745 (ref 0.6963 0.6748), unequal 0.08094 (ref 0.08091, ratio 1.0004), speed 0.4048 (ref 0.4036), phase0 -138.41 (nan)
+form V R 150.0 clock 0.14: sizes 0.1861 0.1787 (ref 0.1862 0.1788), unequal 0.00741 (ref 0.00742, ratio 0.9975), speed 0.0675 (ref 0.0674), phase0 -151.07 (nan)
+form V R 150.0 clock 0.40: sizes 0.5312 0.5112 (ref 0.5315 0.5115), unequal 0.02012 (ref 0.02016, ratio 0.9978), speed 0.1923 (ref 0.1923), phase0 -151.99 (nan)
+form V R 100.0 clock 0.32: sizes 0.4782 0.4527 (ref 0.4784 0.4529), unequal 0.02963 (ref 0.02968, ratio 0.9983), speed 0.2172 (ref 0.2171), phase0 -144.40 (nan)
+final design with drift: sizes 0.4227 0.3599 (Table B9, density, third program 0.423, 0.352), speeds 0.3583 0.2559 (0.356, 0.252), unequal 0.4013 (held_ref 0.3965 on 200 cells)   175 s
+clock 0.002 form P: per unit clock quarter 5.1360 4.4301 unequal 3.0145 | mirror 5.0856 4.3956 unequal 2.9992 | ratio of unequal 0.99492, of the phasors [0.98979-0.02809j 0.9919 -0.02509j]
+clock 0.002 form V: per unit clock quarter 5.2473 4.6120 unequal 3.1019 | mirror 5.1990 4.5750 unequal 3.0760 | ratio of unequal 0.99165, of the phasors [0.99044-0.0262j  0.99163-0.02579j]

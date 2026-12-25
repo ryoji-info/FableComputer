@@ -1,0 +1,23 @@
+﻿2026-12-24 18:08:03 F84 file:s2_search_A2_stop.json:0 {'dmin': 2.0, 'hmin': 0.3, 'umax': 0.36, 'N': 84, 'pop': 48, 'gens': 200, 'sigma': 0.12, 'seed': 3, 'three': 0, 'ft': 1.0, 'minutes': 25.0, 'lmin': 20.0, 'dSfix': 0.0, 'filt': 0.004, 'nset': 18, 'ramp': 12.0, 'cfl': 1.15}
+python.exe : model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:727
++ ... gaincheck"; & $py -B -X utf8 "$d\s2_search.py" F84 file:s2_search_A2_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value encountered in sqrt
+  rh = np.sqrt(h)
+   gen   0    15 s: best 0.0437 (rate 0.0702, speed 0.3590, density 0.383) | 107.3 4.19 117.1 257.1 509.9 20 -0.1724 0.2304 0 0.6724 215.8 0 0 | this one 0.0437, median -0.316, step 0.117, dead 14
+model2\gaincheck\s2_half.py:74: RuntimeWarning: invalid value encountered in sqrt
+  rH = np.sqrt(H)
+model2\gaincheck\s2_half.py:102: RuntimeWarning: divide by zero encountered in divide
+  iGs = ty(1) / (G2 * s)
+model2\gaincheck\s2_half.py:106: RuntimeWarning: divide by zero encountered in divide
+  ko = qH * bi + half * v2 / rH * (ty(2) / (G * s) - ty(1)) * Ho
+   gen   5    90 s: best 0.0483 (rate 0.0483, speed 0.3535, density 0.401) | 104.2 4.099 109.8 257.6 503.8 20.02 -0.1838 0.2712 0 0.6553 233 0 0 | this one 0.0456, median -0.152, step 0.131, dead 6
+   gen  10   167 s: best 0.0548 (rate 0.0548, speed 0.3579, density 0.360) | 96.84 4.376 104.7 251.7 486.7 20.05 -0.1526 0.2238 0 0.6359 210.7 0 0 | this one 0.0472, median -0.047, step 0.103, dead 1
+   gen  15   246 s: best 0.0651 (rate 0.0651, speed 0.3577, density 0.426) | 99.61 4.3 101.7 263.2 482.2 20.18 -0.1785 0.2254 0 0.6368 223 0 0 | this one 0.0501, median -0.018, step 0.067, dead 0
+   gen  20   322 s: best 0.0651 (rate 0.0651, speed 0.3577, density 0.426) | 99.61 4.3 101.7 263.2 482.2 20.18 -0.1785 0.2254 0 0.6368 223 0 0 | this one 0.0449, median 0.001, step 0.076, dead 0

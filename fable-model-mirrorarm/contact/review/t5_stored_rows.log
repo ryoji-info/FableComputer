@@ -1,0 +1,31 @@
+﻿1. first code, stored jobs: settings of the job beside the rows, and keys of the rows
+   gain/r2/runs/grid/gridC.json                 {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top'} | 18 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'tag'] | edge ['None'], cell ['None']
+   gain/r3/runs/p1/p1.json                      {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top', 'track': True, 'traces': {'rows': [0, 62, 21, 63], 'slots': [3, 9], 'every': 8}} | 62 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'tag'] | edge ['None'], cell ['None']
+   gain/r3/runs/p2/p2.json                      {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top', 'track': True} | 128 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'tag'] | edge ['None'], cell ['None']
+   control/first/tune.json                      {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top'} | 36 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'tag'] | edge ['None'], cell ['None']
+   control/first/test.json                      {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top'} | 188 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'tag'] | edge ['None'], cell ['None']
+   control/source_rows/first.json               {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top'} | 412 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'src', 'tag'] | edge ['None'], cell ['None']
+   control/source_rows/first_next.json          {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top'} | 206 rows used or looked at, keys ['A', 'J', 'bits', 'lv0', 'lv1', 'noiseA', 'seed', 'src', 'tag'] | edge ['None'], cell ['None']
+
+2. first driver against control/source_rows: the same rows?
+   D 0.060: 206 rows compared, different 0; stored test pairs per noise multiple {1: 20, 2: 10, 3: 32, 4: 32}
+   N 0.140: 206 rows compared, different 0; stored test pairs per noise multiple {1: 20, 2: 10, 3: 32, 4: 32}
+   N 0.120: 206 rows compared, different 0; stored test pairs per noise multiple {1: 20, 2: 10, 3: 32, 4: 32}
+
+3. second driver, stored test pairs without a contact
+    ('D', 0.06, 'tune') {1: 8}
+    ('D', 0.06, 'test') {1: 64, 2: 64, 3: 32, 4: 32}
+    ('N', 0.14, 'tune') {1: 8}
+    ('N', 0.14, 'test') {1: 64, 2: 64, 3: 32, 4: 32}
+    ('N', 0.12, 'tune') {1: 8}
+    ('N', 0.12, 'test') {1: 64, 2: 64, 3: 32, 4: 32}
+
+4. what the added sets do to the names and places of the two frozen drivers
+   first: names of N 150 with law 0 and with law 0.26: N_R150_B_c0.260 | N_R150_B_c0.260
+   first: test rows named with %d for the noise multiples 0.5 and 0.25: g_A_n0_3 | g_A_n0_3
+   second: kind of a test row for 0.5 and 0.25: x0 | x0 ; key of a row: (design, contact, rule, clock, what, kind, pair, arm)
+   first, place of 65 -> ValueError 65.0 is not in list
+   second, place of 65 -> ValueError 65 is not in list
+   first, place of 57.2 read as text -> ValueError '57.2' is not in list
+   first: the worker passes to the cell: ['R=', 'form=', 'graph=']
+   second: the batch passes to the cell: ['R=', 'seed=']

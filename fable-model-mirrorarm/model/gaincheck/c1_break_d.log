@@ -1,0 +1,4 @@
+﻿long run: 60 periods before the growth is read   (elements (5, 4, 3) degree 4, steps per period 2144, 78 s)
+   run B sharp                              rate  -0.0895 turn    0 speed 0.344 
+   run B 20 nm                              rate  -0.0850 turn    0 speed 0.340 
+   run B 20 nm x 1.10                       rate  -0.0567 turn    0 speed 0.383 

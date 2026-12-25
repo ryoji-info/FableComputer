@@ -1,0 +1,45 @@
+﻿T1  main lengths, bit under the inner S gate only, no contact: density at the end per density that the lead asks for, against contact\physics\p1_bits_kin.out
+   T   0 level -0.2: -2.22227+2.70491i size 3.501   stored 3.501
+   T   0 level +0.4: -0.95350+4.55584i size 4.655   stored 4.655
+        D 2.2440   stored 2.2440
+   T 353 level -0.2: -2.16194+1.97298i size 2.927   stored 2.927
+   T 353 level +0.4: -1.63730+3.80547i size 4.143   stored 4.143
+        D 1.9061   stored 1.9061
+T2  meshes and angles (MC1's levels and lengths, contact 250 nm, 353 K, 1 THz, form V)
+   levels -0.5 +1.0 {'nth': 10, 'grade': 4}                    -2.120216+0.444866i   sum of the weights [1. 1. 1. 1.]  current at the end 3.4e-16   0.1 s
+   levels -0.5 +1.0 {'nth': 16, 'grade': 6}                    -2.120215+0.444866i   sum of the weights [1. 1. 1. 1.]  current at the end 3.0e-16   0.5 s
+   levels -0.5 +1.0 {'nth': 24, 'grade': 8}                    -2.120215+0.444866i   sum of the weights [1. 1. 1. 1.]  current at the end 1.9e-16   1.4 s
+   levels -0.5 +1.0 {'nth': 32, 'grade': 8, 'hmax': 50.0}      -2.120215+0.444866i   sum of the weights [1. 1. 1. 1.]  current at the end 1.0e-16   1.8 s
+   levels +1.0 +0.1 {'nth': 10, 'grade': 4}                    -3.049955+2.548426i   sum of the weights [1. 1. 1. 1.]  current at the end 2.1e-15   0.2 s
+   levels +1.0 +0.1 {'nth': 16, 'grade': 6}                    -3.049955+2.548430i   sum of the weights [1. 1. 1. 1.]  current at the end 2.1e-15   0.6 s
+   levels +1.0 +0.1 {'nth': 24, 'grade': 8}                    -3.049954+2.548430i   sum of the weights [1. 1. 1. 1.]  current at the end 2.0e-15   1.7 s
+   levels +1.0 +0.1 {'nth': 32, 'grade': 8, 'hmax': 50.0}      -3.049954+2.548431i   sum of the weights [1. 1. 1. 1.]  current at the end 4.4e-16   2.2 s
+T3  very frequent collisions (tee 0.002 ps, T 0): kinetic against the fluid of kind 'hydro'
+   MC1 bit 0              odd  tee 0.004  V: -2.3153+0.5133i ; -2.3726+0.5390i (size 0.9747, 0.30 deg)
+   MC1 bit 0              odd  tee 0.002  V: -2.3185+0.5120i ; -2.3739+0.5389i (size 0.9754, 0.34 deg)
+   MC1 bit 0              odd  tee 0.001  V: -2.3201+0.5114i ; -2.3746+0.5389i (size 0.9757, 0.36 deg)
+   MC1 bit 0              even tee 0.004  V: -1.2492+0.2780i ; -1.2147+0.3057i (size 1.0217, 1.58 deg) | Si: -1.0134-0.3056i ; -1.1117-0.1814i (size 0.9397, 7.51 deg)
+   MC1 bit 0              even tee 0.002  V: -1.2485+0.2793i ; -1.2139+0.3068i (size 1.0218, 1.57 deg) | Si: -1.0171-0.3035i ; -1.1139-0.1786i (size 0.9408, 7.50 deg)
+   MC1 bit 0              even tee 0.001  V: -1.2481+0.2800i ; -1.2134+0.3073i (size 1.0219, 1.57 deg) | Si: -1.0189-0.3024i ; -1.1150-0.1772i (size 0.9414, 7.50 deg)
+   MC1 bit 1              odd  tee 0.004  V: -3.2444+3.0073i ; -3.5879+3.2438i (size 0.9146, -0.71 deg)
+   MC1 bit 1              odd  tee 0.002  V: -3.2504+3.0123i ; -3.6040+3.2512i (size 0.9130, -0.77 deg)
+   MC1 bit 1              odd  tee 0.001  V: -3.2534+3.0149i ; -3.6120+3.2550i (size 0.9122, -0.80 deg)
+   MC1 bit 1              even tee 0.004  V: -1.0698+0.2050i ; -1.0568+0.2051i (size 1.0118, 0.14 deg) | Si: -0.9804-0.0832i ; -0.9976-0.0238i (size 0.9860, 3.49 deg)
+   MC1 bit 1              even tee 0.002  V: -1.0693+0.2053i ; -1.0563+0.2054i (size 1.0119, 0.13 deg) | Si: -0.9814-0.0805i ; -0.9982-0.0213i (size 0.9862, 3.47 deg)
+   MC1 bit 1              even tee 0.001  V: -1.0691+0.2055i ; -1.0560+0.2055i (size 1.0119, 0.13 deg) | Si: -0.9819-0.0791i ; -0.9985-0.0200i (size 0.9863, 3.46 deg)
+   all levels 0           odd  tee 0.004  V: -2.8866+1.1493i ; -2.8866+1.1493i (size 1.0000, 0.00 deg)
+   all levels 0           odd  tee 0.002  V: -2.8910+1.1489i ; -2.8910+1.1489i (size 1.0000, 0.00 deg)
+   all levels 0           odd  tee 0.001  V: -2.8933+1.1487i ; -2.8933+1.1487i (size 1.0000, 0.00 deg)
+   all levels 0           even tee 0.004  V: -1.0628+0.2417i ; -1.0628+0.2417i (size 1.0000, -0.00 deg) | Si: -1.0243-0.0685i ; -1.0243-0.0685i (size 1.0000, -0.00 deg)
+   all levels 0           even tee 0.002  V: -1.0621+0.2422i ; -1.0621+0.2422i (size 1.0000, -0.00 deg) | Si: -1.0255-0.0656i ; -1.0255-0.0656i (size 1.0000, -0.00 deg)
+   all levels 0           even tee 0.001  V: -1.0617+0.2424i ; -1.0617+0.2424i (size 1.0000, -0.00 deg) | Si: -1.0260-0.0641i ; -1.0260-0.0641i (size 1.0000, -0.00 deg)
+   one density, no gap:   odd  tee 0.004  V: -2.9406+0.7410i ; -2.9406+0.7410i (size 1.0000, -0.00 deg)
+   one density, no gap:   odd  tee 0.002  V: -2.9442+0.7389i ; -2.9442+0.7389i (size 1.0000, -0.00 deg)
+   one density, no gap:   odd  tee 0.001  V: -2.9460+0.7378i ; -2.9460+0.7378i (size 1.0000, 0.00 deg)
+T4  fluid of kind 'model' against lane C's linear program (mirror\t10_modes.json; that program has 10-nm gate edges, this one abrupt ones)
+   M0, none  bit 0 5.676 at 115.2 deg (lane C 5.141 at -112.2), bit 1 4.963 at 75.3 (4.441 at -76.9), D 3.690 (2.981)
+   M0, c220  bit 0 5.240 at 113.0 deg (lane C 4.761 at -110.6), bit 1 4.670 at 76.2 (4.200 at -77.8), D 3.179 (2.584)
+   MC1       bit 0 2.897 at 165.9 deg (lane C 2.699 at -159.5), bit 1 5.665 at 109.1 (4.575 at -107.6), D 4.743 (3.600)
+   MC2       bit 0 3.305 at 160.1 deg (lane C 3.189 at -156.3), bit 1 5.068 at 129.8 (4.871 at -129.1), D 2.772 (2.503)
+speeds over v_F, levels 0: model [1.4007 1.5303 1.4007] ; frequent collisions 353 K [1.247  1.3809 1.247 ]
+time 48 s

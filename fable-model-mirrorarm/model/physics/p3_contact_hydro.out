@@ -1,0 +1,10 @@
+﻿E_F over (e n v_F): 72.8 ohm um; perfect contact by arithmetic 0.785 of it = 57.2
+collisions 0.020 ps, no friction, drift 0.00: run 1.026 THz, rate -0.0612 per ps (change +0.0000) ; Dirac fluid without viscosity 1.025 THz, +0.0000 (speeds 1.291, 1.291) ; constant mass 1.025 THz, +0.0000
+collisions 0.020 ps, no friction, drift 0.10: run 1.021 THz, rate +0.0948 per ps (change +0.1559) ; Dirac fluid without viscosity 1.019 THz, +0.1594 (speeds 1.336, 1.236) ; constant mass 1.019 THz, +0.3162
+collisions 0.020 ps, no friction, drift 0.20: run 1.004 THz, rate +0.2468 per ps (change +0.3080) ; Dirac fluid without viscosity 1.001 THz, +0.3225 (speeds 1.372, 1.168) ; constant mass 1.000 THz, +0.6247
+collisions 0.020 ps, no friction, drift 0.30: run 0.975 THz, rate +0.3979 per ps (change +0.4591) ; Dirac fluid without viscosity 0.969 THz, +0.4933 (speeds 1.398, 1.084) ; constant mass 0.970 THz, +0.9177
+collisions 0.010 ps, no friction, drift 0.00: run 1.025 THz, rate -0.0310 per ps (change +0.0000) ; Dirac fluid without viscosity 1.025 THz, +0.0000 (speeds 1.291, 1.291) ; constant mass 1.025 THz, +0.0000
+collisions 0.010 ps, no friction, drift 0.10: run 1.020 THz, rate +0.1265 per ps (change +0.1575) ; Dirac fluid without viscosity 1.019 THz, +0.1594 (speeds 1.336, 1.236) ; constant mass 1.019 THz, +0.3162
+collisions 0.010 ps, no friction, drift 0.20: run 1.002 THz, rate +0.2838 per ps (change +0.3147) ; Dirac fluid without viscosity 1.001 THz, +0.3225 (speeds 1.372, 1.168) ; constant mass 1.000 THz, +0.6247
+collisions 0.010 ps, no friction, drift 0.30: run 0.971 THz, rate +0.4445 per ps (change +0.4754) ; Dirac fluid without viscosity 0.969 THz, +0.4933 (speeds 1.398, 1.084) ; constant mass 0.970 THz, +0.9177
+time 39 s

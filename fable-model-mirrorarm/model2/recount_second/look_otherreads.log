@@ -1,0 +1,16 @@
+﻿Z_plan MC2-G-85 0.19 driver, tuning: {"clock": 0.19, "read_end": 38.864, "wave_unequal": 0.33244452237401345, "F": {"SUM": 21.700260371694377, "CARRY": 21.545891565587514, "OR": 21.60809008944068}}
+   driver, test: {"clock": 0.19, "why": "nominal and own choice", "variant": "", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 23.144892242487554, "CARRY": 22.734615802659857, "OR": 22.79191319489988}, "rows_lost": 0}
+   driver, test: {"clock": 0.19, "why": "nominal and own choice", "variant": "", "noise_scale": 2, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 11.08082601379125, "CARRY": 11.154620530585255, "OR": 11.182733196898923}, "rows_lost": 0}
+    read end 38.864  smaller F of tuning 21.545892 | tuning 21.700260, 21.545892, 21.608090 | test x1 23.353595, 22.429759, 22.494509 | x2 11.420726, 11.053670, 11.085580
+    read end 42.864  smaller F of tuning 21.539643 | tuning 26.265920, 21.539643, 21.593929 | test x1 23.144892, 22.734616, 22.791913 | x2 11.080826, 11.154621, 11.182733
+    read end 46.864  smaller F of tuning 17.362753 | tuning 21.770299, 17.362753, 16.709054 | test x1 20.987822, 19.656625, 18.846768 | x2 10.541138, 9.572914, 9.134738
+    read end 50.864  smaller F of tuning 12.780248 | tuning 14.630631, 12.780248, 12.367813 | test x1 13.416976, 13.013190, 12.582032 | x2 6.451074, 6.433854, 6.233848
+    read end 54.864  smaller F of tuning 6.790348 | tuning 6.955942, 6.790348, 6.545514 | test x1 7.151751, 6.911711, 6.574019 | x2 3.654196, 3.399760, 3.260069
+Z_part6 M220-G-85 0.14 driver, tuning: {"clock": 0.14, "read_end": 38.864, "wave_unequal": 0.25057585687557665, "F": {"SUM": 12.35586701829726, "CARRY": 12.965557399100684, "OR": 12.992963280953655}}
+   driver, test: {"clock": 0.14, "why": "nominal and own choice", "variant": "", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 13.421125067353252, "CARRY": 12.78465303774241, "OR": 12.747284881508554}, "rows_lost": 0}
+   driver, test: {"clock": 0.14, "why": "nominal and own choice", "variant": "", "noise_scale": 2, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 6.856853612217481, "CARRY": 6.588802160100731, "OR": 6.56954380496307}, "rows_lost": 0}
+    read end 38.864  smaller F of tuning 12.355867 | tuning 12.355867, 12.965557, 12.992963 | test x1 13.519715, 13.295687, 13.310470 | x2 6.876322, 6.602829, 6.615017
+    read end 42.864  smaller F of tuning 12.253948 | tuning 14.662872, 12.253948, 12.218131 | test x1 13.421125, 12.784653, 12.747285 | x2 6.856854, 6.588802, 6.569544
+    read end 46.864  smaller F of tuning 11.724616 | tuning 11.724616, 12.154361, 11.275075 | test x1 12.153448, 11.264928, 10.444382 | x2 6.458285, 5.441341, 5.048196
+    read end 50.864  smaller F of tuning 8.335384 | tuning 8.335384, 8.567529, 7.713915 | test x1 8.488694, 8.221553, 7.392693 | x2 4.163463, 4.303377, 3.867930
+    read end 54.864  smaller F of tuning 4.312321 | tuning 4.356652, 4.312321, 4.106584 | test x1 4.429138, 4.447680, 4.222983 | x2 2.229748, 2.428214, 2.321907

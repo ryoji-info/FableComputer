@@ -1,0 +1,8 @@
+﻿run3 (Runge-Kutta 4, 64 bit): 445 steps per period, 44 s
+leap f 1.00 float64: 667 steps per period, 16 s; largest |difference of y| 1.40e-03 (rows 1e-03 1e-03 1e-03 1e-03 1e-03 9e-04 1e-03 1e-03 1e-03 1e-03 1e-03 1e-03); speed off by at most 8.5e-04, density by 5.0e-04
+leap f 1.00 float32: 667 steps per period, 16 s; largest |difference of y| 1.40e-03 (rows 1e-03 1e-03 1e-03 1e-03 1e-03 9e-04 1e-03 1e-03 1e-03 1e-03 1e-03 1e-03); speed off by at most 8.4e-04, density by 5.0e-04
+leap f 1.15 float64: 580 steps per period, 13 s; largest |difference of y| 5.70e-04 (rows 4e-04 4e-04 4e-04 2e-04 4e-04 4e-04 6e-04 5e-04 6e-04 5e-04 6e-04 5e-04); speed off by at most 8.4e-04, density by 5.9e-04
+leap f 1.15 float32: 580 steps per period, 14 s; largest |difference of y| 5.72e-04 (rows 4e-04 4e-04 4e-04 2e-04 4e-04 4e-04 6e-04 5e-04 6e-04 5e-04 6e-04 5e-04); speed off by at most 8.4e-04, density by 5.9e-04
+leap f 1.30 float64: 513 steps per period, 10 s; largest |difference of y| nan (rows 1e-03 8e-03 1e-03 nan 2e-03 2e-03 2e-03 1e-03 2e-03 1e-03 2e-03 1e-03); speed off by at most 7.2e-02, density by 2.5e-01
+leap f 1.30 float32: 513 steps per period, 13 s; largest |difference of y| nan (rows 1e-03 8e-03 1e-03 nan 2e-03 2e-03 2e-03 1e-03 2e-03 1e-03 2e-03 1e-03); speed off by at most 7.2e-02, density by 3.6e-01
+done 09:58:01

@@ -1,0 +1,38 @@
+﻿volt that asks for a swing 1 over an S stretch at density 1 (top gate, own capacitance of the sheet in; E_F/2 = 58.3 mV): model 228.8 mV, kinetic 353 K 200.7 mV, kinetic 0 K 194.5 mV of potential energy in the sheet
+M0 none  model   bit 0 5.141 at  112.2  bit 1 4.441 at   76.9  apart -35.3  D 2.981
+         kinetic bit 0 3.885 at  148.7  bit 1 5.227 at  124.3  apart -24.4  D 2.328 = 0.78 of the model   (0 K: 2.633; fluid with frequent collisions, 353 K, abrupt edges: 2.722)
+         odd  bit 0: pole of the model 0.977 THz, decay time of the size 1.18 ps, Q 3.6 | kinetic 0.859 THz, 1.19 ps, Q 3.2 | ratio of the frequencies 0.879
+         odd  bit 1: pole of the model 1.070 THz, decay time of the size 1.16 ps, Q 3.9 | kinetic 0.947 THz, 1.22 ps, Q 3.6 | ratio of the frequencies 0.885
+         even bit 0: pole of the model 2.025 THz, decay time of the size 0.98 ps, Q 6.2 | kinetic 1.783 THz, 0.90 ps, Q 5.0 | ratio of the frequencies 0.880
+         even bit 1: pole of the model 2.060 THz, decay time of the size 0.90 ps, Q 5.8 | kinetic 1.827 THz, 0.80 ps, Q 4.6 | ratio of the frequencies 0.887
+M0 c50   model   bit 0 5.135 at  112.2  bit 1 4.437 at   76.9  apart -35.3  D 2.975
+         kinetic bit 0 3.743 at  147.6  bit 1 5.007 at  124.2  apart -23.4  D 2.162 = 0.73 of the model   (0 K: 2.426; fluid with frequent collisions, 353 K, abrupt edges: 2.514)
+         odd  bit 0: pole of the model 0.977 THz, decay time of the size 1.18 ps, Q 3.6 | kinetic 0.857 THz, 1.10 ps, Q 3.0 | ratio of the frequencies 0.878
+         odd  bit 1: pole of the model 1.070 THz, decay time of the size 1.16 ps, Q 3.9 | kinetic 0.946 THz, 1.16 ps, Q 3.5 | ratio of the frequencies 0.884
+         even bit 0: pole of the model 2.029 THz, decay time of the size 0.82 ps, Q 5.2 | kinetic 1.786 THz, 0.78 ps, Q 4.4 | ratio of the frequencies 0.881
+         even bit 1: pole of the model 2.062 THz, decay time of the size 0.79 ps, Q 5.1 | kinetic 1.829 THz, 0.72 ps, Q 4.1 | ratio of the frequencies 0.887
+M0 c220  model   bit 0 4.761 at  110.6  bit 1 4.200 at   77.8  apart -32.8  D 2.584
+         kinetic bit 0 3.277 at  142.5  bit 1 4.258 at  122.6  apart -20.0  D 1.626 = 0.63 of the model   (0 K: 1.770; fluid with frequent collisions, 353 K, abrupt edges: 1.877)
+         odd  bit 0: pole of the model 0.978 THz, decay time of the size 1.09 ps, Q 3.3 | kinetic 0.855 THz, 0.85 ps, Q 2.3 | ratio of the frequencies 0.874
+         odd  bit 1: pole of the model 1.071 THz, decay time of the size 1.09 ps, Q 3.7 | kinetic 0.944 THz, 0.96 ps, Q 2.9 | ratio of the frequencies 0.882
+         even bit 0: pole of the model 2.030 THz, decay time of the size 0.60 ps, Q 3.8 | kinetic 1.790 THz, 0.56 ps, Q 3.2 | ratio of the frequencies 0.882
+         even bit 1: pole of the model 2.064 THz, decay time of the size 0.61 ps, Q 3.9 | kinetic 1.830 THz, 0.56 ps, Q 3.2 | ratio of the frequencies 0.887
+MC1      model   bit 0 2.699 at  159.5  bit 1 4.575 at  107.6  apart -51.8  D 3.600
+         kinetic bit 0 2.166 at  168.2  bit 1 3.975 at  140.1  apart -28.0  D 2.300 = 0.64 of the model   (0 K: 2.500; fluid with frequent collisions, 353 K, abrupt edges: 2.525)
+         odd  bit 0: pole of the model 0.750 THz, decay time of the size 0.78 ps, Q 1.8 | kinetic 0.619 THz, 0.73 ps, Q 1.4 | ratio of the frequencies 0.825
+         odd  bit 1: pole of the model 0.998 THz, decay time of the size 1.02 ps, Q 3.2 | kinetic 0.886 THz, 0.99 ps, Q 2.8 | ratio of the frequencies 0.888
+         even bit 0: pole of the model 1.708 THz, decay time of the size 0.40 ps, Q 2.2 | kinetic 1.392 THz, 0.40 ps, Q 1.8 | ratio of the frequencies 0.815
+         even bit 1: pole of the model 1.964 THz, decay time of the size 0.57 ps, Q 3.5 | kinetic 1.716 THz, 0.55 ps, Q 3.0 | ratio of the frequencies 0.874
+MC2      model   bit 0 3.189 at  156.3  bit 1 4.871 at  129.1  apart -27.2  D 2.503
+         kinetic bit 0 2.401 at  164.4  bit 1 3.478 at  150.9  apart -13.5  D 1.273 = 0.51 of the model   (0 K: 1.388; fluid with frequent collisions, 353 K, abrupt edges: 1.311)
+         odd  bit 0: pole of the model 0.795 THz, decay time of the size 1.05 ps, Q 2.6 | kinetic 0.684 THz, 0.84 ps, Q 1.8 | ratio of the frequencies 0.861
+         odd  bit 1: pole of the model 0.933 THz, decay time of the size 1.19 ps, Q 3.5 | kinetic 0.833 THz, 1.04 ps, Q 2.7 | ratio of the frequencies 0.892
+         even bit 0: pole of the model 1.700 THz, decay time of the size 0.52 ps, Q 2.8 | kinetic 1.472 THz, 0.49 ps, Q 2.3 | ratio of the frequencies 0.866
+         even bit 1: pole of the model 1.853 THz, decay time of the size 0.64 ps, Q 3.7 | kinetic 1.645 THz, 0.62 ps, Q 3.2 | ratio of the frequencies 0.888
+MC3      model   bit 0 3.171 at  156.3  bit 1 4.575 at  107.6  apart -48.7  D 3.442
+         kinetic bit 0 2.428 at  165.1  bit 1 3.975 at  140.1  apart -25.0  D 2.048 = 0.59 of the model   (0 K: 2.219; fluid with frequent collisions, 353 K, abrupt edges: 2.290)
+         odd  bit 0: pole of the model 0.790 THz, decay time of the size 0.95 ps, Q 2.4 | kinetic 0.676 THz, 0.81 ps, Q 1.7 | ratio of the frequencies 0.856
+         odd  bit 1: pole of the model 0.998 THz, decay time of the size 1.02 ps, Q 3.2 | kinetic 0.886 THz, 0.99 ps, Q 2.8 | ratio of the frequencies 0.888
+         even bit 0: pole of the model 1.721 THz, decay time of the size 0.48 ps, Q 2.6 | kinetic 1.469 THz, 0.46 ps, Q 2.1 | ratio of the frequencies 0.854
+         even bit 1: pole of the model 1.964 THz, decay time of the size 0.57 ps, Q 3.5 | kinetic 1.716 THz, 0.55 ps, Q 3.0 | ratio of the frequencies 0.874
+time 76 s

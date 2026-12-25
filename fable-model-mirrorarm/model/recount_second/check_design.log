@@ -1,0 +1,9 @@
+﻿   MC1: clocks of the rows [0.1, 0.12, 0.14, 0.155, 0.175]; clocks named in design_choice.json: [0.1, 0.12, 0.14, 0.155, 0.175]
+   MC2: clocks of the rows [0.11, 0.13, 0.15, 0.165, 0.185]; clocks named in design_choice.json: [0.11, 0.13, 0.15, 0.165, 0.185]
+ok      the driver's designs of lane C are those of design_choice.json: MC1, MC2: lengths, contact, form, levels of three gates per bit; differences: none
+K of the time step, relative error of the polynomial
+   quarter, M0 (0.8, 1, 1.4)    rest densities 0.80, 1.00, 1.40: Part VI's polynomial off by 5.8e-07
+   MC1                          rest densities 0.50, 1.00, 1.10, 2.00: Part VI's polynomial off by 5.0e-01; the driver's fit over the range (kwide.py): 8.4e-06
+   MC2                          rest densities 0.70, 1.00, 1.05, 1.50: Part VI's polynomial off by 1.5e-06; the driver's fit over the range (kwide.py): 1.5e-06
+ok      K of the time step is right for the rows that count: largest relative error: quarter cell and M0 5.8e-07, MC2 (ran with Part VI's polynomial and again with the driver's fit, same phasors) 1.5e-06, MC1 with the driver's fit 8.4e-06; MC1 with Part VI's polynomial would have been off by 50 % (rows_wrong_K, thrown away by the driver)
+2 tests, 0 failed

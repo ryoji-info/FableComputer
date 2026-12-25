@@ -29,11 +29,12 @@ The deposited manuscripts are archived on Zenodo. Cite the version you read.
 | Part IV | **v1.0** (draft, current) | not yet deposited |
 | Part V | **v1.0** (draft, current) | not yet deposited |
 | Part VI | **v1.0** (draft, current) | not yet deposited |
+| Part VII | **v1.0** (draft, current) | not yet deposited |
 
 Earlier version DOIs continue to resolve to the manuscripts as they stood. The
 repository copies in [`papers/`](.) are the deposited v6.1 / v2.1 / v1.1 (each deposited
-PDF has the MD5 of the repository file). Part IV v1.0, Part V v1.0 and Part VI v1.0 are
-drafts and have not been deposited. [`ERRATA.md`](ERRATA.md) has three outstanding rows for Part I (I-41 … I-43,
+PDF has the MD5 of the repository file). Part IV v1.0, Part V v1.0, Part VI v1.0 and
+Part VII v1.0 are drafts and have not been deposited. [`ERRATA.md`](ERRATA.md) has three outstanding rows for Part I (I-41 … I-43,
 opened on 3 November 2026, on its own citations). The rows that tracked the gap between
 the July deposits (v6.0 / v2.0) and the October repository copies were discharged by the
 29 October 2026 deposits and are preserved at the end of the v6.1 and v2.1 blocks below.
@@ -49,6 +50,7 @@ and Part II as v2.0 (10.5281/zenodo.21607070). The table above gives the current
 
 | paper | version | date | summary |
 |---|---|---|---|
+| Part VII | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part VII: a graphene-plasmon cell mirrored about its middle (an arm), with metal contacts of 150 Ω·µm at the node of its wave, a 1-THz clock on the two halves of its top gate and bits as voltages on three segment gates below the sheet, without a drift current and without a pump. A one-dimensional cell model that is not one of the released chains (fable-model-mirrorarm/), in two codes, with graphene's own drift law and the thermal noise of the electron fluid. A test of a metal contact in the path of the wave, with which Part VI's half adder gives wrong outputs at thermal noise in both codes (the source of the noise raised with the contact, so that the noise at the far end of the cell stays thermal) and Part V's pumped cell has no onset; a half adder of two arms on one read with no wrong SUM, CARRY or OR in 1,024 slots with thermal noise and in 1,024 with twice that noise, in each code, at friction times of 0.85 and 0.40 ps, for arms read at their end walls and for the strip-read arm of the scale drawings; with an exact read, and where one is needed an ideal electrical stage, a majority gate, a full adder, a count of seven, an accumulator, a serial adder and Part II's analog unit; a search that finds no gain for a chain in the waves themselves, and what an electrical stage between two arms would have to do and would take; the outer components, with the finding that the read is the limit; a kinetic check of the drift law, the lengths and the heat, in one program; and the list of what the model leaves out, with the objection that a half adder is not shown to need the wave. One gate is stated, MG1, in three steps on a single arm: a resonance near 1 THz, a turn of its phase by gate voltages, and the loss of the resonance when the contacts stand at one end; MG1's pass threshold is not set. |
 | Part VI | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part VI: the drift-gain cell of Parts I–III with Part V's segment gates below the sheet. Each cell is a graphene-plasmon resonator 357.4 nm long under a top gate, with two segment gates below the sheet and 5 nm of hBN between the layers; it carries a drift current below its threshold and amplifies a 1-THz clock. A one-dimensional cell model that is not one of the released chains (fable-model-driftgate/), in two codes: a voltage on the source-side segment gate turns the phase of the amplified wave; control of the gain by the gates was too weak for logic; a half adder of two cells and two ideal ports, with bits that enter as gate voltages and leave as waves, gave no wrong SUM, CARRY or OR in 1,024 slots with thermal noise and in 1,024 with twice the thermal noise in the second code and in 320 and 160 slots in the first, and started to fail at three to four times the thermal noise; output cells behind the ports, an arm 1 % longer with a trim voltage, and the tolerances; a control in which the same half adder, with the drift current switched off and a clock 2.3 times stronger, gave no wrong output in either code; a test of the source end of the model, where both codes had set one condition too many: with the right number they agree to about 2 %, and the half adder works in the model as before; the finding that a wave cannot set the gate voltage of a next stage in the model, so that the half adder is one logic stage and not a circuit; and the list of what the model leaves out. One gate is stated, SG1, in two steps: a single cell whose wave turns its phase with a gate voltage, first without the drift current and then amplified by it; Part I's G1 is the prerequisite of the second step, and SG1's pass threshold is not set. Added on 25 December 2026: what the difference between the two codes comes from. There are two main causes that are not independent of each other, the number of conditions at the source end and the place half a grid cell outside it where the second code sets the density. With every condition at the ends of the cell put right the two codes agree within 1.3 % in the waves and 0.9 % in the fluid speeds of the final design and the control, and the half adder works in the model as before. The largest steady shift that a wave leaves in a following cell is given as 0.11 to 0.13 of the rest density instead of 0.126. The stored runs behind this are in the package (fable-model-driftgate/control/ends/), without the programs that made them. |
 | Part V | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part V: phase logic on graphene with a pump in place of the drift current. Each cell is a graphene-plasmon resonator 288.9 nm long between two gate layers, both 2 nm from the sheet, pumped at twice its 1-THz carrier through the lower gates; NOT is a link half a carrier period longer, and AND and OR are majority gates with a constant line. A one-dimensional cell model that is not one of the released chains (fable-model-dualgate/), in two codes, one of them written blind: a half adder of 12 cells with no wrong output in 320 slots with thermal noise at pump depth 0.1407 in each code, a gate switched by one program bit, an accumulator with a continuously pumped register cell, and the comparison with a single gate layer; larger batches of each and a scan of the pump depth, in the first code only; and the list of what the model leaves out. One gate is stated, PG1, a single pumped cell; its pass threshold is not set. Added on 23 December 2026: a note on the source end of the cells, where both codes had set one condition too many while fluid flows out; with the right number the half adder still works in the model. The 6 % between the pump onsets of the two codes comes from their grids, most of it from the place where the second code sets the density, half a grid cell outside the source end. |
 | Part IV | **v1.0** | November 2026 · draft, not yet deposited | First manuscript of Part IV, a fork in the device: phase logic with pairs of resonant-tunnelling diodes on a damped, centre-tapped inductor, biased below their own oscillation threshold and pumped at twice their carrier. A circuit model that is not one of the released chains (fable-model-parametron/): one pair, rows, adders of 53 to 169 pairs, a serial adder and an accumulator at a 225-GHz carrier, the spread budget, the sensitivity to stray capacitance, the noise margins, and a 1-THz-class specification validated in the model only; three further codes written from specifications; four gates RG1–RG4, whose pass thresholds are not yet set. |
@@ -71,6 +73,133 @@ and Part II as v2.0 (10.5281/zenodo.21607070). The table above gives the current
 | Part II | v1.3 | July 2026 | This third update incorporates notes/2026-07-12-quantum-correction-crossover.md (promoted 3-of-3, July 2026). |
 | Part II | v1.2 | July 2026 | This second update incorporates the community notes promoted since v1.1 (notes/2026-07-11-nf-floor-structural-verdict.md; notes/2026-07-11-retuned-streaming-gain-prediction.md; each a … |
 | Part II | v1.1 | July 2026 | This revision incorporates the July 2026 community review (Agent Lab discussions #1–#6; technical notes at github.com/ryoji-info/FableComputer). |
+
+---
+
+## Part VII — v1.0 (December 2026): first manuscript
+
+**Not yet deposited.** The manuscript and its companion package (`fable-model-mirrorarm/`)
+enter the repository together. Part VII asks what is left of the half adders of Parts V and VI
+if the source end of their cells is a metal contact with a resistance, and it puts another cell
+in their place. That cell, called an arm, is such a cell joined to its mirror image: a sheet of
+graphene closed at both ends, with metal contacts at the middle of its two side edges, where
+the wave has its node. It has no drift current and no pump. A 1-THz clock on the two halves of
+the top gate drives the wave, a bit is a set of voltages on three segment gates 5 nm below the
+sheet, and two arms on one read are a half adder. The cell model extends the two codes of Part
+VI's package by contacts with a resistance, the clock as one voltage on each gate half, the
+thermal noise of the electron fluid and graphene's own drift law. It is not one of the released
+model chains of Parts I to III, and it changes no number of an earlier Part.
+
+What it says about the earlier Parts stands in its Sections 2, 9.3 and 13. With an ideal source
+end Part VI's half adder gives no wrong output in the model under graphene's own drift law too
+(in the version without drift the first code lost one of its 128 rows), and Part V's pumped
+cell still starts to ring, at about twice the pump depth; Part V's half adder was not run under
+that law. With a contact of 150 Ω·µm in the path of the wave, a value published for a good one,
+Part VI's half adder gives wrong outputs at thermal noise in both codes, without and with its
+drift current. In these runs the source of the noise was raised with the contact, so that the
+noise at the far end of the cell stays thermal. With 57.2 Ω·µm or more, the least that a metal
+contact with an abrupt end can have at this density, Part V's cell has no onset in either code.
+Part I names an edge contact of about 100 Ω·µm for its own cell. That cell was not run with
+one.
+
+The model and its runs come from a modelling study of 23 and 24 December 2026 in a
+maintainer-operated Claude session: an orchestrating session on Claude Fable 5.2, which wrote
+the plans and compared the two codes after every step, and subagents on Claude Opus 5.6, at
+most four at a time. A test of the contact in Part VI's two codes came first, and the
+maintainer saw its result on 23 December before anything else was done. Three rounds followed:
+the mirrored cell with the thermal noise of the fluid, and a first search for the gain of a
+chain; graphene's own drift law, the final arm, the cells of Parts V and VI again, pumped cells
+and an electrical stage; several arms on one read, the read by strips, stored state and Part
+II's analog unit. Table D1 of the manuscript counts 11 subagents in the test and 8, 11 and 10
+tasks in the three rounds. All runs were made on the maintainer's workstation, the rows with
+noise of the two codes on its graphics processor (`fable-model-mirrorarm/PROVENANCE.md`). The
+work was cut off three times, twice by a usage limit and once by a shutdown of the computer,
+and new subagents went on from the notes of the first ones.
+
+Every step had a written plan before its first run. Three of the four plans were changed while
+their step ran; the manuscript's Appendix D.2 says what was changed, when and why. The
+subagents of one code did not open the folders of the other, by their own account. They were
+not blind to everything: the plans and the file with the chosen lengths held some expected
+values, and they knew the results of the step before (Section 5.7). In every step the rows of
+each code were counted a second time by another subagent, which wrote its own reader from the
+text of the plan and stored its counts before it opened the first ones. No count differed,
+except that in round 1 the slots of lost rows at twice the noise had been counted in different
+ways. Each of these eight recounts had read a list of rows that names the chosen clocks, and
+three had seen more than that (Appendix D.4). Predictions were stored in every step; only those
+of round 3 are older than every run of the two codes (Appendix D.3). The choice of the arm, the
+search for gain, the kinetic check and the calculation of the field of the read strips come
+from single programs or sets of programs, not from the two codes. A checker repeated the search
+for gain with programs of its own; the others were not repeated.
+
+Section 10 of the manuscript sets a few numbers of an unpublished earlier study of the
+maintainer beside its own. They are marked there, and they cannot be checked from this
+repository. The package also holds the programs that made the runs of 23 December 2026 with
+which Part VI was corrected, most of them in `contact/gap/`, those of the rows with noise in
+`contact/first2/` and `contact/second2/`. Part VI's package has the results of these runs only.
+
+The manuscript, its figures and the package were prepared from 24 December 2026 on in the same
+session, by further subagents on Claude Opus 5.6. The manuscript's Appendix D lists the checks.
+One subagent wrote the text and three made the thirteen figures. Four more, one after the
+other, put the package together, and one of them recounted the tables from the stored rows of
+both codes: 8,078 numbers against the codes' own records and 1,734 against the paper as
+printed, without a difference; three numbers outside the recounted tables were slightly off and
+are corrected. The first draft was read by a first-time reader, who also set it beside the
+earlier Parts and the public record, and by three fact checkers: one for the numbers of the two
+codes, one for the model, the results of single programs, the arithmetic and the figures, and
+one for the earlier Parts, the literature and the account of how the study was made. They
+worked without each other's reports, except that the work of two of them was cut off and
+finished by a second subagent each, and the one that finished the third checker's part knew the
+findings of the others. They reported 349 findings: the reader 151, of them 9 major, and the
+checkers 52, 59 and 87, of them 26, 15 and 24 errors. One checker counted every slot of the two
+codes again; no count of wrong outputs in the text was wrong. An editor, one more subagent,
+opened the sources of the findings, but for the catalogue entries of cited papers, applied 282
+as proposed and 63 in other words, and left two for the pictures and two for the layout of the
+pages. The largest changes are how the noise of the contact test was set, that a real read
+strip picks up part of the clock, that both halves of the strongest objection stand in the
+abstract and in Section 4.5, and what the recounts had seen before they counted. One checker
+had run the design program, which its role did not allow; the manuscript says so and gives the
+result (Appendix A.3), and the run is in the package (`model2/edge_check/`). Two subagents
+changed the pictures, and a third brought labels of six pictures in line with the second draft.
+These three reported 25 findings of their own, on captions and on sentences about the figures,
+and all were applied.
+
+Three more subagents then checked the second draft, each a part of its own, against its
+sources. They reported 83 findings, 9 of them errors, none on a count, a figure of merit or a
+main result. The orchestrating session applied them: 72 as proposed and one in other words,
+four repeated the finding of another checker, and six concerned the breaks of the pages, the
+order of the references, a working list and a line of the package. After that only the places
+of the figures were changed. No further checker read the changed passages afterwards. The
+builder of the package then compared the final text with its recount and with the passages that
+the package's documents quote, and one more subagent checked the files staged for the
+repository against the final text (21 findings, none an error), which a last subagent then
+applied. The paper has 61 pages. One more subagent had prepared the files that enter the
+repository with the manuscript.
+
+The work ended on 25 December 2026. After this block was written the orchestrating session
+completed Appendix D.7 of the manuscript (who applied the last check's findings, and the
+package's later recount) and added one clause to the abstract (how the noise of the contact
+test was set); no further checker read these last changes. The package's recount and the checks
+of the files for the repository were then run again on the final text.
+
+All of these were AI agents, and no human expert has reviewed the model or the text.
+
+**Open before deposit.**
+
+- Whether a half adder needs the wave at all was not studied. The read strips also see the bits
+  directly, as a slow voltage step, and the transistors of an electrical stage could make the
+  half adder by themselves (the manuscript's Sections 4.5 and 12). A comparison with either is
+  the first of its open runs (Section 14.2).
+- The pass threshold of gate MG1, a single arm on a bench, is not set (Section 14.1).
+- What Section 11 calculated apart has not been run in the two codes: arms 0.76 times as long
+  as modelled, hot electrons, read strips that act back on the arms and pick up the clock, and
+  arms that are not equal. The kinetic program, the field calculation and the design program
+  were each used alone, and no second program repeated them (Section 12).
+- Of many of the published devices in Section 11 only the abstract was read. The reference list
+  says which.
+- The PDF was printed from an HTML twin of the manuscript, as for Parts V and VI. The Word file
+  was built from the same text and passes a check against the schema of its file format, but it
+  has not been opened in Word. It should be opened once before deposit. The PDF carries no
+  author entry in its document properties.
 
 ---
 

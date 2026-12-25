@@ -1,0 +1,64 @@
+friction 0.85 ps, clock 0.260, cooling 2.5 ps, 64 rows, 1318 s, written 2026-12-24 18:10:07
+strip held: bit 0 0.5031 at 140.9 deg, bit 1 0.4727 at 71.6 deg, wave for unequal bits 0.5556 ; power 16.7 24.9 uW
+group: strip voltage (mV peak, phase) | the same without its action on the arms | arms: strip mean of bit 0, bit 1 | power uW
+  0.0 fF, n 1, k 0:  65.60 at  -34.8 |  79.97 at  -29.3 | bit 0 0.4009 at 130.9 | 19.9 ; T 598 K
+  0.0 fF, n 1, k 1:  41.33 at  -95.4 |  55.48 at  -86.9 | bit 1 0.3913 at 58.4 | 23.9 ; T 619 K
+  0.0 fF, n 2, k 1:  48.08 at  -59.8 |  59.66 at  -52.4 | bit 0 0.4083 at 136.9  bit 1 0.4681 at 57.2 | 19.7 26.8 ; T 583 646 K
+  0.0 fF, n 3, k 1:  53.06 at  -50.2 |  65.14 at  -43.2 | bit 0 0.4045 at 134.9  bit 1 0.4948 at 57.3 | 19.8 27.9 ; T 588 655 K
+  0.0 fF, n 3, k 2:  44.32 at  -70.8 |  56.01 at  -63.2 | bit 0 0.4132 at 138.7  bit 1 0.4419 at 57.3 | 19.6 25.8 ; T 578 637 K
+  0.0 fF, n 7, k 1:  59.88 at  -40.8 |  73.10 at  -34.6 | bit 0 0.4018 at 132.6  bit 1 0.5255 at 57.7 | 19.9 29.0 ; T 594 665 K
+  0.0 fF, n 7, k 3:  50.08 at  -55.5 |  61.81 at  -48.3 | bit 0 0.4065 at 136.0  bit 1 0.4795 at 57.2 | 19.7 27.3 ; T 585 650 K
+  0.0 fF, n 7, k 5:  43.51 at  -74.1 |  55.36 at  -66.5 | bit 0 0.4147 at 139.3  bit 1 0.4345 at 57.4 | 19.5 25.5 ; T 576 635 K
+  0.2 fF, n 1, k 0:  34.98 at  -32.3 |  38.58 at  -29.3 | bit 0 0.4496 at 135.8 | 18.4 ; T 585 K
+  0.2 fF, n 1, k 1:  23.03 at  -91.5 |  26.76 at  -86.9 | bit 1 0.4280 at 64.5 | 24.4 ; T 620 K
+  0.2 fF, n 2, k 0:  45.65 at  -33.2 |  52.05 at  -29.3 | bit 0 0.4328 at 134.2 | 18.9 ; T 590 K
+  0.2 fF, n 2, k 1:  33.62 at  -57.6 |  38.83 at  -52.4 | bit 0 0.4375 at 138.0  bit 1 0.4702 at 61.5 | 18.8 26.3 ; T 579 639 K
+  0.2 fF, n 2, k 2:  29.59 at  -92.9 |  36.11 at  -86.9 | bit 1 0.4149 at 62.4 | 24.2 ; T 619 K
+  0.2 fF, n 3, k 0:  50.81 at  -33.6 |  58.90 at  -29.3 | bit 0 0.4246 at 133.3 | 19.2 ; T 592 K
+  0.2 fF, n 3, k 1:  41.14 at  -48.6 |  47.98 at  -43.2 | bit 0 0.4275 at 136.2  bit 1 0.4908 at 60.4 | 19.1 27.3 ; T 584 648 K
+  0.2 fF, n 3, k 2:  34.60 at  -69.1 |  41.25 at  -63.2 | bit 0 0.4332 at 139.0  bit 1 0.4490 at 60.5 | 19.0 25.7 ; T 576 634 K
+  0.2 fF, n 3, k 3:  32.69 at  -93.5 |  40.86 at  -86.9 | bit 1 0.4087 at 61.3 | 24.1 ; T 619 K
+  0.2 fF, n 7, k 0:  58.33 at  -34.2 |  69.34 at  -29.3 | bit 0 0.4126 at 132.1 | 19.5 ; T 595 K
+  0.2 fF, n 7, k 3:  44.58 at  -54.7 |  53.59 at  -48.3 | bit 0 0.4175 at 136.5  bit 1 0.4792 at 58.8 | 19.4 27.1 ; T 583 647 K
+  0.2 fF, n 7, k 7:  37.13 at  -94.5 |  48.10 at  -86.9 | bit 1 0.3998 at 59.8 | 24.0 ; T 619 K
+  0.5 fF, n 1, k 0:  20.54 at  -31.1 |  21.72 at  -29.3 | bit 0 0.4720 at 138.0 | 17.7 ; T 578 K
+  0.5 fF, n 1, k 1:  13.82 at  -89.6 |  15.07 at  -86.9 | bit 1 0.4460 at 67.4 | 24.6 ; T 619 K
+  0.5 fF, n 2, k 0:  31.31 at  -32.0 |  34.16 at  -29.3 | bit 0 0.4554 at 136.4 | 18.2 ; T 583 K
+  0.5 fF, n 2, k 1:  23.15 at  -56.0 |  25.48 at  -52.4 | bit 0 0.4583 at 138.8  bit 1 0.4714 at 64.6 | 18.2 25.9 ; T 576 633 K
+  0.5 fF, n 2, k 2:  20.73 at  -91.0 |  23.70 at  -86.9 | bit 1 0.4325 at 65.3 | 24.5 ; T 620 K
+  0.5 fF, n 3, k 0:  37.93 at  -32.5 |  42.22 at  -29.3 | bit 0 0.4450 at 135.4 | 18.5 ; T 586 K
+  0.5 fF, n 3, k 1:  30.75 at  -47.3 |  34.39 at  -43.2 | bit 0 0.4471 at 137.4  bit 1 0.4869 at 63.1 | 18.5 26.7 ; T 580 641 K
+  0.5 fF, n 3, k 2:  26.01 at  -67.6 |  29.57 at  -63.2 | bit 0 0.4507 at 139.4  bit 1 0.4551 at 63.3 | 18.4 25.5 ; T 574 630 K
+  0.5 fF, n 3, k 3:  24.87 at  -91.9 |  29.29 at  -86.9 | bit 1 0.4243 at 63.9 | 24.4 ; T 620 K
+  0.5 fF, n 7, k 0:  50.00 at  -33.5 |  57.81 at  -29.3 | bit 0 0.4259 at 133.5 | 19.1 ; T 592 K
+  0.5 fF, n 7, k 3:  38.27 at  -53.8 |  44.68 at  -48.3 | bit 0 0.4300 at 137.1  bit 1 0.4787 at 60.5 | 19.0 26.8 ; T 581 644 K
+  0.5 fF, n 7, k 7:  32.21 at  -93.4 |  40.11 at  -86.9 | bit 1 0.4097 at 61.5 | 24.2 ; T 619 K
+  1.0 fF, n 1, k 0:  12.16 at  -30.4 |  12.56 at  -29.3 | bit 0 0.4848 at 139.2 | 17.3 ; T 574 K
+  1.0 fF, n 1, k 1:   8.29 at  -88.5 |   8.72 at  -86.9 | bit 1 0.4568 at 69.1 | 24.7 ; T 619 K
+  1.0 fF, n 2, k 0:  20.54 at  -31.1 |  21.72 at  -29.3 | bit 0 0.4720 at 138.0 | 17.7 ; T 578 K
+  1.0 fF, n 2, k 1:  15.23 at  -54.8 |  16.20 at  -52.4 | bit 0 0.4738 at 139.5  bit 1 0.4720 at 67.0 | 17.7 25.6 ; T 573 628 K
+  1.0 fF, n 2, k 2:  13.82 at  -89.6 |  15.07 at  -86.9 | bit 1 0.4460 at 67.4 | 24.6 ; T 619 K
+  1.0 fF, n 3, k 0:  26.66 at  -31.6 |  28.68 at  -29.3 | bit 0 0.4626 at 137.1 | 18.0 ; T 581 K
+  1.0 fF, n 3, k 1:  21.63 at  -46.1 |  23.36 at  -43.2 | bit 0 0.4640 at 138.4  bit 1 0.4831 at 65.6 | 18.0 26.2 ; T 577 635 K
+  1.0 fF, n 3, k 2:  18.39 at  -66.3 |  20.09 at  -63.2 | bit 0 0.4662 at 139.8  bit 1 0.4604 at 65.8 | 17.9 25.4 ; T 573 627 K
+  1.0 fF, n 3, k 3:  17.77 at  -90.4 |  19.90 at  -86.9 | bit 1 0.4383 at 66.2 | 24.5 ; T 620 K
+  1.0 fF, n 7, k 0:  40.37 at  -32.7 |  45.27 at  -29.3 | bit 0 0.4412 at 135.0 | 18.7 ; T 587 K
+  1.0 fF, n 7, k 3:  30.95 at  -52.8 |  34.99 at  -48.3 | bit 0 0.4444 at 137.8  bit 1 0.4779 at 62.6 | 18.6 26.5 ; T 579 639 K
+  1.0 fF, n 7, k 7:  26.37 at  -92.2 |  31.41 at  -86.9 | bit 1 0.4213 at 63.4 | 24.3 ; T 620 K
+summary per load and n: step of the strip per level (mV) with and without the action on the arms ; largest distance of a level from the straight line, in steps ; wave for unequal bits of single arms against the held strip ; phase of the step against the held strip
+  0.0 fF, n 1: step  57.86 mV ( 68.62), ratio 0.843, turn -10.0 deg ; off the line by at most 0.000 (along the axis -0.000) ; all arms at 1 minus all at 0: 0.4685 (held 0.5556) ; mixed groups  ; power 19.9 23.9 uW
+  0.0 fF, n 2: step  28.93 mV ( 34.31), ratio 0.843, turn -10.0 deg ; off the line by at most 0.082 (along the axis +0.032) ; all arms at 1 minus all at 0: 0.4685 (held 0.5556) ; mixed groups k1 0.5633 ; power 19.9 23.9 uW
+  0.0 fF, n 3: step  19.29 mV ( 22.87), ratio 0.843, turn -10.0 deg ; off the line by at most 0.112 (along the axis +0.046) ; all arms at 1 minus all at 0: 0.4685 (held 0.5556) ; mixed groups k1 0.5678 k2 0.5582 ; power 19.9 23.9 uW
+  0.0 fF, n 7: step   8.27 mV (  9.80), ratio 0.843, turn -10.0 deg ; off the line by at most 0.284 (along the axis +0.107) ; all arms at 1 minus all at 0: 0.4685 (held 0.5556) ; mixed groups k1 0.5723 k3 0.5653 k5 0.5566 ; power 19.9 23.9 uW
+  0.2 fF, n 1: step  30.50 mV ( 33.11), ratio 0.921, turn -5.5 deg ; off the line by at most 0.000 (along the axis +0.000) ; all arms at 1 minus all at 0: 0.5118 (held 0.5556) ; mixed groups  ; power 18.4 24.4 uW
+  0.2 fF, n 2: step  19.99 mV ( 22.33), ratio 0.895, turn -7.1 deg ; off the line by at most 0.059 (along the axis +0.024) ; all arms at 1 minus all at 0: 0.4972 (held 0.5556) ; mixed groups k1 0.5622 ; power 18.9 24.2 uW
+  0.2 fF, n 3: step  14.86 mV ( 16.85), ratio 0.882, turn -7.8 deg ; off the line by at most 0.088 (along the axis +0.037) ; all arms at 1 minus all at 0: 0.4899 (held 0.5556) ; mixed groups k1 0.5666 k2 0.5583 ; power 19.2 24.1 uW
+  0.2 fF, n 7: step   7.33 mV (  8.50), ratio 0.862, turn -8.9 deg ; off the line by at most 0.256 (along the axis +0.097) ; all arms at 1 minus all at 0: 0.4791 (held 0.5556) ; mixed groups k3 0.5649 ; power 19.5 24.0 uW
+  0.5 fF, n 1: step  17.80 mV ( 18.64), ratio 0.955, turn -3.3 deg ; off the line by at most 0.000 (along the axis +0.000) ; all arms at 1 minus all at 0: 0.5307 (held 0.5556) ; mixed groups  ; power 17.7 24.6 uW
+  0.5 fF, n 2: step  13.63 mV ( 14.66), ratio 0.930, turn -4.9 deg ; off the line by at most 0.042 (along the axis +0.017) ; all arms at 1 minus all at 0: 0.5167 (held 0.5556) ; mixed groups k1 0.5609 ; power 18.2 24.5 uW
+  0.5 fF, n 3: step  11.04 mV ( 12.08), ratio 0.914, turn -5.9 deg ; off the line by at most 0.067 (along the axis +0.028) ; all arms at 1 minus all at 0: 0.5078 (held 0.5556) ; mixed groups k1 0.5649 k2 0.5581 ; power 18.5 24.4 uW
+  0.5 fF, n 7: step   6.26 mV (  7.09), ratio 0.884, turn -7.7 deg ; off the line by at most 0.222 (along the axis +0.086) ; all arms at 1 minus all at 0: 0.4911 (held 0.5556) ; mixed groups k3 0.5643 ; power 19.1 24.2 uW
+  1.0 fF, n 1: step  10.50 mV ( 10.78), ratio 0.974, turn -1.9 deg ; off the line by at most 0.000 (along the axis -0.000) ; all arms at 1 minus all at 0: 0.5411 (held 0.5556) ; mixed groups  ; power 17.3 24.7 uW
+  1.0 fF, n 2: step   8.90 mV (  9.32), ratio 0.955, turn -3.3 deg ; off the line by at most 0.028 (along the axis +0.012) ; all arms at 1 minus all at 0: 0.5307 (held 0.5556) ; mixed groups k1 0.5594 ; power 17.7 24.6 uW
+  1.0 fF, n 3: step   7.72 mV (  8.20), ratio 0.941, turn -4.2 deg ; off the line by at most 0.048 (along the axis +0.020) ; all arms at 1 minus all at 0: 0.5228 (held 0.5556) ; mixed groups k1 0.5628 k2 0.5577 ; power 18.0 24.5 uW
+  1.0 fF, n 7: step   5.04 mV (  5.55), ratio 0.908, turn -6.3 deg ; off the line by at most 0.182 (along the axis +0.072) ; all arms at 1 minus all at 0: 0.5045 (held 0.5556) ; mixed groups k3 0.5633 ; power 18.7 24.3 uW

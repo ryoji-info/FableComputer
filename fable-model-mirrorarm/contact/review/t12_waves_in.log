@@ -1,0 +1,8 @@
+﻿fluid flows out, slower than the fast wave    41104 states, waves that enter: {np.int64(1): np.int64(41104)}
+fluid flows out, faster than the fast wave    58654 states, waves that enter: {np.int64(1): np.int64(58654)}
+fluid flows in, slower                        41613 states, waves that enter: {np.int64(2): np.int64(41613)}
+fluid flows in, faster                        58629 states, waves that enter: {np.int64(2): np.int64(58629)}
+largest imaginary part of a root 0.0e+00
+u -0.688, density 0.478 (K about 0.41): wave speed sqrt(K h + k) 0.493; entering wave exact 0.0881, short formula 0.4470
+u -0.500, density 0.600 (K about 0.41): wave speed sqrt(K h + k) 0.542; entering wave exact 0.1608, short formula 0.4664
+u -0.400, density 0.650 (K about 0.41): wave speed sqrt(K h + k) 0.560; entering wave exact 0.2283, short formula 0.2628

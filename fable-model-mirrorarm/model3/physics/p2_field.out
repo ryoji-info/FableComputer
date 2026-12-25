@@ -1,0 +1,67 @@
+﻿strip 60 nm, slit 10 nm (as modelled): strip against everything 0.478 fF per um of width over the arm, 0.228 fF per um over the space between two arms ; share of the sheet's charge that stands on the held strip 0.465 (plates: 0.5)
+   test, one arm, 0.0 fF: 145.94 mV, round 2 145.94 mV ; clock 0.1463, round 2 0.1463
+   test, one arm, 0.2 fF: 74.76 mV, round 2 74.76 mV ; clock 0.0749, round 2 0.0749
+   test, one arm, 0.5 fF: 43.18 mV, round 2 43.18 mV ; clock 0.0433, round 2 0.0433
+   test, one arm, 1.0 fF: 25.34 mV, round 2 25.34 mV ; clock 0.0254, round 2 0.0254
+   arms, space, load: mV per unit of density of ONE arm (the others at rest) | mV per unit of density that all arms have in common | source: fF, ohm at 1 THz | share of the clock's voltage
+   n 1,   0 nm, 0.0 fF: 145.94 | 145.94 | 0.210 fF, 758 ohm | 0.146
+   n 1,   0 nm, 0.2 fF:  74.76 |  74.76 | 0.210 fF, 758 ohm | 0.075
+   n 1,   0 nm, 0.5 fF:  43.18 |  43.18 | 0.210 fF, 758 ohm | 0.043
+   n 1,   0 nm, 1.0 fF:  25.34 |  25.34 | 0.210 fF, 758 ohm | 0.025
+   n 2,   0 nm, 0.0 fF:  72.97 | 145.94 | 0.420 fF, 379 ohm | 0.146
+   n 2,   0 nm, 0.2 fF:  49.44 |  98.88 | 0.420 fF, 379 ohm | 0.099
+   n 2,   0 nm, 0.5 fF:  33.32 |  66.64 | 0.420 fF, 379 ohm | 0.067
+   n 2,   0 nm, 1.0 fF:  21.59 |  43.18 | 0.420 fF, 379 ohm | 0.043
+   n 3,   0 nm, 0.0 fF:  48.65 | 145.94 | 0.630 fF, 253 ohm | 0.146
+   n 3,   0 nm, 0.2 fF:  36.93 | 110.78 | 0.630 fF, 253 ohm | 0.111
+   n 3,   0 nm, 0.5 fF:  27.13 |  81.38 | 0.630 fF, 253 ohm | 0.082
+   n 3,   0 nm, 1.0 fF:  18.81 |  56.42 | 0.630 fF, 253 ohm | 0.057
+   n 7,   0 nm, 0.0 fF:  20.85 | 145.94 | 1.471 fF, 108 ohm | 0.146
+   n 7,   0 nm, 0.2 fF:  18.35 | 128.47 | 1.471 fF, 108 ohm | 0.129
+   n 7,   0 nm, 0.5 fF:  15.56 | 108.91 | 1.471 fF, 108 ohm | 0.109
+   n 7,   0 nm, 1.0 fF:  12.41 |  86.87 | 1.471 fF, 108 ohm | 0.087
+   n 2, 200 nm, 0.0 fF:  65.82 | 131.65 | 0.466 fF, 342 ohm | 0.155
+   n 2, 200 nm, 0.2 fF:  46.05 |  92.10 | 0.466 fF, 342 ohm | 0.108
+   n 2, 200 nm, 0.5 fF:  31.75 |  63.49 | 0.466 fF, 342 ohm | 0.075
+   n 2, 200 nm, 1.0 fF:  20.92 |  41.83 | 0.466 fF, 342 ohm | 0.049
+   n 3, 200 nm, 0.0 fF:  42.50 | 127.49 | 0.721 fF, 221 ohm | 0.157
+   n 3, 200 nm, 0.2 fF:  33.27 |  99.82 | 0.721 fF, 221 ohm | 0.123
+   n 3, 200 nm, 0.5 fF:  25.10 |  75.30 | 0.721 fF, 221 ohm | 0.093
+   n 3, 200 nm, 1.0 fF:  17.81 |  53.43 | 0.721 fF, 221 ohm | 0.066
+   n 7, 200 nm, 0.0 fF:  17.58 | 123.04 | 1.744 fF, 91 ohm | 0.160
+   n 7, 200 nm, 0.2 fF:  15.77 | 110.38 | 1.744 fF, 91 ohm | 0.144
+   n 7, 200 nm, 0.5 fF:  13.66 |  95.63 | 1.744 fF, 91 ohm | 0.124
+   n 7, 200 nm, 1.0 fF:  11.17 |  78.21 | 1.744 fF, 91 ohm | 0.102
+   strip held at a fixed potential: 30.66 aC and 0.1926 mA (1 THz, peak) per unit of density of one arm ; from the clock gate 0.193 mA per V
+strip 46 nm, slit 8 nm (as to be built, times 0.76): strip against everything 0.402 fF per um of width over the arm, 0.209 fF per um over the space between two arms ; share of the sheet's charge that stands on the held strip 0.455 (plates: 0.5)
+   arms, space, load: mV per unit of density of ONE arm (the others at rest) | mV per unit of density that all arms have in common | source: fF, ohm at 1 THz | share of the clock's voltage
+   n 1,   0 nm, 0.0 fF: 123.52 | 123.52 | 0.186 fF, 854 ohm | 0.206
+   n 1,   0 nm, 0.2 fF:  59.59 |  59.59 | 0.186 fF, 854 ohm | 0.099
+   n 1,   0 nm, 0.5 fF:  33.55 |  33.55 | 0.186 fF, 854 ohm | 0.056
+   n 1,   0 nm, 1.0 fF:  19.41 |  19.41 | 0.186 fF, 854 ohm | 0.032
+   n 2,   0 nm, 0.0 fF:  61.76 | 123.52 | 0.373 fF, 427 ohm | 0.206
+   n 2,   0 nm, 0.2 fF:  40.20 |  80.39 | 0.373 fF, 427 ohm | 0.134
+   n 2,   0 nm, 0.5 fF:  26.38 |  52.76 | 0.373 fF, 427 ohm | 0.088
+   n 2,   0 nm, 1.0 fF:  16.77 |  33.55 | 0.373 fF, 427 ohm | 0.056
+   n 3,   0 nm, 0.0 fF:  41.17 | 123.52 | 0.559 fF, 285 ohm | 0.206
+   n 3,   0 nm, 0.2 fF:  30.33 |  90.98 | 0.559 fF, 285 ohm | 0.151
+   n 3,   0 nm, 0.5 fF:  21.74 |  65.21 | 0.559 fF, 285 ohm | 0.109
+   n 3,   0 nm, 1.0 fF:  14.77 |  44.30 | 0.559 fF, 285 ohm | 0.074
+   n 7,   0 nm, 0.0 fF:  17.65 | 123.52 | 1.305 fF, 122 ohm | 0.206
+   n 7,   0 nm, 0.2 fF:  15.30 | 107.10 | 1.305 fF, 122 ohm | 0.178
+   n 7,   0 nm, 0.5 fF:  12.76 |  89.30 | 1.305 fF, 122 ohm | 0.149
+   n 7,   0 nm, 1.0 fF:   9.99 |  69.93 | 1.305 fF, 122 ohm | 0.116
+   n 2, 200 nm, 0.0 fF:  55.53 | 111.05 | 0.415 fF, 384 ohm | 0.216
+   n 2, 200 nm, 0.2 fF:  37.46 |  74.92 | 0.415 fF, 384 ohm | 0.146
+   n 2, 200 nm, 0.5 fF:  25.17 |  50.35 | 0.415 fF, 384 ohm | 0.098
+   n 2, 200 nm, 1.0 fF:  16.28 |  32.55 | 0.415 fF, 384 ohm | 0.063
+   n 3, 200 nm, 0.0 fF:  35.81 | 107.44 | 0.643 fF, 248 ohm | 0.219
+   n 3, 200 nm, 0.2 fF:  27.32 |  81.95 | 0.643 fF, 248 ohm | 0.167
+   n 3, 200 nm, 0.5 fF:  20.15 |  60.44 | 0.643 fF, 248 ohm | 0.123
+   n 3, 200 nm, 1.0 fF:  14.01 |  42.04 | 0.643 fF, 248 ohm | 0.086
+   n 7, 200 nm, 0.0 fF:  14.80 | 103.58 | 1.556 fF, 102 ohm | 0.222
+   n 7, 200 nm, 0.2 fF:  13.11 |  91.79 | 1.556 fF, 102 ohm | 0.197
+   n 7, 200 nm, 0.5 fF:  11.20 |  78.39 | 1.556 fF, 102 ohm | 0.168
+   n 7, 200 nm, 1.0 fF:   9.01 |  63.06 | 1.556 fF, 102 ohm | 0.135
+   strip held at a fixed potential: 23.03 aC and 0.1447 mA (1 THz, peak) per unit of density of one arm ; from the clock gate 0.241 mA per V
+time 3 s, written 2026-12-24 12:18:56

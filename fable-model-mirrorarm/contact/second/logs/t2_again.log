@@ -1,0 +1,14 @@
+﻿[11:20:25] t2_240_again rows 32 grid cells 240 m 1704 needed 1704 Newton 1.0755285551056204e-15
+[11:20:47]    run  10 %, 22 s
+[11:21:07]    run  20 %, 42 s
+[11:21:27]    run  30 %, 62 s
+[11:21:47]    run  40 %, 82 s
+[11:22:08]    run  50 %, 102 s
+[11:22:28]    run  60 %, 122 s
+[11:22:48]    run  70 %, 143 s
+[11:23:08]    run  80 %, 163 s
+[11:23:28]    run  90 %, 183 s
+[11:23:48]    run 100 %, 203 s
+[11:23:49] t2_240_again stored; 1.364 ms per step, 205 s in all; blown up: 0 rows
+T2 on 240 grid cells again: 32 rows, m 1704 and 1704, 148992 and 148992 steps; largest difference of a phasor 0.0e+00, of the largest fluid speed 0.0e+00, at x = 0 0.0e+00
+with_gpu: second_t2_again held the graphics processor for 210 s, exit code 0

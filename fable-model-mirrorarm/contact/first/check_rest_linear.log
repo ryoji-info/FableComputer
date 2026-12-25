@@ -1,0 +1,5 @@
+﻿| source end | bit | k measured | k from the prediction | rms of (measured - predicted) / rms |
+| this test (stress condition only while fluid flows in) | 0 | 2.5878 | 2.6551 | 7.1e-02 |
+| this test (stress condition only while fluid flows in) | 1 | 2.4843 | 2.5296 | 6.0e-02 |
+| Part VI's published end (at all times) | 0 | 2.5589 | 2.5598 | 2.3e-03 |
+| Part VI's published end (at all times) | 1 | 2.4559 | 2.4557 | 1.1e-03 |

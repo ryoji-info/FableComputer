@@ -1,0 +1,22 @@
+﻿tables2.py 2026-12-24 10:11:55
+REPORT.md, table of all sets: 120 numbers, 0 differ
+REPORT.md, with the table of all test rows (21 rows): 414 numbers, 0 differ
+REPORT.md, with the tuning tables (29 clocks): 965 numbers, 0 differ
+REPORT_B.md, tables of B1: 110 numbers, 1 differ
+REPORT_B.md, the two tables of the rates of B2: 340 numbers, 0 differ
+onsets: printed (driver, refined) | mine from the nine pumps of the table
+   M 0.85 ps     0 | **0.1425** (0.115)                                           | 0.1453 (0.117)       || 0.1431 | 0.1453
+   M 0.85 ps    20 | **0.282** (0.265)                                            | 0.282 (0.264)        || 0.282 | 0.282
+   M 0.85 ps  57.2 | **none**                                                     | none                 || None | None
+   M 0.85 ps   150 | **none**                                                     | none                 || None | None
+   G 0.85 ps     0 | **0.269** (0.214)                                            | 0.273 (0.212)        || 0.2691 | 0.2728
+   G 0.85 ps    20 | **none**                                                     | none                 || None | None
+   G 0.85 ps  57.2 | **none**                                                     | none                 || None | None
+   G 0.85 ps   150 | **none**                                                     | none                 || None | None
+   M 0.40 ps     0 | **0.254** (0.202)                                            | 0.258 (0.204)        || 0.2547 | 0.2579
+   G 0.40 ps     0 | none up to p 0.36; **0.390** (0.30) when the pump goes on    | none up to 0.36; 0.400 (0.29) || None | None
+REPORT_B.md, table of run B and cell W: 50 numbers, 0 differ
+
+all together: 1465 numbers of the printed tables compared, 1 differ:
+    ('P6D-M wave', '0.3986', 0.39865186521381374)
+largest distances of a printed rate of B2 from the nearest of my three estimates: [(0.0005, 'M', '0.40', '0', 'density', 0.13, -0.75, -0.7495018136076773), (0.0005, 'M', '0.85', '20', 'density', 0.2, -0.465, -0.46450375078293943), (0.00049, 'M', '0.85', '150', 'density', 0.36, -4.601, -4.59499758614387), (0.00049, 'G', '0.85', '20', 'density', 0.28, -0.77, -0.77048573567081)]

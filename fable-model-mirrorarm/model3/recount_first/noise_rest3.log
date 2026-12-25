@@ -1,0 +1,16 @@
+noise_rest3.py 19:42:48
+wall  0.85 ps W/W0 1.0000: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.006481 0.006698 0.006584 0.006311 0.005961; over the standard arm 1.0000 1.0000 1.0000 1.0000 1.0000 (sqrt(W0/W) = 1.0000)  19:42:57
+wall  0.85 ps W/W0 0.7912: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.007278 0.007519 0.007392 0.007088 0.006697; over the standard arm 1.1230 1.1226 1.1228 1.1232 1.1236 (sqrt(W0/W) = 1.1242)  19:43:05
+wall  0.85 ps W/W0 1.2088: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.005899 0.006098 0.005993 0.005743 0.005423; over the standard arm 0.9102 0.9104 0.9103 0.9101 0.9099 (sqrt(W0/W) = 0.9095)  19:43:13
+wall  0.40 ps W/W0 1.0000: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.006340 0.006518 0.006458 0.006277 0.006030; over the standard arm 1.0000 1.0000 1.0000 1.0000 1.0000 (sqrt(W0/W) = 1.0000)  19:43:22
+wall  0.40 ps W/W0 0.7912: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.007119 0.007318 0.007250 0.007049 0.006772; over the standard arm 1.1227 1.1227 1.1228 1.1229 1.1231 (sqrt(W0/W) = 1.1242)  19:43:31
+wall  0.40 ps W/W0 1.2088: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.005772 0.005934 0.005878 0.005714 0.005488; over the standard arm 0.9103 0.9104 0.9103 0.9102 0.9102 (sqrt(W0/W) = 0.9095)  19:43:41
+strip 0.85 ps W/W0 1.0000: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.006498 0.006727 0.006620 0.006355 0.006014; over the standard arm 1.0000 1.0000 1.0000 1.0000 1.0000 (sqrt(W0/W) = 1.0000)  19:43:50
+strip 0.85 ps W/W0 0.7912: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.007298 0.007552 0.007434 0.007138 0.006758; over the standard arm 1.1231 1.1227 1.1229 1.1233 1.1237 (sqrt(W0/W) = 1.1242)  19:43:58
+strip 0.85 ps W/W0 1.2088: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.005914 0.006124 0.006026 0.005783 0.005472; over the standard arm 0.9101 0.9104 0.9103 0.9100 0.9098 (sqrt(W0/W) = 0.9095)  19:44:07
+strip 0.40 ps W/W0 1.0000: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.006307 0.006493 0.006436 0.006258 0.006011; over the standard arm 1.0000 1.0000 1.0000 1.0000 1.0000 (sqrt(W0/W) = 1.0000)  19:44:15
+strip 0.40 ps W/W0 0.7912: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.007082 0.007290 0.007227 0.007028 0.006751; over the standard arm 1.1228 1.1227 1.1228 1.1230 1.1231 (sqrt(W0/W) = 1.1242)  19:44:25
+strip 0.40 ps W/W0 1.2088: rms per quadrature at lambda 0, 0.25, 0.5, 0.75, 1: 0.005741 0.005911 0.005859 0.005696 0.005471; over the standard arm 0.9103 0.9104 0.9103 0.9102 0.9101 (sqrt(W0/W) = 0.9095)  19:44:35
+wall, bit 0, 0.85 ps: 770 cells 0.006481, 1540 cells 0.006480
+strip, bit 0, 0.85 ps: 770 cells 0.006498, 1540 cells 0.006497
+done 19:44:51

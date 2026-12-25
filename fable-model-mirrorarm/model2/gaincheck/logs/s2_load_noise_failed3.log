@@ -1,0 +1,36 @@
+﻿2026-12-24 19:18:49 100 0.004 0.01 64 1.0,0.9
+python.exe : model2\gaincheck\s2_fd3.py:37: RuntimeWarning: invalid value encountered 
+in power
+At line:1 char:1124
++ ... other.log"; & $py -B -X utf8 "$d\s2_load_noise.py" 100 0.004 0.01 64  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...ntered in power:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  kin = lambda h_, x, m_: VF_ ** 2 * np.sqrt(h_) * ((1 - (x / h_ / VF_) ** 2) ** -0.25 - 1)
+model2\gaincheck\s2_fd3.py:38: RuntimeWarning: invalid value encountered in power
+  dkin = lambda h_, x, m_: 0.5 * np.sqrt(h_) * (x / h_) * ((1 - (x / h_ / VF_) ** 2) ** -0.25) ** 5 / h_
+model2\gaincheck\s2_load_noise.py:101: RuntimeWarning: Mean of empty slice
+  s, S[0], S[1], um.max(), ph, v, a.mean(), a.std(), a.mean() / v, (a <= 0).sum(), len(a), a.min(), b.mean(), b.std(), 
+q.std(), um2.max(), np.median(um2), (~ok).sum(), time.time() - tic, c.npp), flush=True)
+site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value 
+encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+site-packages\numpy\_core\_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 
+for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+site-packages\numpy\_core\_methods.py:178: RuntimeWarning: invalid value 
+encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+site-packages\numpy\_core\_methods.py:211: RuntimeWarning: invalid value 
+encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Traceback (most recent call last):
+  File "model2\gaincheck\s2_load_noise.py", line 101, in <module>
+    s, S[0], S[1], um.max(), ph, v, a.mean(), a.std(), a.mean() / v, (a <= 0).sum(), len(a), a.min(), b.mean(), 
+b.std(), q.std(), um2.max(), np.median(um2), (~ok).sum(), time.time() - tic, c.npp), flush=True)
+                                                                                             ^^^^^^^
+  File "site-packages\numpy\_core\_methods.py", line 45, in _amin
+    return umr_minimum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation minimum which has no identity

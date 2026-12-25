@@ -1,0 +1,6 @@
+own3_noise A85S 44 rows, start 20:05:04
+A85S 0.85 ps W/W0 1.0000 bit 0: 160 slots, rms per quadrature at 38.864 / 42.864 / 46.864: 0.005726 0.006037 0.006190 (chance 6.7 %); mean shift at 42.864 +0.00115 +0.00073i; lowest density of a row, median 0.4582, largest speed, median 0.3758
+A85S 0.85 ps W/W0 1.0000 bit 1: 160 slots, rms per quadrature at 38.864 / 42.864 / 46.864: 0.005963 0.005954 0.005993 (chance 6.7 %); mean shift at 42.864 -0.00036 +0.00025i; lowest density of a row, median 0.4067, largest speed, median 0.3459
+A85S 0.40 ps W/W0 1.0000 bit 0: 160 slots, rms per quadrature at 38.864 / 42.864 / 46.864: 0.005945 0.005872 0.005998 (chance 6.7 %); mean shift at 42.864 -0.00002 +0.00047i; lowest density of a row, median 0.4122, largest speed, median 0.4018
+A85S 0.40 ps W/W0 1.0000 bit 1: 160 slots, rms per quadrature at 38.864 / 42.864 / 46.864: 0.005790 0.005501 0.005360 (chance 6.7 %); mean shift at 42.864 -0.00094 +0.00059i; lowest density of a row, median 0.4170, largest speed, median 0.3073
+done 969 s 20:21:13

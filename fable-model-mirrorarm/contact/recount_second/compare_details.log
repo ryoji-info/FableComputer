@@ -1,0 +1,28 @@
+﻿choice.json written 2026-12-23 12:52:35
+sets in choice.json: 14; clock and read end of all sets equal to mine: yes
+places of the wrong decisions in 38 batches of test rows: 2892 wrong decisions, places and levels all equal
+
+field: how many values, largest difference, where
+  tuning: axis (deg)                                                            189  5.684e-14  N_100_ruleA clock 0.400 CARRY: mine 359.5, driver 359.5
+  tuning: threshold                                                             189  0.000e+00  N_100_ruleA clock 0.400 OR: mine -0.9197374954, driver -0.9197374954
+  tuning: spread                                                                189  1.735e-18  D_65_law0.5 clock 0.260 OR: mine 0.01179980228, driver 0.01179980228
+  tuning: lowest right level                                                    189  1.943e-16  D_65_law0.5 clock 0.060 SUM: mine 0.0351082156, driver 0.0351082156
+  tuning: speed at x = 0                                                         63  0.000e+00  N_100_ruleA clock 0.400: mine 0.28081957, driver 0.28081957
+  the driver's way (arm B only), computed by me: size0                           63  0.000e+00  N_100_ruleA clock 0.400: mine 0.582091437, driver 0.582091437
+  the two ways against each other: size0                                         63  3.730e-04  N_20 clock 0.400: mine 0.8023174176, driver 0.8019444642
+  the driver's way (arm B only), computed by me: size1                           63  0.000e+00  N_100_ruleA clock 0.400: mine 0.5379571409, driver 0.5379571409
+  the two ways against each other: size1                                         63  5.093e-04  N_20 clock 0.400: mine 0.8475124786, driver 0.8480217436
+  the driver's way (arm B only), computed by me: angle_deg                       63  0.000e+00  N_100_ruleA clock 0.400: mine 3.407325542, driver 3.407325542
+  the two ways against each other: angle_deg                                     63  2.590e-02  N_20 clock 0.400: mine 12.88894396, driver 12.86304152
+  the driver's way (arm B only), computed by me: wave_unequal                    63  0.000e+00  N_100_ruleA clock 0.400: mine 0.05527161543, driver 0.05527161543
+  the two ways against each other: wave_unequal                                  63  3.742e-04  N_20 clock 0.320: mine 0.1861825852, driver 0.1865567854
+  the two ways, wave for unequal bits, relative                                  63  2.006e-03  N_20 clock 0.320: mine 0.9979941753, driver 1
+  mean phasor of both arms against the driver, wave                              63  1.680e-04  N_0 clock 0.140: mine 0.2922598209, driver 0.2924278247
+  test: spread                                                                  114  1.388e-17  D_0 noise 4 x OR: mine 0.06758880292, driver 0.06758880292
+  test: speed at x = 0                                                           38  0.000e+00  D_65_law0.5 noise 2 x: mine 0.3042337232, driver 0.3042337232
+  test: smallest density                                                         38  0.000e+00  D_65_law0.5 noise 2 x: mine 0.5528991607, driver 0.5528991607
+  choice.json: axis (deg)                                                        42  5.684e-14  N_100_ruleA CARRY: mine 359.5, driver 359.5
+  choice.json: threshold                                                         42  0.000e+00  N_100_ruleA OR: mine -0.9197374954, driver -0.9197374954
+  choice.json: margin                                                            42  0.000e+00  N_100_ruleA OR: mine 0.02753109238, driver 0.02753109238
+
+bad: 0

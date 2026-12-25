@@ -1,0 +1,32 @@
+﻿elements (7, 6, 3) degree 5, smallest 7.7 nm, 8128 steps per period, 155 s
+   20 nm x 0.90       rate   0.0679 speed 0.366 lowest density 0.60
+   20 nm x 1.00       rate   0.1402 speed 0.426 lowest density 0.48
+   20 nm x 1.10       rate   0.1083 speed 0.497 lowest density 0.41
+   10 nm x 0.90       rate   0.0025 speed 0.337 lowest density 0.70
+   10 nm x 1.00       rate   0.0879 speed 0.377 lowest density 0.63
+   10 nm x 1.10       rate   0.1475 speed 0.455 lowest density 0.54
+   5 nm x 0.90        rate  -0.0351 speed 0.345 lowest density 0.67
+   5 nm x 1.00        rate   0.0443 speed 0.397 lowest density 0.58
+   5 nm x 1.10        rate   0.1229 speed 0.447 lowest density 0.49
+   2.5 nm x 0.90      rate  -0.0638 speed 0.345 lowest density 0.67
+   2.5 nm x 1.00      rate   0.0231 speed 0.411 lowest density 0.60
+   2.5 nm x 1.10      rate   0.0984 speed 0.464 lowest density 0.53
+   0 nm x 0.90        rate  -0.0916 speed 0.415 lowest density 0.59
+   0 nm x 1.00        rate   0.0214 speed 0.493 lowest density 0.50
+   0 nm x 1.10        rate   0.1594 speed 0.504 lowest density 0.38
+elements (10, 8, 4) degree 5, smallest 5.0 nm, 12384 steps per period, 345 s
+   20 nm x 0.90       rate   0.0582 speed 0.361 lowest density 0.58
+   20 nm x 1.00       rate   0.1444 speed 0.418 lowest density 0.49
+   20 nm x 1.10       rate   0.0986 speed 0.470 lowest density 0.42
+   10 nm x 0.90       rate   0.0014 speed 0.359 lowest density 0.64
+   10 nm x 1.00       rate   0.0878 speed 0.399 lowest density 0.60
+   10 nm x 1.10       rate   0.1518 speed 0.473 lowest density 0.49
+   5 nm x 0.90        rate  -0.0300 speed 0.346 lowest density 0.64
+   5 nm x 1.00        rate   0.0373 speed 0.387 lowest density 0.56
+   5 nm x 1.10        rate   0.1099 speed 0.425 lowest density 0.49
+   2.5 nm x 0.90      rate  -0.0567 speed 0.343 lowest density 0.67
+   2.5 nm x 1.00      rate   0.0224 speed 0.395 lowest density 0.61
+   2.5 nm x 1.10      rate   0.1051 speed 0.441 lowest density 0.55
+   0 nm x 0.90        rate  -0.1479 speed 0.349 lowest density 0.58
+   0 nm x 1.00        rate  -0.0393 speed 0.367 lowest density 0.50
+   0 nm x 1.10        rate   0.0588 speed 0.383 lowest density 0.45

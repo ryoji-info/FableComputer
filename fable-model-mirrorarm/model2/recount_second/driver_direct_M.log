@@ -1,0 +1,24 @@
+﻿10:01:19  P6D-M: 130 rows, 240 cells, m 1751
+     0 %, 0 s
+    10 %, 61 s
+    20 %, 122 s
+    30 %, 194 s
+    40 %, 346 s
+    50 %, 506 s
+    60 %, 610 s
+    70 %, 704 s
+    80 %, 780 s
+    90 %, 831 s
+   100 %, 879 s
+bit 0 at the plan's strength against the stored slot 0: largest difference 6.8e-13
+  read end 38.864 bit 0: |y| 0.4254 | per quadrature, 0.686 um: plan's strength 0.01548 (directions 0.01142, 0.01868), a tenth of it, times ten 0.01529 (0.01130, 0.01844), chance error 8.8 %; the two differ row by row by 0.00162
+  read end 38.864 bit 1: |y| 0.3559 | per quadrature, 0.686 um: plan's strength 0.00965 (directions 0.00627, 0.01211), a tenth of it, times ten 0.00937 (0.00631, 0.01165), chance error 8.8 %; the two differ row by row by 0.00085
+  read end 42.864 bit 0: |y| 0.4254 | per quadrature, 0.686 um: plan's strength 0.01459 (directions 0.01081, 0.01758), a tenth of it, times ten 0.01499 (0.01090, 0.01817), chance error 8.8 %; the two differ row by row by 0.00169
+  read end 42.864 bit 1: |y| 0.3559 | per quadrature, 0.686 um: plan's strength 0.01045 (directions 0.00981, 0.01105), a tenth of it, times ten 0.01028 (0.00975, 0.01080), chance error 8.8 %; the two differ row by row by 0.00087
+  read end 46.864 bit 0: |y| 0.3814 | per quadrature, 0.686 um: plan's strength 0.01401 (directions 0.01143, 0.01618), a tenth of it, times ten 0.01403 (0.01140, 0.01625), chance error 8.8 %; the two differ row by row by 0.00159
+  read end 46.864 bit 1: |y| 0.3210 | per quadrature, 0.686 um: plan's strength 0.01058 (directions 0.00848, 0.01233), a tenth of it, times ten 0.01044 (0.00850, 0.01207), chance error 8.8 %; the two differ row by row by 0.00086
+  read end 50.864 bit 0: |y| 0.2785 | per quadrature, 0.686 um: plan's strength 0.01486 (directions 0.01050, 0.01820), a tenth of it, times ten 0.01461 (0.01085, 0.01759), chance error 8.8 %; the two differ row by row by 0.00174
+  read end 50.864 bit 1: |y| 0.1920 | per quadrature, 0.686 um: plan's strength 0.01214 (directions 0.01048, 0.01359), a tenth of it, times ten 0.01201 (0.01041, 0.01341), chance error 8.8 %; the two differ row by row by 0.00107
+  read end 54.864 bit 0: |y| 0.2020 | per quadrature, 0.686 um: plan's strength 0.01528 (directions 0.01272, 0.01746), a tenth of it, times ten 0.01508 (0.01227, 0.01744), chance error 8.8 %; the two differ row by row by 0.00170
+  read end 54.864 bit 1: |y| 0.1050 | per quadrature, 0.686 um: plan's strength 0.01298 (directions 0.01238, 0.01355), a tenth of it, times ten 0.01296 (0.01235, 0.01354), chance error 8.8 %; the two differ row by row by 0.00071
+2026-12-24 10:15:59  881 s

@@ -1,0 +1,12 @@
+======== 2026-12-23 18:40:06   t6b_card_against_processor.py card quarter mirror mirror_nint2
+quarter        8 rows of 2 slots on 99 cells: processor 216 s, card 0.74 s; same failed rows True (0); largest distances Zr 7.5e-16, Zl 2.4e-16, Yr 6.0e-16, Yl 2.9e-16, Zc 6.5e-16, umax 1.7e-15, umean 6.7e-16, hmin 6.7e-16; charge in 0.0e+00: passed
+mirror         9 rows of 2 slots on 198 cells: processor 121 s, card 0.42 s; same failed rows True (0); largest distances Zr 3.0e-15, Zl 2.9e-15, Yr 3.1e-15, Yl 2.6e-15, Zc 7.5e-16, umax 4.8e-15, umean 5.0e-16, hmin 2.1e-15; charge in 5.4e-15: passed
+mirror_nint2   3 rows of 2 slots on 396 cells: processor 156 s, card 1.30 s; same failed rows True (0); largest distances Zr 6.8e-12, Zl 6.9e-12, Yr 6.7e-12, Yl 6.9e-12, Zc 2.4e-12, umax 1.6e-12, umean 5.0e-13, hmin 5.7e-12; charge in 3.3e-12: passed
+test 6, second sitting: passed
+======== exit code 0, 7 s
+======== 2026-12-23 19:40:48   t6b_card_against_processor.py card quarter_17 mirror_17 quarter_nint2
+quarter_17     8 rows of 17 slots on 99 cells: processor 930 s, card 3.19 s; same failed rows True (0); largest distances Zr 8.6e-16, Zl 4.6e-16, Yr 8.9e-16, Yl 4.3e-16, Zc 7.1e-16, umax 1.4e-15, umean 3.9e-16, hmin 8.9e-16; charge in 0.0e+00: passed
+mirror_17      8 rows of 17 slots on 198 cells: processor 369 s, card 1.99 s; same failed rows True (0); largest distances Zr 3.2e-15, Zl 3.0e-15, Yr 3.3e-15, Yl 3.0e-15, Zc 8.6e-16, umax 7.4e-15, umean 7.2e-16, hmin 2.1e-15; charge in 1.4e-14: passed
+quarter_nint2  3 rows of 2 slots on 198 cells: processor 343 s, card 1.59 s; same failed rows True (0); largest distances Zr 4.6e-16, Zl 4.7e-16, Yr 4.2e-16, Yl 3.8e-16, Zc 1.1e-15, umax 7.2e-16, umean 1.7e-16, hmin 5.0e-16; charge in 0.0e+00: passed
+test 6, second sitting: passed
+======== exit code 0, 14 s

@@ -1,0 +1,24 @@
+﻿closed cell of run B; elements (9, 7, 4) degree 4
+   B kw 0 x 0.00                      gain 1.368 / 1.367   largest speed 0.0074 at 0 nm, t 35.6, lowest density 1.211 
+   B kw 0 x 0.50                      gain 2.569 / 0.881   largest speed 0.1611 at -302 nm, t 10.8, lowest density 1.008 
+   B kw 0 x 0.90                      gain 4.584 / 0.632   largest speed 0.3302 at -322 nm, t 10.7, lowest density 0.828 
+   B kw 0 x 1.00                      gain 5.117 / 0.579   largest speed 0.3844 at -322 nm, t 10.6, lowest density 0.788 
+   B kw 20 x 0.00                     gain 1.360 / 1.360   largest speed 0.0073 at 0 nm, t 37.6, lowest density 1.210 
+   B kw 20 x 0.50                     gain 2.583 / 0.860   largest speed 0.1595 at 289 nm, t 12.8, lowest density 1.009 
+   B kw 20 x 0.90                     gain 4.522 / 0.616   largest speed 0.3407 at 322 nm, t 12.7, lowest density 0.833 
+   B kw 20 x 1.00                     gain 5.056 / 0.565   largest speed 0.3944 at -322 nm, t 10.6, lowest density 0.782 
+   steps per period 3472, 34 s
+cells with a wire at each end
+   free kw 0 x 0.00                   gain 0.761 / 0.761   largest speed 0.0045 at 0 nm, t 37.6, lowest density 1.257 
+   free kw 0 x 0.90                   gain 2.697 / 0.299   largest speed 0.3649 at 317 nm, t 9.6, lowest density 0.786 
+   free kw 0 x 1.00                   gain 3.135 / 0.268   largest speed 0.4112 at -317 nm, t 9.6, lowest density 0.744 
+   free kw 20 x 0.00                  gain 0.700 / 0.700   largest speed 0.0041 at 0 nm, t 37.5, lowest density 1.256 
+   free kw 20 x 0.90                  gain 2.461 / 0.300   largest speed 0.3603 at 317 nm, t 9.6, lowest density 0.761 
+   free kw 20 x 1.00                  gain 2.910 / 0.276   largest speed 0.4074 at -317 nm, t 9.6, lowest density 0.716 
+   fixed kw 0 x 0.00                  gain 0.807 / 0.807   largest speed 0.0046 at 0 nm, t 33.6, lowest density 1.542 
+   fixed kw 0 x 0.90                  gain 2.325 / 0.329   largest speed 0.3669 at -300 nm, t 9.5, lowest density 0.923 
+   fixed kw 0 x 1.00                  gain 2.513 / 0.297   largest speed 0.4017 at 300 nm, t 11.6, lowest density 0.787 
+   fixed kw 20 x 0.00                 gain 0.785 / 0.785   largest speed 0.0044 at 0 nm, t 37.6, lowest density 1.541 
+   fixed kw 20 x 0.90                 gain 2.355 / 0.335   largest speed 0.3643 at -543 nm, t 7.8, lowest density 0.906 
+   fixed kw 20 x 1.00                 gain 2.652 / 0.308   largest speed 0.4193 at 550 nm, t 9.8, lowest density 0.788 
+   steps per period 6432, 264 s

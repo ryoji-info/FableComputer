@@ -1,0 +1,6 @@
+﻿Part VI's package: 601 files in the list, 601 on disk; changed 0, missing 0, new 0.
+Part V's package: 665 files in the list, 665 on disk; changed 0, missing 0, new 0.
+Round 1's folder: 1,900 files, the newest from 24 December 2026, 03:39:11 JST (`RESULT_ROUND1.md`). Later than 03:50 JST: none.
+No `__pycache__` in both packages, round 1's folder, round 2's `first` and `recount_first`, round 3's `first` and this folder.
+The 75 files that I counted from and the driver's two result files still have the hashes of my count. `recount3_first.json` still has the hash of section 3: yes.
+all as it should be: True 20:30:13

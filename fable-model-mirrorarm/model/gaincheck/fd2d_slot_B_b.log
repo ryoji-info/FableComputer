@@ -1,0 +1,9 @@
+﻿B N 120 filter 0.001, 928 steps per period, 38 s
+   nonlocal, length x 1.000, voltage x 0.00       gain 1.161 / 1.160  speed 0.000 lowest density 1.22
+   nonlocal, length x 1.000, voltage x 0.70       gain 3.581 / 0.562  speed 0.295 lowest density 0.93
+   nonlocal, length x 1.000, voltage x 0.80       gain 4.591 / 0.552  speed 0.366 lowest density 0.89
+   nonlocal, length x 1.000, voltage x 0.90       gain 5.257 / 0.524  speed 0.429 lowest density 0.84
+   nonlocal, length x 1.020, voltage x 0.00       gain 0.970 / 0.969  speed 0.000 lowest density 1.22
+   nonlocal, length x 1.020, voltage x 0.70       gain 2.549 / 0.452  speed 0.259 lowest density 0.94
+   nonlocal, length x 1.020, voltage x 0.80       gain 3.016 / 0.410  speed 0.316 lowest density 0.90
+   nonlocal, length x 1.020, voltage x 0.90       gain 3.751 / 0.328  speed 0.379 lowest density 0.87

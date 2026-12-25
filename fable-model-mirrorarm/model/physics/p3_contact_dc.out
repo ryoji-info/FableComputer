@@ -1,0 +1,19 @@
+﻿E_F over (e n v_F): 72.8 ohm um; perfect contact by arithmetic 0.785 of it = 57.2
+grid 4.0 nm x 24  J -0.30 (in the sheet -0.3005 to -0.2997): density at the wall 0.9902, carried back to the wall 1.0014, at the drain 1.0717 ; drift there -0.2996 ; the lead must add -0.2431 E_F, arithmetic -0.2405
+grid 4.0 nm x 24  J -0.20 (in the sheet -0.2004 to -0.1998): density at the wall 0.9927, carried back to the wall 1.0012, at the drain 1.0471 ; drift there -0.1998 ; the lead must add -0.1614 E_F, arithmetic -0.1592
+grid 4.0 nm x 24  J -0.10 (in the sheet -0.1002 to -0.0999): density at the wall 0.9960, carried back to the wall 1.0009, at the drain 1.0236 ; drift there -0.0999 ; the lead must add -0.0806 E_F, arithmetic -0.0790
+grid 4.0 nm x 24  J -0.03 (in the sheet -0.0301 to -0.0300): density at the wall 0.9988, carried back to the wall 1.0004, at the drain 1.0072 ; drift there -0.0300 ; the lead must add -0.0242 E_F, arithmetic -0.0236
+grid 4.0 nm x 24  J +0.03 (in the sheet 0.0300 to 0.0301): density at the wall 1.0013, carried back to the wall 0.9995, at the drain 0.9927 ; drift there +0.0300 ; the lead must add +0.0243 E_F, arithmetic +0.0235
+grid 4.0 nm x 24  J +0.10 (in the sheet 0.0999 to 0.1003): density at the wall 1.0044, carried back to the wall 0.9980, at the drain 0.9748 ; drift there +0.1002 ; the lead must add +0.0813 E_F, arithmetic +0.0780
+grid 4.0 nm x 24  J +0.20 (in the sheet 0.1998 to 0.2006): density at the wall 1.0090, carried back to the wall 0.9943, at the drain 0.9464 ; drift there +0.2011 ; the lead must add +0.1641 E_F, arithmetic +0.1551
+grid 4.0 nm x 24  J +0.30 (in the sheet 0.2996 to 0.3012): density at the wall 1.0136, carried back to the wall 0.9884, at the drain 0.9123 ; drift there +0.3035 ; the lead must add +0.2496 E_F, arithmetic +0.2316
+   fit: drop = E_F (0.806 b +0.024 b^2 +0.116 b^3) -> 58.7 ohm um at rest, change +3.4 ohm um per v_F of drift (arithmetic 57.2 and -8.4)   37 s
+grid 2.5 nm x 48  J -0.30 (in the sheet -0.3004 to -0.2998): density at the wall 0.9897, carried back to the wall 1.0013, at the drain 1.0717 ; drift there -0.2996 ; the lead must add -0.2429 E_F, arithmetic -0.2406
+grid 2.5 nm x 48  J -0.20 (in the sheet -0.2003 to -0.1999): density at the wall 0.9924, carried back to the wall 1.0012, at the drain 1.0471 ; drift there -0.1998 ; the lead must add -0.1613 E_F, arithmetic -0.1592
+grid 2.5 nm x 48  J -0.10 (in the sheet -0.1002 to -0.0999): density at the wall 0.9959, carried back to the wall 1.0009, at the drain 1.0236 ; drift there -0.0999 ; the lead must add -0.0806 E_F, arithmetic -0.0790
+grid 2.5 nm x 48  J -0.03 (in the sheet -0.0301 to -0.0300): density at the wall 0.9987, carried back to the wall 1.0004, at the drain 1.0072 ; drift there -0.0300 ; the lead must add -0.0242 E_F, arithmetic -0.0236
+grid 2.5 nm x 48  J +0.03 (in the sheet 0.0300 to 0.0301): density at the wall 1.0013, carried back to the wall 0.9995, at the drain 0.9927 ; drift there +0.0300 ; the lead must add +0.0243 E_F, arithmetic +0.0235
+grid 2.5 nm x 48  J +0.10 (in the sheet 0.0999 to 0.1002): density at the wall 1.0044, carried back to the wall 0.9980, at the drain 0.9748 ; drift there +0.1002 ; the lead must add +0.0813 E_F, arithmetic +0.0780
+grid 2.5 nm x 48  J +0.20 (in the sheet 0.1999 to 0.2006): density at the wall 1.0091, carried back to the wall 0.9943, at the drain 0.9464 ; drift there +0.2011 ; the lead must add +0.1641 E_F, arithmetic +0.1551
+grid 2.5 nm x 48  J +0.30 (in the sheet 0.2998 to 0.3009): density at the wall 1.0136, carried back to the wall 0.9884, at the drain 0.9123 ; drift there +0.3035 ; the lead must add +0.2496 E_F, arithmetic +0.2316
+   fit: drop = E_F (0.806 b +0.025 b^2 +0.118 b^3) -> 58.7 ohm um at rest, change +3.7 ohm um per v_F of drift (arithmetic 57.2 and -8.4)   170 s

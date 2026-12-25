@@ -1,0 +1,31 @@
+﻿line without a strip, clock gate over the whole arm: size at the closed end of cell 1 0.7162 (per unit of the clock's potential energy, E_F/2), loss 202.1
+   it peaks at 1.07 THz
+   strip  60 nm over the end of cell 1,  60 nm under the end of cell 2: wave in cell 1 0.536 of the free one; wave in cell 2 per wave in cell 1 0.240 (-12.4 dB); share of the power lost in cell 2 0.021; so extra damping of cell 1 2.2 %
+   strip 120 nm over the end of cell 1,  60 nm under the end of cell 2: wave in cell 1 0.271 of the free one; wave in cell 2 per wave in cell 1 0.376 (-8.5 dB); share of the power lost in cell 2 0.042; so extra damping of cell 1 4.3 %
+   strip 120 nm over the end of cell 1, 120 nm under the end of cell 2: wave in cell 1 0.310 of the free one; wave in cell 2 per wave in cell 1 0.339 (-9.4 dB); share of the power lost in cell 2 0.057; so extra damping of cell 1 6.1 %
+   strip 200 nm over the end of cell 1,  60 nm under the end of cell 2: wave in cell 1 0.075 of the free one; wave in cell 2 per wave in cell 1 0.470 (-6.5 dB); share of the power lost in cell 2 0.050; so extra damping of cell 1 5.2 %
+   strip 200 nm over the end of cell 1, 120 nm under the end of cell 2: wave in cell 1 0.090 of the free one; wave in cell 2 per wave in cell 1 0.462 (-6.7 dB); share of the power lost in cell 2 0.083; so extra damping of cell 1 9.0 %
+   strip 300 nm over the end of cell 1,  60 nm under the end of cell 2: wave in cell 1 0.001 of the free one; wave in cell 2 per wave in cell 1 0.465 (-6.6 dB); share of the power lost in cell 2 0.016; so extra damping of cell 1 1.7 %
+   strip 300 nm over the end of cell 1, 120 nm under the end of cell 2: wave in cell 1 0.001 of the free one; wave in cell 2 per wave in cell 1 0.495 (-6.1 dB); share of the power lost in cell 2 0.035; so extra damping of cell 1 3.6 %
+   strip  60 nm over the end of cell 1,  60 nm under the node of cell 2: wave in cell 1 0.540 of the free one; wave in cell 2 per wave in cell 1 0.025 (-32.1 dB); share of the power lost in cell 2 0.001; so extra damping of cell 1 0.1 %
+   strip 120 nm over the end of cell 1,  60 nm under the node of cell 2: wave in cell 1 0.275 of the free one; wave in cell 2 per wave in cell 1 0.039 (-28.3 dB); share of the power lost in cell 2 0.001; so extra damping of cell 1 0.1 %
+   strip 120 nm over the end of cell 1, 120 nm under the node of cell 2: wave in cell 1 0.315 of the free one; wave in cell 2 per wave in cell 1 0.092 (-20.7 dB); share of the power lost in cell 2 0.007; so extra damping of cell 1 0.7 %
+   strip 200 nm over the end of cell 1,  60 nm under the node of cell 2: wave in cell 1 0.076 of the free one; wave in cell 2 per wave in cell 1 0.048 (-26.4 dB); share of the power lost in cell 2 0.001; so extra damping of cell 1 0.1 %
+   strip 200 nm over the end of cell 1, 120 nm under the node of cell 2: wave in cell 1 0.092 of the free one; wave in cell 2 per wave in cell 1 0.123 (-18.2 dB); share of the power lost in cell 2 0.010; so extra damping of cell 1 1.0 %
+   strip 300 nm over the end of cell 1,  60 nm under the node of cell 2: wave in cell 1 0.001 of the free one; wave in cell 2 per wave in cell 1 0.047 (-26.6 dB); share of the power lost in cell 2 0.000; so extra damping of cell 1 0.0 %
+   strip 300 nm over the end of cell 1, 120 nm under the node of cell 2: wave in cell 1 0.001 of the free one; wave in cell 2 per wave in cell 1 0.130 (-17.7 dB); share of the power lost in cell 2 0.004; so extra damping of cell 1 0.4 %
+   stray 0.0 of the strip's plate capacitance, 120/60 nm, end: wave ratio 0.413 (-7.7 dB), cell 1 keeps 0.261
+   stray 0.1 of the strip's plate capacitance, 120/60 nm, end: wave ratio 0.376 (-8.5 dB), cell 1 keeps 0.271
+   stray 0.3 of the strip's plate capacitance, 120/60 nm, end: wave ratio 0.318 (-9.9 dB), cell 1 keeps 0.287
+   stray 0.6 of the strip's plate capacitance, 120/60 nm, end: wave ratio 0.259 (-11.7 dB), cell 1 keeps 0.306
+   stray 0.0 of the strip's plate capacitance, 300/60 nm, end: wave ratio 0.528 (-5.5 dB), cell 1 keeps 0.001
+   stray 0.1 of the strip's plate capacitance, 300/60 nm, end: wave ratio 0.465 (-6.6 dB), cell 1 keeps 0.001
+   stray 0.3 of the strip's plate capacitance, 300/60 nm, end: wave ratio 0.376 (-8.5 dB), cell 1 keeps 0.001
+   stray 0.6 of the strip's plate capacitance, 300/60 nm, end: wave ratio 0.291 (-10.7 dB), cell 1 keeps 0.001
+with both cells tuned again by one factor each for their lengths (cell 1 for its largest wave, then cell 2 for the largest wave ratio):
+   strip  40/ 40 nm: cell 1 x 1.10, cell 2 x 0.98: wave in cell 1 0.752 of the free one (same clock voltage), wave ratio 0.200 (-14.0 dB), share of the power in cell 2 0.011
+   strip  60/ 60 nm: cell 1 x 1.12, cell 2 x 1.00: wave in cell 1 0.674 of the free one (same clock voltage), wave ratio 0.240 (-12.4 dB), share of the power in cell 2 0.025
+   strip  90/ 60 nm: cell 1 x 1.14, cell 2 x 1.00: wave in cell 1 0.558 of the free one (same clock voltage), wave ratio 0.318 (-10.0 dB), share of the power in cell 2 0.040
+   strip 120/ 60 nm: cell 1 x 1.18, cell 2 x 1.00: wave in cell 1 0.464 of the free one (same clock voltage), wave ratio 0.375 (-8.5 dB), share of the power in cell 2 0.054
+   strip 120/120 nm: cell 1 x 1.14, cell 2 x 1.06: wave in cell 1 0.448 of the free one (same clock voltage), wave ratio 0.359 (-8.9 dB), share of the power in cell 2 0.094
+   strip 200/ 60 nm: cell 1 x 1.32, cell 2 x 1.00: wave in cell 1 0.266 of the free one (same clock voltage), wave ratio 0.460 (-6.8 dB), share of the power in cell 2 0.083

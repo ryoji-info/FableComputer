@@ -1,0 +1,98 @@
+﻿files 61; things that are not as the plan says: 0
+
+file            geometry cells dx/nm   steps hold nth rows failed written
+fine_M220       mirror    396  1.8051   3200  64  1   146    0  2026-12-23 19:11:14
+fine_M50        mirror    396  1.8051   3200  64  1   146    0  2026-12-23 19:13:03
+fine_MC1        mirror    460  1.8043   3200  64  1   146   10  2026-12-23 19:57:17
+fine_MC2        mirror    460  1.8043   3200  64  1   146    0  2026-12-23 19:59:22
+fine_QB0        quarter   198  1.8051   3200  64  1   146    0  2026-12-23 19:16:43
+fine_QB0p       quarter   198  1.8051   3200  64  1   146    0  2026-12-23 20:07:48
+fine_QB150      quarter   198  1.8051   3200  64  1   146    0  2026-12-23 19:14:48
+fine_QV150      quarter   198  1.8051   3200  64  1   146    0  2026-12-23 19:33:22
+half_QB150      quarter    99  3.6101    400   8  1   128    0  2026-12-23 18:51:46
+half_QB150p     quarter    99  3.6101    400   8  1   128    0  2026-12-23 18:52:07
+half_QV150      quarter    99  3.6101    400   8  1   128    0  2026-12-23 18:51:56
+half_QV150p     quarter    99  3.6101    400   8  1   128    0  2026-12-23 18:52:18
+more_M220       mirror    198  3.6101    400   8  1   512    0  2026-12-23 19:40:46
+more_M50        mirror    198  3.6101    400   8  1   512    8  2026-12-23 19:40:15
+more_MC1        mirror    230  3.6087    400   8  1   768  362  2026-12-23 19:54:16
+more_MC2        mirror    230  3.6087    400   8  1   768    6  2026-12-23 19:55:04
+own_M220        mirror    396  1.8051    800  16  1   146    0  2026-12-23 18:55:21
+own_M50         mirror    396  1.8051    800  16  1   146    0  2026-12-23 18:55:51
+own_MC1         mirror    460  1.8043    800  16  1   146    0  2026-12-23 19:52:45
+own_MC2         mirror    460  1.8043    800  16  1   146    0  2026-12-23 19:53:21
+own_QB0         quarter   198  1.8051    800  16  1   146    0  2026-12-23 18:57:19
+own_QB0p        quarter   198  1.8051    800  16  1   146    0  2026-12-23 19:39:39
+own_QB150       quarter   198  1.8051    800  16  1   146    0  2026-12-23 18:56:20
+own_QB150p      quarter   198  1.8051    800  16  1   146    0  2026-12-23 19:38:31
+own_QV150       quarter   198  1.8051    800  16  1   146    0  2026-12-23 18:56:48
+own_QV150p      quarter   198  1.8051    800  16  1   146    0  2026-12-23 19:39:03
+same_M220       mirror    396  1.8051    800  16  2   146    0  2026-12-23 18:52:52
+same_M50        mirror    396  1.8051    800  16  2   146    0  2026-12-23 18:53:22
+same_MC1        mirror    460  1.8043    800  16  2   146    0  2026-12-23 19:51:33
+same_MC2        mirror    460  1.8043    800  16  2   146    0  2026-12-23 19:52:06
+same_QB0        quarter   198  1.8051    800  16  2   146    0  2026-12-23 18:54:47
+same_QB0p       quarter   198  1.8051    800  16  2   146    0  2026-12-23 19:37:53
+same_QB150      quarter   198  1.8051    800  16  2   146    0  2026-12-23 18:53:49
+same_QB150p     quarter   198  1.8051    800  16  2   146    0  2026-12-23 19:36:46
+same_QV150      quarter   198  1.8051    800  16  2   146    0  2026-12-23 18:54:17
+same_QV150p     quarter   198  1.8051    800  16  2   146    0  2026-12-23 19:37:18
+step_M220       mirror    198  3.6101   1600  32  1   146    0  2026-12-23 19:33:59
+step_M50        mirror    198  3.6101   1600  32  1   146    0  2026-12-23 19:34:31
+step_QB0        quarter    99  3.6101   1600  32  1   146    0  2026-12-23 19:36:08
+step_QB150      quarter    99  3.6101   1600  32  1   146    0  2026-12-23 19:35:03
+step_QV150      quarter    99  3.6101   1600  32  1   146    0  2026-12-23 19:35:34
+test_M220       mirror    198  3.6101    400   8  1   256    3  2026-12-23 18:49:37
+test_M50        mirror    198  3.6101    400   8  1   256    1  2026-12-23 18:49:53
+test_MC1        mirror    230  3.6087    400   8  1   256  128  2026-12-23 19:50:33
+test_MC2        mirror    230  3.6087    400   8  1   256    3  2026-12-23 19:50:51
+test_QB0        quarter    99  3.6101    400   8  1   256    1  2026-12-23 18:50:37
+test_QB0p       quarter    99  3.6101    400   8  1   256    1  2026-12-23 18:51:30
+test_QB150      quarter    99  3.6101    400   8  1   256    0  2026-12-23 18:50:07
+test_QB150p     quarter    99  3.6101    400   8  1   256    0  2026-12-23 18:50:55
+test_QV150      quarter    99  3.6101    400   8  1   256    0  2026-12-23 18:50:22
+test_QV150p     quarter    99  3.6101    400   8  1   256    0  2026-12-23 18:51:12
+tune_M220       mirror    198  3.6101    400   8  1    90    0  2026-12-23 18:48:40
+tune_M50        mirror    198  3.6101    400   8  1    90    0  2026-12-23 18:48:46
+tune_MC1        mirror    230  3.6087    400   8  1    90    0  2026-12-23 19:49:56
+tune_MC2        mirror    230  3.6087    400   8  1    90    0  2026-12-23 19:50:04
+tune_QB0        quarter    99  3.6101    400   8  1    18    0  2026-12-23 18:48:57
+tune_QB0p       quarter    99  3.6101    400   8  1    18    0  2026-12-23 18:49:08
+tune_QB150      quarter    99  3.6101    400   8  1    18    0  2026-12-23 18:48:49
+tune_QB150p     quarter    99  3.6101    400   8  1    18    0  2026-12-23 18:49:00
+tune_QV150      quarter    99  3.6101    400   8  1    18    0  2026-12-23 18:48:53
+tune_QV150p     quarter    99  3.6101    400   8  1    18    0  2026-12-23 18:49:04
+
+step 4b: a wrong output at thermal noise -> 64 pairs with half the noise
+   QB0     largest number of wrong outputs at n = 1:   0, half file: False  ok
+   QB150   largest number of wrong outputs at n = 1:  32, half file: True  ok
+   QV150   largest number of wrong outputs at n = 1: 241, half file: True  ok
+   M50     largest number of wrong outputs at n = 1:   0, half file: False  ok
+   M220    largest number of wrong outputs at n = 1:   0, half file: False  ok
+   MC1     largest number of wrong outputs at n = 1:   0, half file: False  ok
+   MC2     largest number of wrong outputs at n = 1:   0, half file: False  ok
+   QB0p    largest number of wrong outputs at n = 1:   0, half file: False  ok
+   QB150p  largest number of wrong outputs at n = 1:  27, half file: True  ok
+   QV150p  largest number of wrong outputs at n = 1: 232, half file: True  ok
+
+seeds: 7488 different ones in rows with noise
+   used in exactly one row of tune, test, half, more, own: 7488
+   repeats, by file kind, and whether the row repeated is the same row (set, kind, clock, noise, arm, pair): {'fine True': 1152, 'same True': 1440, 'step True': 720}
+   seeds of tuning rows 416, of test, half and more rows 5632, in both: 0
+   rows whose seed is not the one of the formula in ROWS.md: 0
+
+choice2.json (time inside 2026-12-23 19:50:09) against my own tuning result
+   QB0     chosen 0.120 (mine 0.120), read end 42.864 (mine 42.864), largest difference of axes, thresholds, margins 2.8e-17; tuning rows written 2026-12-23 18:48:57, test rows 2026-12-23 18:50:37: test after tuning
+   QB150   chosen 0.400 (mine 0.400), read end 38.864 (mine 38.864), largest difference of axes, thresholds, margins 1.1e-16; tuning rows written 2026-12-23 18:48:49, test rows 2026-12-23 18:50:07: test after tuning
+   QV150   chosen 0.400 (mine 0.400), read end 42.864 (mine 42.864), largest difference of axes, thresholds, margins 0.0e+00; tuning rows written 2026-12-23 18:48:53, test rows 2026-12-23 18:50:22: test after tuning
+   M50     chosen 0.100 (mine 0.100), read end 46.864 (mine 46.864), largest difference of axes, thresholds, margins 1.4e-17; tuning rows written 2026-12-23 18:48:46, test rows 2026-12-23 18:49:53: test after tuning
+   M220    chosen 0.140 (mine 0.140), read end 38.864 (mine 38.864), largest difference of axes, thresholds, margins 3.5e-18; tuning rows written 2026-12-23 18:48:40, test rows 2026-12-23 18:49:37: test after tuning
+   QB0p    chosen 0.120 (mine 0.120), read end 42.864 (mine 42.864), largest difference of axes, thresholds, margins 0.0e+00; tuning rows written 2026-12-23 18:49:08, test rows 2026-12-23 18:51:30: test after tuning
+   QB150p  chosen 0.400 (mine 0.400), read end 38.864 (mine 38.864), largest difference of axes, thresholds, margins 1.1e-16; tuning rows written 2026-12-23 18:49:00, test rows 2026-12-23 18:50:55: test after tuning
+   QV150p  chosen 0.400 (mine 0.400), read end 38.864 (mine 38.864), largest difference of axes, thresholds, margins 2.2e-16; tuning rows written 2026-12-23 18:49:04, test rows 2026-12-23 18:51:12: test after tuning
+   MC1     chosen 0.155 (mine 0.155), read end 38.864 (mine 38.864), largest difference of axes, thresholds, margins 1.1e-16; tuning rows written 2026-12-23 19:49:56, test rows 2026-12-23 19:50:33: test after tuning
+   MC2     chosen 0.150 (mine 0.150), read end 38.864 (mine 38.864), largest difference of axes, thresholds, margins 0.0e+00; tuning rows written 2026-12-23 19:50:04, test rows 2026-12-23 19:50:51: test after tuning
+   largest difference 2.22e-16
+   not in hashes2.log: cellmodel.py
+
+hashes2.log: 66 files equal, 1 not

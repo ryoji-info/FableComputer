@@ -1,0 +1,5 @@
+﻿odd 1-THz wave, +-v on So: wire / input 0.80677 (exact, steady);  without load: density at the wall minus the asked 0.47582
+even 2-THz wave, voltage on Si, per unit: density at the middle 2.84409, at the wall 2.36280, wire 1.74176, current 1.30370;   without load 0.97743, 1.36590
+elements 4-4-2 p5    even 2-THz: middle 2.84383, wall 2.36273, wire 1.74169;   odd 1-THz: wire / input 0.80661
+differences 100      even 2-THz: middle 2.83776, wall 2.36401, wire 1.73052;   odd 1-THz: wire / input 0.80470
+differences 200      even 2-THz: middle 2.84091, wall 2.36337, wire 1.73613;   odd 1-THz: wire / input 0.80574

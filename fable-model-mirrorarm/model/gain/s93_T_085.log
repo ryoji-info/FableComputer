@@ -1,0 +1,32 @@
+﻿start: rate -0.022 (speed 0.448)
+gen 1, 29 s: best -0.125 (0.383) of gen 1, 323/142/71 nm, density 1.13, zeta 0.47, voltage 0.183; this gen: best -0.239, median -1.030
+gen 2, 57 s: best -0.081 (0.349) of gen 2, 320/198/69 nm, density 1.28, zeta 0.46, voltage 0.135; this gen: best -0.081, median -0.516
+gen 3, 87 s: best -0.081 (0.349) of gen 2, 320/198/69 nm, density 1.28, zeta 0.46, voltage 0.135; this gen: best -0.101, median -0.905
+gen 4, 124 s: best -0.081 (0.349) of gen 2, 320/198/69 nm, density 1.28, zeta 0.46, voltage 0.135; this gen: best -0.131, median -0.414
+gen 5, 153 s: best -0.081 (0.349) of gen 2, 320/198/69 nm, density 1.28, zeta 0.46, voltage 0.135; this gen: best -0.100, median -0.379
+gen 6, 182 s: best -0.071 (0.352) of gen 6, 351/160/62 nm, density 1.15, zeta 0.47, voltage 0.137; this gen: best -0.071, median -0.326
+gen 7, 217 s: best -0.066 (0.354) of gen 7, 316/185/67 nm, density 1.21, zeta 0.46, voltage 0.136; this gen: best -0.066, median -0.595
+gen 8, 247 s: best -0.066 (0.354) of gen 7, 316/185/67 nm, density 1.21, zeta 0.46, voltage 0.136; this gen: best -0.080, median -0.208
+gen 9, 282 s: best -0.066 (0.354) of gen 7, 316/185/67 nm, density 1.21, zeta 0.46, voltage 0.136; this gen: best -0.082, median -0.271
+gen 10, 314 s: best -0.066 (0.354) of gen 7, 316/185/67 nm, density 1.21, zeta 0.46, voltage 0.136; this gen: best -0.071, median -0.226
+gen 11, 344 s: best -0.066 (0.354) of gen 7, 316/185/67 nm, density 1.21, zeta 0.46, voltage 0.136; this gen: best -0.088, median -0.194
+gen 12, 373 s: best -0.066 (0.354) of gen 7, 316/185/67 nm, density 1.21, zeta 0.46, voltage 0.136; this gen: best -0.093, median -0.148
+gen 13, 401 s: best -0.046 (0.360) of gen 13, 352/172/58 nm, density 1.20, zeta 0.50, voltage 0.129; this gen: best -0.046, median -0.126
+gen 14, 430 s: best -0.046 (0.360) of gen 13, 352/172/58 nm, density 1.20, zeta 0.50, voltage 0.129; this gen: best -0.060, median -0.111
+gen 15, 457 s: best -0.046 (0.360) of gen 13, 352/172/58 nm, density 1.20, zeta 0.50, voltage 0.129; this gen: best -0.055, median -0.107
+gen 16, 488 s: best -0.036 (0.353) of gen 16, 337/184/62 nm, density 1.27, zeta 0.48, voltage 0.135; this gen: best -0.036, median -0.097
+gen 17, 521 s: best -0.036 (0.353) of gen 16, 337/184/62 nm, density 1.27, zeta 0.48, voltage 0.135; this gen: best -0.041, median -0.089
+gen 18, 559 s: best -0.036 (0.353) of gen 16, 337/184/62 nm, density 1.27, zeta 0.48, voltage 0.135; this gen: best -0.037, median -0.102
+ring of 4, random start: -0.036 (0.365) | 593 s
+63 cells: -0.033 (0.363) | 636 s
+63 cells, a quarter of the smoothing: -0.037 (0.380) | 680 s
+84 cells: -0.038 (0.369) | 740 s
+no pump: -0.683 (0.000) | 766 s
+voltage x 0.9: -0.070 (0.345) | 793 s
+voltage x 1.1: -0.010 (0.414) | 821 s
+friction 0.40 ps: -0.949 (0.220) | 849 s
+friction 0.60 ps: -0.362 (0.315) | 876 s
+friction 1.0 ps: 0.076 (0.403) | 904 s
+contact 100 ohm um: -0.069 (0.365) | 932 s
+contact 20 ohm um: 0.004 (0.363) | 959 s
+stack 28.00/6.00/50.00 nm, lengths 337.0/184.3/61.8 nm, density 1.2707, voltage 0.1347 (shift), zeta 0.475

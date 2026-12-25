@@ -1,0 +1,6 @@
+﻿(a) at rest, 5/5/5 mirrored, W 1 um, 63 cells per half: rms per quadrature of the odd wall read 0.00577, expected 0.00582, ratio 0.992; 672 reads of 48 rows | 21 s
+(b) voltages x 1.00: best phase of the input 112.5 deg, output 0.0519 at input 0.01, speed 0.337, without noise
+    input 0.000: output on the amplified axis mean -0.0000, spread 0.0117 (other axis 0.0034), wrong sign 60 of 128, failed rows 0, median of the largest speed (with noise) 0.348 | 65 s
+    input 0.010: output on the amplified axis mean +0.0501, spread 0.0123 (other axis 0.0034), wrong sign 0 of 128, failed rows 0, median of the largest speed (with noise) 0.348 | 100 s
+    input 0.020: output on the amplified axis mean +0.0978, spread 0.0124 (other axis 0.0040), wrong sign 0 of 128, failed rows 0, median of the largest speed (with noise) 0.352 | 135 s
+    input 0.030: output on the amplified axis mean +0.1446, spread 0.0095 (other axis 0.0036), wrong sign 0 of 128, failed rows 0, median of the largest speed (with noise) 0.362 | 168 s

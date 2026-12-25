@@ -1,0 +1,32 @@
+﻿source: 22 states, 704 rows
+      10000 of 85552 steps, 143 s
+      20000 of 85552 steps, 303 s
+      30000 of 85552 steps, 461 s
+      40000 of 85552 steps, 626 s
+      50000 of 85552 steps, 789 s
+      60000 of 85552 steps, 961 s
+      70000 of 85552 steps, 1127 s
+      80000 of 85552 steps, 1284 s
+contact 0          J 0.00000 clock 0.000: 2.68646 (bit 0 2.79588, bit 1 2.57239), lost [0, 0]
+contact 0          J 0.00000 clock 0.120: 1.88201 (bit 0 1.77771, bit 1 1.98082), lost [0, 0]
+contact 20         J 0.00000 clock 0.000: 1.59774 (bit 0 1.70713, bit 1 1.48028), lost [0, 0]
+contact 20         J 0.00000 clock 0.200: 1.22795 (bit 0 1.19742, bit 1 1.25773), lost [0, 0]
+contact 57.2       J 0.00000 clock 0.000: 0.90080 (bit 0 0.97821, bit 1 0.81609), lost [0, 0]
+contact 57.2       J 0.00000 clock 0.320: 0.76208 (bit 0 0.77653, bit 1 0.74736), lost [0, 0]
+contact 65 law 0.5 J 0.00000 clock 0.000: 0.83393 (bit 0 0.82842, bit 1 0.83940), lost [0, 0]
+contact 65 law 0.5 J 0.00000 clock 0.320: 0.73707 (bit 0 0.70978, bit 1 0.76339), lost [0, 0]
+contact 65 law 0.5 J 0.00000 clock 0.400: 0.68789 (bit 0 0.65491, bit 1 0.71936), lost [0, 0]
+contact 100        J 0.00000 clock 0.000: 0.59493 (bit 0 0.65100, bit 1 0.53300), lost [0, 0]
+contact 100        J 0.00000 clock 0.400: 0.54087 (bit 0 0.57087, bit 1 0.50910), lost [0, 0]
+contact 150        J 0.00000 clock 0.000: 0.42466 (bit 0 0.46673, bit 1 0.37793), lost [0, 0]
+contact 150        J 0.00000 clock 0.400: 0.40851 (bit 0 0.44287, bit 1 0.37098), lost [0, 0]
+contact 200        J 0.00000 clock 0.000: 0.32982 (bit 0 0.36339, bit 1 0.29240), lost [0, 0]
+contact 200        J 0.00000 clock 0.400: 0.32364 (bit 0 0.35441, bit 1 0.28963), lost [0, 0]
+contact 57.2       J 0.05975 clock 0.000: 1.07136 (bit 0 1.21706, bit 1 0.90245), lost [0, 0]
+contact 57.2       J 0.05975 clock 0.200: 0.98009 (bit 0 1.07584, bit 1 0.87391), lost [0, 0]
+contact 57.2       J 0.05975 clock 0.260: 0.92104 (bit 0 0.98481, bit 1 0.85251), lost [0, 0]
+contact 150        J 0.05975 clock 0.000: 0.46940 (bit 0 0.52722, bit 1 0.40337), lost [0, 0]
+contact 150        J 0.05975 clock 0.320: 0.46172 (bit 0 0.51553, bit 1 0.40076), lost [0, 0]
+contact 65 law 0.5 J 0.05975 clock 0.000: 0.96637 (bit 0 1.00144, bit 1 0.92998), lost [0, 0]
+contact 65 law 0.5 J 0.05975 clock 0.260: 0.87969 (bit 0 0.88558, bit 1 0.87376), lost [0, 0]
+1196 steps per period, 1381 s

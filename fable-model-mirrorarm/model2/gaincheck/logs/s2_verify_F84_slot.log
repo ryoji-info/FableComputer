@@ -1,0 +1,17 @@
+﻿2026-12-24 18:31:46 slot ne=7-9-2 p=5 name=F84 | cell 99.6 4.3 101.7 263.2 482.2 20.2 -0.178 0.225 0 0.637 223 0 0
+python.exe : model2\gaincheck\model2.py:116: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:1193
++ ... break.log"; & $py -B -X utf8 "$d\s2_verify.py" slot file:s2_search_F8 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  r = np.sqrt(h)
+   closed x 0                                     gain 0.505 / 0.505   largest speed 0.0006 at 0 nm, t 12.7, lowest density 0.819 
+   closed x 0.9                                   gain 3.014 / 0.398   largest speed 0.3952 at 252 nm, t 7.5, lowest density 0.257 
+   closed x 1                                     gain 0.000 / 0.000   largest speed 0.4290 at 245 nm, t 7.7, lowest density nan DEAD
+   loaded x 0                                     gain 0.643 / 0.643   largest speed 0.0006 at 0 nm, t 37.6, lowest density 0.820 
+   loaded x 0.9                                   gain 0.839 / 0.516   largest speed 0.1587 at 231 nm, t 5.8, lowest density 0.588 
+   loaded x 1                                     gain 0.862 / 0.504   largest speed 0.1745 at -181 nm, t 4.9, lowest density 0.560 
+419 s

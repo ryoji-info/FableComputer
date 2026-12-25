@@ -1,0 +1,12 @@
+﻿P6N-G:soft=0.03:clocks=0.12: 120 cells, 720 steps per period, read end 38.864, 134 s
+   clock 0.120 bit 0: |y| 0.4913, -129.0 deg; speed 0.3358, density 0.5589; noise at 1 um per quadrature 0.007081 (smallest and largest direction 0.005515, 0.008359)
+   clock 0.120 bit 1: |y| 0.5524, -92.4 deg; speed 0.2781, density 0.4737; noise at 1 um per quadrature 0.007448 (smallest and largest direction 0.006232, 0.008491)
+P6N-G:soft=0.003:clocks=0.12: 120 cells, 720 steps per period, read end 38.864, 138 s
+   clock 0.120 bit 0: |y| 0.4912, -129.1 deg; speed 0.3359, density 0.5589; noise at 1 um per quadrature 0.007087 (smallest and largest direction 0.005517, 0.008367)
+   clock 0.120 bit 1: |y| 0.5522, -92.4 deg; speed 0.2781, density 0.4736; noise at 1 um per quadrature 0.007449 (smallest and largest direction 0.006234, 0.008492)
+P6N-G:soft=0:clocks=0.12: 120 cells, 720 steps per period, read end 38.864, 204 s
+   clock 0.120 bit 0: |y| 0.4912, -129.1 deg; speed 0.3359, density 0.5589; noise at 1 um per quadrature 0.007441 (smallest and largest direction 0.005526, 0.008955)
+   clock 0.120 bit 1: |y| 0.5522, -92.4 deg; speed 0.2781, density 0.4736; noise at 1 um per quadrature 0.007498 (smallest and largest direction 0.006235, 0.008577)
+P6N-M:soft=0.03:clocks=0.12: 120 cells, 720 steps per period, read end 42.864, 151 s
+   clock 0.120 bit 0: |y| 0.4710, -123.0 deg; speed 0.3427, density 0.5878; noise at 1 um per quadrature 0.007559 (smallest and largest direction 0.006393, 0.008568)
+   clock 0.120 bit 1: |y| 0.5016, -89.5 deg; speed 0.2686, density 0.5171; noise at 1 um per quadrature 0.007390 (smallest and largest direction 0.006602, 0.008101)

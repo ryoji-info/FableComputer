@@ -1,0 +1,18 @@
+﻿receiver noise seen at the strip, both strips used: 1.54 mV
+0.85 ps, 2 arms, 0.2 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.436 mV, receiver = 3.5 spreads ; F 32.4, with the receiver 8.8, wrong per read 9e-19
+0.85 ps, 2 arms, 0.2 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.354 mV, receiver = 4.3 spreads ; F 24.3, with the receiver 7.0, wrong per read 3e-12
+0.85 ps, 2 arms, 0.5 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.294 mV, receiver = 5.2 spreads ; F 32.4, with the receiver 6.1, wrong per read 1e-09
+0.85 ps, 2 arms, 0.5 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.232 mV, receiver = 6.6 spreads ; F 24.3, with the receiver 4.7, wrong per read 3e-06
+0.85 ps, 3 arms, 0.2 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.399 mV, receiver = 3.9 spreads ; F 26.5, with the receiver 6.6, wrong per read 3e-11
+0.85 ps, 3 arms, 0.2 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.327 mV, receiver = 4.7 spreads ; F 19.8, with the receiver 5.3, wrong per read 1e-07
+0.85 ps, 3 arms, 0.5 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.293 mV, receiver = 5.2 spreads ; F 26.5, with the receiver 5.0, wrong per read 7e-07
+0.85 ps, 3 arms, 0.5 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.235 mV, receiver = 6.5 spreads ; F 19.8, with the receiver 3.9, wrong per read 1e-04
+0.40 ps, 2 arms, 0.2 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.428 mV, receiver = 3.6 spreads ; F 22.9, with the receiver 6.1, wrong per read 8e-10
+0.40 ps, 2 arms, 0.2 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.348 mV, receiver = 4.4 spreads ; F 15.6, with the receiver 4.7, wrong per read 3e-06
+0.40 ps, 2 arms, 0.5 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.289 mV, receiver = 5.3 spreads ; F 22.9, with the receiver 4.2, wrong per read 2e-05
+0.40 ps, 2 arms, 0.5 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.228 mV, receiver = 6.7 spreads ; F 15.6, with the receiver 3.2, wrong per read 2e-03
+0.40 ps, 3 arms, 0.2 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.392 mV, receiver = 3.9 spreads ; F 18.7, with the receiver 4.6, wrong per read 4e-06
+0.40 ps, 3 arms, 0.2 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.322 mV, receiver = 4.8 spreads ; F 12.8, with the receiver 3.6, wrong per read 4e-04
+0.40 ps, 3 arms, 0.5 fF, as modelled, arms at 353 K, margin of the plan : spread of the arms (353 K) 0.288 mV, receiver = 5.3 spreads ; F 18.7, with the receiver 3.4, wrong per read 6e-04
+0.40 ps, 3 arms, 0.5 fF, as to be built, hot arms                       : spread of the arms (353 K) 0.231 mV, receiver = 6.7 spreads ; F 12.8, with the receiver 2.6, wrong per read 9e-03
+written 2026-12-24 12:51:12

@@ -1,0 +1,11 @@
+﻿2026-12-24 19:12:16 fine1 0.85 0.185 64 384 3 0.85:1:plain:32 0.65:1:not:32 nr=16
+calibration: M 0.3158, read noise 0.00608 (bit 0 0.00669, bit 1 0.00541; statistical error 3.1 %), F 51.9, read at lambda 0.5: -0.126 M, wrong 0 of 512, lost rows 0; speed 0.357, density 0.468 (with noise 0.395, 0.416); 83 s for 32 rows
+arm 1 |   230 s | [0.85:1:plain wrong 0/512 mean 1.001 lowest 0.94]  [0.65:1:not wrong 0/512 mean 1.001 lowest 0.93]  speed 0.403 density 0.413
+arm 2 |   326 s | [0.85:1:plain wrong 0/512 mean 0.913 lowest 0.81]  [0.65:1:not wrong 0/512 mean 0.750 lowest 0.63]  speed 0.406 density 0.424
+arm 3 |   436 s | [0.85:1:plain wrong 0/512 mean 0.855 lowest 0.69]  [0.65:1:not wrong 0/512 mean 0.600 lowest 0.48]  speed 0.404 density 0.432
+arm 4 |   543 s | [0.85:1:plain wrong 0/512 mean 0.811 lowest 0.62]  [0.65:1:not wrong 0/512 mean 0.481 lowest 0.30]  speed 0.405 density 0.428
+arm 5 |   642 s | [0.85:1:plain wrong 0/512 mean 0.774 lowest 0.53]  [0.65:1:not wrong 0/512 mean 0.401 lowest 0.24]  speed 0.407 density 0.427
+arm 6 |   736 s | [0.85:1:plain wrong 0/512 mean 0.739 lowest 0.39]  [0.65:1:not wrong 0/512 mean 0.328 lowest 0.15]  speed 0.407 density 0.404
+arm 7 |   832 s | [0.85:1:plain wrong 0/512 mean 0.702 lowest 0.30]  [0.65:1:not wrong 0/512 mean 0.281 lowest 0.06]  speed 0.403 density 0.414
+arm 8 |   925 s | [0.85:1:plain wrong 0/512 mean 0.668 lowest 0.19]  [0.65:1:not wrong 0/512 mean 0.231 lowest 0.03]  speed 0.403 density 0.415
+end 19:27:41, 925 s

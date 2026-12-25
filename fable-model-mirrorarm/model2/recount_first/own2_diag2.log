@@ -1,0 +1,16 @@
+﻿M220-M-85  first code: wave of slot 2 at 42.864: 0.1397, phasors bit 0 (-0.1298-0.3705j) bit 1 (0.0038-0.4112j)
+    198 cells,  400 steps, damping 0.05: wave 0.1379  bit 0 (-0.1268-0.369j)  bit 1 (0.0048-0.4102j)  | umax 0.2845 hmin 0.5446  18 s
+    198 cells,  400 steps, damping 0.10: wave 0.1378  bit 0 (-0.1265-0.3691j)  bit 1 (0.005-0.4102j)  | umax 0.2845 hmin 0.5445  18 s
+    198 cells,  800 steps, damping 0.10: wave 0.1378  bit 0 (-0.1266-0.3691j)  bit 1 (0.005-0.4102j)  | umax 0.2845 hmin 0.5445  34 s
+    198 cells,  400 steps, damping 0.30: wave 0.1378  bit 0 (-0.1263-0.3692j)  bit 1 (0.0052-0.4105j)  | umax 0.2846 hmin 0.5442  18 s
+    396 cells,  800 steps, damping 0.10: wave 0.1383  bit 0 (-0.1276-0.368j)  bit 1 (0.0052-0.4068j)  | umax 0.2838 hmin 0.5478  40 s
+    396 cells,  800 steps, damping 0.30: wave 0.1373  bit 0 (-0.127-0.368j)  bit 1 (0.0046-0.407j)  | umax 0.2838 hmin 0.5478  38 s
+    594 cells, 1200 steps, damping 0.10: wave 0.1316  bit 0 (-0.1239-0.3673j)  bit 1 (0.001-0.4084j)  | umax 0.2836 hmin 0.5484  62 s
+A85-G-85   first code: wave of slot 2 at 42.864: 0.6167, phasors bit 0 (-0.5182-0.3361j) bit 1 (-0.008-0.6824j)
+    214 cells,  400 steps, damping 0.05: wave 0.6222  bit 0 (-0.52-0.3367j)  bit 1 (-0.006-0.6873j)  | umax 0.3458 hmin 0.4661  21 s
+    214 cells,  400 steps, damping 0.10: wave 0.6225  bit 0 (-0.5201-0.3368j)  bit 1 (-0.0059-0.6875j)  | umax 0.3459 hmin 0.4662  22 s
+    214 cells,  800 steps, damping 0.10: wave 0.6225  bit 0 (-0.5201-0.3368j)  bit 1 (-0.0059-0.6875j)  | umax 0.3459 hmin 0.4662  42 s
+    214 cells,  400 steps, damping 0.30: wave 0.6235  bit 0 (-0.5206-0.3369j)  bit 1 (-0.0056-0.6883j)  | umax 0.3465 hmin 0.4663  22 s
+    428 cells,  800 steps, damping 0.10: wave 0.6116  bit 0 (-0.5162-0.3352j)  bit 1 (-0.0081-0.6756j)  | umax 0.3455 hmin 0.4651  59 s
+    428 cells,  800 steps, damping 0.30: wave 0.6119  bit 0 (-0.5163-0.3352j)  bit 1 (-0.0079-0.6757j)  | umax 0.3455 hmin 0.4651  57 s
+    642 cells, 1200 steps, damping 0.10: wave 0.6090  bit 0 (-0.5154-0.3349j)  bit 1 (-0.0093-0.6737j)  | umax 0.3454 hmin 0.4649  93 s

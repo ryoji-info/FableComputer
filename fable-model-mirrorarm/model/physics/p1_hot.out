@@ -1,0 +1,61 @@
+﻿electrons' heat capacity check at 353 K, density 1: 2.02e-07 J/(m^2 K)
+MC1      lengths x 0.81, clock 0.155, friction time 0.85 ps: electrons at 353 K: D 4.02 per clock at 51 deg, bits apart -76 deg
+      cooling 1.0 ps: bit 0 393 K (5.0 uW, 1.0 through the contact), bit 1 523 K (30.4 uW, 4.9 through the contact) ; D 3.67 at 82 deg (turned by 30), bits apart -53 deg
+      cooling 2.5 ps: bit 0 419 K (4.5 uW, 1.7 through the contact), bit 1 611 K (25.9 uW, 8.2 through the contact) ; D 3.14 at 101 deg (turned by 49), bits apart -39 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 442 K (4.1 uW, 0.0 through the contact), bit 1 656 K (22.3 uW, 0.0 through the contact) ; D 2.82 at 111 deg (turned by 60), bits apart -32 deg
+      cooling 5.0 ps: bit 0 438 K (4.1 uW, 2.2 through the contact), bit 1 662 K (21.8 uW, 10.3 through the contact) ; D 2.76 at 112 deg (turned by 61), bits apart -31 deg
+MC1      lengths x 0.91, clock 0.155, friction time 0.85 ps: electrons at 353 K: D 3.21 per clock at 97 deg, bits apart -44 deg
+      cooling 1.0 ps: bit 0 381 K (4.0 uW, 0.8 through the contact), bit 1 475 K (22.9 uW, 3.7 through the contact) ; D 2.55 at 114 deg (turned by 16), bits apart -31 deg
+      cooling 2.5 ps: bit 0 402 K (3.7 uW, 1.4 through the contact), bit 1 538 K (18.9 uW, 6.1 through the contact) ; D 2.22 at 122 deg (turned by 25), bits apart -25 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 423 K (3.4 uW, 0.0 through the contact), bit 1 578 K (16.4 uW, 0.0 through the contact) ; D 2.03 at 127 deg (turned by 30), bits apart -22 deg
+      cooling 5.0 ps: bit 0 419 K (3.5 uW, 1.9 through the contact), bit 1 581 K (16.2 uW, 7.9 through the contact) ; D 2.01 at 128 deg (turned by 31), bits apart -22 deg
+MC2      lengths x 0.75, clock 0.165, friction time 0.85 ps: electrons at 353 K: D 3.53 per clock at 31 deg, bits apart -61 deg
+      cooling 1.0 ps: bit 0 436 K (10.2 uW, 2.0 through the contact), bit 1 545 K (30.6 uW, 5.3 through the contact) ; D 2.75 at 81 deg (turned by 50), bits apart -35 deg
+      cooling 2.5 ps: bit 0 476 K (8.4 uW, 3.1 through the contact), bit 1 618 K (23.8 uW, 7.9 through the contact) ; D 2.12 at 102 deg (turned by 72), bits apart -24 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 508 K (7.1 uW, 0.0 through the contact), bit 1 658 K (19.7 uW, 0.0 through the contact) ; D 1.84 at 113 deg (turned by 83), bits apart -19 deg
+      cooling 5.0 ps: bit 0 503 K (7.3 uW, 3.9 through the contact), bit 1 660 K (19.5 uW, 9.5 through the contact) ; D 1.79 at 114 deg (turned by 83), bits apart -18 deg
+MC2      lengths x 0.91, clock 0.165, friction time 0.85 ps: electrons at 353 K: D 1.87 per clock at 113 deg, bits apart -22 deg
+      cooling 1.0 ps: bit 0 397 K (6.1 uW, 1.2 through the contact), bit 1 453 K (16.7 uW, 3.0 through the contact) ; D 1.39 at 125 deg (turned by 13), bits apart -15 deg
+      cooling 2.5 ps: bit 0 425 K (5.5 uW, 2.1 through the contact), bit 1 504 K (13.9 uW, 4.8 through the contact) ; D 1.19 at 132 deg (turned by 19), bits apart -12 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 452 K (4.9 uW, 0.0 through the contact), bit 1 542 K (12.0 uW, 0.0 through the contact) ; D 1.08 at 136 deg (turned by 23), bits apart -10 deg
+      cooling 5.0 ps: bit 0 446 K (5.1 uW, 2.8 through the contact), bit 1 540 K (12.1 uW, 6.2 through the contact) ; D 1.08 at 136 deg (turned by 23), bits apart -10 deg
+M0 c220  lengths x 0.86, clock 0.140, friction time 0.85 ps: electrons at 353 K: D 2.23 per clock at 21 deg, bits apart -35 deg
+      cooling 1.0 ps: bit 0 448 K (11.7 uW, 2.3 through the contact), bit 1 495 K (20.0 uW, 3.7 through the contact) ; D 1.79 at 70 deg (turned by 49), bits apart -23 deg
+      cooling 2.5 ps: bit 0 490 K (9.5 uW, 3.6 through the contact), bit 1 558 K (16.3 uW, 5.8 through the contact) ; D 1.40 at 93 deg (turned by 71), bits apart -16 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 525 K (7.9 uW, 0.0 through the contact), bit 1 598 K (13.6 uW, 0.0 through the contact) ; D 1.20 at 106 deg (turned by 85), bits apart -13 deg
+      cooling 5.0 ps: bit 0 518 K (8.2 uW, 4.4 through the contact), bit 1 595 K (13.8 uW, 7.1 through the contact) ; D 1.18 at 105 deg (turned by 84), bits apart -12 deg
+M0 c220  lengths x 0.92, clock 0.140, friction time 0.85 ps: electrons at 353 K: D 2.02 per clock at 60 deg, bits apart -28 deg
+      cooling 1.0 ps: bit 0 428 K (9.5 uW, 1.9 through the contact), bit 1 472 K (17.2 uW, 3.2 through the contact) ; D 1.41 at 93 deg (turned by 34), bits apart -17 deg
+      cooling 2.5 ps: bit 0 466 K (7.9 uW, 3.0 through the contact), bit 1 525 K (13.9 uW, 5.0 through the contact) ; D 1.15 at 108 deg (turned by 48), bits apart -12 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 498 K (6.8 uW, 0.0 through the contact), bit 1 562 K (11.6 uW, 0.0 through the contact) ; D 1.01 at 117 deg (turned by 58), bits apart -10 deg
+      cooling 5.0 ps: bit 0 491 K (7.0 uW, 3.8 through the contact), bit 1 558 K (11.8 uW, 6.2 through the contact) ; D 1.00 at 117 deg (turned by 57), bits apart -10 deg
+MC1      lengths x 0.81, clock 0.155, friction time 0.40 ps: electrons at 353 K: D 2.34 per clock at 57 deg, bits apart -56 deg
+      cooling 1.0 ps: bit 0 393 K (5.0 uW, 1.0 through the contact), bit 1 470 K (19.4 uW, 3.2 through the contact) ; D 2.16 at 70 deg (turned by 13), bits apart -48 deg
+      cooling 2.5 ps: bit 0 420 K (4.6 uW, 1.7 through the contact), bit 1 552 K (18.4 uW, 5.9 through the contact) ; D 1.98 at 81 deg (turned by 24), bits apart -41 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 445 K (4.2 uW, 0.0 through the contact), bit 1 605 K (17.2 uW, 0.0 through the contact) ; D 1.85 at 90 deg (turned by 33), bits apart -37 deg
+      cooling 5.0 ps: bit 0 441 K (4.3 uW, 2.3 through the contact), bit 1 611 K (17.0 uW, 8.2 through the contact) ; D 1.82 at 90 deg (turned by 33), bits apart -36 deg
+MC1      lengths x 0.91, clock 0.155, friction time 0.40 ps: electrons at 353 K: D 1.84 per clock at 88 deg, bits apart -38 deg
+      cooling 1.0 ps: bit 0 383 K (4.2 uW, 0.8 through the contact), bit 1 449 K (17.3 uW, 2.8 through the contact) ; D 1.63 at 97 deg (turned by 9), bits apart -32 deg
+      cooling 2.5 ps: bit 0 405 K (3.9 uW, 1.5 through the contact), bit 1 512 K (15.6 uW, 5.1 through the contact) ; D 1.49 at 104 deg (turned by 15), bits apart -28 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 428 K (3.7 uW, 0.0 through the contact), bit 1 556 K (14.4 uW, 0.0 through the contact) ; D 1.40 at 109 deg (turned by 20), bits apart -26 deg
+      cooling 5.0 ps: bit 0 423 K (3.8 uW, 2.0 through the contact), bit 1 559 K (14.3 uW, 7.0 through the contact) ; D 1.39 at 109 deg (turned by 21), bits apart -25 deg
+MC2      lengths x 0.75, clock 0.165, friction time 0.40 ps: electrons at 353 K: D 1.83 per clock at 38 deg, bits apart -42 deg
+      cooling 1.0 ps: bit 0 430 K (9.4 uW, 1.8 through the contact), bit 1 491 K (20.2 uW, 3.5 through the contact) ; D 1.61 at 62 deg (turned by 23), bits apart -34 deg
+      cooling 2.5 ps: bit 0 472 K (8.1 uW, 3.0 through the contact), bit 1 572 K (18.3 uW, 6.2 through the contact) ; D 1.38 at 78 deg (turned by 39), bits apart -27 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 508 K (7.1 uW, 0.0 through the contact), bit 1 623 K (16.4 uW, 0.0 through the contact) ; D 1.23 at 89 deg (turned by 51), bits apart -23 deg
+      cooling 5.0 ps: bit 0 502 K (7.3 uW, 3.9 through the contact), bit 1 624 K (16.4 uW, 8.1 through the contact) ; D 1.21 at 89 deg (turned by 51), bits apart -23 deg
+MC2      lengths x 0.91, clock 0.165, friction time 0.40 ps: electrons at 353 K: D 1.11 per clock at 96 deg, bits apart -21 deg
+      cooling 1.0 ps: bit 0 399 K (6.4 uW, 1.3 through the contact), bit 1 443 K (14.9 uW, 2.7 through the contact) ; D 0.92 at 105 deg (turned by 9), bits apart -17 deg
+      cooling 2.5 ps: bit 0 430 K (5.9 uW, 2.2 through the contact), bit 1 498 K (13.1 uW, 4.6 through the contact) ; D 0.82 at 111 deg (turned by 15), bits apart -15 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 460 K (5.4 uW, 0.0 through the contact), bit 1 540 K (11.8 uW, 0.0 through the contact) ; D 0.76 at 116 deg (turned by 20), bits apart -13 deg
+      cooling 5.0 ps: bit 0 454 K (5.5 uW, 3.0 through the contact), bit 1 537 K (11.9 uW, 6.1 through the contact) ; D 0.75 at 116 deg (turned by 20), bits apart -13 deg
+M0 c220  lengths x 0.86, clock 0.140, friction time 0.40 ps: electrons at 353 K: D 1.04 per clock at 32 deg, bits apart -23 deg
+      cooling 1.0 ps: bit 0 433 K (9.6 uW, 1.9 through the contact), bit 1 455 K (13.5 uW, 2.5 through the contact) ; D 0.98 at 55 deg (turned by 22), bits apart -20 deg
+      cooling 2.5 ps: bit 0 478 K (8.4 uW, 3.2 through the contact), bit 1 519 K (12.4 uW, 4.5 through the contact) ; D 0.87 at 70 deg (turned by 38), bits apart -17 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 517 K (7.4 uW, 0.0 through the contact), bit 1 567 K (11.2 uW, 0.0 through the contact) ; D 0.79 at 83 deg (turned by 50), bits apart -15 deg
+      cooling 5.0 ps: bit 0 509 K (7.6 uW, 4.2 through the contact), bit 1 562 K (11.3 uW, 5.9 through the contact) ; D 0.77 at 81 deg (turned by 49), bits apart -14 deg
+M0 c220  lengths x 0.92, clock 0.140, friction time 0.40 ps: electrons at 353 K: D 0.95 per clock at 58 deg, bits apart -19 deg
+      cooling 1.0 ps: bit 0 420 K (8.4 uW, 1.7 through the contact), bit 1 445 K (12.7 uW, 2.4 through the contact) ; D 0.82 at 75 deg (turned by 18), bits apart -16 deg
+      cooling 2.5 ps: bit 0 460 K (7.5 uW, 2.9 through the contact), bit 1 500 K (11.4 uW, 4.1 through the contact) ; D 0.73 at 87 deg (turned by 29), bits apart -13 deg
+      cooling 2.5 ps, no heat through the contact: bit 0 496 K (6.7 uW, 0.0 through the contact), bit 1 543 K (10.2 uW, 0.0 through the contact) ; D 0.66 at 96 deg (turned by 38), bits apart -12 deg
+      cooling 5.0 ps: bit 0 488 K (6.8 uW, 3.8 through the contact), bit 1 538 K (10.3 uW, 5.4 through the contact) ; D 0.66 at 95 deg (turned by 37), bits apart -12 deg

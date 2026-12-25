@@ -1,0 +1,19 @@
+﻿held states: 520 ; places with more than one: 0
+one of the morning's rows: {'design': 'N', 'contact': 57.2, 'clock': 0.14, 'bit': 0, 'level': -0.2, 'cells': 240, 'variant': 'main', 'J': 0.0, 'umax': 0.14529347338652698, 'umax_x0': 0.14538850299604603, 'blown_up': False}
+no held state: ('N', 0, 0, 0.12, 0)
+62 rows compared; largest difference of slot 2 from the held state at any of the five read ends:
+   5.94e-11   N_20               clock 0.400  size 0.8045   nearest other contact 4.96e-02 away (30, law 0)   held_second.json   umax slots 0 to 2 0.663103, held 0.663103
+   5.20e-11   N_20               clock 0.320  size 0.7010   nearest other contact 4.84e-02 away (30, law 0)   held_second.json   umax slots 0 to 2 0.533759, held 0.533759
+   5.11e-11   N_57.2             clock 0.400  size 0.6773   nearest other contact 1.19e-02 away (57.2, law 0.26)   held_second.json   umax slots 0 to 2 0.409770, held 0.409770
+   5.11e-11   N_57.2_ruleA       clock 0.400  size 0.6773   nearest other contact 1.19e-02 away (57.2, law 0.26)   held_second.json   umax slots 0 to 2 0.409770, held 0.409770
+   4.79e-11   N_65_law0.5        clock 0.400  size 0.6372   nearest other contact 1.18e-02 away (65, law 0.26)   held2_second.json   umax slots 0 to 2 0.349676, held 0.349676
+   4.73e-11   D_0                clock 0.060  size 0.4240   nearest other contact 1.37e-01 away (10, law 0)   held_second.json   umax slots 0 to 2 0.355291, held 0.355291
+   4.40e-11   N_20               clock 0.260  size 0.6128   nearest other contact 4.93e-02 away (30, law 0)   held_second.json   umax slots 0 to 2 0.441252, held 0.441252
+   4.36e-11   N_100              clock 0.400  size 0.5822   nearest other contact 1.32e-02 away (100, law 0.26)   held_second.json   umax slots 0 to 2 0.275051, held 0.275051
+   4.36e-11   N_100_ruleA        clock 0.400  size 0.5822   nearest other contact 1.32e-02 away (100, law 0.26)   held_second.json   umax slots 0 to 2 0.275051, held 0.275051
+   4.13e-11   N_57.2             clock 0.320  size 0.5618   nearest other contact 1.17e-02 away (57.2, law 0.26)   held_second.json   umax slots 0 to 2 0.327870, held 0.327870
+   4.13e-11   N_57.2_ruleA       clock 0.320  size 0.5618   nearest other contact 1.17e-02 away (57.2, law 0.26)   held_second.json   umax slots 0 to 2 0.327870, held 0.327870
+   3.86e-11   N_150              clock 0.400  size 0.5234   nearest other contact 1.15e-02 away (150, law 0.26)   held_second.json   umax slots 0 to 2 0.195359, held 0.195359
+median 2.64e-11; smallest distance of the nearest other contact 3.53e-03; every row nearest to its own: True
+largest ratio (distance to the own held state) / (distance to the nearest other one): 0.0000
+largest difference of the largest fluid speed over slots 0 to 2: 6.8e-13

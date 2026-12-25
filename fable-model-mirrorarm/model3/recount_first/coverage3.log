@@ -1,0 +1,30 @@
+﻿leaves of the driver's file whose own name never appears in the comparison:
+   Q1/largest_abs_u_minus_x                                               6
+   Q1/variant                                                             6
+   Q2/expected_wrong_from_the_noise                                       36
+   Q2/grid                                                                36
+   Q2/mean_shift_by_noise_in_y                                            36
+   Q2/noise_in_y                                                          36
+   Q2/sign_B                                                              36
+   Q2/variant                                                             36
+   Q2/w                                                                   36
+   Q3/expected_wrong_from_the_noise                                       34
+   Q3/grid                                                                34
+   Q3/mean_shift_by_noise_in_y                                            34
+   Q3/misses/read_as                                                      63
+   Q3/misses/true                                                         63
+   Q3/noise_in_y                                                          34
+   Q3/sign_B                                                              34
+   Q3/variant                                                             34
+   Q3/w                                                                   34
+   cases/variant                                                          10
+   cases/w                                                                10
+   set/input_sequence                                                     4
+   set/new_runs                                                           2
+   set/rows_of                                                            2
+   set/works_with_s_stage/0                                               4
+   set/works_with_s_stage/1                                               4
+   tables/file                                                            10
+   tables/geometry                                                        10
+   tables/inverse                                                         10
+together 694 of 12333

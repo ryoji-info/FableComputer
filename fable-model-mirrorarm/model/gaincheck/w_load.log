@@ -1,0 +1,17 @@
+﻿load of cell W {'X': 0.46343317255638233, 'R': 57.2}
+   wired, 10 nm, lengths x 0.90, pump x 0.00 gain 0.541 / 0.541   largest speed 0.0021 at 0 nm, t 11.6, lowest density 1.270 
+   wired, 10 nm, lengths x 0.90, pump x 0.85 gain 0.590 / 0.493   largest speed 0.0720 at 433 nm, t 5.0, lowest density 1.138 
+   wired, 10 nm, lengths x 0.90, pump x 1.00 gain 0.598 / 0.485   largest speed 0.0855 at -492 nm, t 6.2, lowest density 1.112 
+   wired, 10 nm, lengths x 1.00, pump x 0.00 gain 0.487 / 0.487   largest speed 0.0020 at 0 nm, t 9.7, lowest density 1.270 
+   wired, 10 nm, lengths x 1.00, pump x 0.85 gain 0.518 / 0.458   largest speed 0.0697 at 546 nm, t 4.2, lowest density 1.162 
+   wired, 10 nm, lengths x 1.00, pump x 1.00 gain 0.523 / 0.452   largest speed 0.0834 at 546 nm, t 4.2, lowest density 1.142 
+   10 nm x 0.80   rate  -0.0970 speed 0.290 lowest density 0.78
+   10 nm x 0.85   rate  -0.0488 speed 0.316 lowest density 0.73
+   10 nm x 0.90   rate   0.0025 speed 0.337 lowest density 0.70
+   10 nm x 0.92   rate   0.0224 speed 0.346 lowest density 0.68
+   10 nm x 0.95   rate   0.0475 speed 0.359 lowest density 0.66
+   10 nm x 1.00   rate   0.0879 speed 0.376 lowest density 0.63
+   20 nm x 0.80   rate  -0.0536 speed 0.324 lowest density 0.71
+   20 nm x 0.85   rate   0.0182 speed 0.344 lowest density 0.66
+   20 nm x 0.95   rate   0.1087 speed 0.393 lowest density 0.53
+215 s

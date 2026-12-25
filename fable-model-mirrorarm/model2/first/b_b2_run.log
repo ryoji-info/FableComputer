@@ -1,0 +1,213 @@
+﻿with_gpu: first_b2_table leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+>>> b_test.py 05:54:38
+B-T1 {"law": "M", "width": 0.0, "end": "density", "R": 0.0, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -9.992007221626409e-16, "umax": 0.12952971071722028}
+B-T1 {"law": "M", "width": 0.0, "end": "density", "R": 57.2, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -2.220446049250313e-16, "umax": 0.13669993511433906}
+B-T1 {"law": "M", "width": 0.0, "end": "both", "R": 0.0, "largest_difference": 1.1102230246251565e-15, "difference_of_umax": -1.1102230246251565e-15, "umax": 0.12902625705094165}
+B-T1 {"law": "M", "width": 0.0, "end": "both", "R": 57.2, "largest_difference": 1.1102230246251565e-15, "difference_of_umax": 5.551115123125783e-17, "umax": 0.1360108502978909}
+B-T1 {"law": "M", "width": 0.0, "end": "pressure", "R": 0.0, "largest_difference": 1.6028844918025698e-15, "difference_of_umax": 9.43689570931383e-16, "umax": 0.1290938451405785}
+B-T1 {"law": "M", "width": 0.01, "end": "density", "R": 0.0, "largest_difference": 1.6653345369377348e-15, "difference_of_umax": -1.3877787807814457e-16, "umax": 0.12970695482134056}
+B-T1 {"law": "M", "width": 0.01, "end": "density", "R": 57.2, "largest_difference": 1.1102230246251565e-15, "difference_of_umax": -1.1102230246251565e-16, "umax": 0.13659761989765795}
+B-T1 {"law": "M", "width": 0.01, "end": "both", "R": 0.0, "largest_difference": 1.1102230246251565e-15, "difference_of_umax": -1.1102230246251565e-15, "umax": 0.12902625705094165}
+B-T1 {"law": "M", "width": 0.01, "end": "both", "R": 57.2, "largest_difference": 1.1102230246251565e-15, "difference_of_umax": 5.551115123125783e-17, "umax": 0.1360108502978909}
+B-T1 {"law": "M", "width": 0.01, "end": "pressure", "R": 0.0, "largest_difference": 1.2212453270876722e-15, "difference_of_umax": 3.0531133177191805e-16, "umax": 0.12909694530635488}
+B-T1 {"law": "G", "width": 0.0, "end": "density", "R": 0.0, "largest_difference": 1.4432899320127035e-15, "difference_of_umax": -4.163336342344337e-16, "umax": 0.12578331246063343}
+B-T1 {"law": "G", "width": 0.0, "end": "density", "R": 57.2, "largest_difference": 8.881784197001252e-16, "difference_of_umax": 4.85722573273506e-16, "umax": 0.12266581146592292}
+B-T1 {"law": "G", "width": 0.0, "end": "both", "R": 0.0, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -3.885780586188048e-16, "umax": 0.12501348477097823}
+B-T1 {"law": "G", "width": 0.0, "end": "both", "R": 57.2, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -1.3877787807814457e-17, "umax": 0.12189146271623968}
+B-T1 {"law": "G", "width": 0.01, "end": "density", "R": 0.0, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -1.942890293094024e-16, "umax": 0.1258501090482801}
+B-T1 {"law": "G", "width": 0.01, "end": "density", "R": 57.2, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": 4.0245584642661925e-16, "umax": 0.1226288831228182}
+B-T1 {"law": "G", "width": 0.01, "end": "both", "R": 0.0, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -3.885780586188048e-16, "umax": 0.12501348477097823}
+B-T1 {"law": "G", "width": 0.01, "end": "both", "R": 57.2, "largest_difference": 1.3322676295501878e-15, "difference_of_umax": -1.3877787807814457e-17, "umax": 0.12189146271623968}
+B-T2 largest difference to stage A's program: 0.0e+00
+B-T3 run B {"scale": 0, "matrix": -0.6684132864400235, "frequency_THz": 0.9662985272440665, "floquet_stage_A": -0.6684132763413511, "residual": 0.0, "umax": 0.0, "umax_stage_A": 0.0}
+B-T3 run B {"scale": 0.9, "matrix": -0.13614713407252443, "frequency_THz": 1.0, "floquet_stage_A": -0.13614543187555597, "residual": 1.431331942830516e-07, "umax": 0.2998254084863739, "umax_stage_A": 0.29982585012687624}
+B-T3 run B {"scale": 1.0, "matrix": -0.09849218962747608, "frequency_THz": 1.0, "floquet_stage_A": -0.098490595090986, "residual": 7.758326425744144e-08, "umax": 0.3414817028089381, "umax_stage_A": 0.3414833855840822}
+B-T3 no pump {"cells": 80, "npp": 400, "K": 0.24000909771307924, "matrix": -0.8589573455264052, "frequency_THz": 0.998002524152675, "theory": -0.8585052055759357, "theory_THz": 1.0020616947101766}
+B-T3 no pump {"cells": 160, "npp": 800, "K": 0.24000909771307924, "matrix": -0.8586178804864919, "frequency_THz": 0.9979544232002766, "theory": -0.8585052055759357, "theory_THz": 1.0020616947101766}
+64 s
+>>> b_pump.py b2 05:55:43
+Part V's cell: 80 cells, 400 steps per half period, largest / smallest K at rest 0.266 / 0.240
+M 0.85 R   0.0 density p 0.00 | res 0e+00 | matrix -0.8578 at 0.986 THz | phasors: sine -0.8582, wave -0.8692 | speed 0.0000 density 1.000 | from rest: speed 0.0008
+M 0.85 R   0.0 density p 0.10 | res 5e-12 | matrix -0.2670 at 1.000 THz | phasors: sine -0.2670, wave -0.2670 | speed 0.0809 density 0.825 | from rest: speed 0.0855
+M 0.85 R   0.0 density p 0.13 | res 7e-12 | matrix -0.0824 at 1.000 THz | phasors: sine -0.0824, wave -0.0824 | speed 0.1046 density 0.777 | from rest: speed 0.1108
+M 0.85 R   0.0 density p 0.16 | res 6e-12 | matrix +0.1079 at 1.000 THz | phasors: sine +0.1079, wave +0.1079 | speed 0.1291 density 0.731 | from rest: speed 0.3437
+M 0.85 R   0.0 density p 0.20 | res 8e-12 | matrix +0.3628 at 1.000 THz | phasors: sine +0.3628, wave +0.3628 | speed 0.1633 density 0.671 | from rest: speed 0.4005
+M 0.85 R   0.0 density p 0.24 | res 1e-11 | matrix +0.5971 at 1.000 THz | phasors: sine +0.5971, wave +0.5971 | speed 0.1964 density 0.610 | from rest: speed 0.4418
+M 0.85 R   0.0 density p 0.28 | res 1e-11 | matrix +0.8185 at 1.000 THz | phasors: sine +0.8185, wave +0.8185 | speed 0.2341 density 0.538 | from rest: speed 0.4807
+M 0.85 R   0.0 density p 0.32 | res 2e-15 | matrix +1.1626 at 1.000 THz | phasors: sine +1.1626, wave +1.1626 | speed 0.2696 density 0.470 | from rest: speed 0.5233
+M 0.85 R   0.0 density p 0.36 | res 2e-15 | matrix +1.1067 at 1.000 THz | phasors: sine +1.1067, wave +1.1067 | speed 0.3289 density 0.404 | from rest: speed -, LOST at 24.8
+M 0.85 R  20.0 density p 0.00 | res 0e+00 | matrix -1.8781 at 0.996 THz | phasors: sine -1.8811, wave -1.8718 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+M 0.85 R  20.0 density p 0.10 | res 2e-14 | matrix -1.1872 at 1.000 THz | phasors: sine -1.1872, wave -1.1872 | speed 0.0816 density 0.825 | from rest: speed 0.0862
+M 0.85 R  20.0 density p 0.13 | res 6e-14 | matrix -0.9635 at 1.000 THz | phasors: sine -0.9635, wave -0.9635 | speed 0.1078 density 0.776 | from rest: speed 0.1151
+M 0.85 R  20.0 density p 0.16 | res 2e-13 | matrix -0.7368 at 1.000 THz | phasors: sine -0.7368, wave -0.7368 | speed 0.1344 density 0.727 | from rest: speed 0.1455
+M 0.85 R  20.0 density p 0.20 | res 1e-12 | matrix -0.4645 at 1.000 THz | phasors: sine -0.4645, wave -0.4645 | speed 0.1713 density 0.664 | from rest: speed 0.1895
+M 0.85 R  20.0 density p 0.24 | res 2e-11 | matrix -0.2278 at 1.000 THz | phasors: sine -0.2278, wave -0.2278 | speed 0.2066 density 0.598 | from rest: speed 0.2414
+M 0.85 R  20.0 density p 0.28 | res 6e-11 | matrix -0.0140 at 1.000 THz | phasors: sine -0.0140, wave -0.0140 | speed 0.2612 density 0.522 | from rest: speed 0.2963
+M 0.85 R  20.0 density p 0.32 | res 2e-15 | matrix +0.2586 at 1.000 THz | phasors: sine +0.2586, wave +0.2586 | speed 0.3190 density 0.453 | from rest: speed 0.4038
+M 0.85 R  20.0 density p 0.36 | res 1e-15 | matrix +0.3603 at 1.000 THz | phasors: sine +0.3603, wave +0.3603 | speed 0.3668 density 0.397 | from rest: speed 0.4414
+M 0.85 R  57.2 density p 0.00 | res 0e+00 | matrix -4.5729 at 0.972 THz | phasors: sine -4.5558, wave -4.5807 | speed 0.0000 density 1.000 | from rest: speed 0.0005
+M 0.85 R  57.2 density p 0.10 | res 2e-15 | matrix -3.2009 at 1.000 THz | phasors: sine -3.2009, wave -3.2009 | speed 0.0820 density 0.816 | from rest: speed 0.0825
+M 0.85 R  57.2 density p 0.13 | res 3e-15 | matrix -3.0703 at 1.000 THz | phasors: sine -3.0703, wave -3.0703 | speed 0.1120 density 0.761 | from rest: speed 0.1139
+M 0.85 R  57.2 density p 0.16 | res 7e-15 | matrix -2.9593 at 1.000 THz | phasors: sine -2.9592, wave -2.9593 | speed 0.1458 density 0.705 | from rest: speed 0.1487
+M 0.85 R  57.2 density p 0.20 | res 1e-14 | matrix -2.8793 at 0.958 THz | phasors: sine -2.8851, wave -3.2601 | speed 0.1982 density 0.627 | from rest: speed 0.2021
+M 0.85 R  57.2 density p 0.24 | res 2e-14 | matrix -2.1723 at 1.000 THz | phasors: sine -2.1723, wave -2.1723 | speed 0.2530 density 0.548 | from rest: speed 0.2548
+M 0.85 R  57.2 density p 0.28 | res 3e-14 | matrix -2.3214 at 1.000 THz | phasors: sine -2.3214, wave -2.3214 | speed 0.2971 density 0.477 | from rest: speed 0.2985
+M 0.85 R  57.2 density p 0.32 | res 2e-13 | matrix -2.8356 at 1.000 THz | phasors: sine -2.8356, wave -2.8356 | speed 0.3323 density 0.409 | from rest: speed 0.3326
+M 0.85 R  57.2 density p 0.36 | res 2e-14 | matrix -1.3271 at 1.000 THz | phasors: sine -1.3271, wave -1.3271 | speed 0.3557 density 0.342 | from rest: speed 0.3562
+M 0.85 R 150.0 density p 0.00 | res 0e+00 | matrix -4.5344 at 0.671 THz | phasors: sine -2.2611, wave -4.3709 | speed 0.0000 density 1.000 | from rest: speed 0.0004
+M 0.85 R 150.0 density p 0.10 | res 5e-11 | matrix -5.5743 at 0.537 THz | phasors: sine -2.3038, wave -5.4028 | speed 0.1096 density 0.786 | from rest: speed 0.1098
+M 0.85 R 150.0 density p 0.13 | res 3e-11 | matrix -5.6574 at 1.000 THz | phasors: sine -2.3272, wave -5.5388 | speed 0.1418 density 0.723 | from rest: speed 0.1419
+M 0.85 R 150.0 density p 0.16 | res 1e-15 | matrix -6.3218 at 1.000 THz | phasors: sine -2.3596, wave -5.8348 | speed 0.1733 density 0.663 | from rest: speed 0.1736
+M 0.85 R 150.0 density p 0.20 | res 1e-15 | matrix -6.8147 at 0.505 THz | phasors: sine -1.3677, wave -5.0524 | speed 0.2148 density 0.591 | from rest: speed 0.2148
+M 0.85 R 150.0 density p 0.24 | res 2e-12 | matrix -4.9026 at 1.000 THz | phasors: sine -4.1998, wave -4.9026 | speed 0.2536 density 0.518 | from rest: speed 0.2539
+M 0.85 R 150.0 density p 0.28 | res 8e-13 | matrix -5.3777 at 1.000 THz | phasors: sine -4.3292, wave -5.3777 | speed 0.2887 density 0.447 | from rest: speed 0.2885
+M 0.85 R 150.0 density p 0.32 | res 7e-13 | matrix -5.1948 at 0.868 THz | phasors: sine -4.4436, wave -5.2373 | speed 0.3211 density 0.381 | from rest: speed 0.3219
+M 0.85 R 150.0 density p 0.36 | res 7e-13 | matrix -4.6266 at 1.000 THz | phasors: sine -4.5950, wave -4.6266 | speed 0.3576 density 0.314 | from rest: speed 0.3584
+M 0.85 R   0.0 both    p 0.00 | res 0e+00 | matrix -0.8578 at 0.986 THz | phasors: sine -0.8582, wave -0.8692 | speed 0.0000 density 1.000 | from rest: speed 0.0008
+M 0.85 R   0.0 both    p 0.10 | res 5e-12 | matrix -0.2915 at 1.000 THz | phasors: sine -0.2915, wave -0.2915 | speed 0.0807 density 0.834 | from rest: speed 0.0850
+M 0.85 R   0.0 both    p 0.13 | res 4e-12 | matrix -0.0997 at 1.000 THz | phasors: sine -0.0997, wave -0.0997 | speed 0.1045 density 0.790 | from rest: speed 0.1102
+M 0.85 R   0.0 both    p 0.16 | res 1e-11 | matrix +0.0960 at 1.000 THz | phasors: sine +0.0960, wave +0.0960 | speed 0.1289 density 0.747 | from rest: speed 0.3433
+M 0.85 R   0.0 both    p 0.20 | res 9e-12 | matrix +0.3526 at 1.000 THz | phasors: sine +0.3526, wave +0.3526 | speed 0.1629 density 0.693 | from rest: speed 0.3999
+M 0.85 R   0.0 both    p 0.24 | res 8e-12 | matrix +0.5853 at 1.000 THz | phasors: sine +0.5853, wave +0.5853 | speed 0.1966 density 0.640 | from rest: speed 0.4413
+M 0.85 R   0.0 both    p 0.28 | res 9e-12 | matrix +0.8037 at 1.000 THz | phasors: sine +0.8037, wave +0.8037 | speed 0.2313 density 0.576 | from rest: speed 0.4784
+M 0.85 R   0.0 both    p 0.32 | res 4e-11 | matrix +1.1262 at 1.000 THz | phasors: sine +1.1262, wave +1.1262 | speed 0.2615 density 0.516 | from rest: speed 0.5125
+M 0.85 R   0.0 both    p 0.36 | res 2e-15 | matrix +1.1348 at 1.000 THz | phasors: sine +1.1348, wave +1.1348 | speed 0.3197 density 0.462 | from rest: speed -, LOST at 16.8
+M 0.85 R  20.0 both    p 0.00 | res 0e+00 | matrix -1.8785 at 0.996 THz | phasors: sine -1.8810, wave -1.8725 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+M 0.85 R  20.0 both    p 0.10 | res 5e-14 | matrix -1.1980 at 1.000 THz | phasors: sine -1.1980, wave -1.1980 | speed 0.0811 density 0.834 | from rest: speed 0.0857
+M 0.85 R  20.0 both    p 0.13 | res 8e-14 | matrix -0.9662 at 1.000 THz | phasors: sine -0.9662, wave -0.9662 | speed 0.1071 density 0.787 | from rest: speed 0.1145
+M 0.85 R  20.0 both    p 0.16 | res 2e-13 | matrix -0.7410 at 1.000 THz | phasors: sine -0.7410, wave -0.7410 | speed 0.1337 density 0.742 | from rest: speed 0.1447
+M 0.85 R  20.0 both    p 0.20 | res 9e-13 | matrix -0.4714 at 1.000 THz | phasors: sine -0.4714, wave -0.4714 | speed 0.1699 density 0.683 | from rest: speed 0.1888
+M 0.85 R  20.0 both    p 0.24 | res 1e-11 | matrix -0.2361 at 1.000 THz | phasors: sine -0.2361, wave -0.2361 | speed 0.2052 density 0.619 | from rest: speed 0.2398
+M 0.85 R  20.0 both    p 0.28 | res 7e-11 | matrix -0.0139 at 1.000 THz | phasors: sine -0.0139, wave -0.0139 | speed 0.2613 density 0.549 | from rest: speed 0.2948
+M 0.85 R  20.0 both    p 0.32 | res 1e-15 | matrix +0.2466 at 1.000 THz | phasors: sine +0.2466, wave +0.2466 | speed 0.3149 density 0.486 | from rest: speed 0.3988
+M 0.85 R  20.0 both    p 0.36 | res 2e-15 | matrix +0.3544 at 1.000 THz | phasors: sine +0.3544, wave +0.3544 | speed 0.3607 density 0.435 | from rest: speed 0.4360
+M 0.85 R  57.2 both    p 0.00 | res 0e+00 | matrix -4.5769 at 0.973 THz | phasors: sine -4.5656, wave -4.5906 | speed 0.0000 density 1.000 | from rest: speed 0.0005
+M 0.85 R  57.2 both    p 0.10 | res 2e-15 | matrix -3.1544 at 1.000 THz | phasors: sine -3.1544, wave -3.1544 | speed 0.0815 density 0.825 | from rest: speed 0.0821
+M 0.85 R  57.2 both    p 0.13 | res 3e-15 | matrix -2.9661 at 1.000 THz | phasors: sine -2.9661, wave -2.9661 | speed 0.1114 density 0.772 | from rest: speed 0.1134
+M 0.85 R  57.2 both    p 0.16 | res 3e-15 | matrix -2.8059 at 1.000 THz | phasors: sine -2.8059, wave -2.8059 | speed 0.1448 density 0.718 | from rest: speed 0.1479
+M 0.85 R  57.2 both    p 0.20 | res 1e-14 | matrix -2.5578 at 1.000 THz | phasors: sine -2.5578, wave -2.5578 | speed 0.1970 density 0.643 | from rest: speed 0.2002
+M 0.85 R  57.2 both    p 0.24 | res 3e-14 | matrix -2.0553 at 1.000 THz | phasors: sine -2.0553, wave -2.0553 | speed 0.2513 density 0.566 | from rest: speed 0.2531
+M 0.85 R  57.2 both    p 0.28 | res 3e-14 | matrix -2.0688 at 1.000 THz | phasors: sine -2.0688, wave -2.0688 | speed 0.2954 density 0.494 | from rest: speed 0.2957
+M 0.85 R  57.2 both    p 0.32 | res 9e-14 | matrix -3.1941 at 1.000 THz | phasors: sine -3.1941, wave -3.1941 | speed 0.3294 density 0.428 | from rest: speed 0.3294
+M 0.85 R  57.2 both    p 0.36 | res 7e-15 | matrix -3.8546 at 1.000 THz | phasors: sine -3.8546, wave -3.8546 | speed 0.3527 density 0.367 | from rest: speed 0.3528
+M 0.85 R 150.0 both    p 0.00 | res 0e+00 | matrix -4.5337 at 0.666 THz | phasors: sine -2.2603, wave -4.3600 | speed 0.0000 density 1.000 | from rest: speed 0.0004
+M 0.85 R 150.0 both    p 0.10 | res 3e-11 | matrix -6.0524 at 0.853 THz | phasors: sine -2.2988, wave -5.6247 | speed 0.1093 density 0.788 | from rest: speed 0.1093
+M 0.85 R 150.0 both    p 0.13 | res 5e-11 | matrix -6.4237 at 0.512 THz | phasors: sine -2.3243, wave -6.2512 | speed 0.1415 density 0.728 | from rest: speed 0.1415
+M 0.85 R 150.0 both    p 0.16 | res 2e-15 | matrix -6.8954 at 0.977 THz | phasors: sine -2.3537, wave -6.2006 | speed 0.1730 density 0.672 | from rest: speed 0.1730
+M 0.85 R 150.0 both    p 0.20 | res 2e-15 | matrix -7.0808 at 0.541 THz | phasors: sine -2.3722, wave -5.7284 | speed 0.2146 density 0.602 | from rest: speed 0.2146
+M 0.85 R 150.0 both    p 0.24 | res 1e-15 | matrix -6.9810 at 0.618 THz | phasors: sine -2.3800, wave -5.7818 | speed 0.2536 density 0.530 | from rest: speed 0.2536
+M 0.85 R 150.0 both    p 0.28 | res 6e-15 | matrix -6.6579 at 0.658 THz | phasors: sine -2.3868, wave -6.0106 | speed 0.2890 density 0.463 | from rest: speed 0.2890
+M 0.85 R 150.0 both    p 0.32 | res 4e-15 | matrix -7.1415 at 0.720 THz | phasors: sine -2.3740, wave -5.7151 | speed 0.3221 density 0.397 | from rest: speed 0.3221
+M 0.85 R 150.0 both    p 0.36 | res 1e-15 | matrix -6.7652 at 1.000 THz | phasors: sine -2.3605, wave -6.0686 | speed 0.3554 density 0.333 | from rest: speed 0.3554
+M 0.40 R   0.0 density p 0.00 | res 0e+00 | matrix -1.5493 at 0.996 THz | phasors: sine -1.5528, wave -1.5434 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+M 0.40 R   0.0 density p 0.10 | res 5e-13 | matrix -0.9362 at 1.000 THz | phasors: sine -0.9362, wave -0.9362 | speed 0.0800 density 0.826 | from rest: speed 0.0844
+M 0.40 R   0.0 density p 0.13 | res 5e-13 | matrix -0.7495 at 1.000 THz | phasors: sine -0.7495, wave -0.7495 | speed 0.1037 density 0.779 | from rest: speed 0.1104
+M 0.40 R   0.0 density p 0.16 | res 4e-13 | matrix -0.5669 at 1.000 THz | phasors: sine -0.5669, wave -0.5669 | speed 0.1273 density 0.732 | from rest: speed 0.1360
+M 0.40 R   0.0 density p 0.20 | res 3e-13 | matrix -0.3146 at 1.000 THz | phasors: sine -0.3146, wave -0.3146 | speed 0.1586 density 0.674 | from rest: speed 0.1693
+M 0.40 R   0.0 density p 0.24 | res 7e-13 | matrix -0.0785 at 1.000 THz | phasors: sine -0.0785, wave -0.0785 | speed 0.1900 density 0.615 | from rest: speed 0.2103
+M 0.40 R   0.0 density p 0.28 | res 2e-12 | matrix +0.1407 at 1.000 THz | phasors: sine +0.1407, wave +0.1407 | speed 0.2236 density 0.547 | from rest: speed 0.3752
+M 0.40 R   0.0 density p 0.32 | res 2e-12 | matrix +0.4151 at 1.000 THz | phasors: sine +0.4151, wave +0.4151 | speed 0.2636 density 0.479 | from rest: speed 0.4267
+M 0.40 R   0.0 density p 0.36 | res 3e-11 | matrix +0.5156 at 1.000 THz | phasors: sine +0.5156, wave +0.5156 | speed 0.3177 density 0.419 | from rest: speed 0.4629
+M 0.40 R   0.0 both    p 0.00 | res 0e+00 | matrix -1.5493 at 0.996 THz | phasors: sine -1.5528, wave -1.5434 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+M 0.40 R   0.0 both    p 0.10 | res 4e-13 | matrix -0.9630 at 1.000 THz | phasors: sine -0.9630, wave -0.9630 | speed 0.0792 density 0.836 | from rest: speed 0.0836
+M 0.40 R   0.0 both    p 0.13 | res 4e-13 | matrix -0.7731 at 1.000 THz | phasors: sine -0.7731, wave -0.7731 | speed 0.1029 density 0.792 | from rest: speed 0.1092
+M 0.40 R   0.0 both    p 0.16 | res 3e-13 | matrix -0.5807 at 1.000 THz | phasors: sine -0.5807, wave -0.5807 | speed 0.1263 density 0.749 | from rest: speed 0.1347
+M 0.40 R   0.0 both    p 0.20 | res 4e-13 | matrix -0.3296 at 1.000 THz | phasors: sine -0.3296, wave -0.3296 | speed 0.1574 density 0.695 | from rest: speed 0.1677
+M 0.40 R   0.0 both    p 0.24 | res 7e-13 | matrix -0.0967 at 1.000 THz | phasors: sine -0.0967, wave -0.0967 | speed 0.1891 density 0.643 | from rest: speed 0.2082
+M 0.40 R   0.0 both    p 0.28 | res 1e-12 | matrix +0.1221 at 1.000 THz | phasors: sine +0.1221, wave +0.1221 | speed 0.2202 density 0.583 | from rest: speed 0.3653
+M 0.40 R   0.0 both    p 0.32 | res 9e-13 | matrix +0.3737 at 1.000 THz | phasors: sine +0.3737, wave +0.3737 | speed 0.2586 density 0.525 | from rest: speed 0.4210
+M 0.40 R   0.0 both    p 0.36 | res 1e-11 | matrix +0.4973 at 1.000 THz | phasors: sine +0.4973, wave +0.4973 | speed 0.3090 density 0.473 | from rest: speed 0.4546
+law M: 90 rows, 20 s
+G 0.85 R   0.0 density p 0.00 | res 0e+00 | matrix -0.8578 at 0.986 THz | phasors: sine -0.8582, wave -0.8692 | speed 0.0000 density 1.000 | from rest: speed 0.0008
+G 0.85 R   0.0 density p 0.10 | res 2e-15 | matrix -0.5889 at 1.000 THz | phasors: sine -0.5889, wave -0.5889 | speed 0.0808 density 0.820 | from rest: speed 0.0840
+G 0.85 R   0.0 density p 0.13 | res 1e-15 | matrix -0.5011 at 1.000 THz | phasors: sine -0.5011, wave -0.5011 | speed 0.1048 density 0.770 | from rest: speed 0.1088
+G 0.85 R   0.0 density p 0.16 | res 1e-15 | matrix -0.4044 at 1.000 THz | phasors: sine -0.4044, wave -0.4044 | speed 0.1287 density 0.721 | from rest: speed 0.1333
+G 0.85 R   0.0 density p 0.20 | res 2e-15 | matrix -0.2701 at 1.000 THz | phasors: sine -0.2701, wave -0.2701 | speed 0.1603 density 0.658 | from rest: speed 0.1650
+G 0.85 R   0.0 density p 0.24 | res 1e-15 | matrix -0.1241 at 1.000 THz | phasors: sine -0.1241, wave -0.1241 | speed 0.1914 density 0.597 | from rest: speed 0.1955
+G 0.85 R   0.0 density p 0.28 | res 7e-11 | matrix +0.0516 at 1.000 THz | phasors: sine +0.0516, wave +0.0516 | speed 0.2222 density 0.539 | from rest: speed 0.3635
+G 0.85 R   0.0 density p 0.32 | res 1e-15 | matrix +0.2724 at 1.000 THz | phasors: sine +0.2724, wave +0.2724 | speed 0.2526 density 0.482 | from rest: speed 0.3745
+G 0.85 R   0.0 density p 0.36 | res 2e-15 | matrix +0.5469 at 1.000 THz | phasors: sine +0.5469, wave +0.5469 | speed 0.2829 density 0.428 | from rest: speed 0.3814
+G 0.85 R  20.0 density p 0.00 | res 0e+00 | matrix -1.8781 at 0.996 THz | phasors: sine -1.8811, wave -1.8718 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+G 0.85 R  20.0 density p 0.10 | res 1e-12 | matrix -1.5802 at 1.000 THz | phasors: sine -1.5802, wave -1.5802 | speed 0.0794 density 0.824 | from rest: speed 0.0821
+G 0.85 R  20.0 density p 0.13 | res 1e-12 | matrix -1.4769 at 1.000 THz | phasors: sine -1.4769, wave -1.4769 | speed 0.1041 density 0.774 | from rest: speed 0.1082
+G 0.85 R  20.0 density p 0.16 | res 1e-12 | matrix -1.3735 at 1.000 THz | phasors: sine -1.3735, wave -1.3735 | speed 0.1291 density 0.725 | from rest: speed 0.1348
+G 0.85 R  20.0 density p 0.20 | res 5e-13 | matrix -1.2141 at 1.000 THz | phasors: sine -1.2141, wave -1.2141 | speed 0.1625 density 0.662 | from rest: speed 0.1708
+G 0.85 R  20.0 density p 0.24 | res 2e-13 | matrix -1.0158 at 1.000 THz | phasors: sine -1.0158, wave -1.0158 | speed 0.1957 density 0.602 | from rest: speed 0.2072
+G 0.85 R  20.0 density p 0.28 | res 6e-14 | matrix -0.7705 at 1.000 THz | phasors: sine -0.7705, wave -0.7705 | speed 0.2285 density 0.544 | from rest: speed 0.2437
+G 0.85 R  20.0 density p 0.32 | res 4e-13 | matrix -0.4850 at 1.000 THz | phasors: sine -0.4850, wave -0.4850 | speed 0.2605 density 0.488 | from rest: speed 0.2807
+G 0.85 R  20.0 density p 0.36 | res 7e-13 | matrix -0.2871 at 1.000 THz | phasors: sine -0.2870, wave -0.2871 | speed 0.2929 density 0.435 | from rest: speed 0.3176
+G 0.85 R  57.2 density p 0.00 | res 0e+00 | matrix -4.5729 at 0.972 THz | phasors: sine -4.5558, wave -4.5807 | speed 0.0000 density 1.000 | from rest: speed 0.0005
+G 0.85 R  57.2 density p 0.10 | res 2e-15 | matrix -4.1013 at 1.000 THz | phasors: sine -4.1013, wave -4.1013 | speed 0.0775 density 0.820 | from rest: speed 0.0776
+G 0.85 R  57.2 density p 0.13 | res 3e-15 | matrix -3.8240 at 1.000 THz | phasors: sine -3.8240, wave -3.8240 | speed 0.1041 density 0.768 | from rest: speed 0.1042
+G 0.85 R  57.2 density p 0.16 | res 3e-15 | matrix -3.5277 at 1.000 THz | phasors: sine -3.5277, wave -3.5277 | speed 0.1320 density 0.717 | from rest: speed 0.1321
+G 0.85 R  57.2 density p 0.20 | res 2e-15 | matrix -3.0552 at 1.000 THz | phasors: sine -3.0552, wave -3.0552 | speed 0.1713 density 0.650 | from rest: speed 0.1715
+G 0.85 R  57.2 density p 0.24 | res 3e-15 | matrix -3.0551 at 0.964 THz | phasors: sine -3.0494, wave -3.3823 | speed 0.2126 density 0.587 | from rest: speed 0.2141
+G 0.85 R  57.2 density p 0.28 | res 1e-14 | matrix -2.9250 at 0.926 THz | phasors: sine -2.9050, wave -2.8483 | speed 0.2573 density 0.523 | from rest: speed 0.2609
+G 0.85 R  57.2 density p 0.32 | res 2e-14 | matrix -2.8730 at 0.962 THz | phasors: sine -2.8918, wave -3.2231 | speed 0.3029 density 0.460 | from rest: speed 0.3068
+G 0.85 R  57.2 density p 0.36 | res 4e-14 | matrix -1.5721 at 1.000 THz | phasors: sine -1.5721, wave -1.5721 | speed 0.3371 density 0.397 | from rest: speed 0.3380
+G 0.85 R 150.0 density p 0.00 | res 0e+00 | matrix -4.5344 at 0.671 THz | phasors: sine -2.2611, wave -4.3708 | speed 0.0000 density 1.000 | from rest: speed 0.0004
+G 0.85 R 150.0 density p 0.10 | res 3e-11 | matrix -4.8193 at 0.920 THz | phasors: sine -2.2844, wave -4.9374 | speed 0.1114 density 0.786 | from rest: speed 0.1116
+G 0.85 R 150.0 density p 0.13 | res 4e-11 | matrix -4.7091 at 0.503 THz | phasors: sine -2.3168, wave -4.7144 | speed 0.1458 density 0.730 | from rest: speed 0.1460
+G 0.85 R 150.0 density p 0.16 | res 7e-11 | matrix -4.6242 at 0.505 THz | phasors: sine -2.3154, wave -4.6067 | speed 0.1797 density 0.671 | from rest: speed 0.1799
+G 0.85 R 150.0 density p 0.20 | res 1e-15 | matrix -4.8505 at 0.507 THz | phasors: sine -2.3323, wave -4.6943 | speed 0.2239 density 0.597 | from rest: speed 0.2241
+G 0.85 R 150.0 density p 0.24 | res 1e-15 | matrix -4.8102 at 0.534 THz | phasors: sine -2.3831, wave -4.9205 | speed 0.2684 density 0.528 | from rest: speed 0.2685
+G 0.85 R 150.0 density p 0.28 | res 9e-16 | matrix -4.7475 at 0.558 THz | phasors: sine -2.4108, wave -5.0085 | speed 0.3113 density 0.455 | from rest: speed 0.3116
+G 0.85 R 150.0 density p 0.32 | res 1e-15 | matrix -4.6797 at 0.668 THz | phasors: sine -2.4393, wave -4.7554 | speed 0.3487 density 0.382 | from rest: speed 0.3487
+G 0.85 R 150.0 density p 0.36 | res 1e-15 | matrix -4.7238 at 0.646 THz | phasors: sine -1.9376, wave -4.6855 | speed 0.3779 density 0.328 | from rest: speed 0.3790
+G 0.85 R   0.0 both    p 0.00 | res 0e+00 | matrix -0.8578 at 0.986 THz | phasors: sine -0.8582, wave -0.8692 | speed 0.0000 density 1.000 | from rest: speed 0.0008
+G 0.85 R   0.0 both    p 0.10 | res 1e-12 | matrix -0.6089 at 1.000 THz | phasors: sine -0.6089, wave -0.6089 | speed 0.0800 density 0.829 | from rest: speed 0.0834
+G 0.85 R   0.0 both    p 0.13 | res 5e-12 | matrix -0.5209 at 1.000 THz | phasors: sine -0.5209, wave -0.5209 | speed 0.1037 density 0.781 | from rest: speed 0.1081
+G 0.85 R   0.0 both    p 0.16 | res 2e-11 | matrix -0.4291 at 1.000 THz | phasors: sine -0.4291, wave -0.4291 | speed 0.1271 density 0.735 | from rest: speed 0.1323
+G 0.85 R   0.0 both    p 0.20 | res 9e-11 | matrix -0.2959 at 1.000 THz | phasors: sine -0.2959, wave -0.2959 | speed 0.1577 density 0.676 | from rest: speed 0.1639
+G 0.85 R   0.0 both    p 0.24 | res 6e-11 | matrix -0.1441 at 1.000 THz | phasors: sine -0.1441, wave -0.1441 | speed 0.1877 density 0.620 | from rest: speed 0.1943
+G 0.85 R   0.0 both    p 0.28 | res 4e-11 | matrix +0.0344 at 1.000 THz | phasors: sine +0.0344, wave +0.0344 | speed 0.2169 density 0.567 | from rest: speed 0.3635
+G 0.85 R   0.0 both    p 0.32 | res 7e-11 | matrix +0.2507 at 1.000 THz | phasors: sine +0.2507, wave +0.2507 | speed 0.2453 density 0.517 | from rest: speed 0.3734
+G 0.85 R   0.0 both    p 0.36 | res 2e-15 | matrix +0.5179 at 1.000 THz | phasors: sine +0.5179, wave +0.5179 | speed 0.2728 density 0.470 | from rest: speed 0.3799
+G 0.85 R  20.0 both    p 0.00 | res 0e+00 | matrix -1.8785 at 0.996 THz | phasors: sine -1.8810, wave -1.8725 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+G 0.85 R  20.0 both    p 0.10 | res 8e-15 | matrix -1.5880 at 1.000 THz | phasors: sine -1.5880, wave -1.5880 | speed 0.0789 density 0.831 | from rest: speed 0.0816
+G 0.85 R  20.0 both    p 0.13 | res 3e-14 | matrix -1.4878 at 1.000 THz | phasors: sine -1.4878, wave -1.4878 | speed 0.1035 density 0.784 | from rest: speed 0.1076
+G 0.85 R  20.0 both    p 0.16 | res 1e-13 | matrix -1.3782 at 1.000 THz | phasors: sine -1.3782, wave -1.3782 | speed 0.1283 density 0.737 | from rest: speed 0.1340
+G 0.85 R  20.0 both    p 0.20 | res 8e-14 | matrix -1.2123 at 1.000 THz | phasors: sine -1.2123, wave -1.2123 | speed 0.1615 density 0.678 | from rest: speed 0.1699
+G 0.85 R  20.0 both    p 0.24 | res 7e-14 | matrix -1.0139 at 1.000 THz | phasors: sine -1.0139, wave -1.0139 | speed 0.1945 density 0.621 | from rest: speed 0.2062
+G 0.85 R  20.0 both    p 0.28 | res 1e-13 | matrix -0.7709 at 1.000 THz | phasors: sine -0.7709, wave -0.7709 | speed 0.2272 density 0.567 | from rest: speed 0.2428
+G 0.85 R  20.0 both    p 0.32 | res 6e-13 | matrix -0.5027 at 1.000 THz | phasors: sine -0.5027, wave -0.5027 | speed 0.2594 density 0.515 | from rest: speed 0.2797
+G 0.85 R  20.0 both    p 0.36 | res 1e-12 | matrix -0.2927 at 1.000 THz | phasors: sine -0.2927, wave -0.2927 | speed 0.2923 density 0.464 | from rest: speed 0.3170
+G 0.85 R  57.2 both    p 0.00 | res 0e+00 | matrix -4.5769 at 0.973 THz | phasors: sine -4.5656, wave -4.5906 | speed 0.0000 density 1.000 | from rest: speed 0.0005
+G 0.85 R  57.2 both    p 0.10 | res 9e-16 | matrix -3.9935 at 1.000 THz | phasors: sine -3.9935, wave -3.9935 | speed 0.0770 density 0.828 | from rest: speed 0.0771
+G 0.85 R  57.2 both    p 0.13 | res 7e-16 | matrix -3.7380 at 1.000 THz | phasors: sine -3.7380, wave -3.7380 | speed 0.1034 density 0.779 | from rest: speed 0.1035
+G 0.85 R  57.2 both    p 0.16 | res 1e-15 | matrix -3.4457 at 1.000 THz | phasors: sine -3.4457, wave -3.4457 | speed 0.1312 density 0.730 | from rest: speed 0.1313
+G 0.85 R  57.2 both    p 0.20 | res 1e-15 | matrix -3.0190 at 1.000 THz | phasors: sine -3.0190, wave -3.0190 | speed 0.1703 density 0.667 | from rest: speed 0.1707
+G 0.85 R  57.2 both    p 0.24 | res 2e-15 | matrix -2.8925 at 1.000 THz | phasors: sine -2.8925, wave -2.8925 | speed 0.2116 density 0.605 | from rest: speed 0.2131
+G 0.85 R  57.2 both    p 0.28 | res 3e-15 | matrix -3.0547 at 0.970 THz | phasors: sine -3.1017, wave -3.2427 | speed 0.2562 density 0.544 | from rest: speed 0.2597
+G 0.85 R  57.2 both    p 0.32 | res 8e-15 | matrix -2.6286 at 1.000 THz | phasors: sine -2.6286, wave -2.6286 | speed 0.3021 density 0.483 | from rest: speed 0.3057
+G 0.85 R  57.2 both    p 0.36 | res 3e-14 | matrix -1.5582 at 1.000 THz | phasors: sine -1.5582, wave -1.5582 | speed 0.3354 density 0.419 | from rest: speed 0.3361
+G 0.85 R 150.0 both    p 0.00 | res 0e+00 | matrix -4.5337 at 0.666 THz | phasors: sine -2.2603, wave -4.3601 | speed 0.0000 density 1.000 | from rest: speed 0.0004
+G 0.85 R 150.0 both    p 0.10 | res 3e-11 | matrix -5.0858 at 0.749 THz | phasors: sine -2.2720, wave -5.2353 | speed 0.1103 density 0.787 | from rest: speed 0.1103
+G 0.85 R 150.0 both    p 0.13 | res 4e-11 | matrix -5.1872 at 0.747 THz | phasors: sine -2.2809, wave -5.1932 | speed 0.1445 density 0.732 | from rest: speed 0.1445
+G 0.85 R 150.0 both    p 0.16 | res 7e-11 | matrix -5.3243 at 0.749 THz | phasors: sine -2.2930, wave -5.1326 | speed 0.1783 density 0.676 | from rest: speed 0.1783
+G 0.85 R 150.0 both    p 0.20 | res 2e-15 | matrix -5.4150 at 0.805 THz | phasors: sine -2.3158, wave -5.3088 | speed 0.2225 density 0.606 | from rest: speed 0.2225
+G 0.85 R 150.0 both    p 0.24 | res 1e-15 | matrix -5.0587 at 0.507 THz | phasors: sine -2.3516, wave -5.0596 | speed 0.2668 density 0.541 | from rest: speed 0.2668
+G 0.85 R 150.0 both    p 0.28 | res 1e-15 | matrix -5.0357 at 0.539 THz | phasors: sine -2.3889, wave -5.2139 | speed 0.3100 density 0.473 | from rest: speed 0.3100
+G 0.85 R 150.0 both    p 0.32 | res 2e-15 | matrix -5.0474 at 0.682 THz | phasors: sine -2.4183, wave -5.0815 | speed 0.3477 density 0.403 | from rest: speed 0.3477
+G 0.85 R 150.0 both    p 0.36 | res 2e-15 | matrix -4.9333 at 0.548 THz | phasors: sine -2.4551, wave -5.1296 | speed 0.3772 density 0.351 | from rest: speed 0.3777
+G 0.40 R   0.0 density p 0.00 | res 0e+00 | matrix -1.5493 at 0.996 THz | phasors: sine -1.5528, wave -1.5434 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+G 0.40 R   0.0 density p 0.10 | res 3e-12 | matrix -1.2506 at 1.000 THz | phasors: sine -1.2506, wave -1.2506 | speed 0.0789 density 0.823 | from rest: speed 0.0818
+G 0.40 R   0.0 density p 0.13 | res 2e-12 | matrix -1.1788 at 1.000 THz | phasors: sine -1.1788, wave -1.1788 | speed 0.1023 density 0.773 | from rest: speed 0.1063
+G 0.40 R   0.0 density p 0.16 | res 3e-12 | matrix -1.0878 at 1.000 THz | phasors: sine -1.0878, wave -1.0878 | speed 0.1255 density 0.724 | from rest: speed 0.1306
+G 0.40 R   0.0 density p 0.20 | res 2e-12 | matrix -0.9664 at 1.000 THz | phasors: sine -0.9664, wave -0.9664 | speed 0.1562 density 0.661 | from rest: speed 0.1625
+G 0.40 R   0.0 density p 0.24 | res 3e-12 | matrix -0.8292 at 1.000 THz | phasors: sine -0.8292, wave -0.8292 | speed 0.1866 density 0.601 | from rest: speed 0.1936
+G 0.40 R   0.0 density p 0.28 | res 2e-12 | matrix -0.6618 at 1.000 THz | phasors: sine -0.6618, wave -0.6618 | speed 0.2167 density 0.543 | from rest: speed 0.2236
+G 0.40 R   0.0 density p 0.32 | res 2e-12 | matrix -0.4606 at 1.000 THz | phasors: sine -0.4606, wave -0.4606 | speed 0.2466 density 0.487 | from rest: speed 0.2523
+G 0.40 R   0.0 density p 0.36 | res 4e-12 | matrix -0.2198 at 1.000 THz | phasors: sine -0.2198, wave -0.2198 | speed 0.2765 density 0.433 | from rest: speed 0.2820
+G 0.40 R   0.0 both    p 0.00 | res 0e+00 | matrix -1.5493 at 0.996 THz | phasors: sine -1.5528, wave -1.5434 | speed 0.0000 density 1.000 | from rest: speed 0.0007
+G 0.40 R   0.0 both    p 0.10 | res 3e-14 | matrix -1.2853 at 1.000 THz | phasors: sine -1.2853, wave -1.2853 | speed 0.0778 density 0.832 | from rest: speed 0.0809
+G 0.40 R   0.0 both    p 0.13 | res 1e-13 | matrix -1.2020 at 1.000 THz | phasors: sine -1.2020, wave -1.2020 | speed 0.1008 density 0.785 | from rest: speed 0.1051
+G 0.40 R   0.0 both    p 0.16 | res 4e-13 | matrix -1.1149 at 1.000 THz | phasors: sine -1.1149, wave -1.1149 | speed 0.1235 density 0.739 | from rest: speed 0.1291
+G 0.40 R   0.0 both    p 0.20 | res 2e-12 | matrix -0.9893 at 1.000 THz | phasors: sine -0.9893, wave -0.9893 | speed 0.1532 density 0.681 | from rest: speed 0.1606
+G 0.40 R   0.0 both    p 0.24 | res 2e-12 | matrix -0.8484 at 1.000 THz | phasors: sine -0.8484, wave -0.8484 | speed 0.1820 density 0.626 | from rest: speed 0.1913
+G 0.40 R   0.0 both    p 0.28 | res 1e-12 | matrix -0.6857 at 1.000 THz | phasors: sine -0.6857, wave -0.6857 | speed 0.2098 density 0.573 | from rest: speed 0.2209
+G 0.40 R   0.0 both    p 0.32 | res 1e-12 | matrix -0.4929 at 1.000 THz | phasors: sine -0.4929, wave -0.4929 | speed 0.2366 density 0.524 | from rest: speed 0.2493
+G 0.40 R   0.0 both    p 0.36 | res 2e-12 | matrix -0.2614 at 1.000 THz | phasors: sine -0.2614, wave -0.2614 | speed 0.2632 density 0.477 | from rest: speed 0.2782
+law G: 90 rows, 28 s
+batch: 116 s
+with_gpu: first_b2_table held the graphics processor for 116 s, exit code 0

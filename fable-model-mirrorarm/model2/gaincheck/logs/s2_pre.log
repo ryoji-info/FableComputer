@@ -1,0 +1,24 @@
+﻿python.exe : model2\gaincheck\s2_halfload.py:37: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:1833
++ ... noise.log"; & $py -B -X utf8 "$d\s2_pre.py" *> "$d\logs\s2_pre.log";  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+model2\gaincheck\s2_halfload.py:28: RuntimeWarning: invalid value encountered in sqrt
+  rH = np.sqrt(H)
+merit -0.094 rate -0.072 speed 0.361 density 0.35 | 113 6.01 105 145 283 40.8 -0.182 0.168 0 0.542 298
+merit -0.355 rate -0.355 speed 0.307 density 0.56 | 117 5.1 124 257 260 35 -0.073 0.189 0 0.648 216
+merit -0.444 rate -0.444 speed 0.235 density 0.67 | 117 5.1 124 257 320 35 -0.073 0.189 0 0.648 216
+merit -0.449 rate -0.449 speed 0.241 density 0.66 | 110 5.49 85.5 245 311 36.6 -0.0532 0.14 0 0.591 208
+merit -0.487 rate -0.487 speed 0.321 density 0.46 | 110 6.49 128 250 273 28.1 0.166 0.0901 0 0.229 202
+merit -0.498 rate -0.498 speed 0.274 density 0.67 | 82.7 5.6 79.5 248 202 53.5 0.0209 0.215 0 0.404 271
+merit -0.542 rate -0.542 speed 0.122 density 0.55 | 89.9 5.35 100 277 402 25.1 -0.177 0.218 0 0.211 300
+merit -0.543 rate -0.543 speed 0.280 density 0.59 | 113 5.71 76.3 199 273 39.2 0.0314 0.249 0 0.314 314
+merit -0.545 rate -0.545 speed 0.190 density 0.71 | 81.3 7.06 108 256 337 46.8 -0.0996 0.117 0 0.429 215
+merit -0.562 rate -0.562 speed 0.205 density 0.83 | 102 7.32 91.7 272 247 62.1 0.0899 0.172 0 0.275 280
+merit -0.580 rate -0.580 speed 0.180 density 0.71 | 115 5.52 94 225 375 40.1 -0.0573 0.191 0 0.402 247
+merit -0.597 rate -0.597 speed 0.104 density 0.71 | 86.8 5.28 89.8 264 416 22.7 -0.179 0.0917 0 0.378 245
+128 cells, 52 s

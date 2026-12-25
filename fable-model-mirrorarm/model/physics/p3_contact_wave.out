@@ -1,0 +1,14 @@
+﻿E_F over (e n v_F): 72.8 ohm um; perfect contact by arithmetic 0.785 of it = 57.2
+L 315 nm  ideal end      drift 0.00: density in the sheet 1.000 to 1.000 ; strongest waves: 1.032 THz, rate -0.795 per ps (size 1.6e-03) | 3.133 THz, rate -2.173 per ps (size 3.2e-06) | 3.782 THz, rate -7.887 per ps (size 3.2e-06)
+L 315 nm  ideal end      drift 0.10: density in the sheet 0.978 to 1.000 ; strongest waves: 1.030 THz, rate -0.652 per ps (size 1.7e-03) | 3.225 THz, rate -1.375 per ps (size 8.0e-05) | 6.114 THz, rate -2.428 per ps (size 2.4e-05)
+L 315 nm  ideal end      drift 0.20: density in the sheet 0.954 to 1.000 ; strongest waves: 1.018 THz, rate -0.535 per ps (size 1.7e-03) | 3.204 THz, rate -1.275 per ps (size 1.7e-04) | 6.085 THz, rate -2.364 per ps (size 4.9e-05)
+L 315 nm  ideal end      drift 0.30: density in the sheet 0.930 to 1.000 ; strongest waves: 0.995 THz, rate -0.450 per ps (size 1.8e-03) | 3.166 THz, rate -1.293 per ps (size 2.6e-04) | 6.122 THz, rate -2.739 per ps (size 8.7e-05)
+L 315 nm  metal, t 1.00  drift 0.00: density in the sheet 1.000 to 1.000 ; strongest waves: 0.951 THz, rate -4.076 per ps (size 8.0e-04) | 3.102 THz, rate -4.848 per ps (size 7.8e-05) | 4.975 THz, rate -4.820 per ps (size 1.9e-05)
+L 315 nm  metal, t 1.00  drift 0.10: density in the sheet 0.975 to 1.004 ; strongest waves: 0.947 THz, rate -3.988 per ps (size 8.3e-04) | 3.124 THz, rate -4.327 per ps (size 1.0e-04) | 7.615 THz, rate -7.996 per ps (size 1.9e-05)
+L 315 nm  metal, t 1.00  drift 0.20: density in the sheet 0.946 to 1.007 ; strongest waves: 0.929 THz, rate -3.965 per ps (size 8.6e-04) | 3.157 THz, rate -4.371 per ps (size 1.4e-04) | 7.768 THz, rate -5.589 per ps (size 2.5e-05)
+L 315 nm  metal, t 1.00  drift 0.30: density in the sheet 0.912 to 1.010 ; strongest waves: 0.890 THz, rate -4.008 per ps (size 9.0e-04) | 3.167 THz, rate -4.620 per ps (size 1.8e-04) | 7.657 THz, rate -6.039 per ps (size 4.0e-05)
+L 315 nm  metal, t 0.55  drift 0.00: density in the sheet 1.000 to 1.000 ; strongest waves: 2.116 THz, rate -4.044 per ps (size 2.9e-04) | 4.275 THz, rate -3.323 per ps (size 2.9e-05)
+L 315 nm  metal, t 0.55  drift 0.10: density in the sheet 0.983 to 1.014 ; strongest waves: 2.070 THz, rate -5.009 per ps (size 3.4e-04) | 3.917 THz, rate -6.632 per ps (size 8.3e-05)
+L 315 nm  metal, t 0.55  drift 0.20: density in the sheet 0.979 to 1.042 ; strongest waves: 2.176 THz, rate -5.333 per ps (size 3.1e-04) | 4.665 THz, rate -8.788 per ps (size 8.5e-05)
+L 315 nm  metal, t 0.55  drift 0.30: density in the sheet 0.982 to 1.079 ; strongest waves: 2.273 THz, rate -5.996 per ps (size 2.9e-04) | 5.394 THz, rate -11.183 per ps (size 9.0e-05)
+time 122 s

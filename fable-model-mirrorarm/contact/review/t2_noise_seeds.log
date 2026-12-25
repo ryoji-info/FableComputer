@@ -1,0 +1,21 @@
+﻿1. noise size: rms of n(t) over the size, over 17 slots; smallest and largest tone in units of the carrier
+   first code, seed 7950000: rms 0.7177, tones 256, from 0.7500 to 1.2500 f0
+   first code, seed 7950001: rms 0.7084, tones 256, from 0.7500 to 1.2500 f0
+   first code, seed 7950500: rms 0.7306, tones 256, from 0.7500 to 1.2500 f0
+   second code, seed 9950010: rms 0.6997, tones 64, amplitude per tone 0.1250, from 0.7506 to 1.2459 f0
+   second code, seed 9950011: rms 0.7221, tones 64, amplitude per tone 0.1250, from 0.7502 to 1.2482 f0
+   second code, seed 9950020: rms 0.7191, tones 64, amplitude per tone 0.1250, from 0.7556 to 1.2451 f0
+
+2. first driver: sets [('N', 0.0, 'B'), ('N', 20.0, 'B'), ('N', 57.2, 'B'), ('N', 100.0, 'B'), ('N', 150.0, 'B'), ('D', 0.0, 'B'), ('D', 57.2, 'B'), ('N', 57.2, 'A'), ('N', 100.0, 'A')]
+   tuning rows 684, test rows 1656; rows with a wrong noise size or contact: 0; seeds with a contact 1840, different 1840; without a contact 424, different 424; common to both 0
+   names 2340, different 2340
+
+3. second driver: sets [('N', 0, 'B'), ('N', 20, 'B'), ('N', 57.2, 'B'), ('N', 100, 'B'), ('N', 150, 'B'), ('D', 0, 'B'), ('D', 57.2, 'B'), ('N', 57.2, 'A'), ('N', 100, 'A')]
+   tuning rows 664, test rows 2048; rows with a wrong noise size 0; noisy rows 2656, different seeds 2656
+   names 2712, different 2712
+
+4. first code, all sets of the plan with a contact (steps 3, 4 and 4b): 6080 noisy rows, 6080 different seeds, used twice 0 []
+
+4. second code, all sets of the plan with a contact (steps 3, 4 and 4b): 6080 noisy rows, 6080 different seeds, used twice 0 []
+   common with step 2: first 0, second 0; common to the two codes 0
+   seeds in 345 json files of the package: 5713; common with the plan's new seeds: first 0, second 0

@@ -1,0 +1,9 @@
+﻿done 132.8 s, B 7 umax max 0.378713058111977 dead 0
+first driver against my own set-up, 2 slots: largest difference of a phasor per row, and of the largest speed
+  N_R57.2_B_c0.320_A_t3        seed 7055003 size 0.009305: 4.0e-16, 4.4e-16 | wave 0.5744 0.5586
+  N_R57.2_A_c0.200_B_t0        seed 7153500 size 0.003800: 3.0e-16, 2.2e-16 | wave 0.3652 0.3662
+  D_R57.2_B_c0.260_B_t7        seed 7254507 size 0.009305: 6.3e-16, 0.0e+00 | wave 0.5069 0.5085
+  N_R150_B_c0.400_A_t1         seed 7076001 size 0.016690: 4.5e-16, 3.3e-16 | wave 0.5285 0.5120
+  D_R57.2_B_c0.140_A_nf        seed 0 size 0.000000: 3.9e-16, 3.1e-16 | wave 0.2857 0.2857
+  N_R100_B_c0.260_B_n2_63      seed 8062563 size 0.025746: 6.3e-16, 4.2e-16 | wave 0.3738 0.3860
+  D_R57.2_B_c0.200_A_n1_5      seed 8151005 size 0.009305: 4.2e-16, 1.7e-16 | wave 0.4157 0.3828

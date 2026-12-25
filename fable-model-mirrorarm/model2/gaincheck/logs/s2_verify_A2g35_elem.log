@@ -1,0 +1,12 @@
+﻿2026-12-24 18:06:36 elem ne=8-10-2 p=5 scales=0,0.95,1 name=A2g35 | cell 93.3 3.7 85.8 245.7 466.9 22.1 -0.011 0.287 0 0.658 221 0 0
+python.exe : model2\gaincheck\model2.py:116: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:873
++ ... grids.log"; & $py -B -X utf8 "$d\s2_verify.py" elem file:s2_search_A2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  r = np.sqrt(h)
+elements 8-10-2, degree 5 (5936 steps) x0 -0.6921 (u 0.0000, h 0.989, on 0.000, turn 57)  x0.95 +nan (u nan, h 0.989, on nan, turn nan, LOST)  x1 +nan (u nan, h 0.989, on nan, turn nan, LOST)
+179 s

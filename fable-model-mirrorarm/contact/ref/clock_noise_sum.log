@@ -1,0 +1,28 @@
+﻿**With the clock on** the cell is driven hard, and its answer to a small noise is not the one at rest. Test (`clock_noise.py`; third program, 100 cells, pressure form, 16 copies per bit level that differ only in their noise,
+5 slots with 6 reads each inside the burst): once with random forces at the places of loss (thermal noise, 353 K), once with Part VI's source noise. With the clock off both give the linear numbers (first table).
+With the clock on the thermal noise at the drain changes by a factor of 0.97 to 1.01. The source noise at the drain falls, by a factor of 0.98 to 0.67. **So with the clock on rule B gives less than the thermal noise**: 0.66 of it without a contact
+at the clock 0.140 (N), 0.99 at 57.2 and 0.140, 0.82 at 57.2 and 0.320, 0.97 at 100 and 0.320; with drift 0.75 without a contact at 0.060 and 0.94 at 57.2 and 0.200. The opposite error with drift (above) is a few percent.
+
+What it means. Part VI's size is the thermal noise of a cell 0.69 um wide at rest. In the burst at the clock 0.140 it is that of a cell about 1.6 um wide. For the thermal noise of the narrower cell in the burst the sizes would have to be
+divided by the last column. The step from no contact to 57.2 ohm um would then be 1.65 at the clock 0.140 on both sides, or 1.99 from 0.140 without to 0.320 with the contact, instead of rule B's 2.45.
+A likely reason, not tested: the thermal noise has parts at all frequencies, and the driven cell mixes them into the band of the read; the source noise has parts within 25 % of the carrier only, and there the driven cell answers less.
+The random forces were those of a cell 25 um wide, scaled back to 1 um. At 1 um 95 of 352 copies ran away: the velocity noise of a single grid cell is then about 0.06, and with the clock or the drift on top the source end passes the wave speed.
+Whether a real cell would do so this model cannot say, because on the scale of one grid cell (3.6 nm) it is not valid. At 25 um only one state lost copies, 4 of 32: the final design's bit 0 without a contact, where the fluid at the source reaches 0.41 at a density of 0.59,
+close to the wave speed there. That state was run with the noise of a cell 400 um wide (no copy lost).
+
+| clock off: design, R | thermal noise, 1 um: this run | linear | source noise per unit size: this run | linear |
+|---|---|---|---|---|
+| N, 0 | 0.00821 +- 0.00028 | 0.00820 | 2.4896 +- 0.0561 | 2.5014 |
+| N, 57.2 | 0.00704 +- 0.00006 | 0.00696 | 0.8704 +- 0.0195 | 0.8622 |
+| N, 100 | 0.00640 +- 0.00013 | 0.00637 | 0.5745 +- 0.0203 | 0.5718 |
+| D, 0 | 0.01231 +- 0.00071 | 0.01216 (wave; V/K about 3 % more) | 4.0941 +- 0.2836 | 4.1361 |
+| D, 57.2 | 0.00806 +- 0.00022 | 0.00761 (wave; V/K about 3 % more) | 1.0082 +- 0.0430 | 1.0219 |
+
+| clock on: design, R, clock | thermal noise, on over off (bit 0, bit 1) | source noise, on over off (bit 0, bit 1) | rule B over thermal noise, clock on (with drift: times the 1.067 or 1.046 of the table above) |
+|---|---|---|---|
+| N, 0, 0.140 | 1.009 +- 0.039 (0.95, 1.07) | 0.671 +- 0.029 (0.63, 0.71) | **0.66 +- 0.04** |
+| N, 57.2, 0.140 | 0.994 +- 0.019 (1.02, 0.97) | 0.982 +- 0.031 (0.98, 0.99) | **0.99 +- 0.04** |
+| N, 57.2, 0.320 | 1.002 +- 0.020 (1.04, 0.97) | 0.821 +- 0.022 (0.76, 0.89) | **0.82 +- 0.03** |
+| N, 100, 0.320 | 0.989 +- 0.028 (0.98, 1.00) | 0.963 +- 0.043 (0.94, 0.99) | **0.97 +- 0.05** |
+| D, 0, 0.060 | 0.973 +- 0.080 (0.97, 0.97) | 0.685 +- 0.050 (0.60, 0.84) | **0.75 +- 0.08** |
+| D, 57.2, 0.200 | 0.992 +- 0.036 (0.99, 1.00) | 0.888 +- 0.053 (0.88, 0.90) | **0.94 +- 0.07** |

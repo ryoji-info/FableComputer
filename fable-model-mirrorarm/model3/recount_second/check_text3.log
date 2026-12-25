@@ -1,0 +1,26 @@
+﻿ok     part 1: counted slots at scale 1 and 2, wrong levels: report 10240, 10240, 0, mine 10240, 10240, 0
+ok     G3: AND slots, OR slots, first slots after a change per scale: report 1024, 1024, 1280, mine 1024, 1024, 1280
+ok     smallest F of 2, 3, 7 arms, scale 1: report 36.96, 28.88, 18.6, 24.01, 20.45, 13.05, mine 36.9563, 28.8753, 18.6012, 24.0139, 20.4466, 13.0538
+ok     the same, scale 2: report 17.81, 14.73, 8.77, 12.39, 9.85, 6.31, mine 17.8123, 14.7253, 8.7748, 12.3935, 9.84745, 6.30894
+ok     HS: smallest margins; F tuning; F test: report 0.2853, 0.1977, 31.89, 22.81, 33.26, 25.72, mine 0.285322, 0.197731, 31.8876, 22.8067, 33.2615, 25.7174
+ok     HS by the rule of 1.1: report 0.2855, 0.1978, mine 0.285468, 0.19777
+ok     G7-40 at the read end 46.864: smallest F, margins from, to: report 1.12, 0.018, 0.02, mine 1.11546, 0.0178334, 0.0198697
+ok     Q3 corrected without noise: reads, wrong: report 312, 0, mine 312, 0
+ok     Q3, 5 x 5 on A85, scale 1: reads, wrong uncorrected, corrected: report 4000, 240, 7, mine 4000, 240, 7
+ok     those 7 misses at (+-0.5, 0) only: report 7, mine 7
+ok     Q2 corrected: noise-free reads, wrong: report 700, 0, mine 700, 0
+ok     Q2 corrected scale 1: reads, wrong, near zero reads, wrong, others, wrong: report 5600, 32, 64, 25, 5536, 7, mine 5600, 32, 64, 25, 5536, 7
+ok     Q2 corrected scale 2: wrong, near zero, others; largest abs(y) of a miss at 1, 2: report 70, 30, 40, 0.064, 0.141, mine 70, 30, 40, 0.063818, 0.141421
+ok     Q2 uncorrected: wrong at 0, 1, 2; without the points near zero at 1, 2; largest abs(y): report 10, 98, 125, 79, 108, 0.213, mine 10, 98, 125, 79, 108, 0.213059
+ok     Q2, w 0.7 corrected: negative against positive weight, wrong at 1 and 2: report 12, 20, 31, 38, mine 12, 20, 31, 38
+ok     Q1 widths: report 0.0207, 0.0425, 0.03, 0.0578, mine 0.0207011, 0.0424634, 0.0300128, 0.057761
+ok     Q1 levels six widths apart on a range of 2: report 17, 8, 12, 6, mine 17, 8, 12, 6
+ok     Q2 and Q3 with noise: entries, misses counted, expected: report 46, 673, 666, mine 46, 673, 665.6
+ok     loops: decisions, updates, words, slot-0 decisions, wrong levels: report 18944, 10752, 1024, 400, 0, mine 18944, 10752, 1024, 400, 0
+ok     loops: smallest F of the tuning rows; lowest right level of all: report 34.8, 23.2, 32.2, 21.1, 0.66, mine 34.819, 23.232, 32.1729, 21.1203, 0.663033
+ok     part 2: three lowest densities at scale 2; lowest at scale 1: report 0.012, 0.064, 0.173, 0.381, mine 0.0123572, 0.0637295, 0.17251, 0.381216
+    [(0.012357152489805961, 'ACC-40', 'toggle', 6, 'a'), (0.06372951939860388, 'ACC-40', 'hold_96', 2, 'b'), (0.17251009507450885, 'ACC-40', 'hold_96', 3, 'a')]
+ok     part 1: five lowest densities at scale 2; lowest at scale 1: report 0.0044, 0.139, 0.163, 0.189, 0.19, 0.371, mine 0.00437005, 0.139285, 0.162719, 0.189045, 0.190331, 0.371109
+    [(0.004370052540978262, 'G3-40', 'program_mode_2', 16, 'a'), (0.13928455566607242, 'HS-40', 'random', 22, 'b'), (0.16271924256005166, 'G3-40', 'program_mode_1', 13, 'b'), (0.18904450305674983, 'G7-40', 'random', 10, 'g'), (0.19033137369659855, 'HS-40', 'random', 21, 'b')]
+ok     distance of the nearest point from a threshold: 9 x 9 grid: report 0.022, mine 0.0215654
+2026-12-24 20:11:10 statements 23 differ 0

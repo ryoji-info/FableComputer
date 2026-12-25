@@ -1,0 +1,11 @@
+﻿M220-M-85   4 rows, 17 slots, 5 read ends, 198 cells: largest difference of a phasor 6.8e-13 (largest phasor 0.411), of umax 4.7e-13, of hmin 4.5e-13; 108 s, 10:01:55
+MC2-M-85    4 rows, 17 slots, 5 read ends, 230 cells: largest difference of a phasor 6.9e-13 (largest phasor 0.537), of umax 4.7e-13, of hmin 4.9e-13; 113 s, 10:03:48
+M220-G-85  10 rows, 17 slots, 5 read ends, 198 cells: largest difference of a phasor 6.8e-13 (largest phasor 0.799), of umax 4.9e-13, of hmin 4.8e-13; 225 s, 10:07:32
+MC2-G-85   10 rows, 17 slots, 5 read ends, 230 cells: largest difference of a phasor 6.9e-13 (largest phasor 0.791), of umax 4.6e-13, of hmin 4e-13; 267 s, 10:11:59
+A85-G-85   10 rows, 17 slots, 5 read ends, 214 cells: largest difference of a phasor 6.7e-13 (largest phasor 0.728), of umax 4.4e-13, of hmin 4.9e-13; 239 s, 10:15:58
+A40-G-40   10 rows, 17 slots, 5 read ends, 214 cells: largest difference of a phasor 7e-13 (largest phasor 0.704), of umax 4.4e-13, of hmin 4.8e-13; 190 s, 10:19:08
+MC2-G-40   10 rows, 17 slots, 5 read ends, 230 cells: largest difference of a phasor 6.8e-13 (largest phasor 0.792), of umax 4.7e-13, of hmin 4.8e-13; 190 s, 10:22:19
+P6N-M       2 rows, 17 slots, 5 read ends, 99 cells: largest difference of a phasor 6.7e-13 (largest phasor 0.501), of umax 5e-13, of hmin 4.6e-13; 205 s, 10:25:44
+P6N-G       2 rows, 17 slots, 5 read ends, 99 cells: largest difference of a phasor 6.5e-13 (largest phasor 0.552), of umax 4.8e-13, of hmin 4.6e-13; 316 s, 10:30:59
+P6D-M       2 rows, 17 slots, 5 read ends, 99 cells: largest difference of a phasor 6.9e-13 (largest phasor 0.429), of umax 1.9e-13, of hmin 3e-13; 203 s, 10:34:23
+P6D-G       2 rows, 17 slots, 5 read ends, 99 cells: largest difference of a phasor 6.1e-13 (largest phasor 0.367), of umax 4.8e-13, of hmin 1.8e-13; 289 s, 10:39:11

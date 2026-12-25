@@ -1,0 +1,13 @@
+﻿28/6/50:So, half.py, 63 cells, smoothing 0.20, voltage x 0.0: output per input best 1.37 worst 1.37 (speed of the pumped state 0.00)
+28/6/50:So, half.py, 63 cells, smoothing 0.20, voltage x 0.9: output per input best 4.84 worst 0.66 (speed of the pumped state 0.32)
+28/6/50:So, half.py, 63 cells, smoothing 0.20, voltage x 1.0: output per input best 5.56 worst 0.60 (speed of the pumped state 0.36)
+28/6/50:So, half.py, 105 cells, smoothing 0.05, voltage x 0.0: output per input best 1.37 worst 1.37 (speed of the pumped state 0.00)
+28/6/50:So, half.py, 105 cells, smoothing 0.05, voltage x 0.9: output per input best 4.65 worst 0.66 (speed of the pumped state 0.33)
+28/6/50:So, half.py, 105 cells, smoothing 0.05, voltage x 1.0: output per input best 5.36 worst 0.60 (speed of the pumped state 0.37)
+28/6/50:T, half.py, 63 cells, smoothing 0.20, voltage x 0.0: output per input best 1.39 worst 1.39 (speed of the pumped state 0.00)
+28/6/50:T, half.py, 63 cells, smoothing 0.20, voltage x 0.9: output per input best 4.44 worst 0.75 (speed of the pumped state 0.29)
+28/6/50:T, half.py, 63 cells, smoothing 0.20, voltage x 1.0: output per input best 5.20 worst 0.71 (speed of the pumped state 0.33)
+28/6/50:T, half.py, 105 cells, smoothing 0.05, voltage x 0.0: output per input best 1.38 worst 1.38 (speed of the pumped state 0.00)
+28/6/50:T, half.py, 105 cells, smoothing 0.05, voltage x 0.9: output per input best 4.27 worst 0.75 (speed of the pumped state 0.30)
+28/6/50:T, half.py, 105 cells, smoothing 0.05, voltage x 1.0: output per input best 4.89 worst 0.71 (speed of the pumped state 0.33)
+11 s

@@ -1,0 +1,14 @@
+﻿2026-12-24 18:19:03 0.95,1 126 90 name=F84 | cell 99.6 4.3 101.7 263.2 482.2 20.2 -0.178 0.225 0 0.637 223 0 0
+   period  10: x0.95 odd wave 2.34e-16 at   83 deg, speed 0.350, density 0.436   x1 odd wave 9.80e-16 at   80 deg, speed 0.364, density 0.420
+   period  20: x0.95 odd wave 1.77e-15 at   87 deg, speed 0.350, density 0.436   x1 odd wave 1.06e-16 at -116 deg, speed 0.364, density 0.420
+   period  25: x0.95 odd wave 1.49e-03 at   86 deg, speed 0.350, density 0.436   x1 odd wave 1.53e-03 at   85 deg, speed 0.364, density 0.420
+   period  30: x0.95 odd wave 1.34e-03 at   96 deg, speed 0.350, density 0.436   x1 odd wave 1.84e-03 at   92 deg, speed 0.364, density 0.420
+   period  40: x0.95 odd wave 1.19e-03 at   96 deg, speed 0.350, density 0.436   x1 odd wave 3.08e-03 at   92 deg, speed 0.365, density 0.420
+   period  50: x0.95 odd wave 1.05e-03 at   96 deg, speed 0.350, density 0.436   x1 odd wave 5.13e-03 at   92 deg, speed 0.365, density 0.419
+   period  60: x0.95 odd wave 9.31e-04 at   96 deg, speed 0.350, density 0.436   x1 odd wave 8.56e-03 at   92 deg, speed 0.366, density 0.420
+   period  70: x0.95 odd wave 8.25e-04 at   96 deg, speed 0.350, density 0.436   x1 odd wave 1.42e-02 at   92 deg, speed 0.366, density 0.421
+   period  80: x0.95 odd wave 7.30e-04 at   96 deg, speed 0.350, density 0.436   x1 odd wave 2.35e-02 at   92 deg, speed 0.368, density 0.419
+   period  90: x0.95 odd wave 6.47e-04 at   96 deg, speed 0.350, density 0.436   x1 odd wave 3.82e-02 at   92 deg, speed 0.372, density 0.409
+   x0.95: growth between periods 30 and 40: -0.0121 per ps;  end: size 0.0006, speed 0.350, density 0.436
+   x1: growth between periods 30 and 40: +0.0512 per ps;  end: size 0.0382, speed 0.372, density 0.409
+   992 steps per period, 48 s

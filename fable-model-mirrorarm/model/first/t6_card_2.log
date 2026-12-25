@@ -1,0 +1,9 @@
+﻿with_gpu: first_test_6short leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+quarter: 8 rows of 2 slots, processor 175 s, card 0.74 s; same failed rows: True (0); largest distances: Zr 6.7e-16, Zl 2.8e-16, Zc 5.0e-16, umax 1.7e-15, umax50 4.4e-16, hmin 6.7e-16; charge in 0.0e+00
+   per row, output phasors: q0 6.0e-16 q1 4.3e-16 q2 3.4e-16 q3 2.6e-16 q4 3.0e-16 q5 4.6e-16 q6 2.8e-16 q7 6.7e-16
+   largest speed, node by node [0.3453 0.3885 0.2621 0.2681 0.3424 0.2849 0.1903 0.3602] 50-nm mean [0.327  0.328  0.2124 0.2117 0.2342 0.235  0.1859 0.3168] lowest density [0.517 0.421 0.575 0.533 0.4   0.566 0.677 0.479]
+mirror: 9 rows of 2 slots, processor 79 s, card 0.43 s; same failed rows: True (0); largest distances: Zr 3.1e-15, Zl 2.6e-15, Zc 7.8e-16, umax 4.8e-15, umax50 1.9e-15, hmin 5.1e-15; charge in 5.4e-15
+   per row, output phasors: m0 2.9e-15 m1 5.7e-16 m2 5.2e-16 m3 2.7e-16 m4 5.7e-16 m5 6.0e-16 m6 3.4e-16 m7 4.9e-16 m8 3.5e-16
+   largest speed, node by node [0.3266 0.3596 0.3932 0.4868 0.6481 0.5898 0.2336 0.2013 0.355 ] 50-nm mean [0.3001 0.2976 0.3145 0.3686 0.3389 0.4403 0.2229 0.187  0.2759] lowest density [0.353 0.382 0.333 0.308 0.082 0.179 0.611 0.612 0.178]
+test 6 (2 slots): passed
+with_gpu: first_test_6short held the graphics processor for 6 s, exit code 0

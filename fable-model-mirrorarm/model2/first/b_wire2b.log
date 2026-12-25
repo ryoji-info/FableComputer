@@ -1,0 +1,4 @@
+﻿lane D, first program 0.80; 2.26/0.67; 3.0/0.57; 3.08/0.54 (speeds 0.321, 0.358, 0.371; densities 0.76, 0.69, 0.65), second 0.79; 2.08/0.69; 2.83/0.60; 3.07/0.55 (0.309, 0.348, 0.36)
+stress, no head 126 cells: x 0.00 0.771/0.771 (speed 0.001, density 1.31); x 0.90 1.898/0.667 (speed 0.312, density 0.78); x 1.00 2.712/0.569 (speed 0.351, density 0.69); x 1.05 3.025/0.544 (speed 0.364, density 0.65) | 143 s
+half stress 126 cells: x 0.00 0.788/0.788 (speed 0.001, density 1.31); x 0.90 2.860/0.668 (speed 0.322, density 0.76); x 1.00 3.705/0.574 (speed 0.356, density 0.68); x 1.05 3.727/0.553 (speed 0.366, density 0.63) | 134 s
+half stress, no head 126 cells: x 0.00 0.788/0.788 (speed 0.001, density 1.31); x 0.90 2.347/0.655 (speed 0.321, density 0.76); x 1.00 3.210/0.555 (speed 0.356, density 0.67); x 1.05 3.403/0.541 (speed 0.367, density 0.62) | 146 s

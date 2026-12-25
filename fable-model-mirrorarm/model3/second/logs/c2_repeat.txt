@@ -1,0 +1,4 @@
+[18:09:00] v0 rows (8), Q3-85 (44, noise scales 0, 1, 2), tuning rows of ACC-40 and SER-85 (16): 68 rows again; largest difference of an output y 0.0e+00, of the largest speed or the lowest density 0.0e+00: PASSED (the same to the last stored digit)
+[18:09:07] held rows of the tables (12 of A85, 12 of A85S): 24 rows again; largest difference of an output y 0.0e+00, of the largest speed or the lowest density 0.0e+00: PASSED (the same to the last stored digit)
+[18:09:41] loop rows of ACC-85, noise scale 1, s_stage 1, with the loop closed again (4 groups): 8 rows again; largest difference of an output y 0.0e+00, of the largest speed or the lowest density 0.0e+00: PASSED (the same to the last stored digit)
+[18:09:41] the stage's reads, random numbers, decisions and written levels of these 4 groups are the same: True

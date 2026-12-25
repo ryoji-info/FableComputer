@@ -1,0 +1,24 @@
+﻿pass  T1 rule A2 by hand  theta 0.0 margins [0.42  0.405 0.39 ] thresholds [0.78  1.695 2.61 ]
+pass  T1 decode  
+pass  T1 lowest right  0.2857 (0.12/0.42)
+done C0 A85-G-85
+done C0 A40-G-40
+pass  T2 Part VI's read gives round 2's published numbers  [(36.27, 34.79, 0.804), (24.84, 25.66, 0.735)]
+pass  T3 G3-85 noise x 5  wrong level: reader 0, direct 0, expected from a Gaussian 0.0; wrong outputs {'MAJ': 0, 'SUM': 0, 'CARRY': 0}
+pass  T3 G3-85 noise x 10  wrong level: reader 3, direct 3, expected from a Gaussian 2.3; wrong outputs {'MAJ': 1, 'SUM': 3, 'CARRY': 1}
+pass  T3 G3-85 noise x 15  wrong level: reader 50, direct 50, expected from a Gaussian 40.0; wrong outputs {'MAJ': 19, 'SUM': 50, 'CARRY': 19}
+pass  T3 G7-40 noise x 5  wrong level: reader 12, direct 12, expected from a Gaussian 9.1; wrong outputs {'bit0': 12, 'bit1': 6, 'bit2': 3}
+pass  T3 G7-40 noise x 10  wrong level: reader 197, direct 197, expected from a Gaussian 194.2; wrong outputs {'bit0': 197, 'bit1': 106, 'bit2': 63}
+pass  T3 G7-40 noise x 15  wrong level: reader 364, direct 364, expected from a Gaussian 389.9; wrong outputs {'bit0': 353, 'bit1': 201, 'bit2': 118}
+pass  T3 HS-40 noise x 5  wrong level: reader 0, direct 0, expected from a Gaussian 0.0; wrong outputs {'SUM': 0, 'CARRY': 0, 'OR': 0}
+pass  T3 HS-40 noise x 10  wrong level: reader 7, direct 7, expected from a Gaussian 11.2; wrong outputs {'SUM': 7, 'CARRY': 6, 'OR': 1}
+pass  T3 HS-40 noise x 15  wrong level: reader 79, direct 79, expected from a Gaussian 79.5; wrong outputs {'SUM': 79, 'CARRY': 45, 'OR': 34}
+pass  T4 one label turned over  wrong level 1, wrong {'MAJ': 1, 'SUM': 1, 'CARRY': 1}
+pass  T4 one lost row from slot 10 on  (1017, 7, 1)
+pass  T5 ACC-85 unchanged  
+pass  T5 ACC-85 one stage number of +0.7 in slot 9  wrong updates 1, wrong level 1, register not the decision 1
+pass  T5 SER-40 unchanged  
+pass  T5 SER-40 one carry turned over in slot 5  wrong carries 1, wrong sum bits 1, wrong words 1, register not the decision 2 (counted once in the levels, once in the list)
+pass  T6 my monotone cubic against scipy's  largest difference 3.3e-16
+      straight lines between the points instead of PCHIP would move lambda by at most 4.4e-04
+passed 20, failed 0

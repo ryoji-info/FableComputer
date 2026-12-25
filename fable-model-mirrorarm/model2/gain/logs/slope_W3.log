@@ -1,0 +1,13 @@
+2 starts: Si+T, Si+So
+w0 round  0,     4 s: Si+T -0.2059 (u 0.359, h 0.41, box 0.040)
+w1 round  0,     5 s: Si+So -0.1037 (u 0.359, h 1.37, box 0.040)
+w0 round  1,    17 s: Si+T -0.2058 (u 0.359, h 0.41, box 0.010)
+w1 round  1,    18 s: Si+So -0.1036 (u 0.360, h 1.37, box 0.010)
+w0 round  2,    28 s: Si+T -0.2058 (u 0.359, h 0.41, box 0.003)
+w1 round  2,    30 s: Si+So -0.0953 (u 0.360, h 1.33, box 0.010)
+w0 round  4,    40 s: Si+T -0.2058 (u 0.359, h 0.41, box 0.001)
+w1 round  4,    55 s: Si+So -0.0971 (u 0.360, h 1.39, box 0.001)
+w1 round  5,    55 s: Si+So -0.0971 (u 0.360, h 1.39, box 0.001)
+Si+So      -0.0971 per ps, speed 0.360, density 1.39, turn -0.0 deg | stack 73.6/10.0/113.4, half lengths 420/445/80, lev {'T': 1.2}, Si 0.017@0 So 0.765@61 zeta 0.81 theta 0
+Si+T       -0.2058 per ps, speed 0.359, density 0.41, turn -0.0 deg | stack 76.4/13.0/55.1, half lengths 394/423/103, lev {'T': 0.84}, Si 0.332@0 T 0.243@306 zeta 0.80 theta -4
+58 s

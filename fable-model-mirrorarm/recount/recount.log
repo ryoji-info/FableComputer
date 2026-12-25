@@ -1,0 +1,239 @@
+The Fable Computer, Part VII: a recount from the stored rows.  Two values with a semicolon: first code; second code.
+
+THE CONTACT TEST (Tables 1 and B1): Part VI's half adder with a contact resistance in the path of the wave
+Model's drift law, 0.85 ps.  The noise is fed in at the source end and raised with the contact, except in the last two sets,
+for which only tuning rows were run (F of 128 slots).  Per cent: of the wave without a contact at Part VI's own clock (0.140 without,
+0.060 with drift).  Wrong SUM/CARRY/OR of 1,024 slots.
+  version and contact                                | clock        | wave         | per cent | F          | wrong, x1          | wrong, x2                | wrong, x0.5
+  -------------------------------------------------- | ------------ | ------------ | -------- | ---------- | ------------------ | ------------------------ | ------------
+  without drift, ideal end                           | 0.120; 0.120 | 0.279; 0.278 | 95; 95   | 13.1; 13.3 | 0/0/0; 0/0/0       | 0/0/0; 0/0/0             | -; -
+  with drift, ideal end                              | 0.060; 0.060 | 0.398; 0.394 | 100; 100 | 12.0; 11.8 | 0/0/0; 0/0/0       | 0/0/0; 0/0/0             | -; -
+  without drift, 20 ohm um                           | 0.200; 0.200 | 0.157; 0.156 | 54; 54   | 7.1; 7.3   | 0/0/0; 0/0/0       | 0/0/0; 0/0/0             | -; -
+  without drift, 57.2 ohm um                         | 0.320; 0.320 | 0.082; 0.082 | 28; 28   | 3.9; 3.8   | 0/0/0; 0/0/0       | 39/29/24; 38/25/21       | -; -
+  without drift, 100 ohm um                          | 0.400; 0.400 | 0.056; 0.055 | 19; 19   | 2.8; 2.6   | 2/3/0; 9/2/3       | 126/57/45; 144/65/69     | 0/0/0; 0/0/0
+  without drift, 150 ohm um                          | 0.400; 0.400 | 0.041; 0.041 | 14; 14   | 2.0; 2.0   | 27/17/15; 31/10/11 | 214/99/118; 224/94/116   | 0/0/0; 0/0/0
+  without drift, 200 ohm um                          | 0.400; 0.400 | 0.035; 0.035 | 12; 12   | 1.9; 1.9   | 37/19/24; 44/16/25 | 241/108/134; 265/143/116 | 0/0/0; 0/0/0
+  without drift, 65 ohm um, following density^-0.5   | 0.400; 0.400 | 0.129; 0.128 | 44; 44   | 7.1; 7.1   | 0/0/0; 0/0/0       | 0/0/1; 0/1/0             | -; -
+  without drift, 150 ohm um, following density^-0.26 | 0.400; 0.400 | 0.044; 0.044 | 15; 15   | 2.3; 2.3   | 19/12/10; 11/9/9   | 196/81/99; 177/89/93     | 0/0/0; 0/0/0
+  with drift, 57.2 ohm um                            | 0.260; 0.260 | 0.091; 0.091 | 23; 23   | 3.6; 3.6   | 0/0/2; 0/0/0       | 42/22/30; 59/41/43       | 0/0/0; -
+  with drift, 150 ohm um                             | 0.320; 0.320 | 0.036; 0.036 | 9; 9     | 1.6; 1.6   | 73/29/40; 77/37/45 | 291/141/149; 316/158/151 | 0/0/0; 0/0/0
+  with drift, 65 ohm um, following density^-0.5      | 0.260; 0.260 | 0.084; 0.084 | 21; 21   | 3.6; 3.4   | 0/0/0; 0/0/0       | 70/39/38; 37/28/34       | -; -
+  without drift, 57.2 ohm um, Part VI's noise size   | 0.320; 0.320 | 0.082; 0.082 | 28; 28   | 9.8; 9.2   | -; -               | -; -                     | -; -
+  without drift, 100 ohm um, Part VI's noise size    | 0.400; 0.400 | 0.056; 0.055 | 19; 19   | 9.9; 9.8   | -; -               | -; -                     | -; -
+
+
+ROUND 1 (Table B2): thermal noise of the fluid, not yet smoothed; model's drift law, 0.85 ps; side contacts of 150 ohm um
+Slots of lost rows at x2 as each code counted them: first code, a missing wave read as zero; second code, whole pairs only.
+  cell                                         | clock        | wave         | F, x1      | wrong, x1                | wrong, x2                                   | wrong, x0.5        | first code, x2, slots really read
+  -------------------------------------------- | ------------ | ------------ | ---------- | ------------------------ | ------------------------------------------- | ------------------ | ---------------------------------
+  Part VI's cell, ideal source end             | 0.120; 0.120 | 0.279; 0.278 | 9.9; 8.9   | 0/0/0; 0/0/0             | 7/3/3 (1 lost); 0/0/0 of 432 (44 lost)      | -; -               | 0/0/0 of 1014
+  the same, 150 ohm um in the path             | 0.400; 0.400 | 0.041; 0.041 | 2.0; 2.0   | 32/19/22; 41/14/23       | 248/115/127; 234/114/126 of 1008 (1 lost)   | 0/0/0; 0/0/0       | 248/115/127 of 1024
+  the same, clock as one gate voltage          | 0.400; 0.400 | 0.020; 0.020 | 1.0; 1.0   | 241/130/121; 230/137/128 | 448/278/245; 453/266/241 of 992 (2 lost)    | 29/16/11; 49/24/16 | 448/278/245 of 1024
+  mirrored, Part VI's lengths, contacts 50 nm  | 0.100; 0.100 | 0.115; 0.111 | 4.1; 3.5   | 0/0/0; 0/0/0             | 13/12/10 (1 lost); 12/5/14 of 848 (11 lost) | -; -               | 11/10/10 of 1021
+  mirrored, Part VI's lengths, contacts 220 nm | 0.140; 0.140 | 0.135; 0.131 | 6.5; 6.3   | 0/0/0; 0/0/0             | 20/10/12 (3 lost); 0/0/0 of 80 (93 lost)    | -; -               | 1/0/3 of 997
+  first new arm                                | 0.150; 0.130 | 0.277; 0.259 | 14.2; 12.8 | 0/0/0; 0/0/0             | 18/10/8 (3 lost); 0/0/0 of 720 (22 lost)    | -; -               | 0/0/0 of 993
+  first new arm, stronger levels               | 0.155; 0.140 | 0.433; 0.406 | 24.7; 22.5 | 0/0/0; 0/0/0             | all 128 rows lost; all 128 rows lost        | -; -               | 0/0/0 of 4
+
+
+THE HALF ADDER OF TWO ARMS (Table 6; round 2): wall-read arms, side contacts of 150 ohm um, Part VI's read with two ports
+  arm; drift law, friction time                           | clock | wave         | F, x1      | F, x2      | wrong, x1 and x2 together | slots                    | rows lost
+  ------------------------------------------------------- | ----- | ------------ | ---------- | ---------- | ------------------------- | ------------------------ | ---------
+  Part VI's lengths, mirrored; model's drift law, 0.85 ps | 0.140 | 0.140; 0.136 | 7.6; 7.6   | 4.0; 3.7   | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+  first new arm; model's drift law, 0.85 ps               | 0.130 | 0.231; 0.231 | 12.7; 12.9 | 6.5; 6.5   | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+  Part VI's lengths, mirrored; graphene's own, 0.85 ps    | 0.140 | 0.252; 0.251 | 14.4; 13.4 | 7.0; 6.9   | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+  first new arm; graphene's own, 0.85 ps                  | 0.190 | 0.323; 0.322 | 20.9; 21.9 | 10.1; 10.7 | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+  final arm; graphene's own, 0.85 ps                      | 0.185 | 0.617; 0.612 | 34.8; 34.1 | 17.5; 17.4 | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+  first new arm; graphene's own, 0.40 ps                  | 0.270 | 0.255; 0.255 | 16.6; 17.1 | 8.0; 8.3   | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+  final arm; graphene's own, 0.40 ps                      | 0.255 | 0.422; 0.419 | 24.8; 23.5 | 12.2; 11.5 | 0/0/0; 0/0/0              | 1024 + 1024; 1024 + 1024 | 0; 0
+
+The same arms without noise (Table B3)
+  arm; drift law, friction time                           | output, bit 0 | output, bit 1 | angle      | largest speed | lowest density
+  ------------------------------------------------------- | ------------- | ------------- | ---------- | ------------- | --------------
+  Part VI's lengths, mirrored; model's drift law, 0.85 ps | 0.393; 0.389  | 0.411; 0.408  | 19.8; 19.5 | 0.286; 0.284  | 0.547; 0.547
+  first new arm; model's drift law, 0.85 ps               | 0.380; 0.380  | 0.486; 0.484  | 27.7; 27.8 | 0.258; 0.276  | 0.532; 0.533
+  Part VI's lengths, mirrored; graphene's own, 0.85 ps    | 0.469; 0.468  | 0.511; 0.509  | 29.4; 29.3 | 0.313; 0.312  | 0.494; 0.496
+  first new arm; graphene's own, 0.85 ps                  | 0.517; 0.516  | 0.735; 0.733  | 22.3; 22.3 | 0.306; 0.305  | 0.453; 0.455
+  final arm; graphene's own, 0.85 ps                      | 0.618; 0.617  | 0.682; 0.678  | 56.4; 56.2 | 0.350; 0.348  | 0.466; 0.467
+  first new arm; graphene's own, 0.40 ps                  | 0.577; 0.576  | 0.710; 0.708  | 19.6; 19.6 | 0.330; 0.327  | 0.453; 0.452
+  final arm; graphene's own, 0.40 ps                      | 0.630; 0.629  | 0.661; 0.658  | 38.1; 37.9 | 0.352; 0.348  | 0.486; 0.488
+
+The same arms with noise (Table B4): F of SUM/CARRY/OR
+  arm; drift law, friction time                           | F, x1                          | F, x2                          | largest speed, x1 | lowest density, x1 | lowest density, x2
+  ------------------------------------------------------- | ------------------------------ | ------------------------------ | ----------------- | ------------------ | ------------------
+  Part VI's lengths, mirrored; model's drift law, 0.85 ps | 7.6/7.8/7.8; 7.6/7.6/7.6       | 4.1/4.0/4.0; 3.7/3.8/3.8       | 0.354; 0.351      | 0.453; 0.431       | 0.358; 0.331
+  first new arm; model's drift law, 0.85 ps               | 13.1/12.7/12.7; 13.5/12.9/13.0 | 6.7/6.5/6.5; 6.5/6.6/6.6       | 0.307; 0.333      | 0.469; 0.468       | 0.384; 0.382
+  Part VI's lengths, mirrored; graphene's own, 0.85 ps    | 14.9/14.4/14.4; 14.1/13.4/13.4 | 7.2/7.0/7.0; 7.1/6.9/6.9       | 0.363; 0.367      | 0.402; 0.395       | 0.303; 0.284
+  first new arm; graphene's own, 0.85 ps                  | 21.7/20.9/20.9; 22.3/21.9/21.9 | 10.7/10.1/10.1; 10.7/10.7/10.7 | 0.354; 0.357      | 0.389; 0.377       | 0.272; 0.269
+  final arm; graphene's own, 0.85 ps                      | 36.3/34.8/34.9; 36.5/34.1/34.2 | 17.9/17.5/17.6; 17.5/17.4/17.4 | 0.394; 0.391      | 0.411; 0.406       | 0.349; 0.337
+  first new arm; graphene's own, 0.40 ps                  | 16.6/16.6/16.6; 17.4/17.1/17.1 | 8.0/8.2/8.2; 9.0/8.3/8.3       | 0.385; 0.396      | 0.391; 0.388       | 0.318; 0.305
+  final arm; graphene's own, 0.40 ps                      | 24.8/25.7/25.7; 24.4/23.5/23.6 | 12.2/12.5/12.5; 12.5/11.5/11.5 | 0.399; 0.403      | 0.425; 0.422       | 0.343; 0.096
+
+Further cases (Table B5), 1,024 slots each: F of SUM/CARRY/OR (wrong SUM/CARRY/OR)
+  case                                                        | first code             | second code
+  ----------------------------------------------------------- | ---------------------- | ----------------------
+  final arm, 0.85 ps, full exchange at the contacts (kappa 1) | 34.7/33.4/33.5 (0/0/0) | 32.3/33.1/33.2 (0/0/0)
+  final arm, 0.40 ps, kappa 1                                 | 23.4/23.2/23.2 (0/0/0) | not run
+  final arm, 0.85 ps, twice the grid cells                    | 35.7/36.1/36.2 (0/0/0) | 35.5/35.6/35.7 (0/0/0)
+  first new arm, model's law, clock 0.150                     | 14.2/14.5/14.5 (0/0/0) | 13.5/13.6/13.6 (0/0/0)
+  the same, twice the noise                                   | 7.1/7.0/7.0 (0/0/0)    | 7.2/7.1/7.1 (0/0/0)
+  Part VI's lengths, model's law, noise of round 1            | 7.3/7.0/7.0 (0/0/0)    | 7.0/6.9/6.9 (0/0/0)
+  first new arm, model's law, noise of round 1                | 12.5/11.9/11.9 (0/0/0) | 12.4/11.7/11.8 (0/0/0)
+
+The final arm at all clocks that were tuned (Table B13, wall-read part)
+  friction time | clock | wave         | F, tuning rows | largest speed | lowest density | inside the limits
+  ------------- | ----- | ------------ | -------------- | ------------- | -------------- | -----------------
+  0.85 ps       | 0.125 | 0.467; 0.462 | 27.3; 26.2     | 0.257; 0.256  | 0.556; 0.558   | yes; yes
+  0.85 ps       | 0.145 | 0.524; 0.519 | 31.8; 30.9     | 0.289; 0.288  | 0.528; 0.529   | yes; yes
+  0.85 ps       | 0.165 | 0.574; 0.569 | 33.6; 34.7     | 0.320; 0.318  | 0.499; 0.500   | yes; yes
+  0.85 ps       | 0.185 | 0.617; 0.612 | 34.9; 37.2     | 0.350; 0.348  | 0.466; 0.467   | yes; yes
+  0.85 ps       | 0.200 | 0.643; 0.639 | 38.3; 42.6     | 0.372; 0.370  | 0.443; 0.441   | no; no
+  0.40 ps       | 0.165 | 0.292; 0.289 | 16.7; 15.3     | 0.240; 0.239  | 0.582; 0.583   | yes; yes
+  0.40 ps       | 0.195 | 0.338; 0.335 | 19.4; 18.5     | 0.278; 0.276  | 0.551; 0.552   | yes; yes
+  0.40 ps       | 0.225 | 0.382; 0.379 | 22.4; 22.3     | 0.315; 0.313  | 0.520; 0.522   | yes; yes
+  0.40 ps       | 0.255 | 0.422; 0.419 | 24.2; 24.6     | 0.352; 0.348  | 0.486; 0.488   | yes; yes
+  0.40 ps       | 0.275 | 0.446; 0.443 | 24.6; 27.5     | 0.375; 0.371  | 0.465; 0.465   | no; no
+
+
+PART VI'S HALF ADDER AGAIN (Table 2, its first rows): ideal source end, this study's thermal noise, 0.85 ps
+  version                                   | clock | wave         | F, x1      | wrong, x1    | slots read | rows lost | largest speed without noise
+  ----------------------------------------- | ----- | ------------ | ---------- | ------------ | ---------- | --------- | ---------------------------
+  Part VI without drift, model's drift law  | 0.120 | 0.280; 0.279 | 10.6; 10.4 | 0/0/0; 0/0/0 | 1024; 1024 | 0; 0      | 0.3459; 0.3452
+  Part VI without drift, graphene's own law | 0.120 | 0.332; 0.331 | 13.4; 13.5 | 0/0/0; 0/0/0 | 1008; 1024 | 1; 0      | 0.3382; 0.3378
+  Part VI with drift, model's drift law     | 0.060 | 0.399; 0.391 | 10.9; 9.8  | 0/0/0; 0/0/0 | 1024; 1024 | 0; 0      | 0.3616; 0.3604
+  Part VI with drift, graphene's own law    | 0.060 | 0.325; 0.322 | 9.7; 9.8   | 0/0/0; 0/0/0 | 1024; 1024 | 0; 0      | 0.2865; 0.2860
+
+The other rows of Table 2 (150 ohm um in the path, Part V's pumped cell) come from held states and growth rates:
+model2/first/stageB_first.json and model2/second/stageB_second.json.
+
+SEVERAL ARMS ON ONE READ (Tables 8 and 9): graphene's own drift law; the outputs follow from the read level
+The rows of the two wall-read arms are those of round 2, read here with thresholds.  F: the smallest of all tests of a set.
+  arms, friction time        | clock | smallest margin | F, x1      | F, x2      | wrong levels and outputs | slots per noise level | rows lost
+  -------------------------- | ----- | --------------- | ---------- | ---------- | ------------------------ | --------------------- | ---------
+  2 wall-read arms, 0.85 ps  | 0.185 | 0.308; 0.305    | 35.7; 37.0 | 18.4; 17.8 | 0; 0                     | 1024; 1024            | 0; 0
+  2 wall-read arms, 0.40 ps  | 0.255 | 0.210; 0.208    | 25.7; 24.0 | 12.5; 12.4 | 0; 0                     | 1024; 1024            | 0; 0
+  2 strip-read arms, 0.85 ps | 0.260 | 0.289; 0.285    | 33.6; 33.3 | 16.9; 16.6 | 0; 0                     | 1024; 1024            | 0; 0
+  2 strip-read arms, 0.40 ps | 0.375 | 0.200; 0.198    | 24.4; 25.7 | 11.9; 12.1 | 0; 0                     | 1024; 1024            | 0; 0
+  3 wall-read arms, 0.85 ps  | 0.185 | 0.307; 0.304    | 28.8; 28.0 | 13.8; 14.2 | 0; 0                     | 2048; 2048            | 0; 0
+  3 wall-read arms, 0.40 ps  | 0.255 | 0.210; 0.208    | 19.5; 20.1 | 9.6; 9.0   | 0; 0                     | 2048; 2048            | 0; 0
+  7 wall-read arms, 0.85 ps  | 0.185 | 0.305; 0.301    | 19.3; 18.6 | 9.7; 8.8   | 0; 0                     | 1024; 1024            | 0; 0
+  7 wall-read arms, 0.40 ps  | 0.255 | 0.209; 0.205    | 12.9; 13.1 | 6.3; 6.3   | 0; 0                     | 1024; 1024            | 0; 0
+
+Slots right after a change of the program bit, per friction time and noise level: 640; 640; wrong in them: 0; 0
+
+Axes and thresholds (Table B8)
+  arms, friction time        | axis         | thresholds, first code                                 | thresholds, second code                                | smallest margin | largest speed | lowest density
+  -------------------------- | ------------ | ------------------------------------------------------ | ------------------------------------------------------ | --------------- | ------------- | --------------
+  2 wall-read arms, 0.85 ps  | 326.0; 326.0 | -0.175, +0.442                                         | -0.177, +0.435                                         | 0.3078; 0.3049  | 0.350; 0.348  | 0.466; 0.467
+  2 wall-read arms, 0.40 ps  | 318.5; 318.5 | -0.118, +0.304                                         | -0.121, +0.297                                         | 0.2105; 0.2084  | 0.352; 0.348  | 0.486; 0.488
+  2 strip-read arms, 0.85 ps | 326.0; 326.5 | -0.191, +0.388                                         | -0.201, +0.372                                         | 0.2887; 0.2853  | 0.343; 0.340  | 0.463; 0.472
+  2 strip-read arms, 0.40 ps | 314.5; 314.5 | -0.122, +0.279                                         | -0.125, +0.272                                         | 0.2003; 0.1977  | 0.360; 0.355  | 0.455; 0.463
+  3 wall-read arms, 0.85 ps  | 325.5; 326.0 | -0.402, +0.215, +0.833                                 | -0.419, +0.194, +0.806                                 | 0.3073; 0.3040  | 0.350; 0.348  | 0.466; 0.467
+  3 wall-read arms, 0.40 ps  | 318.5; 318.5 | -0.283, +0.139, +0.561                                 | -0.287, +0.132, +0.551                                 | 0.2101; 0.2078  | 0.352; 0.348  | 0.486; 0.488
+  7 wall-read arms, 0.85 ps  | 325.5; 326.0 | -1.349, -0.732, -0.114, +0.503, +1.120, +1.737, +2.354 | -1.384, -0.772, -0.160, +0.453, +1.065, +1.678, +2.290 | 0.3054; 0.3005  | 0.350; 0.348  | 0.466; 0.467
+  7 wall-read arms, 0.40 ps  | 318.5; 319.0 | -0.942, -0.520, -0.098, +0.325, +0.747, +1.169, +1.591 | -0.985, -0.566, -0.148, +0.271, +0.690, +1.109, +1.528 | 0.2087; 0.2054  | 0.352; 0.348  | 0.486; 0.488
+
+Every test (Table B9, first part)
+  arms, friction time        | test                              | slots | F, x1      | F, x2      | wrong levels, x1 and x2
+  -------------------------- | --------------------------------- | ----- | ---------- | ---------- | -----------------------
+  2 wall-read arms, 0.85 ps  | Part VI's 16 input changes        | 1024  | 35.7; 37.0 | 18.4; 17.8 | 0; 0
+  2 wall-read arms, 0.40 ps  | Part VI's 16 input changes        | 1024  | 25.7; 24.0 | 12.5; 12.4 | 0; 0
+  2 strip-read arms, 0.85 ps | random bits                       | 1024  | 33.6; 33.3 | 16.9; 16.6 | 0; 0
+  2 strip-read arms, 0.40 ps | random bits                       | 1024  | 24.4; 25.7 | 11.9; 12.1 | 0; 0
+  3 wall-read arms, 0.85 ps  | random bits                       | 1024  | 30.0; 28.9 | 15.2; 14.7 | 0; 0
+  3 wall-read arms, 0.85 ps  | program bit changes every slot    | 512   | 28.8; 28.8 | 13.8; 14.2 | 0; 0
+  3 wall-read arms, 0.85 ps  | program bit changes every 4 slots | 512   | 28.9; 28.0 | 13.9; 14.6 | 0; 0
+  3 wall-read arms, 0.40 ps  | random bits                       | 1024  | 19.9; 20.4 | 9.6; 9.8   | 0; 0
+  3 wall-read arms, 0.40 ps  | program bit changes every slot    | 512   | 19.5; 20.7 | 10.0; 9.0  | 0; 0
+  3 wall-read arms, 0.40 ps  | program bit changes every 4 slots | 512   | 19.8; 20.1 | 9.9; 10.0  | 0; 0
+  7 wall-read arms, 0.85 ps  | random bits                       | 1024  | 19.3; 18.6 | 9.7; 8.8   | 0; 0
+  7 wall-read arms, 0.40 ps  | random bits                       | 1024  | 12.9; 13.1 | 6.3; 6.3   | 0; 0
+
+The strip-read arm at all clocks that were tuned (Table B13, strip-read part)
+  friction time | clock | wave         | F, tuning rows | largest speed | lowest density | inside the limits
+  ------------- | ----- | ------------ | -------------- | ------------- | -------------- | -----------------
+  0.85 ps       | 0.236 | 0.550; 0.544 | 30.3; 32.0     | 0.320; 0.317  | 0.518; 0.521   | yes; yes
+  0.85 ps       | 0.260 | 0.579; 0.573 | 35.7; 31.9     | 0.343; 0.340  | 0.463; 0.472   | yes; yes
+  0.85 ps       | 0.267 | 0.586; 0.581 | 32.8; 35.1     | 0.350; 0.346  | 0.445; 0.454   | no; yes
+  0.40 ps       | 0.338 | 0.375; 0.371 | 26.6; 23.3     | 0.332; 0.328  | 0.505; 0.508   | yes; yes
+  0.40 ps       | 0.375 | 0.402; 0.398 | 24.9; 22.8     | 0.360; 0.355  | 0.455; 0.463   | no; yes
+  0.40 ps       | 0.380 | 0.405; 0.401 | 24.1; 25.4     | 0.364; 0.358  | 0.448; 0.455   | no; yes
+
+
+STORED STATE (Table 11): wall-read arms, graphene's own drift law, ideal stage; per noise level, with and without noise of the stage
+Wrong: read levels, updates, sum bits, carries and words together.  F: of the read alone, the smallest of all tests.
+  set                   | slots per noise level | wrong, x1 | wrong, x2 | F, x1      | F, x2      | F at x1 with the stage's noise, first code | rows lost | bits written that are not the decision
+  --------------------- | --------------------- | --------- | --------- | ---------- | ---------- | ------------------------------------------ | --------- | --------------------------------------
+  accumulator, 0.85 ps  | 2688                  | 0; 0      | 0; 0      | 34.5; 34.5 | 16.8; 17.5 | 25                                         | 0; 0      | 0; 0
+  accumulator, 0.40 ps  | 2688                  | 0; 0      | 0; 0      | 23.8; 23.6 | 11.3; 12.1 | 17                                         | 0; 0      | 0; 0
+  serial adder, 0.85 ps | 2048                  | 0; 0      | 0; 0      | 29.1; 29.0 | 15.0; 14.0 | 22                                         | 0; 0      | 0; 0
+  serial adder, 0.40 ps | 2048                  | 0; 0      | 0; 0      | 19.5; 20.0 | 9.6; 9.8   | 14                                         | 0; 0      | 0; 0
+
+Every test (Table B9, second part)
+  set                   | test                                                  | slots | F, x1      | F, x2      | wrong levels, x1 and x2
+  --------------------- | ----------------------------------------------------- | ----- | ---------- | ---------- | -----------------------
+  accumulator, 0.85 ps  | Part V's sequence, noise of the stage: none           | 768   | 34.5; 36.2 | 17.0; 18.0 | 0; 0
+  accumulator, 0.85 ps  | hold, noise of the stage: none                        | 384   | 36.8; 34.5 | 16.8; 17.6 | 0; 0
+  accumulator, 0.85 ps  | Part V's sequence, noise of the stage: as the read's  | 768   | 35.7; 35.2 | 16.9; 17.5 | 0; 0
+  accumulator, 0.85 ps  | hold, noise of the stage: as the read's               | 384   | 34.5; 35.5 | 19.2; 17.7 | 0; 0
+  accumulator, 0.85 ps  | hold over 96 slots, noise of the stage: as the read's | 384   | 36.0; 37.0 | 18.1; 17.9 | 0; 0
+  accumulator, 0.40 ps  | Part V's sequence, noise of the stage: none           | 768   | 23.9; 24.8 | 12.0; 12.1 | 0; 0
+  accumulator, 0.40 ps  | hold, noise of the stage: none                        | 384   | 23.9; 23.6 | 12.2; 12.8 | 0; 0
+  accumulator, 0.40 ps  | Part V's sequence, noise of the stage: as the read's  | 768   | 24.8; 24.0 | 12.5; 12.3 | 0; 0
+  accumulator, 0.40 ps  | hold, noise of the stage: as the read's               | 384   | 23.8; 24.8 | 12.3; 12.4 | 0; 0
+  accumulator, 0.40 ps  | hold over 96 slots, noise of the stage: as the read's | 384   | 24.0; 23.9 | 11.3; 13.1 | 0; 0
+  serial adder, 0.85 ps | words, noise of the stage: none                       | 1024  | 29.1; 29.0 | 15.0; 14.0 | 0; 0
+  serial adder, 0.85 ps | words, noise of the stage: as the read's              | 1024  | 30.5; 29.1 | 15.3; 14.4 | 0; 0
+  serial adder, 0.40 ps | words, noise of the stage: none                       | 1024  | 20.2; 20.0 | 9.9; 9.8   | 0; 0
+  serial adder, 0.40 ps | words, noise of the stage: as the read's              | 1024  | 19.5; 20.3 | 9.6; 9.9   | 0; 0
+
+Lowest density of a grid cell in any row at x2: accumulator, 0.85 ps: 0.311; 0.319, accumulator, 0.40 ps: 0.323; 0.012, serial adder, 0.85 ps: 0.334; 0.258, serial adder, 0.40 ps: 0.349; 0.234
+
+PART II'S ANALOGUE UNIT ON THE ARM (Tables 14 and B10)
+The arms with held levels (Sections 4.2 and 10.2): outputs for the two bits, size at angle; bend: largest distance of u(lambda) from a straight line
+  arm        | width  | friction time | output, bit 0                    | output, bit 1                    | bend
+  ---------- | ------ | ------------- | -------------------------------- | -------------------------------- | ----------
+  wall-read  | 1.2088 | 0.85 ps       | 0.622 at -147.4; 0.621 at -147.4 | 0.687 at -90.4; 0.682 at -90.6   | 0.19; 0.19
+  wall-read  | 1.0000 | 0.85 ps       | 0.618 at -147.0; 0.616 at -147.1 | 0.683 at -90.6; 0.678 at -90.8   | 0.19; 0.19
+  wall-read  | 0.7912 | 0.85 ps       | 0.611 at -146.5; 0.609 at -146.6 | 0.676 at -90.8; 0.671 at -91.0   | 0.19; 0.19
+  wall-read  | 1.2088 | 0.40 ps       | 0.633 at -146.8; 0.631 at -146.9 | 0.664 at -108.4; 0.661 at -108.7 | 0.09; 0.10
+  wall-read  | 1.0000 | 0.40 ps       | 0.630 at -146.7; 0.629 at -146.8 | 0.661 at -108.5; 0.658 at -108.8 | 0.09; 0.10
+  wall-read  | 0.7912 | 0.40 ps       | 0.626 at -146.4; 0.624 at -146.5 | 0.657 at -108.7; 0.653 at -109.0 | 0.09; 0.10
+  strip-read | 1.2088 | 0.85 ps       | 0.577 at -149.1; 0.574 at -149.1 | 0.622 at -90.5; 0.616 at -90.7   | 0.21; 0.21
+  strip-read | 0.7912 | 0.85 ps       | 0.566 at -148.4; 0.563 at -148.4 | 0.612 at -91.0; 0.606 at -91.2   | 0.20; 0.20
+  strip-read | 1.2088 | 0.40 ps       | 0.586 at -151.7; 0.583 at -151.8 | 0.613 at -112.2; 0.609 at -112.4 | 0.09; 0.10
+  strip-read | 0.7912 | 0.40 ps       | 0.580 at -151.4; 0.578 at -151.5 | 0.607 at -112.5; 0.603 at -112.8 | 0.09; 0.10
+
+One arm as a comparator: standard deviation of (output - input), in units of the input
+  friction time | noise | reads      | width          | mean shift
+  ------------- | ----- | ---------- | -------------- | ----------------
+  0.85 ps       | x1    | 2048; 2048 | 0.0210; 0.0207 | -0.0030; -0.0015
+  0.85 ps       | x2    | 1024; 1024 | 0.0408; 0.0425 | -0.0068; -0.0069
+  0.40 ps       | x1    | 2048; 2048 | 0.0297; 0.0300 | -0.0020; -0.0021
+  0.40 ps       | x2    | 1024; 1024 | 0.0572; 0.0578 | -0.0069; -0.0052
+
+Wrong signs of the weighted sum, three cases of weights together
+  friction time | inputs      | no noise    | x1             | x2
+  ------------- | ----------- | ----------- | -------------- | --------------
+  0.85 ps       | corrected   | 0; 0 of 350 | 9; 13 of 2800  | 25; 27 of 2800
+  0.85 ps       | uncorrected | 8; 8 of 350 | 62; 67 of 2800 | 70; 72 of 2800
+  0.40 ps       | corrected   | 0; 0 of 350 | 19; 19 of 2800 | 61; 43 of 2800
+  0.40 ps       | uncorrected | 2; 2 of 350 | 34; 31 of 2800 | 47; 53 of 2800
+
+Wrong symbols of the 2-bit ladder
+  friction time | arms       | pairs | weight | inputs      | no noise   | x1               | x2
+  ------------- | ---------- | ----- | ------ | ----------- | ---------- | ---------------- | -------------
+  0.85 ps       | wall-read  | 25    | 0.5    | corrected   | 0; 0 of 25 | 0; 0 of 1000     | 0; 1 of 200
+  0.85 ps       | wall-read  | 25    | 0.5    | uncorrected | 0; 0 of 25 | 10; 20 of 1000   | 10; 5 of 200
+  0.85 ps       | wall-read  | 25    | 0.7    | corrected   | 0; 0 of 25 | 1; 3 of 1000     | 2; 3 of 200
+  0.85 ps       | wall-read  | 25    | 0.7    | uncorrected | 4; 4 of 25 | 156; 153 of 1000 | 28; 33 of 200
+  0.85 ps       | wall-read  | 81    | 0.7    | corrected   | 0; 0 of 81 | 4; 3 of 324      | -
+  0.85 ps       | strip-read | 25    | 0.7    | corrected   | 0; 0 of 25 | 3; 3 of 1000     | 3; 1 of 200
+  0.40 ps       | wall-read  | 25    | 0.5    | corrected   | 0; 0 of 25 | 0; 0 of 1000     | 2; 5 of 200
+  0.40 ps       | wall-read  | 25    | 0.5    | uncorrected | 0; 0 of 25 | 1; 3 of 1000     | 6; 5 of 200
+  0.40 ps       | wall-read  | 25    | 0.7    | corrected   | 0; 0 of 25 | 5; 4 of 1000     | 3; 5 of 200
+  0.40 ps       | wall-read  | 25    | 0.7    | uncorrected | 2; 2 of 25 | 67; 64 of 1000   | 15; 16 of 200
+  0.40 ps       | wall-read  | 81    | 0.7    | corrected   | 0; 0 of 81 | 7; 6 of 324      | -
+  0.40 ps       | strip-read | 25    | 0.7    | corrected   | 0; 0 of 25 | 7; 8 of 1000     | 6; 7 of 200
+
+
+written: recount/recount.json

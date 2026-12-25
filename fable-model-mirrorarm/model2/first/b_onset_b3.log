@@ -1,0 +1,76 @@
+﻿>>> b_onset.py 05:57:12
+M 0.85 ps density R   0.0 | onset 0.1425, speed 0.1147, density 0.758 | best in the table +1.1626 at 0.32
+M 0.85 ps density R  20.0 | onset 0.2823, speed 0.2648, density 0.518 | best in the table +0.3603 at 0.36
+M 0.85 ps density R  57.2 | no onset | best in the table -1.3271 at 0.36 | above: 0.40: -1.267 (speed 0.376)  0.44: -1.411 (speed 0.393)  0.48: -1.287 (speed 0.408)  0.52: -4.447 (speed 0.440)  0.56: - (speed 0.000, no state)  0.60: - (speed 0.000, no state)
+M 0.85 ps density R 150.0 | no onset | best in the table -4.5344 at 0.00 | above: 0.40: -6.697 (speed 0.392)  0.44: -4.427 (speed 0.422)  0.48: -4.434 (speed 0.452)  0.52: -7.024 (speed 0.511)  0.56: -6.769 (speed 0.586)  0.60: -1.793 (speed 1.075)
+M 0.85 ps both    R   0.0 | onset 0.1453, speed 0.1168, density 0.768 | best in the table +1.1348 at 0.36
+M 0.85 ps both    R  20.0 | onset 0.2821, speed 0.2643, density 0.545 | best in the table +0.3544 at 0.36
+M 0.85 ps both    R  57.2 | no onset | best in the table -2.0553 at 0.24 | above: 0.40: -4.241 (speed 0.372)  0.44: -4.069 (speed 0.389)  0.48: -4.045 (speed 0.404)  0.52: -4.032 (speed 0.419)  0.56: - (speed 0.489, no state)  0.60: -1.024 (speed 0.569)
+M 0.85 ps both    R 150.0 | no onset | best in the table -4.5337 at 0.00 | above: 0.40: -6.568 (speed 0.388)  0.44: -6.619 (speed 0.419)  0.48: -6.870 (speed 0.450)  0.52: -7.508 (speed 0.504)  0.56: -6.744 (speed 0.577)  0.60: -7.018 (speed 0.626)
+M 0.40 ps density R   0.0 | onset 0.2542, speed 0.2020, density 0.594 | best in the table +0.5156 at 0.36
+M 0.40 ps both    R   0.0 | onset 0.2576, speed 0.2039, density 0.617 | best in the table +0.4973 at 0.36
+G 0.85 ps density R   0.0 | onset 0.2694, speed 0.2141, density 0.554 | best in the table +0.5469 at 0.36
+G 0.85 ps density R  20.0 | no onset | best in the table -0.2871 at 0.36 | above: 0.40: -0.274 (speed 0.329)  0.44: - (speed 0.362, no state)  0.48: - (speed 0.379, no state)  0.52: +0.515 (speed 0.385)  0.56: +0.024 (speed 0.392)  0.60: - (speed 0.000, no state)
+G 0.85 ps density R  57.2 | no onset | best in the table -1.5721 at 0.36 | above: 0.40: -0.230 (speed 0.355)  0.44: +2.091 (speed 0.368)  0.48: -3.071 (speed 0.387)  0.52: -1.005 (speed 0.407)  0.56: -1.184 (speed 0.415)  0.60: -1.643 (speed 0.427)
+G 0.85 ps density R 150.0 | no onset | best in the table -4.5344 at 0.00 | above: 0.40: -4.510 (speed 0.399)  0.44: -4.457 (speed 0.412)  0.48: -4.632 (speed 0.418)  0.52: -4.279 (speed 0.421)  0.56: -4.159 (speed 0.427)  0.60: - (speed 0.000, no state)
+G 0.85 ps both    R   0.0 | onset 0.2728, speed 0.2118, density 0.576 | best in the table +0.5179 at 0.36
+G 0.85 ps both    R  20.0 | no onset | best in the table -0.2927 at 0.36 | above: 0.40: -0.271 (speed 0.329)  0.44: - (speed 0.000, no state)  0.48: - (speed 0.000, no state)  0.52: - (speed 0.000, no state)  0.56: - (speed 0.000, no state)  0.60: - (speed 0.000, no state)
+G 0.85 ps both    R  57.2 | no onset | best in the table -1.5582 at 0.36 | above: 0.40: -1.964 (speed 0.355)  0.44: -2.268 (speed 0.365)  0.48: -2.873 (speed 0.386)  0.52: -3.791 (speed 0.405)  0.56: -3.125 (speed 0.414)  0.60: -3.526 (speed 0.422)
+G 0.85 ps both    R 150.0 | no onset | best in the table -4.5337 at 0.00 | above: 0.40: -4.913 (speed 0.399)  0.44: -4.975 (speed 0.412)  0.48: -4.965 (speed 0.418)  0.52: -4.851 (speed 0.421)  0.56: -4.827 (speed 0.423)  0.60: -5.307 (speed 0.427)
+G 0.40 ps density R   0.0 | no onset | best in the table -0.2198 at 0.36 | above: 0.40: +0.072 (speed 0.307)  0.44: +0.345 (speed 0.338)  0.48: - (speed 0.000, no state)  0.52: - (speed 0.000, no state)  0.56: - (speed 0.000, no state)  0.60: - (speed 0.000, no state)
+G 0.40 ps both    R   0.0 | no onset | best in the table -0.2614 at 0.36 | above: 0.40: +0.002 (speed 0.289)  0.44: +0.241 (speed 0.314)  0.48: +0.267 (speed 0.339)  0.52: - (speed 0.000, no state)  0.56: - (speed 0.000, no state)  0.60: - (speed 0.000, no state)
+wave of 0.002, 10-nm edge, law M, density: onset 0.1416142890649938 | rates 0.138:-0.026 0.140:-0.013 0.142:+0.003 0.144:+0.004 0.146:+0.002 0.148:+0.000 0.150:+0.000 0.152:-0.000 0.154:+0.000 0.156:+0.000
+wave of 0.002, 10-nm edge, law M, both: onset 0.14543807032873346 | rates 0.138:-0.048 0.140:-0.035 0.142:-0.022 0.144:-0.009 0.146:+0.003 0.148:+0.006 0.150:+0.002 0.152:+0.000 0.154:+0.000 0.156:+0.000
+wave of 0.002, 10-nm edge, law G, density: onset 0.25999999999037804 | rates 0.138:-0.337 0.140:-0.350 0.142:-0.351 0.144:-0.371 0.146:-0.395 0.148:-0.394 0.150:-0.415 0.152:-0.408 0.154:-0.423 0.156:-0.425 0.160:-0.420 0.180:-0.358 0.200:-0.289 0.220:-0.215 0.240:-0.136 0.260:+0.000 0.280:-0.000 0.300:-0.000 0.320:+0.000 0.340:+0.000 0.360:-0.000
+wave of 0.002, 10-nm edge, law G, both: onset 0.26352667405846103 | rates 0.138:-0.317 0.140:-0.323 0.142:-0.347 0.144:-0.336 0.146:-0.363 0.148:-0.394 0.150:-0.401 0.152:-0.403 0.154:-0.415 0.156:-0.415 0.160:-0.430 0.180:-0.365 0.200:-0.296 0.220:-0.223 0.240:-0.144 0.260:-0.000 0.280:+0.000 0.300:-0.000 0.320:-0.000 0.340:-0.000 0.360:+0.000
+46 s
+>>> b_closed.py run run_B cell_W law_G_closed 05:57:59
+b_B3_run_B.json: 332 cells, 800 steps per half period, 41 s
+
+run_B, 332 cells, 800 steps; expected: {"rate_per_ps": {"0": -0.67, "0.9": "-0.11 to -0.13", "1.0": "-0.07 to -0.08"}, "one_slot_gain_largest": {"0": 1.37, "0.9": 4.66, "1.0": 5.3}, "speed": {"0.9": 0.305, "1.0": 0.359}}
+  law M rate, scale 0.00: matrix -0.6684 per ps at 0.966 THz | phasors, sine start -0.6674 (periods 20-39), wave start -0.6726 (0-9) | speed 0.0000, density 1.224, residual 0e+00 | from rest: speed 0.0026, density 1.219 | other waves [['-0.67', '0.97'], ['-0.67', '0.97'], ['-0.85', '0.52'], ['-0.85', '0.52']]
+  law M rate, scale 0.90: matrix -0.1361 per ps at 1.000 THz (in step) | phasors, sine start -0.1361 (periods 20-39), wave start -0.1361 (0-9) | speed 0.2998, density 0.874, residual 1e-08 | from rest: speed 0.3178, density 0.861 | other waves [['-0.14', '1.00'], ['-1.45', '1.00'], ['-1.53', '0.59'], ['-1.53', '0.59']]
+  law M rate, scale 1.00: matrix -0.0985 per ps at 1.000 THz (in step) | phasors, sine start -0.0985 (periods 20-39), wave start -0.0985 (0-9) | speed 0.3415, density 0.842, residual 3e-08 | from rest: speed 0.3709, density 0.829 | other waves [['-0.10', '1.00'], ['-1.51', '1.00'], ['-1.67', '0.58'], ['-1.67', '0.58']]
+  law M slot, scale 0.00: gain 1.371, 1.371; response [['-0.558', '-1.252'], ['1.252', '-0.558']]; speed 0.0074, density 1.211
+  law M slot, scale 0.90: gain 4.390, 0.638; response [['-1.624', '-0.880'], ['4.009', '0.447']]; speed 0.3260, density 0.859
+  law M slot, scale 1.00: gain 4.904, 0.591; response [['-1.835', '-0.922'], ['4.445', '0.654']]; speed 0.3780, density 0.823
+  law G rate, scale 0.00: matrix -0.6684 per ps at 0.966 THz | phasors, sine start -0.6674 (periods 20-39), wave start -0.6726 (0-9) | speed 0.0000, density 1.224, residual 0e+00 | from rest: speed 0.0026, density 1.219 | other waves [['-0.67', '0.97'], ['-0.67', '0.97'], ['-0.85', '0.52'], ['-0.85', '0.52']]
+  law G rate, scale 0.90: matrix -0.6683 per ps at 0.969 THz | phasors, sine start -0.6914 (periods 20-39), wave start -0.7656 (0-9) | speed 0.2149, density 0.911, residual 1e-09 | from rest: speed 0.2450, density 0.869 | other waves [['-0.67', '0.97'], ['-0.67', '0.97'], ['-0.84', '0.62'], ['-0.84', '0.62']]
+  law G rate, scale 1.00: matrix -0.6685 per ps at 0.968 THz | phasors, sine start -0.6794 (periods 20-39), wave start -0.7672 (0-9) | speed 0.2352, density 0.880, residual 3e-09 | from rest: speed 0.2684, density 0.833 | other waves [['-0.67', '0.97'], ['-0.67', '0.97'], ['-0.84', '0.62'], ['-0.84', '0.62']]
+  law G slot, scale 0.00: gain 1.371, 1.371; response [['-0.558', '-1.252'], ['1.252', '-0.558']]; speed 0.0074, density 1.211
+  law G slot, scale 0.90: gain 2.018, 0.914; response [['-0.957', '-0.679'], ['1.749', '-0.685']]; speed 0.2489, density 0.869
+  law G slot, scale 1.00: gain 2.082, 0.870; response [['-1.012', '-0.603'], ['1.781', '-0.727']]; speed 0.2711, density 0.833
+b_B3_cell_W.json: 302 cells, 1200 steps per half period, 44 s
+
+cell_W, 302 cells, 1200 steps; expected: {"rate_per_ps": {"0.85": -0.049, "0.90": 0.003, "0.95": 0.048, "1.0": 0.088}, "speed_of_the_pumped_state": {"0.85": 0.316, "0.90": 0.337, "0.95": 0.359, "1.0": 0.376}, "one_slot_gain_largest": {"0": 2.04, "0.8": 8.18, "0.9": 11.24}}
+  law M rate, scale 0.85: matrix -0.0602 per ps at 1.000 THz (in step) | phasors, sine start -0.0602 (periods 20-39), wave start -0.0602 (0-9) | speed 0.3191, density 0.826, residual 1e-10 | from rest: speed 0.3571, density 0.786 | other waves [['-0.06', '1.00'], ['-1.61', '1.00'], ['-1.70', '0.12'], ['-1.70', '0.12']]
+  law M rate, scale 0.90: matrix -0.0200 per ps at 1.000 THz (in step) | phasors, sine start -0.0200 (periods 20-39), wave start -0.0200 (0-9) | speed 0.3478, density 0.808, residual 2e-10 | from rest: speed 0.3816, density 0.750 | other waves [['-0.02', '1.00'], ['-1.57', '0.11'], ['-1.57', '0.11'], ['-1.60', '0.31']]
+  law M rate, scale 0.95: matrix +0.0182 per ps at 1.000 THz (in step) | phasors, sine start +0.0182 (periods 20-39), wave start +0.0182 (0-9) | speed 0.3660, density 0.776, residual 4e-10 | from rest: speed 0.4051, density 0.712 | other waves [['0.02', '1.00'], ['-1.58', '0.09'], ['-1.58', '0.09'], ['-1.76', '1.00']]
+  law M rate, scale 1.00: matrix +0.0539 per ps at 1.000 THz (in step) | phasors, sine start +0.0539 (periods 20-39), wave start +0.0539 (0-9) | speed 0.3842, density 0.736, residual 5e-10 | from rest: speed 0.4282, density 0.673 | other waves [['0.05', '1.00'], ['-1.68', '0.07'], ['-1.68', '0.07'], ['-1.89', '1.00']]
+  law M slot, scale 0.00: gain 2.042, 2.041; response [['0.017', '-2.041'], ['2.041', '0.017']]; speed 0.0064, density 1.261
+  law M slot, scale 0.80: gain 8.030, 0.972; response [['-0.332', '-0.949'], ['7.999', '-0.659']]; speed 0.3381, density 0.797
+  law M slot, scale 0.90: gain 10.598, 0.890; response [['-0.750', '-0.816'], ['10.517', '-1.126']]; speed 0.3844, density 0.727
+  law G rate, scale 0.85: matrix -0.4349 per ps at 1.000 THz (in step) | phasors, sine start -0.4349 (periods 20-39), wave start -0.4349 (0-9) | speed 0.2111, density 0.870, residual 5e-11 | from rest: speed 0.2447, density 0.788 | other waves [['-0.43', '1.00'], ['-1.04', '0.91'], ['-1.04', '0.91'], ['-1.08', '1.00']]
+  law G rate, scale 0.90: matrix -0.4185 per ps at 1.000 THz (in step) | phasors, sine start -0.4185 (periods 20-39), wave start -0.4185 (0-9) | speed 0.2230, density 0.847, residual 8e-11 | from rest: speed 0.2610, density 0.754 | other waves [['-0.42', '1.00'], ['-1.04', '0.91'], ['-1.04', '0.91'], ['-1.10', '1.00']]
+  law G rate, scale 0.95: matrix -0.4028 per ps at 1.000 THz (in step) | phasors, sine start -0.4028 (periods 20-39), wave start -0.4028 (0-9) | speed 0.2352, density 0.823, residual 1e-10 | from rest: speed 0.2775, density 0.723 | other waves [['-0.40', '1.00'], ['-1.07', '0.92'], ['-1.07', '0.92'], ['-1.11', '0.63']]
+  law G rate, scale 1.00: matrix -0.3884 per ps at 1.000 THz (in step) | phasors, sine start -0.3884 (periods 20-39), wave start -0.3884 (0-9) | speed 0.2484, density 0.799, residual 8e-11 | from rest: speed 0.2938, density 0.693 | other waves [['-0.39', '1.00'], ['-1.13', '0.93'], ['-1.13', '0.93'], ['-1.13', '0.62']]
+  law G slot, scale 0.00: gain 2.042, 2.041; response [['0.017', '-2.041'], ['2.042', '0.017']]; speed 0.0064, density 1.261
+  law G slot, scale 0.80: gain 3.280, 1.447; response [['-0.332', '-1.409'], ['3.184', '-0.786']]; speed 0.2400, density 0.803
+  law G slot, scale 0.90: gain 3.549, 1.371; response [['-0.472', '-1.290'], ['3.398', '-1.019']]; speed 0.2730, density 0.738
+b_B3_law_G_closed.json: 264 cells, 1200 steps per half period, 30 s
+
+law_G_closed, 264 cells, 1200 steps; expected: {"one_slot_gain_largest": {"0": 3.47, "0.8": 5.25, "0.9": 6.18, "1.0": 8.3}, "one_slot_gain_smallest": {"0": 3.47, "0.8": 3.04, "0.9": 2.96, "1.0": 2.57}, "one_slot_gain_by_program": {"first program, 63 and 105 cells": {"0": [3.48, 3.47], "0.8": [5.29, 5.25], "0.9": [6.25, 6.17], "1.0": [8.46, 8.31]}, "second program, 63 cells and 126 cells with a quarter of the smoothing": {"0": [3.47, 3.46], "0.8": [5.29, 5.24], "0.9": [6.29, 6.18], "1.0": [8.57, 8.28]}}, "speed": {"0.8": 0.253, "0.9": 0.298, "1.0": 0.338}, "lowest_density": {"0.8": 1.27, "0.9": 1.18, "1.0": 1.12}, "rate_per_ps": {"0": -0.68, "1.0": "-0.430 (first, 63 cells), -0.459 (second, 84 cells); the wave is in step with the pump"}, "remark": "At the voltages x 0.8 and x 0.9 the free wave is not in step with the pump (its phase turns by 15 to 40 degrees per period); a mean of its size over 45 periods falls with 0.72 to 0.75 per p
+  law M rate, scale 0.00: matrix -0.6806 per ps at 0.866 THz | phasors, sine start -0.6809 (periods 20-39), wave start -0.6825 (0-9) | speed 0.0000, density 2.112, residual 0e+00 | from rest: speed 0.0010, density 2.110 | other waves [['-0.68', '0.87'], ['-0.68', '0.87'], ['-0.83', '0.31'], ['-0.83', '0.31']]
+  law M rate, scale 1.00: matrix -0.4431 per ps at 1.000 THz (in step) | phasors, sine start -0.4431 (periods 20-39), wave start -0.4431 (0-9) | speed 0.3207, density 1.166, residual 1e-09 | from rest: speed 0.3284, density 1.164 | other waves [['-0.44', '1.00'], ['-1.32', '0.28'], ['-1.32', '0.28'], ['-1.58', '1.00']]
+  law M slot, scale 0.00: gain 3.466, 3.464; response [['2.272', '-2.615'], ['2.616', '2.274']]; speed 0.0180, density 2.064
+  law M slot, scale 0.80: gain 8.602, 2.328; response [['0.761', '-7.951'], ['2.204', '3.279']]; speed 0.2848, density 1.295
+  law M slot, scale 0.90: gain 9.051, 2.131; response [['-0.188', '-8.359'], ['2.382', '3.300']]; speed 0.3246, density 1.226
+  law M slot, scale 1.00: gain 8.911, 1.938; response [['-0.845', '-8.078'], ['2.485', '3.319']]; speed 0.3617, density 1.164
+  law G rate, scale 0.00: matrix -0.6806 per ps at 0.866 THz | phasors, sine start -0.6809 (periods 20-39), wave start -0.6825 (0-9) | speed 0.0000, density 2.112, residual 0e+00 | from rest: speed 0.0010, density 2.110 | other waves [['-0.68', '0.87'], ['-0.68', '0.87'], ['-0.83', '0.31'], ['-0.83', '0.31']]
+  law G rate, scale 1.00: matrix -0.4668 per ps at 1.000 THz (in step) | phasors, sine start -0.4668 (periods 20-39), wave start -0.4668 (0-9) | speed 0.2662, density 1.162, residual 3e-08 | from rest: speed 0.3303, density 1.131 | other waves [['-0.47', '1.00'], ['-1.03', '0.26'], ['-1.03', '0.26'], ['-1.11', '0.55']]
+  law G slot, scale 0.00: gain 3.467, 3.465; response [['2.273', '-2.615'], ['2.616', '2.275']]; speed 0.0180, density 2.065
+  law G slot, scale 0.80: gain 5.302, 3.028; response [['1.890', '-4.663'], ['2.456', '2.436']]; speed 0.2749, density 1.285
+  law G slot, scale 0.90: gain 6.416, 2.882; response [['1.339', '-5.899'], ['2.565', '2.510']]; speed 0.3168, density 1.193
+  law G slot, scale 1.00: gain 7.934, 2.607; response [['-0.275', '-7.382'], ['2.900', '2.603']]; speed 0.3545, density 1.132
+batch: 164 s
+with_gpu: first_onset_b3 held the graphics processor for 164 s, exit code 0

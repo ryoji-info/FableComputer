@@ -1,0 +1,32 @@
+﻿QB0    clock 0.120 noise-free pair: Part VI's read against the first sitting's 0.0e+00; new read less Part VI's read: largest 0.00709 (clock x 0.0591); less the clock's share at the wall (first four read ends): 0.00630
+QB150  clock 0.400 noise-free pair: Part VI's read against the first sitting's 0.0e+00; new read less Part VI's read: largest 0.02292 (clock x 0.0573); less the clock's share at the wall (first four read ends): 0.02275
+QV150  clock 0.400 noise-free pair: Part VI's read against the first sitting's 0.0e+00; new read less Part VI's read: largest 0.02292 (clock x 0.0573); less the clock's share at the wall (first four read ends): 0.02274
+M50    clock 0.140 noise-free pair: Part VI's read against the first sitting's 1.8e-16; new read less Part VI's read: largest 0.00794 (clock x 0.0567); less the clock's share at the wall (first four read ends): 0.00736
+M220   clock 0.140 noise-free pair: Part VI's read against the first sitting's 2.3e-16; new read less Part VI's read: largest 0.00796 (clock x 0.0568); less the clock's share at the wall (first four read ends): 0.00737
+rest quarter 0     grid x1: new read 0.008295 (1.0079 +- 0.0094 of the linear value 0.008230), Part VI's read 0.008282 (1.0063)
+rest quarter 57.2  grid x1: new read 0.006890 (1.0033 +- 0.0067 of the linear value 0.006868), Part VI's read 0.006879 (1.0016)
+rest quarter 150   grid x1: new read 0.005919 (1.0216 +- 0.0060 of the linear value 0.005794), Part VI's read 0.005902 (1.0186)
+rest mirror  none  grid x1: new read 0.005796 (0.9959 +- 0.0081 of the linear value 0.005819), Part VI's read 0.005787 (0.9944)
+rest mirror  c50   grid x1: new read 0.005835 (1.0027 +- 0.0086 of the linear value 0.005819), Part VI's read 0.005826 (1.0012)
+rest mirror  c220  grid x1: new read 0.005851 (1.0100 +- 0.0077 of the linear value 0.005793), Part VI's read 0.005843 (1.0086)
+rest quarter 0     grid x2: new read 0.008086 (0.9825 +- 0.0092 of the linear value 0.008230), Part VI's read 0.008074 (0.9811)
+rest quarter 57.2  grid x2: new read 0.006864 (0.9993 +- 0.0069 of the linear value 0.006868), Part VI's read 0.006848 (0.9971)
+rest quarter 150   grid x2: new read 0.005866 (1.0124 +- 0.0063 of the linear value 0.005794), Part VI's read 0.005846 (1.0091)
+rest mirror  none  grid x2: new read 0.005701 (0.9796 +- 0.0073 of the linear value 0.005819), Part VI's read 0.005713 (0.9818)
+rest mirror  c50   grid x2: new read 0.005657 (0.9722 +- 0.0086 of the linear value 0.005819), Part VI's read 0.005679 (0.9759)
+rest mirror  c220  grid x2: new read 0.005727 (0.9885 +- 0.0089 of the linear value 0.005793), Part VI's read 0.005744 (0.9916)
+QB0   0.120 coarse                new read      : bit 0 mean shift +0.00264+0.00235i (+-0.00041), scatter re 0.01024 im 0.00810; bit 1 mean shift -0.00222+0.00193i (+-0.00042), scatter re 0.00969 im 0.00918; largest speed 0.4745, 40-fs mean 0.4109
+QB0   0.120 coarse                Part VI's read: bit 0 mean shift +0.00265+0.00235i (+-0.00041), scatter re 0.01023 im 0.00809; bit 1 mean shift -0.00227+0.00197i (+-0.00042), scatter re 0.00971 im 0.00917; largest speed 0.4745, 40-fs mean 0.4109
+QB0   0.120 fine, own numbers     new read      : bit 0 mean shift +0.01125+0.00929i (+-0.00041), scatter re 0.01060 im 0.00756; bit 1 mean shift -0.00348+0.01021i (+-0.00043), scatter re 0.01023 im 0.00904; largest speed 0.4902, 40-fs mean 0.4044
+QB0   0.120 fine, own numbers     Part VI's read: bit 0 mean shift +0.01126+0.00931i (+-0.00041), scatter re 0.01062 im 0.00752; bit 1 mean shift -0.00354+0.01025i (+-0.00043), scatter re 0.01026 im 0.00903; largest speed 0.4902, 40-fs mean 0.4044
+QB0   0.120 fine, coarse numbers  new read      : bit 0 mean shift +0.00042+0.00110i (+-0.00041), scatter re 0.01036 im 0.00811; bit 1 mean shift -0.00227+0.00048i (+-0.00041), scatter re 0.00968 im 0.00907; largest speed 0.4767, 40-fs mean 0.4104
+QB0   0.120 fine, coarse numbers  Part VI's read: bit 0 mean shift +0.00043+0.00109i (+-0.00041), scatter re 0.01035 im 0.00809; bit 1 mean shift -0.00228+0.00051i (+-0.00041), scatter re 0.00967 im 0.00905; largest speed 0.4767, 40-fs mean 0.4104
+      same noise on both grids, slot by slot: rms distance of the phasors 0.00182, mean -0.00130+0.00108i (without noise 0.00343)
+M220  0.100 coarse                new read      : bit 0 mean shift -0.00015+0.00078i (+-0.00027), scatter re 0.00678 im 0.00543; bit 1 mean shift -0.00151+0.00059i (+-0.00029), scatter re 0.00701 im 0.00609; largest speed 0.3697, 40-fs mean 0.3052
+M220  0.100 coarse                Part VI's read: bit 0 mean shift -0.00008+0.00093i (+-0.00027), scatter re 0.00676 im 0.00546; bit 1 mean shift -0.00151+0.00079i (+-0.00029), scatter re 0.00700 im 0.00609; largest speed 0.3697, 40-fs mean 0.3052
+M220  0.100 fine, own numbers     new read      : bit 0 mean shift -0.00157+0.00963i (+-0.00029), scatter re 0.00743 im 0.00559; bit 1 mean shift -0.00398+0.00472i (+-0.00029), scatter re 0.00710 im 0.00602; largest speed 0.4020, 40-fs mean 0.3063
+M220  0.100 fine, own numbers     Part VI's read: bit 0 mean shift -0.00143+0.01025i (+-0.00029), scatter re 0.00747 im 0.00575; bit 1 mean shift -0.00419+0.00525i (+-0.00029), scatter re 0.00706 im 0.00608; largest speed 0.4020, 40-fs mean 0.3063
+M220  0.100 fine, coarse numbers  new read      : bit 0 mean shift -0.00005+0.00041i (+-0.00027), scatter re 0.00679 im 0.00544; bit 1 mean shift -0.00131+0.00031i (+-0.00029), scatter re 0.00696 im 0.00608; largest speed 0.3869, 40-fs mean 0.2995
+M220  0.100 fine, coarse numbers  Part VI's read: bit 0 mean shift +0.00001+0.00044i (+-0.00027), scatter re 0.00678 im 0.00543; bit 1 mean shift -0.00127+0.00038i (+-0.00029), scatter re 0.00694 im 0.00608; largest speed 0.3869, 40-fs mean 0.2995
+      same noise on both grids, slot by slot: rms distance of the phasors 0.00156, mean -0.00128+0.00156i (without noise 0.00287)
+with_gpu: first_look1 held the graphics processor for 155 s, exit code 0

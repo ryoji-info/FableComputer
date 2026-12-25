@@ -1,0 +1,35 @@
+N R=0 law=0 rule B x4: 1 wrong of 512 slots
+     pair  1 slot  4 inputs (1,0) SUM   level -0.1530
+D R=0 law=0 rule B x4: 5 wrong of 512 slots
+     pair 10 slot  1 inputs (0,0) SUM   level -0.0045
+     pair 23 slot 12 inputs (1,0) CARRY level -0.1114
+     pair 25 slot  8 inputs (0,1) SUM   level -0.0731
+     pair 28 slot  7 inputs (0,1) CARRY level -0.0244
+     pair 31 slot 10 inputs (0,1) CARRY level -0.0449
+N R=100 law=0 rule B x1: 5 wrong of 1024 slots
+     pair  5 slot  7 inputs (0,1) CARRY level -0.1229
+     pair 12 slot  7 inputs (0,1) SUM   level -0.0074
+     pair 19 slot 14 inputs (1,1) CARRY level -0.0886
+     pair 34 slot  9 inputs (1,0) CARRY level -0.0659
+     pair 58 slot  6 inputs (1,1) SUM   level -0.2971
+N R=65 law=0.5 rule B x2: 1 wrong of 1024 slots
+     pair 38 slot  8 inputs (0,1) OR    level -0.1478
+D R=57.2 law=0 rule B x1: 2 wrong of 1024 slots
+     pair  6 slot  3 inputs (0,0) OR    level -0.0097
+     pair  7 slot  3 inputs (0,0) OR    level -0.0860
+
+thermal noise, no wrong output: lowest right level SUM / CARRY / OR
+     N R=0 law=0 rule B           0.7023 / 0.7962 / 0.7960
+     D R=0 law=0 rule B           0.7368 / 0.7529 / 0.6920
+     N R=20 law=0 rule B          0.5197 / 0.5970 / 0.5716
+     N R=57.2 law=0 rule B        0.0242 / 0.1377 / 0.0977
+     N R=65 law=0.5 rule B        0.4337 / 0.5841 / 0.5197
+     D R=65 law=0.5 rule B        0.1652 / 0.2712 / 0.2264
+
+slots with any wrong output at thermal noise (a slot can have more than one):
+     N R=100 law=0 rule B         5 of 1024
+     N R=150 law=0 rule B         59 of 1024
+     N R=200 law=0 rule B         79 of 1024
+     N R=150 law=0.26 rule B      41 of 1024
+     D R=57.2 law=0 rule B        2 of 1024
+     D R=150 law=0 rule B         138 of 1024

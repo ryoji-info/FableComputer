@@ -1,0 +1,95 @@
+﻿20:12:30  A85: 80 rows (16 of them controls), 518 cells of 1.4865 nm, steps per half carrier period 1751 (needed 1583)
+     0 %, 0 s
+    10 %, 69 s
+    20 %, 139 s
+    30 %, 210 s
+    40 %, 282 s
+    50 %, 345 s
+    60 %, 407 s
+    70 %, 472 s
+    80 %, 531 s
+    90 %, 595 s
+   100 %, 662 s
+run done 20:23:33, 663 s
+  table A85 1.0 0.85 13                                                                   18 outputs, largest difference 1.8e-06, rms 9.5e-07; speed 2.8e-16 density 2.2e-16
+  table A85 1.2088 0.85 0                                                                 18 outputs, largest difference 1.8e-06, rms 9.3e-07; speed 5.0e-16 density 1.7e-16
+  table A85 1.2088 0.85 27                                                                18 outputs, largest difference 1.9e-06, rms 9.7e-07; speed 4.4e-16 density 5.6e-16
+  table A85 0.7912 0.85 40                                                                18 outputs, largest difference 1.9e-06, rms 9.9e-07; speed 5.0e-16 density 5.6e-16
+  table A85 0.7912 0.85 8                                                                 18 outputs, largest difference 1.8e-06, rms 9.4e-07; speed 1.3e-15 density 1.1e-16
+  zero A85 1.0 0.85 corrected                                                             18 outputs, largest difference 1.8e-06, rms 9.6e-07; speed 3.2e-07 density 4.7e-07
+  G3-85 tune 0 None 0.185 3 b                                                             18 outputs, largest difference 1.9e-06, rms 9.5e-07; speed 3.8e-07 density 4.5e-07
+  G3-85 tune 1 None 0.185 3 b                                                             18 outputs, largest difference 1.9e-06, rms 9.5e-07; speed 1.8e-07 density 4.9e-07
+  G3-85 random 1 None 0.185 0 a                                                           18 outputs, largest difference 1.8e-06, rms 9.3e-07; speed 4.2e-07 density 4.7e-07
+  G3-85 random 2 None 0.185 63 p                                                          18 outputs, largest difference 1.9e-06, rms 9.5e-07; speed 2.7e-07 density 3.9e-07
+  G3-85 program_mode_1 1 None 0.185 5 p                                                   18 outputs, largest difference 1.8e-06, rms 9.5e-07; speed 2.6e-07 density 2.3e-07
+  G3-85 program_mode_2 2 None 0.185 16 a                                                  18 outputs, largest difference 1.9e-06, rms 9.7e-07; speed 2.0e-07 density 4.4e-08
+  G7-85 random 1 None 0.185 63 g                                                          18 outputs, largest difference 1.8e-06, rms 9.5e-07; speed 2.8e-07 density 2.5e-07
+  G7-85 random 2 None 0.185 1 d                                                           18 outputs, largest difference 1.9e-06, rms 9.9e-07; speed 4.0e-07 density 4.0e-07
+  ACC-85 toggle 1 1 0.185 0 a                                                             18 outputs, largest difference 1.9e-06, rms 9.9e-07
+  ACC-85 toggle 2 1 0.185 6 b                                                             18 outputs, largest difference 1.8e-06, rms 9.3e-07
+  ACC-85 hold 2 0 0.185 15 a                                                              18 outputs, largest difference 1.8e-06, rms 9.3e-07
+  ACC-85 hold_96 2 1 0.185 3 a                                                            18 outputs, largest difference 1.8e-06, rms 9.3e-07
+  SER-85 words 1 0 0.185 7 c                                                              18 outputs, largest difference 1.8e-06, rms 9.3e-07
+  SER-85 words 2 1 0.185 63 b                                                             18 outputs, largest difference 1.8e-06, rms 9.3e-07
+  Q1-85 0 corrected 1 127 A                                                               18 outputs, largest difference 1.8e-06, rms 9.6e-07; speed 3.4e-07 density 3.8e-07
+  Q1-85 0 corrected 2 63 A                                                                18 outputs, largest difference 1.8e-06, rms 9.5e-07; speed 4.3e-07 density 2.6e-07
+  Q2-85 0 corrected 1 60 A                                                                18 outputs, largest difference 1.9e-06, rms 9.7e-07; speed 4.9e-07 density 2.2e-07
+  Q2-85 0 corrected 1 60 B                                                                18 outputs, largest difference 1.9e-06, rms 9.6e-07; speed 2.0e-07 density 4.8e-08
+  Q2-85 1 corrected 2 0 B                                                                 18 outputs, largest difference 1.9e-06, rms 9.6e-07; speed 2.0e-07 density 2.8e-07
+  Q2-85 1 uncorrected 1 30 B                                                              18 outputs, largest difference 1.8e-06, rms 9.6e-07; speed 4.9e-07 density 1.9e-07
+  Q2-85 2 corrected 2 9 A                                                                 18 outputs, largest difference 1.8e-06, rms 9.6e-07; speed 9.7e-08 density 3.6e-07
+  Q3-85 0 corrected 1 0 A                                                                 18 outputs, largest difference 1.9e-06, rms 9.6e-07; speed 1.4e-07 density 3.2e-07
+  Q3-85 0 corrected 1 0 B                                                                 18 outputs, largest difference 1.8e-06, rms 9.6e-07; speed 4.2e-07 density 2.5e-07
+  Q3-85 0 corrected 2 12 A                                                                18 outputs, largest difference 1.8e-06, rms 9.6e-07; speed 4.1e-07 density 4.8e-07
+  Q3-85 1 uncorrected 1 62 B                                                              18 outputs, largest difference 1.9e-06, rms 9.7e-07; speed 4.9e-07 density 1.5e-07
+  Q3G-85 0 corrected 1 20 B                                                               18 outputs, largest difference 1.9e-06, rms 9.6e-07; speed 4.1e-07 density 3.1e-07
+* table A85 1.2088 0.85 27                                       {'gc': 0.5279}           18 outputs, largest difference 6.3e-03, rms 5.8e-03; speed 5.8e-03 density 3.1e-03
+* table A85 0.7912 0.85 8                                        {'tau': 1.6169}          18 outputs, largest difference 1.7e-01, rms 1.7e-01; speed 8.2e-02 density 1.2e-01
+* table A85 1.0 0.85 13                                          {'clock': 0.19}          18 outputs, largest difference 1.4e-02, rms 1.3e-02; speed 6.3e-03 density 6.7e-03
+* table A85 1.0 0.85 13                                          {'kappa': 0.0}           18 outputs, largest difference 2.7e-02, rms 2.6e-02; speed 1.1e-02 density 1.5e-02
+* Q3-85 0 corrected 1 0 A                                        {'noise_W': 1.0}         18 outputs, largest difference 2.5e-03, rms 9.8e-04; speed 2.0e-03 density 3.4e-03
+* Q3-85 0 corrected 1 0 A                                        {'noise_W': 0.7912}      18 outputs, largest difference 5.8e-03, rms 2.3e-03; speed 4.4e-03 density 8.0e-03
+* Q3-85 0 corrected 1 0 A                                        {'scale': 2}             18 outputs, largest difference 2.4e-02, rms 9.7e-03; speed 2.4e-02 density 3.3e-02
+* Q3-85 0 corrected 1 0 A                                        {'seed': 1}              18 outputs, largest difference 3.9e-02, rms 1.6e-02; speed 1.1e-02 density 7.1e-03
+  table A85 1.0 0.4 13                                                                    18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 0.0e+00 density 3.3e-16
+  table A85 1.2088 0.4 0                                                                  18 outputs, largest difference 2.4e-06, rms 1.3e-06; speed 3.3e-16 density 9.4e-16
+  table A85 1.2088 0.4 27                                                                 18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 3.3e-16 density 3.3e-16
+  table A85 0.7912 0.4 40                                                                 18 outputs, largest difference 2.6e-06, rms 1.4e-06; speed 5.6e-17 density 1.1e-16
+  table A85 0.7912 0.4 8                                                                  18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 3.3e-16 density 1.0e-15
+  zero A85 1.0 0.4 corrected                                                              18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 2.3e-07 density 2.2e-07
+  G3-40 tune 0 None 0.255 3 b                                                             18 outputs, largest difference 2.4e-06, rms 1.3e-06; speed 6.9e-08 density 3.0e-07
+  G3-40 tune 1 None 0.255 3 b                                                             18 outputs, largest difference 2.4e-06, rms 1.3e-06; speed 3.3e-07 density 2.9e-07
+  G3-40 random 1 None 0.255 0 a                                                           18 outputs, largest difference 2.4e-06, rms 1.3e-06; speed 2.8e-07 density 2.8e-07
+  G3-40 random 2 None 0.255 63 p                                                          18 outputs, largest difference 2.6e-06, rms 1.4e-06; speed 4.4e-07 density 4.5e-07
+  G3-40 program_mode_1 1 None 0.255 5 p                                                   18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 3.3e-07 density 4.6e-07
+  G3-40 program_mode_2 2 None 0.255 16 a                                                  18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 4.3e-07 density 1.1e-07
+  G7-40 random 1 None 0.255 63 g                                                          18 outputs, largest difference 2.6e-06, rms 1.4e-06; speed 4.9e-07 density 2.0e-07
+  G7-40 random 2 None 0.255 1 d                                                           18 outputs, largest difference 2.4e-06, rms 1.3e-06; speed 1.2e-07 density 3.8e-07
+  ACC-40 toggle 1 1 0.255 0 a                                                             18 outputs, largest difference 2.6e-06, rms 1.4e-06
+  ACC-40 toggle 2 1 0.255 6 b                                                             18 outputs, largest difference 2.4e-06, rms 1.3e-06
+  ACC-40 hold 2 0 0.255 15 a                                                              18 outputs, largest difference 2.4e-06, rms 1.3e-06
+  ACC-40 hold_96 2 1 0.255 3 a                                                            18 outputs, largest difference 2.4e-06, rms 1.3e-06
+  SER-40 words 1 0 0.255 7 c                                                              18 outputs, largest difference 2.4e-06, rms 1.3e-06
+  SER-40 words 2 1 0.255 63 b                                                             18 outputs, largest difference 2.4e-06, rms 1.3e-06
+  Q1-40 0 corrected 1 127 A                                                               18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 4.0e-07 density 4.9e-07
+  Q1-40 0 corrected 2 63 A                                                                18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 1.2e-07 density 4.0e-07
+  Q2-40 0 corrected 1 60 A                                                                18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 4.1e-07 density 4.9e-07
+  Q2-40 0 corrected 1 60 B                                                                18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 4.4e-07 density 2.8e-07
+  Q2-40 1 corrected 2 0 B                                                                 18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 4.4e-07 density 4.5e-07
+  Q2-40 1 uncorrected 1 30 B                                                              18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 3.1e-07 density 4.1e-07
+  Q2-40 2 corrected 2 9 A                                                                 18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 4.9e-07 density 2.9e-07
+  Q3-40 0 corrected 1 0 A                                                                 18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 4.8e-07 density 1.7e-07
+  Q3-40 0 corrected 1 0 B                                                                 18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 4.6e-07 density 2.4e-07
+  Q3-40 0 corrected 2 12 A                                                                18 outputs, largest difference 2.5e-06, rms 1.3e-06; speed 2.0e-07 density 2.6e-07
+  Q3-40 1 uncorrected 1 62 B                                                              18 outputs, largest difference 2.6e-06, rms 1.3e-06; speed 1.7e-07 density 1.8e-07
+  Q3G-40 0 corrected 1 20 B                                                               18 outputs, largest difference 2.4e-06, rms 1.3e-06; speed 3.9e-07 density 3.2e-07
+* table A85 1.2088 0.4 27                                        {'gc': 0.5279}           18 outputs, largest difference 4.0e-03, rms 3.7e-03; speed 2.1e-03 density 1.9e-03
+* table A85 0.7912 0.4 8                                         {'tau': 3.4359}          18 outputs, largest difference 1.7e-01, rms 1.6e-01; speed 8.7e-02 density 1.3e-01
+* table A85 1.0 0.4 13                                           {'clock': 0.26}          18 outputs, largest difference 1.1e-02, rms 1.0e-02; speed 5.1e-03 density 4.6e-03
+* table A85 1.0 0.4 13                                           {'kappa': 0.0}           18 outputs, largest difference 1.6e-02, rms 1.4e-02; speed 8.7e-03 density 9.8e-03
+* Q3-40 0 corrected 1 0 A                                        {'noise_W': 1.0}         18 outputs, largest difference 1.5e-03, rms 7.6e-04; speed 2.9e-03 density 3.7e-03
+* Q3-40 0 corrected 1 0 A                                        {'noise_W': 0.7912}      18 outputs, largest difference 3.6e-03, rms 1.8e-03; speed 6.8e-03 density 8.7e-03
+* Q3-40 0 corrected 1 0 A                                        {'scale': 2}             18 outputs, largest difference 1.5e-02, rms 7.8e-03; speed 2.5e-02 density 3.6e-02
+* Q3-40 0 corrected 1 0 A                                        {'seed': 1}              18 outputs, largest difference 2.2e-02, rms 1.2e-02; speed 8.5e-03 density 3.0e-03
+
+2026-12-24 20:23:35  A85: 64 rows as the plan has them, 1152 outputs: largest difference 2.61e-06; 16 controls: smallest of their largest differences 1.52e-03; 664 s

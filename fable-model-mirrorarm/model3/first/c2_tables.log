@@ -1,0 +1,19 @@
+﻿with_gpu: first_c2_tables waits for the graphics processor, held by second_c2_1
+>>> c2_tables.py make 12:51:28
+==== c2_tables make 2026-12-24 12:51:29
+A85 0.85 ps width 1.0000: |P0| 0.61770, |P1| 0.68257, theta -34.114, M 0.308819, u rises True (steps 0.01827 to 0.06675), largest across 0.641 M; speed 0.3536 density 0.4663
+A85 0.85 ps width 1.2088: |P0| 0.62246, |P1| 0.68711, theta -34.107, M 0.313402, u rises True (steps 0.01795 to 0.06675), largest across 0.642 M; speed 0.3593 density 0.4629
+A85 0.85 ps width 0.7912: |P0| 0.61086, |P1| 0.67562, theta -34.101, M 0.302093, u rises True (steps 0.01875 to 0.06671), largest across 0.640 M; speed 0.3450 density 0.4712
+A85 0.40 ps width 1.0000: |P0| 0.63008, |P1| 0.66105, theta -41.575, M 0.211256, u rises True (steps 0.03234 to 0.05860), largest across 0.510 M; speed 0.3518 density 0.4861
+A85 0.40 ps width 1.2088: |P0| 0.63297, |P1| 0.66401, theta -41.553, M 0.213719, u rises True (steps 0.03234 to 0.05866), largest across 0.512 M; speed 0.3562 density 0.4829
+A85 0.40 ps width 0.7912: |P0| 0.62582, |P1| 0.65657, theta -41.598, M 0.207626, u rises True (steps 0.03233 to 0.05851), largest across 0.508 M; speed 0.3449 density 0.4906
+FROZEN | `c2_tables.json` | the 6 tables, arms A85 | 2026-12-24 12:51:40 | `4927dcd182ddf9136633446cb5fd64a55c376c8263efad4279d16bb9c6041b00` |
+>>> c2_tables.py strip 12:51:41
+==== c2_tables strip 2026-12-24 12:51:42
+A85S 0.85 ps width 1.2088: |P0| 0.57676, |P1| 0.62160, theta -33.631, M 0.293584, u rises True (steps 0.01530 to 0.06790), largest across 0.665 M; speed 0.3485 density 0.4698
+A85S 0.85 ps width 0.7912: |P0| 0.56637, |P1| 0.61203, theta -33.742, M 0.283502, u rises True (steps 0.01622 to 0.06776), largest across 0.661 M; speed 0.3323 density 0.4965
+A85S 0.40 ps width 1.2088: |P0| 0.58571, |P1| 0.61301, theta -45.565, M 0.203200, u rises True (steps 0.03239 to 0.05857), largest across 0.535 M; speed 0.3644 density 0.4716
+A85S 0.40 ps width 0.7912: |P0| 0.58045, |P1| 0.60748, theta -45.644, M 0.197882, u rises True (steps 0.03238 to 0.05843), largest across 0.530 M; speed 0.3526 density 0.4748
+FROZEN | `c2_tables_strip.json` | the 4 tables, arms A85S | 2026-12-24 12:51:51 | `54368357e018c0d01387ec2f2feb95b01943e748a1698160ec631e1662ca5a6e` |
+>>> c2_tables.py zero 12:51:52
+==== c2_tables zero 2026-12-24 12:51:53

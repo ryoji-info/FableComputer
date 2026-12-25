@@ -1,0 +1,113 @@
+2026-12-24 09:08:08  start  r0_bridge              pid 808  t0_bridge.py
+2026-12-24 09:08:09  start  row_more2              pid 24748  e2_row2.py A85 0.85 0.185 1 u40 A85_more2 0.8:0:plain 0.65:0:not 0.65:1:not 0.8:3:not seed=2 dtf=1.6
+2026-12-24 09:08:38  end    r0_bridge              exit 0, 30 s
+2026-12-24 09:08:38  start  r1_half                pid 25444  t1_half_bridge.py
+2026-12-24 09:08:53  end    r1_half                exit 0, 15 s
+2026-12-24 09:08:53  start  r5_load                pid 8328  t5_load_bridge.py
+2026-12-24 09:11:40  end    r5_load                exit 0, 167 s
+2026-12-24 09:11:40  start  r3_round1              pid 27912  t3_round1.py
+2026-12-24 09:18:16  end    r3_round1              exit 0, 396 s
+2026-12-24 09:18:16  start  dt_test                pid 20296  dt_test.py
+2026-12-24 09:19:00  end    dt_test                exit 0, 44 s
+2026-12-24 09:19:00  start  gw_test                pid 24592  gwired2.py test
+2026-12-24 09:31:28  end    gw_test                exit 4294967295, 748 s
+2026-12-24 09:31:28  start  slope_A                pid 29708  e1c_slope.py A85 Si,Si+So,T,Si+T from=e1c_R85b.json,e1c_G85a.json starts=2 rounds=24 minutes=15
+2026-12-24 09:35:56  end    slope_A                exit 0, 267 s
+2026-12-24 09:35:56  start  gf_test                pid 8928  gfast.py test
+2026-12-24 09:37:03  end    gf_test                exit 0, 67 s
+2026-12-24 09:37:03  start  survey_1               pid 7520  e1c_survey.py S1 cells=800
+2026-12-24 09:37:08  end    survey_1               exit 1, 5 s
+2026-12-24 09:37:08  start  cma_A                  pid 23996  e1c_cma.py A85 Si+So,Si+T from=e1c_slope_A85.json minutes=14 pop=48 sig=0.03
+2026-12-24 09:40:02  end    cma_A                  exit 4294967295, 175 s
+2026-12-24 09:40:02  queue queue_a.txt is empty
+2026-12-24 09:40:02  start  cma_A2                 pid 16572  e1c_cma.py A85 Si+So,Si+T from=e1c_slope_A85.json minutes=12 pop=48 sig=0.03
+2026-12-24 09:52:27  end    cma_A2                 exit 0, 745 s
+2026-12-24 09:52:27  start  cma_B                  pid 2400  e1c_cma.py B85 Si+So,Si+So+T from=e1c_cma_A85.json minutes=16 pop=48 sig=0.02 seed=11
+2026-12-24 10:00:17  end    row_more2              exit 0, 3128 s
+2026-12-24 10:00:17  queue queue_b.txt is empty
+2026-12-24 10:00:17  start  check_A85              pid 30444  check_best.py A85 e1c_cma_A85.json top=1 kinds=Si+So,Si+T scales=0,0.95,1 fine=63,126 first=1
+2026-12-24 10:05:11  end    check_A85              exit 4294967295, 294 s
+2026-12-24 10:05:11  start  wslope                 pid 20876  e1c_slope.py W85 Si,T,Si+T wired=1 from=cells_wired_start.json starts=2 rounds=20 minutes=8
+2026-12-24 10:08:54  end    cma_B                  exit 0, 987 s
+2026-12-24 10:08:54  start  slope_C                pid 26604  e1c_slope.py C85 Si+So,Si+So+T from=e1c_cma_B85.json starts=1 n=84 rounds=14 minutes=9
+2026-12-24 10:13:49  end    wslope                 exit 0, 518 s
+2026-12-24 10:13:49  start  gw_test2               pid 20884  gwired2.py test
+2026-12-24 10:16:17  end    slope_C                exit 0, 444 s
+2026-12-24 10:16:18  start  slope_D                pid 28240  e1c_slope.py D85 Si+So,Si+So+T from=e1c_slope_C85.json starts=1 n=84 rounds=40 minutes=14
+2026-12-24 10:20:26  end    slope_D                exit 0, 249 s
+2026-12-24 10:20:26  start  cma_E                  pid 28492  e1c_cma.py E85 Si+So#1,Si+So#2 from=e1c_slope_D85.json,e1c_slope_C85.json n=84 sig=0.012 pop=32 minutes=16 seed=21
+2026-12-24 10:30:38  end    gw_test2               exit 4294967295, 1009 s
+2026-12-24 10:30:38  start  gw_test3               pid 20232  gw_test3.py
+2026-12-24 10:31:34  end    gw_test3               exit 0, 56 s
+2026-12-24 10:31:34  start  wscan                  pid 16352  gwired2.py scan loaded cells_final.json loaded scales=0,1,2,4,6 zeta=1,0.5 theta=0,45,90,135,180 n=63 settle=20 K=10
+2026-12-24 10:34:39  end    wscan                  exit 0, 185 s
+2026-12-24 10:34:39  start  gw_test4               pid 18512  gw_test4.py
+2026-12-24 10:36:55  end    cma_E                  exit 0, 989 s
+2026-12-24 10:36:55  start  check_E                pid 26052  check_best.py E85 e1c_cma_E85.json top=1 kinds=Si+So#1,Si+So#2 scales=0,0.95,1 fine=63,84,126 first=1
+2026-12-24 10:36:57  end    gw_test4               exit 0, 138 s
+2026-12-24 10:36:57  start  tau_E                  pid 3016  best_vs_tau.py E85 e1c_cma_E85.json best n=84
+2026-12-24 10:38:08  end    tau_E                  exit 0, 71 s
+2026-12-24 10:38:08  start  row_third              pid 23620  e2_row3.py A85 0.85 0.185 1 u40 A85_third 1.5:9:plain 1.0:5:plain 0.7:1:centre 0.75:3:centre seed=3 dtf=1.6
+2026-12-24 10:43:42  end    check_E                exit 0, 407 s
+2026-12-24 10:43:42  start  tol_E                  pid 22636  best_tolerance.py E85 e1c_cma_E85.json best n=84 copies=64
+2026-12-24 10:46:00  end    tol_E                  exit 0, 138 s
+2026-12-24 10:46:00  start  slope_V                pid 19524  e1c_slope.py V85 Si+So+T,Si+So:lev,Si+So+T:lev from=e1c_cma_E85.json starts=1 n=84 rounds=30 minutes=10
+2026-12-24 10:51:06  end    slope_V                exit 0, 306 s
+2026-12-24 10:51:07  start  wslope2                pid 29616  e1c_slope.py W85c Si,Si+T wired=1 outmin=80 zmin=0.8 from=cells_wired_start2.json starts=2 rand=1 rounds=20 minutes=8
+2026-12-24 10:58:56  end    wslope2                exit 0, 469 s
+2026-12-24 10:58:56  start  laws_E                 pid 30948  law_compare.py E85 e1c_cma_E85.json:best
+2026-12-24 11:00:00  end    laws_E                 exit 0, 65 s
+2026-12-24 11:00:00  start  lslope_85              pid 26836  e1c_slope_load.py L85 Si,Si+So,Si+T,Si+So+T from=e1c_L85c.json,e1c_L85b.json starts=2 rounds=16 minutes=8
+2026-12-24 11:08:15  end    lslope_85              exit 0, 495 s
+2026-12-24 11:08:15  start  cmaload_85             pid 27616  e1c_cma_load.py L85 Si+T,Si+So from=e1c_slopeload_L85.json n=42 pop=40 sig=0.015 minutes=10 seed=3
+2026-12-24 11:18:51  end    cmaload_85             exit 0, 636 s
+2026-12-24 11:18:51  start  cmaload2_85            pid 13532  e1c_cma_load.py L85b Si+T,Si+So+T from=e1c_cmaload_L85.json,e1c_slopeload_L85.json n=42 pop=40 sig=0.01 minutes=10 seed=11
+2026-12-24 11:26:57  end    row_third              exit 0, 2929 s
+2026-12-24 11:26:57  start  slope_60               pid 19488  e1c_slope.py R60n Si+So from=e1c_cma_E85.json,e1c_R60.json starts=2 n=63 tps=0.6 rounds=20 minutes=5
+2026-12-24 11:29:12  end    cmaload2_85            exit 0, 622 s
+2026-12-24 11:29:12  start  slope_40               pid 16008  e1c_slope.py R40n Si+So from=e1c_cma_E85.json,e1c_R40.json starts=2 n=63 tps=0.4 rounds=20 minutes=5
+2026-12-24 11:30:09  end    slope_60               exit 0, 192 s
+2026-12-24 11:30:09  start  chkload_85             pid 28972  check_loaded.py L85 e1c_slopeload_L85.json,e1c_cmaload_L85.json,e1c_cmaload_L85b.json kinds=Si,Si+T scales=0,0.9,0.95,1
+2026-12-24 11:31:23  end    slope_40               exit 0, 131 s
+2026-12-24 11:31:23  start  side_P222              pid 21056  e1a_side2.py scan_P5_222 cells_part5.json P5_222 lc=50 scales=0,0.25,0.5,0.75,1 first=0 nper=40 last=25
+2026-12-24 11:32:19  end    side_P222              exit 0, 56 s
+2026-12-24 11:32:19  start  side_P555              pid 22972  e1a_side2.py scan_P5_555 cells_part5.json P5_555 lc=50 scales=0,0.25,0.5,0.75,1 first=0 nper=40 last=25
+2026-12-24 11:33:09  end    side_P555              exit 0, 50 s
+2026-12-24 11:33:09  start  lslope_f               pid 7760  e1c_slope_load.py L85f Si,Si+So,Si+T,Si+So+T from=e1c_L85c.json,e1c_L85b.json starts=1 n=63 rounds=14 minutes=9
+2026-12-24 11:35:12  end    chkload_85             exit 0, 302 s
+2026-12-24 11:35:12  start  side_H57G              pid 16532  e1a_side2.py scan_H57G e1c_H57G.json Si+So lc=50 scales=0,0.25,0.5,0.75,1 first=0 nper=40 last=25
+2026-12-24 11:35:51  end    side_H57G              exit 0, 39 s
+2026-12-24 11:35:51  start  ltol_85                pid 28024  loaded_tolerance.py L85 cells_final.json:loaded
+2026-12-24 11:37:27  end    ltol_85                exit 0, 97 s
+2026-12-24 11:37:28  start  slope_F                pid 27864  e1c_slope.py F85 Si+So from=e1c_slope_D85.json,e1c_cma_E85.json starts=2 n=63 hlim=0.45 rounds=20 minutes=5
+2026-12-24 11:39:23  end    lslope_f               exit 0, 374 s
+2026-12-24 11:39:23  start  survey_1b              pid 23736  e1c_survey.py S1 cells=800 minutes=6
+2026-12-24 11:40:02  end    slope_F                exit 0, 155 s
+2026-12-24 11:40:02  start  chkload_f              pid 24632  check_loaded.py L85f e1c_slopeload_L85f.json kinds=Si+So,Si+T scales=0,0.95,1
+2026-12-24 11:45:02  end    chkload_f              exit 0, 300 s
+2026-12-24 11:45:02  start  cma_W                  pid 26364  e1c_cma.py W85 Si+T#1,Si+So#1 wired=1 outmin=80 zmin=0.8 from=e1c_slope_W85c.json n=42 pop=48 sig=0.05 minutes=7 seed=5
+2026-12-24 11:45:47  end    survey_1b              exit 0, 384 s
+2026-12-24 11:45:47  start  r_loaded               pid 15724  e1_slots.py loaded_tau cells_final.json loaded load=1 scales=0,0.9,1 tps=0.85 fine=0
+2026-12-24 11:46:34  end    r_loaded               exit 0, 47 s
+2026-12-24 11:46:34  a runner of list_c.txt has no more work
+2026-12-24 11:47:34  start  survey_2               pid 21320  e1c_survey2.py S2 cells=800 seed=2
+2026-12-24 11:52:16  end    cma_W                  exit 0, 434 s
+2026-12-24 11:52:16  start  cma_W2                 pid 25028  e1c_cma.py W85b Si+T,Si+So wired=1 outmin=80 zmin=0.8 from=e1c_cma_W85.json n=42 pop=48 sig=0.06 minutes=9 seed=7
+2026-12-24 11:52:17  end    survey_2               exit 0, 283 s
+2026-12-24 11:52:17  start  slope_S                pid 24664  e1c_slope.py S85 Si+So,Si,So,T starts=3 from=e1c_survey_S2.json n=42 rounds=18 minutes=6
+2026-12-24 11:54:54  end    slope_S                exit 0, 157 s
+2026-12-24 11:54:54  a runner of list_d.txt has no more work
+2026-12-24 11:55:15  start  cma_S                  pid 30732  e1c_cma.py S85 T+So,So+Si from=cells_survey_start.json n=42 pop=48 sig=0.05 minutes=8 seed=8
+2026-12-24 12:01:27  end    cma_W2                 exit 0, 550 s
+2026-12-24 12:01:27  start  slope_W3               pid 26572  e1c_slope.py W85d Si+T,Si+So starts=1 wired=1 outmin=80 zmin=0.8 from=e1c_cma_W85b.json n=42 rounds=14 minutes=4
+2026-12-24 12:02:28  end    slope_W3               exit 0, 61 s
+2026-12-24 12:02:28  start  chk_wired              pid 29860  check_wired.py W85 e1c_slope_W85d.json grids=63,84 first=63
+2026-12-24 12:03:30  end    cma_S                  exit 0, 495 s
+2026-12-24 12:03:30  start  cma_S2                 pid 15096  e1c_cma.py S85b So+Si#1,So+Si#2 from=e1c_cma_S85.json n=42 pop=48 sig=0.03 minutes=10 seed=9
+2026-12-24 12:08:43  end    chk_wired              exit 0, 374 s
+2026-12-24 12:08:43  a runner of list_c.txt has no more work
+2026-12-24 12:08:59  start  check_S                pid 22180  check_best.py S85 e1c_cma_S85.json top=1 kinds=So+Si scales=0,0.95,1 fine=63,84,126 first=1
+2026-12-24 12:11:22  end    check_S                exit 0, 143 s
+2026-12-24 12:11:22  a runner of list_c.txt has no more work
+2026-12-24 12:13:43  end    cma_S2                 exit 0, 613 s
+2026-12-24 12:13:43  a runner of list_d.txt has no more work

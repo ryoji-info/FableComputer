@@ -1,0 +1,14 @@
+﻿design N, contact 0, clock 0.140, bit 0, density: largest difference of a phasor 8.1e-16, of the speed 5.6e-17
+design N, contact 57.2, clock 0.400, bit 0, density: largest difference of a phasor 3.9e-16, of the speed 3.9e-16
+design D, contact 57.2, clock 0.060, bit 1, density: largest difference of a phasor 2.6e-16, of the speed 1.2e-16
+design D, contact 200, clock 0.320, bit 0, density: largest difference of a phasor 2.5e-16, of the speed 5.6e-17
+design N, contact 57.2, clock 0.140, bit 1, pressure: largest difference of a phasor 3.7e-16, of the speed 3.6e-16
+design N, contact 0, clock 0.140, bit 0, 99 cells: phasor 5.1e-16, speed 5.6e-17
+design N, contact 0, clock 0.140, bit 1, 99 cells: phasor 4.0e-16, speed 1.7e-16
+design D, contact 0, clock 0.060, bit 0, 99 cells: phasor 3.9e-16, speed 5.6e-17
+design D, contact 0, clock 0.060, bit 1, 99 cells: phasor 2.9e-16, speed 2.2e-16
+design N, contact 0, clock 0.140, bit 0, 199 cells: phasor 1.1e-16, speed 5.6e-16
+design N, contact 0, clock 0.140, bit 1, 199 cells: phasor 3.0e-16, speed 6.7e-16
+design D, contact 0, clock 0.060, bit 0, 199 cells: phasor 4.0e-16, speed 4.4e-16
+design D, contact 0, clock 0.060, bit 1, 199 cells: phasor 2.8e-16, speed 3.3e-16
+largest of all: phasor 8.1e-16, speed 6.7e-16

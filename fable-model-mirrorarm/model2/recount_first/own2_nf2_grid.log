@@ -1,0 +1,17 @@
+﻿A85-G-85    214 cells: own wave 0.6225, first code 0.6176 (+0.79 %), lane C 0.6252 | speed 0.3459 density 0.4662  19 s 11:23:00
+A85-G-85    428 cells: own wave 0.6116, first code 0.6109 (+0.12 %), lane C 0.6252 | speed 0.3455 density 0.4651  47 s 11:23:47
+A85-G-85   carried on to a very fine grid (error with the square of the cell): own 0.6080, first code 0.6087 (-0.11 %), lane C 0.6252 (+2.83 % over own)
+A40-G-40    214 cells: own wave 0.4249, first code 0.4225 (+0.58 %), lane C 0.4266 | speed 0.3502 density 0.4865  24 s 11:24:11
+A40-G-40    428 cells: own wave 0.4184, first code 0.4182 (+0.05 %), lane C 0.4266 | speed 0.3492 density 0.4859  55 s 11:25:06
+A40-G-40   carried on to a very fine grid (error with the square of the cell): own 0.4162, first code 0.4168 (-0.13 %), lane C 0.4266 (+2.49 % over own)
+M220-G-85   198 cells: own wave 0.2539, first code 0.2523 (+0.63 %), lane C 0.2539 | speed 0.3125 density 0.4930  23 s 11:25:29
+M220-G-85   396 cells: own wave 0.2510, first code 0.2506 (+0.15 %), lane C 0.2539 | speed 0.3119 density 0.4964  55 s 11:26:24
+M220-G-85  carried on to a very fine grid (error with the square of the cell): own 0.2500, first code 0.2500 (-0.01 %), lane C 0.2539 (+1.56 % over own)
+MC2-G-85    230 cells: own wave 0.3238, first code 0.3230 (+0.25 %), lane C 0.3246 | speed 0.3008 density 0.4529  23 s 11:26:48
+MC2-G-85    460 cells: own wave 0.3220, first code 0.3218 (+0.07 %), lane C 0.3246 | speed 0.2997 density 0.4521  59 s 11:27:46
+MC2-G-85   carried on to a very fine grid (error with the square of the cell): own 0.3214, first code 0.3214 (+0.01 %), lane C 0.3246 (+0.99 % over own)
+MC2-G-40    230 cells: own wave 0.2560, first code 0.2555 (+0.18 %), lane C 0.2566 | speed 0.3276 density 0.4533  20 s 11:28:06
+MC2-G-40    460 cells: own wave 0.2548, first code 0.2547 (+0.02 %), lane C 0.2566 | speed 0.3258 density 0.4527  52 s 11:28:59
+MC2-G-40   carried on to a very fine grid (error with the square of the cell): own 0.2544, first code 0.2544 (-0.03 %), lane C 0.2566 (+0.88 % over own)
+M220-M-85   198 cells: own wave 0.1378, first code 0.1397 (-1.33 %), lane C - | speed 0.2845 density 0.5445  22 s 11:29:20
+MC2-M-85    230 cells: own wave 0.2321, first code 0.2313 (+0.36 %), lane C - | speed 0.2825 density 0.5320  22 s 11:29:42

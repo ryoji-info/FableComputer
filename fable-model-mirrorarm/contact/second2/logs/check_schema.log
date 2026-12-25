@@ -1,0 +1,21 @@
+﻿yes  held2_second.json: code, cells, read ends
+yes    286 rows with the keys and kinds of the layout
+yes  small2_second.json: 12 rows with the keys and kinds of the layout
+yes  result_second.json: code, made_by, 14 sets
+yes    the sets are those of the plan, in the plan's order
+yes    N_0              noise size 0.003840, 2 clocks, chosen 0.120, tests at 1, 2, 3, 4 times the noise, works: yes
+yes    D_0              noise size 0.003840, 1 clocks, chosen 0.060, tests at 1, 2, 3, 4 times the noise, works: yes
+yes    N_20             noise size 0.005929, 5 clocks, chosen 0.200, tests at 1, 2 times the noise, works: yes
+yes    N_57.2           noise size 0.009403, 5 clocks, chosen 0.320, tests at 1, 2 times the noise, works: yes
+yes    N_100            noise size 0.013009, 5 clocks, chosen 0.400, tests at 1, 2, 0.5, 0.25 times the noise, works: no
+yes    N_150            noise size 0.016865, 5 clocks, chosen 0.400, tests at 1, 2, 0.5, 0.25 times the noise, works: no
+yes    N_200            noise size 0.020468, 5 clocks, chosen 0.400, tests at 1, 2, 0.5, 0.25 times the noise, works: no
+yes    N_65_law0.5      noise size 0.009966, 5 clocks, chosen 0.400, tests at 1, 2 times the noise, works: yes
+yes    N_150_law0.26    noise size 0.016795, 5 clocks, chosen 0.400, tests at 1, 2, 0.5, 0.25 times the noise, works: no
+yes    D_57.2           noise size 0.009403, 5 clocks, chosen 0.260, tests at 1, 2 times the noise, works: yes
+yes    D_150            noise size 0.016865, 5 clocks, chosen 0.320, tests at 1, 2, 0.5, 0.25 times the noise, works: no
+yes    D_65_law0.5      noise size 0.009966, 5 clocks, chosen 0.260, tests at 1, 2 times the noise, works: yes
+yes    N_57.2_ruleA     noise size 0.003840, 5 clocks, chosen 0.320, tests at - times the noise, works: null
+yes    N_100_ruleA      noise size 0.003840, 5 clocks, chosen 0.400, tests at - times the noise, works: null
+yes  all 5742 rows of 17 slots: finite numbers, none failed; smallest density 0.261 (N_20, clock 0.400, noise x 1, pair 8, arm B); largest fluid speed 0.694 (N_20, clock 0.400, noise x 1, pair 2, arm B)
+passed

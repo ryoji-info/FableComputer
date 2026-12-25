@@ -1,0 +1,1011 @@
+﻿part 1 file,  sets compared: 8 ['C0-85', 'C0-40', 'G3-85', 'G3-40', 'G7-85', 'G7-40', 'HS-85', 'HS-40']
+part 2 file,  sets compared: 12 ['C0-85', 'C0-40', 'G3-85', 'G3-40', 'G7-85', 'G7-40', 'HS-85', 'HS-40', 'ACC-85', 'ACC-40', 'SER-85', 'SER-40']
+Q1 6 Q2 36 Q3 34
+
+ 2026-12-24 19:57:15 {'texts, yes/no, empty': 475, 'other numbers': 5477, 'whole numbers': 2636, 'lists of misses': 70}
+largest difference of a number that is not whole, per group:
+  Q1                                            2.13e-09  Q1 (0.4, 2)|.thresholds[4].x_star
+  Q2                                            3.68e-02  Q2 (0.85, 0.7, 1, 'uncorrected', 0)|.g[0]
+  Q3                                            3.68e-02  Q3 (0.85, '5x5', 'A85', 0.7, 'uncorrected', 0)|.g[0]
+  part 1 file, C0                               4.48e-10  C0-40|set.other_read_ends[0].F[1]
+  part 1 file, C0 Part VI's read                5.20e-10  C0-85|Part VI F tuning
+  part 1 file, C0 tests                         5.60e-10  C0-40|test x 1 None.F[0]
+  part 1 file, G3                               2.13e-14  G3-85|set.F[0]
+  part 1 file, G3 tests                         1.07e-14  G3-85|test random 1 None.F[0]
+  part 1 file, G7                               2.84e-14  G7-40|set.F[0]
+  part 1 file, G7 tests                         2.13e-14  G7-85|test random 1 None.F[5]
+  part 1 file, HS                               1.07e-14  HS-40|set.other_read_ends[1].F[0]
+  part 1 file, HS clocks                        2.84e-14  HS-85|clock 0.267.F[0]
+  part 1 file, HS tests                         7.11e-15  HS-40|test random 1 None.F[0]
+  part 2 file, ACC                              2.13e-14  ACC-85|set.other_read_ends[1].F[1]
+  part 2 file, ACC tests                        1.71e-08  ACC-85|test hold 2 1.F[0]
+  part 2 file, ACC without noise tests          7.38e+11  ACC-85|test toggle 0 0.F[0]
+  part 2 file, C0                               4.48e-10  C0-40|set.other_read_ends[0].F[1]
+  part 2 file, C0 Part VI's read                5.20e-10  C0-85|Part VI F tuning
+  part 2 file, C0 tests                         5.60e-10  C0-40|test x 1 None.F[0]
+  part 2 file, G3                               2.13e-14  G3-85|set.F[0]
+  part 2 file, G3 tests                         1.07e-14  G3-85|test random 1 None.F[0]
+  part 2 file, G7                               2.84e-14  G7-40|set.F[0]
+  part 2 file, G7 tests                         2.13e-14  G7-85|test random 1 None.F[5]
+  part 2 file, HS                               1.07e-14  HS-40|set.other_read_ends[1].F[0]
+  part 2 file, HS clocks                        2.84e-14  HS-85|clock 0.267.F[0]
+  part 2 file, HS tests                         7.11e-15  HS-40|test random 1 None.F[0]
+  part 2 file, SER                              4.26e-14  SER-85|set.F[1]
+  part 2 file, SER tests                        2.69e-11  SER-85|test words 1 0.F[0]
+  part 2 file, SER without noise tests          1.81e+06  SER-85|test words 0 0.F[0]
+  tables                                        2.22e-16  table A85 W0.7912 0.85|.u[6]
+
+entries that differ: 60
+   ('ACC-85|test toggle 0 0.F[0]', 'number', 743778742112.9108, 5931621031.872696)
+   ('ACC-85|test toggle 0 0.F[1]', 'number', 742199704272.4308, 5919028235.743424)
+   ('ACC-85|test hold 0 0.F[0]', 'number', 568233455508.8452, 2959781594.8658366)
+   ('ACC-85|test hold 0 0.F[1]', 'number', 567027099266.4952, 2953497996.164733)
+   ('ACC-85|test hold_96 0 0.F[0]', 'number', 614172225347.8461, 5919563189.731673)
+   ('ACC-85|test hold_96 0 0.F[1]', 'number', 612868341370.6823, 5906995992.329466)
+   ('ACC-40|test toggle 0 0.F[0]', 'number', 448584824160.18744, 4310126381.283721)
+   ('ACC-40|test toggle 0 0.F[1]', 'number', 447670781545.65515, 4301344008.420599)
+   ('ACC-40|test hold 0 0.F[0]', 'number', 398536095244.42175, 2590029970.6693654)
+   ('ACC-40|test hold 0 0.F[1]', 'number', 397724032609.07806, 2584752489.9375114)
+   ('ACC-40|test hold_96 0 0.F[0]', 'number', 401694407537.9734, 5180059941.338731)
+   ('ACC-40|test hold_96 0 0.F[1]', 'number', 400875909482.0117, 5169504979.875023)
+   ('SER-85|test words 0 0.F[0]', 'number', 2633527662.6082845, 2631721656.3384233)
+   ('SER-85|test words 0 0.F[1]', 'number', 2627932880.700462, 2626130711.1896935)
+   ('SER-85|test words 0 0.F[2]', 'number', 2622338098.7926407, 2620539766.0409636)
+   ('SER-40|test words 0 0.F[0]', 'number', 3069726066.2951064, 3070614430.22757)
+   ('SER-40|test words 0 0.F[1]', 'number', 3063466041.1093307, 3064352593.4206696)
+   ('SER-40|test words 0 0.F[2]', 'number', 3057206015.9235544, 3058090756.6137686)
+   ("Q2 (0.85, 0.7, 1, 'uncorrected', 0)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q2 (0.85, 0.7, 1, 'uncorrected', 1)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q2 (0.85, 0.7, 1, 'uncorrected', 2)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q2 (0.85, 0.7, -1, 'uncorrected', 0)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q2 (0.85, 0.7, -1, 'uncorrected', 1)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q2 (0.85, 0.7, -1, 'uncorrected', 2)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q2 (0.4, 0.7, 1, 'uncorrected', 0)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q2 (0.4, 0.7, 1, 'uncorrected', 1)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q2 (0.4, 0.7, 1, 'uncorrected', 2)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q2 (0.4, 0.7, -1, 'uncorrected', 0)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q2 (0.4, 0.7, -1, 'uncorrected', 1)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q2 (0.4, 0.7, -1, 'uncorrected', 2)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'corrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 3}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'uncorrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 4}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'uncorrected', 0)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'uncorrected', 1)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'uncorrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 33}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.7, 'uncorrected', 2)|.g[0]", 'number', 1.0, 0.9632201545057394)
+   ("Q3 (0.85, '5x5', 'A85', 0.5, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.5, 'corrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 1}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.5, 'uncorrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.85, '5x5', 'A85', 0.5, 'uncorrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 5}, None)
+   ("Q3 (0.85, '9x9', 'A85', 0.7, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 81, 'wrong': 0}, None)
+   ("Q3 (0.85, '9x9', 'A85', 0.7, 'corrected', 1)|.first_8_per_point", 'text', {'reads': 324, 'wrong': 3}, None)
+   ("Q3 (0.85, '5x5', 'A85S', 0.7, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.85, '5x5', 'A85S', 0.7, 'corrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 1}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'corrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 5}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'uncorrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 2}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'uncorrected', 0)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'uncorrected', 1)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'uncorrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 16}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.7, 'uncorrected', 2)|.g[0]", 'number', 1.0, 0.9711228295037387)
+   ("Q3 (0.4, '5x5', 'A85', 0.5, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.5, 'corrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 5}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.5, 'uncorrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.4, '5x5', 'A85', 0.5, 'uncorrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 5}, None)
+   ("Q3 (0.4, '9x9', 'A85', 0.7, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 81, 'wrong': 0}, None)
+   ("Q3 (0.4, '9x9', 'A85', 0.7, 'corrected', 1)|.first_8_per_point", 'text', {'reads': 324, 'wrong': 6}, None)
+   ("Q3 (0.4, '5x5', 'A85S', 0.7, 'corrected', 0)|.first_8_per_point", 'text', {'reads': 25, 'wrong': 0}, None)
+   ("Q3 (0.4, '5x5', 'A85S', 0.7, 'corrected', 2)|.first_8_per_point", 'text', {'reads': 200, 'wrong': 7}, None)
+
+entries only in the driver's files:
+     6 x Q1: .largest_abs_u_minus_x
+     6 x Q1: .reads_planned
+     6 x Q1: .thresholds[0].fit
+     6 x Q1: .thresholds[0].reads_with_x_on_the_threshold
+     6 x Q1: .thresholds[0].threshold
+     6 x Q1: .thresholds[0].wrong_side
+     6 x Q1: .thresholds[1].fit
+     6 x Q1: .thresholds[1].reads_with_x_on_the_threshold
+     6 x Q1: .thresholds[1].threshold
+     6 x Q1: .thresholds[1].wrong_side
+     6 x Q1: .thresholds[2].fit
+     6 x Q1: .thresholds[2].reads_with_x_on_the_threshold
+     6 x Q1: .thresholds[2].threshold
+     6 x Q1: .thresholds[2].wrong_side
+     6 x Q1: .thresholds[3].fit
+     6 x Q1: .thresholds[3].reads_with_x_on_the_threshold
+     6 x Q1: .thresholds[3].threshold
+     6 x Q1: .thresholds[3].wrong_side
+     6 x Q1: .thresholds[4].fit
+     6 x Q1: .thresholds[4].reads_with_x_on_the_threshold
+     6 x Q1: .thresholds[4].threshold
+     6 x Q1: .thresholds[4].wrong_side
+    36 x Q2: .G
+    36 x Q2: .T
+    36 x Q2: .largest_error
+    36 x Q2: .reads_at_y_zero_not_counted
+    36 x Q2: .reads_planned
+    24 x Q2: .spread_about_the_noise_free_read
+    36 x Q2: .std_error
+    24 x Q2: .wrong_expected_from_noise_free_read_and_spread
+    34 x Q3: .G
+    34 x Q3: .largest_error
+    34 x Q3: .nearest_point_to_a_threshold
+    34 x Q3: .points
+    34 x Q3: .reads_planned
+    22 x Q3: .spread_about_the_noise_free_read
+    34 x Q3: .std_error
+    22 x Q3: .wrong_expected_from_noise_free_read_and_spread
+    34 x Q3: .wrong_expected_from_this_noise_alone
+     2 x part 1 file, C0 tests: test x 1 None.wrong_slots
+     2 x part 1 file, C0 tests: test x 2 None.wrong_slots
+     2 x part 1 file, G3 tests: test program_mode_1 1 None.first_slots_after_a_change.wrong_level
+     2 x part 1 file, G3 tests: test program_mode_1 1 None.lost
+     2 x part 1 file, G3 tests: test program_mode_1 1 None.wrong_level_without_noise
+     2 x part 1 file, G3 tests: test program_mode_1 1 None.wrong_slots
+     2 x part 1 file, G3 tests: test program_mode_1 2 None.first_slots_after_a_change.wrong_level
+     2 x part 1 file, G3 tests: test program_mode_1 2 None.lost
+     2 x part 1 file, G3 tests: test program_mode_1 2 None.wrong_level_without_noise
+     2 x part 1 file, G3 tests: test program_mode_1 2 None.wrong_slots
+     2 x part 1 file, G3 tests: test program_mode_2 1 None.first_slots_after_a_change.wrong_level
+     2 x part 1 file, G3 tests: test program_mode_2 1 None.lost
+     2 x part 1 file, G3 tests: test program_mode_2 1 None.wrong_level_without_noise
+     2 x part 1 file, G3 tests: test program_mode_2 1 None.wrong_slots
+     2 x part 1 file, G3 tests: test program_mode_2 2 None.first_slots_after_a_change.wrong_level
+     2 x part 1 file, G3 tests: test program_mode_2 2 None.lost
+     2 x part 1 file, G3 tests: test program_mode_2 2 None.wrong_level_without_noise
+     2 x part 1 file, G3 tests: test program_mode_2 2 None.wrong_slots
+     2 x part 1 file, G3 tests: test random 1 None.lost
+     2 x part 1 file, G3 tests: test random 1 None.wrong_level_without_noise
+     2 x part 1 file, G3 tests: test random 1 None.wrong_slots
+     2 x part 1 file, G3 tests: test random 2 None.lost
+     2 x part 1 file, G3 tests: test random 2 None.wrong_level_without_noise
+     2 x part 1 file, G3 tests: test random 2 None.wrong_slots
+     2 x part 1 file, G3: set.reference_rows_against_tuning_rows
+     2 x part 1 file, G3: set.single_arm_outputs
+     2 x part 1 file, G7 tests: test random 1 None.lost
+     2 x part 1 file, G7 tests: test random 1 None.wrong_level_without_noise
+     2 x part 1 file, G7 tests: test random 1 None.wrong_slots
+     2 x part 1 file, G7 tests: test random 2 None.lost
+     2 x part 1 file, G7 tests: test random 2 None.wrong_level_without_noise
+     2 x part 1 file, G7 tests: test random 2 None.wrong_slots
+     2 x part 1 file, G7: set.reference_rows_against_tuning_rows
+     2 x part 1 file, G7: set.single_arm_outputs
+     1 x part 1 file, HS clocks: clock 0.236.admissible
+     1 x part 1 file, HS clocks: clock 0.236.angle_deg
+     1 x part 1 file, HS clocks: clock 0.236.largest_speed_at
+     1 x part 1 file, HS clocks: clock 0.236.lowest_density_at
+     1 x part 1 file, HS clocks: clock 0.236.size0
+     1 x part 1 file, HS clocks: clock 0.236.size1
+     1 x part 1 file, HS clocks: clock 0.236.wave_unequal
+     1 x part 1 file, HS clocks: clock 0.236.why_not
+     1 x part 1 file, HS clocks: clock 0.260.admissible
+     1 x part 1 file, HS clocks: clock 0.260.angle_deg
+     1 x part 1 file, HS clocks: clock 0.260.largest_speed_at
+     1 x part 1 file, HS clocks: clock 0.260.lowest_density_at
+     1 x part 1 file, HS clocks: clock 0.260.size0
+     1 x part 1 file, HS clocks: clock 0.260.size1
+     1 x part 1 file, HS clocks: clock 0.260.wave_unequal
+     1 x part 1 file, HS clocks: clock 0.260.why_not
+     1 x part 1 file, HS clocks: clock 0.267.admissible
+     1 x part 1 file, HS clocks: clock 0.267.angle_deg
+     1 x part 1 file, HS clocks: clock 0.267.largest_speed_at
+     1 x part 1 file, HS clocks: clock 0.267.lowest_density_at
+     1 x part 1 file, HS clocks: clock 0.267.size0
+     1 x part 1 file, HS clocks: clock 0.267.size1
+     1 x part 1 file, HS clocks: clock 0.267.wave_unequal
+     1 x part 1 file, HS clocks: clock 0.267.why_not
+     1 x part 1 file, HS clocks: clock 0.338.admissible
+     1 x part 1 file, HS clocks: clock 0.338.angle_deg
+     1 x part 1 file, HS clocks: clock 0.338.largest_speed_at
+     1 x part 1 file, HS clocks: clock 0.338.lowest_density_at
+     1 x part 1 file, HS clocks: clock 0.338.size0
+     1 x part 1 file, HS clocks: clock 0.338.size1
+     1 x part 1 file, HS clocks: clock 0.338.wave_unequal
+     1 x part 1 file, HS clocks: clock 0.338.why_not
+     1 x part 1 file, HS clocks: clock 0.375.admissible
+     1 x part 1 file, HS clocks: clock 0.375.angle_deg
+     1 x part 1 file, HS clocks: clock 0.375.largest_speed_at
+     1 x part 1 file, HS clocks: clock 0.375.lowest_density_at
+     1 x part 1 file, HS clocks: clock 0.375.size0
+     1 x part 1 file, HS clocks: clock 0.375.size1
+     1 x part 1 file, HS clocks: clock 0.375.wave_unequal
+     1 x part 1 file, HS clocks: clock 0.375.why_not
+     1 x part 1 file, HS clocks: clock 0.380.admissible
+     1 x part 1 file, HS clocks: clock 0.380.angle_deg
+     1 x part 1 file, HS clocks: clock 0.380.largest_speed_at
+     1 x part 1 file, HS clocks: clock 0.380.lowest_density_at
+     1 x part 1 file, HS clocks: clock 0.380.size0
+     1 x part 1 file, HS clocks: clock 0.380.size1
+     1 x part 1 file, HS clocks: clock 0.380.wave_unequal
+     1 x part 1 file, HS clocks: clock 0.380.why_not
+     2 x part 1 file, HS tests: test random 1 None.lost
+     2 x part 1 file, HS tests: test random 1 None.wrong_level_without_noise
+     2 x part 1 file, HS tests: test random 1 None.wrong_slots
+     2 x part 1 file, HS tests: test random 2 None.lost
+     2 x part 1 file, HS tests: test random 2 None.wrong_level_without_noise
+     2 x part 1 file, HS tests: test random 2 None.wrong_slots
+     2 x part 1 file, HS: set.density_min_tuning_with_noise
+     2 x part 1 file, HS: set.reference_rows_against_tuning_rows
+     2 x part 1 file, HS: set.single_arm_outputs
+     2 x part 1 file, HS: set.speed_tuning_with_noise
+     2 x part 2 file, ACC tests: test hold 1 0.lost
+     2 x part 2 file, ACC tests: test hold 1 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test hold 1 0.slots_in_spread
+     2 x part 2 file, ACC tests: test hold 1 0.spread_with_the_stage
+     2 x part 2 file, ACC tests: test hold 1 0.wrong_decisions
+     2 x part 2 file, ACC tests: test hold 1 1.lost
+     2 x part 2 file, ACC tests: test hold 1 1.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test hold 1 1.slots_in_spread
+     2 x part 2 file, ACC tests: test hold 1 1.spread_with_the_stage
+     2 x part 2 file, ACC tests: test hold 1 1.wrong_decisions
+     2 x part 2 file, ACC tests: test hold 2 0.lost
+     2 x part 2 file, ACC tests: test hold 2 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test hold 2 0.slots_in_spread
+     2 x part 2 file, ACC tests: test hold 2 0.spread_with_the_stage
+     2 x part 2 file, ACC tests: test hold 2 0.wrong_decisions
+     2 x part 2 file, ACC tests: test hold 2 1.lost
+     2 x part 2 file, ACC tests: test hold 2 1.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test hold 2 1.slots_in_spread
+     2 x part 2 file, ACC tests: test hold 2 1.spread_with_the_stage
+     2 x part 2 file, ACC tests: test hold 2 1.wrong_decisions
+     2 x part 2 file, ACC tests: test hold_96 1 1.lost
+     2 x part 2 file, ACC tests: test hold_96 1 1.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test hold_96 1 1.slots_in_spread
+     2 x part 2 file, ACC tests: test hold_96 1 1.spread_with_the_stage
+     2 x part 2 file, ACC tests: test hold_96 1 1.wrong_decisions
+     2 x part 2 file, ACC tests: test hold_96 2 1.lost
+     2 x part 2 file, ACC tests: test hold_96 2 1.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test hold_96 2 1.slots_in_spread
+     2 x part 2 file, ACC tests: test hold_96 2 1.spread_with_the_stage
+     2 x part 2 file, ACC tests: test hold_96 2 1.wrong_decisions
+     2 x part 2 file, ACC tests: test toggle 1 0.lost
+     2 x part 2 file, ACC tests: test toggle 1 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test toggle 1 0.slots_in_spread
+     2 x part 2 file, ACC tests: test toggle 1 0.spread_with_the_stage
+     2 x part 2 file, ACC tests: test toggle 1 0.wrong_decisions
+     2 x part 2 file, ACC tests: test toggle 1 1.lost
+     2 x part 2 file, ACC tests: test toggle 1 1.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test toggle 1 1.slots_in_spread
+     2 x part 2 file, ACC tests: test toggle 1 1.spread_with_the_stage
+     2 x part 2 file, ACC tests: test toggle 1 1.wrong_decisions
+     2 x part 2 file, ACC tests: test toggle 2 0.lost
+     2 x part 2 file, ACC tests: test toggle 2 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test toggle 2 0.slots_in_spread
+     2 x part 2 file, ACC tests: test toggle 2 0.spread_with_the_stage
+     2 x part 2 file, ACC tests: test toggle 2 0.wrong_decisions
+     2 x part 2 file, ACC tests: test toggle 2 1.lost
+     2 x part 2 file, ACC tests: test toggle 2 1.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC tests: test toggle 2 1.slots_in_spread
+     2 x part 2 file, ACC tests: test toggle 2 1.spread_with_the_stage
+     2 x part 2 file, ACC tests: test toggle 2 1.wrong_decisions
+     2 x part 2 file, ACC without noise tests: test hold 0 0.lost
+     2 x part 2 file, ACC without noise tests: test hold 0 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC without noise tests: test hold 0 0.slots_in_spread
+     2 x part 2 file, ACC without noise tests: test hold 0 0.spread_with_the_stage
+     2 x part 2 file, ACC without noise tests: test hold 0 0.wrong_decisions
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.lost
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.slots_in_spread
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.spread_with_the_stage
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.wrong_decisions
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.lost
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.reads_against_ideal_sequence.wrong_level
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.slots_in_spread
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.spread_with_the_stage
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.wrong_decisions
+     6 x part 2 file, ACC without noise: wrong.CARRY
+     2 x part 2 file, ACC: set.loop
+    20 x part 2 file, ACC: wrong.CARRY
+     2 x part 2 file, C0 tests: test x 1 None.wrong_slots
+     2 x part 2 file, C0 tests: test x 2 None.wrong_slots
+     2 x part 2 file, G3 tests: test program_mode_1 1 None.first_slots_after_a_change.wrong_level
+     2 x part 2 file, G3 tests: test program_mode_1 1 None.lost
+     2 x part 2 file, G3 tests: test program_mode_1 1 None.wrong_level_without_noise
+     2 x part 2 file, G3 tests: test program_mode_1 1 None.wrong_slots
+     2 x part 2 file, G3 tests: test program_mode_1 2 None.first_slots_after_a_change.wrong_level
+     2 x part 2 file, G3 tests: test program_mode_1 2 None.lost
+     2 x part 2 file, G3 tests: test program_mode_1 2 None.wrong_level_without_noise
+     2 x part 2 file, G3 tests: test program_mode_1 2 None.wrong_slots
+     2 x part 2 file, G3 tests: test program_mode_2 1 None.first_slots_after_a_change.wrong_level
+     2 x part 2 file, G3 tests: test program_mode_2 1 None.lost
+     2 x part 2 file, G3 tests: test program_mode_2 1 None.wrong_level_without_noise
+     2 x part 2 file, G3 tests: test program_mode_2 1 None.wrong_slots
+     2 x part 2 file, G3 tests: test program_mode_2 2 None.first_slots_after_a_change.wrong_level
+     2 x part 2 file, G3 tests: test program_mode_2 2 None.lost
+     2 x part 2 file, G3 tests: test program_mode_2 2 None.wrong_level_without_noise
+     2 x part 2 file, G3 tests: test program_mode_2 2 None.wrong_slots
+     2 x part 2 file, G3 tests: test random 1 None.lost
+     2 x part 2 file, G3 tests: test random 1 None.wrong_level_without_noise
+     2 x part 2 file, G3 tests: test random 1 None.wrong_slots
+     2 x part 2 file, G3 tests: test random 2 None.lost
+     2 x part 2 file, G3 tests: test random 2 None.wrong_level_without_noise
+     2 x part 2 file, G3 tests: test random 2 None.wrong_slots
+     2 x part 2 file, G3: set.reference_rows_against_tuning_rows
+     2 x part 2 file, G3: set.single_arm_outputs
+     2 x part 2 file, G7 tests: test random 1 None.lost
+     2 x part 2 file, G7 tests: test random 1 None.wrong_level_without_noise
+     2 x part 2 file, G7 tests: test random 1 None.wrong_slots
+     2 x part 2 file, G7 tests: test random 2 None.lost
+     2 x part 2 file, G7 tests: test random 2 None.wrong_level_without_noise
+     2 x part 2 file, G7 tests: test random 2 None.wrong_slots
+     2 x part 2 file, G7: set.reference_rows_against_tuning_rows
+     2 x part 2 file, G7: set.single_arm_outputs
+     1 x part 2 file, HS clocks: clock 0.236.admissible
+     1 x part 2 file, HS clocks: clock 0.236.angle_deg
+     1 x part 2 file, HS clocks: clock 0.236.largest_speed_at
+     1 x part 2 file, HS clocks: clock 0.236.lowest_density_at
+     1 x part 2 file, HS clocks: clock 0.236.size0
+     1 x part 2 file, HS clocks: clock 0.236.size1
+     1 x part 2 file, HS clocks: clock 0.236.wave_unequal
+     1 x part 2 file, HS clocks: clock 0.236.why_not
+     1 x part 2 file, HS clocks: clock 0.260.admissible
+     1 x part 2 file, HS clocks: clock 0.260.angle_deg
+     1 x part 2 file, HS clocks: clock 0.260.largest_speed_at
+     1 x part 2 file, HS clocks: clock 0.260.lowest_density_at
+     1 x part 2 file, HS clocks: clock 0.260.size0
+     1 x part 2 file, HS clocks: clock 0.260.size1
+     1 x part 2 file, HS clocks: clock 0.260.wave_unequal
+     1 x part 2 file, HS clocks: clock 0.260.why_not
+     1 x part 2 file, HS clocks: clock 0.267.admissible
+     1 x part 2 file, HS clocks: clock 0.267.angle_deg
+     1 x part 2 file, HS clocks: clock 0.267.largest_speed_at
+     1 x part 2 file, HS clocks: clock 0.267.lowest_density_at
+     1 x part 2 file, HS clocks: clock 0.267.size0
+     1 x part 2 file, HS clocks: clock 0.267.size1
+     1 x part 2 file, HS clocks: clock 0.267.wave_unequal
+     1 x part 2 file, HS clocks: clock 0.267.why_not
+     1 x part 2 file, HS clocks: clock 0.338.admissible
+     1 x part 2 file, HS clocks: clock 0.338.angle_deg
+     1 x part 2 file, HS clocks: clock 0.338.largest_speed_at
+     1 x part 2 file, HS clocks: clock 0.338.lowest_density_at
+     1 x part 2 file, HS clocks: clock 0.338.size0
+     1 x part 2 file, HS clocks: clock 0.338.size1
+     1 x part 2 file, HS clocks: clock 0.338.wave_unequal
+     1 x part 2 file, HS clocks: clock 0.338.why_not
+     1 x part 2 file, HS clocks: clock 0.375.admissible
+     1 x part 2 file, HS clocks: clock 0.375.angle_deg
+     1 x part 2 file, HS clocks: clock 0.375.largest_speed_at
+     1 x part 2 file, HS clocks: clock 0.375.lowest_density_at
+     1 x part 2 file, HS clocks: clock 0.375.size0
+     1 x part 2 file, HS clocks: clock 0.375.size1
+     1 x part 2 file, HS clocks: clock 0.375.wave_unequal
+     1 x part 2 file, HS clocks: clock 0.375.why_not
+     1 x part 2 file, HS clocks: clock 0.380.admissible
+     1 x part 2 file, HS clocks: clock 0.380.angle_deg
+     1 x part 2 file, HS clocks: clock 0.380.largest_speed_at
+     1 x part 2 file, HS clocks: clock 0.380.lowest_density_at
+     1 x part 2 file, HS clocks: clock 0.380.size0
+     1 x part 2 file, HS clocks: clock 0.380.size1
+     1 x part 2 file, HS clocks: clock 0.380.wave_unequal
+     1 x part 2 file, HS clocks: clock 0.380.why_not
+     2 x part 2 file, HS tests: test random 1 None.lost
+     2 x part 2 file, HS tests: test random 1 None.wrong_level_without_noise
+     2 x part 2 file, HS tests: test random 1 None.wrong_slots
+     2 x part 2 file, HS tests: test random 2 None.lost
+     2 x part 2 file, HS tests: test random 2 None.wrong_level_without_noise
+     2 x part 2 file, HS tests: test random 2 None.wrong_slots
+     2 x part 2 file, HS: set.density_min_tuning_with_noise
+     2 x part 2 file, HS: set.reference_rows_against_tuning_rows
+     2 x part 2 file, HS: set.single_arm_outputs
+     2 x part 2 file, HS: set.speed_tuning_with_noise
+     2 x part 2 file, SER tests: test words 1 0.against_the_bits_held
+     2 x part 2 file, SER tests: test words 1 0.lost
+     2 x part 2 file, SER tests: test words 1 0.slots_in_spread
+     2 x part 2 file, SER tests: test words 1 0.spread_with_the_stage
+     2 x part 2 file, SER tests: test words 1 0.wrong_decisions
+     2 x part 2 file, SER tests: test words 1 1.against_the_bits_held
+     2 x part 2 file, SER tests: test words 1 1.lost
+     2 x part 2 file, SER tests: test words 1 1.slots_in_spread
+     2 x part 2 file, SER tests: test words 1 1.spread_with_the_stage
+     2 x part 2 file, SER tests: test words 1 1.wrong_decisions
+     2 x part 2 file, SER tests: test words 2 0.against_the_bits_held
+     2 x part 2 file, SER tests: test words 2 0.lost
+     2 x part 2 file, SER tests: test words 2 0.slots_in_spread
+     2 x part 2 file, SER tests: test words 2 0.spread_with_the_stage
+     2 x part 2 file, SER tests: test words 2 0.wrong_decisions
+     2 x part 2 file, SER tests: test words 2 1.against_the_bits_held
+     2 x part 2 file, SER tests: test words 2 1.lost
+     2 x part 2 file, SER tests: test words 2 1.slots_in_spread
+     2 x part 2 file, SER tests: test words 2 1.spread_with_the_stage
+     2 x part 2 file, SER tests: test words 2 1.wrong_decisions
+     2 x part 2 file, SER without noise tests: test words 0 0.against_the_bits_held
+     2 x part 2 file, SER without noise tests: test words 0 0.lost
+     2 x part 2 file, SER without noise tests: test words 0 0.slots_in_spread
+     2 x part 2 file, SER without noise tests: test words 0 0.spread_with_the_stage
+     2 x part 2 file, SER without noise tests: test words 0 0.wrong_decisions
+     2 x part 2 file, SER: set.loop
+    10 x tables: .file
+    10 x tables: .frozen_at
+    10 x tables: .g_c
+    10 x tables: .sha256
+
+entries only in the recount:
+     6 x Q1: .rows
+     6 x Q1: .slots_lost
+     6 x Q1: .thresholds[0].reads_above
+     6 x Q1: .thresholds[0].width_least_squares
+     6 x Q1: .thresholds[0].x_star_least_squares
+     6 x Q1: .thresholds[1].reads_above
+     6 x Q1: .thresholds[1].width_least_squares
+     6 x Q1: .thresholds[1].x_star_least_squares
+     6 x Q1: .thresholds[2].reads_above
+     6 x Q1: .thresholds[2].width_least_squares
+     6 x Q1: .thresholds[2].x_star_least_squares
+     6 x Q1: .thresholds[3].reads_above
+     6 x Q1: .thresholds[3].width_least_squares
+     6 x Q1: .thresholds[3].x_star_least_squares
+     6 x Q1: .thresholds[4].reads_above
+     6 x Q1: .thresholds[4].width_least_squares
+     6 x Q1: .thresholds[4].x_star_least_squares
+     6 x Q1: .width_with_n_minus_1
+    36 x Q2: .each_point_as_often_as_planned
+    36 x Q2: .error_rms_in_y
+    36 x Q2: .rows
+    36 x Q2: .slots_lost
+    34 x Q3: .closest_right_decision_in_y
+    34 x Q3: .each_point_as_often_as_planned
+    34 x Q3: .error_rms_in_y
+    34 x Q3: .rows
+    34 x Q3: .slots_lost
+    34 x Q3: .thresholds
+     2 x part 1 file, C0 tests: test x 1 None.mean_shift
+     2 x part 1 file, C0 tests: test x 1 None.slots_without_a_twin
+     2 x part 1 file, C0 tests: test x 2 None.mean_shift
+     2 x part 1 file, C0 tests: test x 2 None.slots_without_a_twin
+     2 x part 1 file, C0: set.density_min_tuning_with_noise
+     2 x part 1 file, C0: set.mean_shift_tuning
+     2 x part 1 file, C0: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 1 file, C0: set.other_read_ends[0].rule_1_1
+     2 x part 1 file, C0: set.other_read_ends[0].thresholds
+     2 x part 1 file, C0: set.other_read_ends[0].wrong_noise_free
+     2 x part 1 file, C0: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 1 file, C0: set.other_read_ends[1].rule_1_1
+     2 x part 1 file, C0: set.other_read_ends[1].thresholds
+     2 x part 1 file, C0: set.other_read_ends[1].wrong_noise_free
+     2 x part 1 file, C0: set.round_2_against_round_3_noise_free
+     2 x part 1 file, C0: set.speed_tuning_with_noise
+     2 x part 1 file, C0: set.spread_by_level_tuning
+     2 x part 1 file, C0: set.wrong_noise_free
+     2 x part 1 file, C0: set.wrong_tuning_with_noise
+     2 x part 1 file, G3 tests: test program_mode_1 1 None.mean_shift
+     2 x part 1 file, G3 tests: test program_mode_1 1 None.slots_without_a_twin
+     2 x part 1 file, G3 tests: test program_mode_1 2 None.mean_shift
+     2 x part 1 file, G3 tests: test program_mode_1 2 None.slots_without_a_twin
+     2 x part 1 file, G3 tests: test program_mode_2 1 None.mean_shift
+     2 x part 1 file, G3 tests: test program_mode_2 1 None.slots_without_a_twin
+     2 x part 1 file, G3 tests: test program_mode_2 2 None.mean_shift
+     2 x part 1 file, G3 tests: test program_mode_2 2 None.slots_without_a_twin
+     2 x part 1 file, G3 tests: test random 1 None.mean_shift
+     2 x part 1 file, G3 tests: test random 1 None.slots_without_a_twin
+     2 x part 1 file, G3 tests: test random 2 None.mean_shift
+     2 x part 1 file, G3 tests: test random 2 None.slots_without_a_twin
+     2 x part 1 file, G3: set.mean_shift_tuning
+     2 x part 1 file, G3: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 1 file, G3: set.other_read_ends[0].rule_1_1
+     2 x part 1 file, G3: set.other_read_ends[0].thresholds
+     2 x part 1 file, G3: set.other_read_ends[0].wrong_noise_free
+     2 x part 1 file, G3: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 1 file, G3: set.other_read_ends[1].rule_1_1
+     2 x part 1 file, G3: set.other_read_ends[1].thresholds
+     2 x part 1 file, G3: set.other_read_ends[1].wrong_noise_free
+     2 x part 1 file, G3: set.spread_by_level_tuning
+     2 x part 1 file, G3: set.wrong_tuning_with_noise
+     2 x part 1 file, G7 tests: test random 1 None.mean_shift
+     2 x part 1 file, G7 tests: test random 1 None.slots_without_a_twin
+     2 x part 1 file, G7 tests: test random 2 None.mean_shift
+     2 x part 1 file, G7 tests: test random 2 None.slots_without_a_twin
+     2 x part 1 file, G7: set.mean_shift_tuning
+     2 x part 1 file, G7: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 1 file, G7: set.other_read_ends[0].rule_1_1
+     2 x part 1 file, G7: set.other_read_ends[0].thresholds
+     2 x part 1 file, G7: set.other_read_ends[0].wrong_noise_free
+     2 x part 1 file, G7: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 1 file, G7: set.other_read_ends[1].rule_1_1
+     2 x part 1 file, G7: set.other_read_ends[1].thresholds
+     2 x part 1 file, G7: set.other_read_ends[1].wrong_noise_free
+     2 x part 1 file, G7: set.spread_by_level_tuning
+     2 x part 1 file, G7: set.wrong_tuning_with_noise
+     1 x part 1 file, HS clocks: clock 0.236.level_bounds
+     1 x part 1 file, HS clocks: clock 0.236.levels_noise_free
+     1 x part 1 file, HS clocks: clock 0.236.mean_shift_tuning
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[0].F
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[0].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[0].theta_deg
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[0].thresholds
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[0].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[1].F
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[1].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[1].theta_deg
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[1].thresholds
+     1 x part 1 file, HS clocks: clock 0.236.other_read_ends[1].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.236.single_arm
+     1 x part 1 file, HS clocks: clock 0.236.spread_by_level_tuning
+     1 x part 1 file, HS clocks: clock 0.260.level_bounds
+     1 x part 1 file, HS clocks: clock 0.260.levels_noise_free
+     1 x part 1 file, HS clocks: clock 0.260.mean_shift_tuning
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[0].F
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[0].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[0].theta_deg
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[0].thresholds
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[0].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[1].F
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[1].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[1].theta_deg
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[1].thresholds
+     1 x part 1 file, HS clocks: clock 0.260.other_read_ends[1].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.260.single_arm
+     1 x part 1 file, HS clocks: clock 0.260.spread_by_level_tuning
+     1 x part 1 file, HS clocks: clock 0.267.level_bounds
+     1 x part 1 file, HS clocks: clock 0.267.levels_noise_free
+     1 x part 1 file, HS clocks: clock 0.267.mean_shift_tuning
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[0].F
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[0].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[0].theta_deg
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[0].thresholds
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[0].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[1].F
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[1].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[1].theta_deg
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[1].thresholds
+     1 x part 1 file, HS clocks: clock 0.267.other_read_ends[1].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.267.single_arm
+     1 x part 1 file, HS clocks: clock 0.267.spread_by_level_tuning
+     1 x part 1 file, HS clocks: clock 0.338.level_bounds
+     1 x part 1 file, HS clocks: clock 0.338.levels_noise_free
+     1 x part 1 file, HS clocks: clock 0.338.mean_shift_tuning
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[0].F
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[0].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[0].theta_deg
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[0].thresholds
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[0].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[1].F
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[1].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[1].theta_deg
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[1].thresholds
+     1 x part 1 file, HS clocks: clock 0.338.other_read_ends[1].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.338.single_arm
+     1 x part 1 file, HS clocks: clock 0.338.spread_by_level_tuning
+     1 x part 1 file, HS clocks: clock 0.375.level_bounds
+     1 x part 1 file, HS clocks: clock 0.375.levels_noise_free
+     1 x part 1 file, HS clocks: clock 0.375.mean_shift_tuning
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[0].F
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[0].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[0].theta_deg
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[0].thresholds
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[0].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[1].F
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[1].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[1].theta_deg
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[1].thresholds
+     1 x part 1 file, HS clocks: clock 0.375.other_read_ends[1].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.375.single_arm
+     1 x part 1 file, HS clocks: clock 0.375.spread_by_level_tuning
+     1 x part 1 file, HS clocks: clock 0.380.level_bounds
+     1 x part 1 file, HS clocks: clock 0.380.levels_noise_free
+     1 x part 1 file, HS clocks: clock 0.380.mean_shift_tuning
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[0].F
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[0].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[0].theta_deg
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[0].thresholds
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[0].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[1].F
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[1].rule_1_1
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[1].theta_deg
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[1].thresholds
+     1 x part 1 file, HS clocks: clock 0.380.other_read_ends[1].wrong_noise_free
+     1 x part 1 file, HS clocks: clock 0.380.single_arm
+     1 x part 1 file, HS clocks: clock 0.380.spread_by_level_tuning
+     2 x part 1 file, HS tests: test random 1 None.mean_shift
+     2 x part 1 file, HS tests: test random 1 None.slots_without_a_twin
+     2 x part 1 file, HS tests: test random 2 None.mean_shift
+     2 x part 1 file, HS tests: test random 2 None.slots_without_a_twin
+     2 x part 1 file, HS: set.mean_shift_tuning
+     2 x part 1 file, HS: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 1 file, HS: set.other_read_ends[0].rule_1_1
+     2 x part 1 file, HS: set.other_read_ends[0].thresholds
+     2 x part 1 file, HS: set.other_read_ends[0].wrong_noise_free
+     2 x part 1 file, HS: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 1 file, HS: set.other_read_ends[1].rule_1_1
+     2 x part 1 file, HS: set.other_read_ends[1].thresholds
+     2 x part 1 file, HS: set.other_read_ends[1].wrong_noise_free
+     2 x part 1 file, HS: set.spread_by_level_tuning
+     2 x part 1 file, HS: set.wrong_tuning_with_noise
+     2 x part 2 file, ACC tests: test hold 1 0.F_min
+     2 x part 2 file, ACC tests: test hold 1 0.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test hold 1 0.levels_seen
+     2 x part 2 file, ACC tests: test hold 1 0.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 1 0.mean_shift
+     2 x part 2 file, ACC tests: test hold 1 0.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test hold 1 0.slots_without_a_twin
+     2 x part 2 file, ACC tests: test hold 1 0.starts_with_a_1
+     2 x part 2 file, ACC tests: test hold 1 0.where_wrong
+     2 x part 2 file, ACC tests: test hold 1 0.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 1 1.F_min
+     2 x part 2 file, ACC tests: test hold 1 1.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test hold 1 1.levels_seen
+     2 x part 2 file, ACC tests: test hold 1 1.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 1 1.mean_shift
+     2 x part 2 file, ACC tests: test hold 1 1.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test hold 1 1.slots_without_a_twin
+     2 x part 2 file, ACC tests: test hold 1 1.starts_with_a_1
+     2 x part 2 file, ACC tests: test hold 1 1.where_wrong
+     2 x part 2 file, ACC tests: test hold 1 1.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 2 0.F_min
+     2 x part 2 file, ACC tests: test hold 2 0.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test hold 2 0.levels_seen
+     2 x part 2 file, ACC tests: test hold 2 0.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 2 0.mean_shift
+     2 x part 2 file, ACC tests: test hold 2 0.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test hold 2 0.slots_without_a_twin
+     2 x part 2 file, ACC tests: test hold 2 0.starts_with_a_1
+     2 x part 2 file, ACC tests: test hold 2 0.where_wrong
+     2 x part 2 file, ACC tests: test hold 2 0.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 2 1.F_min
+     2 x part 2 file, ACC tests: test hold 2 1.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test hold 2 1.levels_seen
+     2 x part 2 file, ACC tests: test hold 2 1.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold 2 1.mean_shift
+     2 x part 2 file, ACC tests: test hold 2 1.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test hold 2 1.slots_without_a_twin
+     2 x part 2 file, ACC tests: test hold 2 1.starts_with_a_1
+     2 x part 2 file, ACC tests: test hold 2 1.where_wrong
+     2 x part 2 file, ACC tests: test hold 2 1.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold_96 1 1.F_min
+     2 x part 2 file, ACC tests: test hold_96 1 1.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test hold_96 1 1.levels_seen
+     2 x part 2 file, ACC tests: test hold_96 1 1.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold_96 1 1.mean_shift
+     2 x part 2 file, ACC tests: test hold_96 1 1.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test hold_96 1 1.slots_without_a_twin
+     2 x part 2 file, ACC tests: test hold_96 1 1.starts_with_a_1
+     2 x part 2 file, ACC tests: test hold_96 1 1.where_wrong
+     2 x part 2 file, ACC tests: test hold_96 1 1.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold_96 2 1.F_min
+     2 x part 2 file, ACC tests: test hold_96 2 1.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test hold_96 2 1.levels_seen
+     2 x part 2 file, ACC tests: test hold_96 2 1.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test hold_96 2 1.mean_shift
+     2 x part 2 file, ACC tests: test hold_96 2 1.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test hold_96 2 1.slots_without_a_twin
+     2 x part 2 file, ACC tests: test hold_96 2 1.starts_with_a_1
+     2 x part 2 file, ACC tests: test hold_96 2 1.where_wrong
+     2 x part 2 file, ACC tests: test hold_96 2 1.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 1 0.F_min
+     2 x part 2 file, ACC tests: test toggle 1 0.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test toggle 1 0.levels_seen
+     2 x part 2 file, ACC tests: test toggle 1 0.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 1 0.mean_shift
+     2 x part 2 file, ACC tests: test toggle 1 0.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test toggle 1 0.slots_without_a_twin
+     2 x part 2 file, ACC tests: test toggle 1 0.starts_with_a_1
+     2 x part 2 file, ACC tests: test toggle 1 0.where_wrong
+     2 x part 2 file, ACC tests: test toggle 1 0.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 1 1.F_min
+     2 x part 2 file, ACC tests: test toggle 1 1.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test toggle 1 1.levels_seen
+     2 x part 2 file, ACC tests: test toggle 1 1.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 1 1.mean_shift
+     2 x part 2 file, ACC tests: test toggle 1 1.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test toggle 1 1.slots_without_a_twin
+     2 x part 2 file, ACC tests: test toggle 1 1.starts_with_a_1
+     2 x part 2 file, ACC tests: test toggle 1 1.where_wrong
+     2 x part 2 file, ACC tests: test toggle 1 1.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 2 0.F_min
+     2 x part 2 file, ACC tests: test toggle 2 0.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test toggle 2 0.levels_seen
+     2 x part 2 file, ACC tests: test toggle 2 0.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 2 0.mean_shift
+     2 x part 2 file, ACC tests: test toggle 2 0.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test toggle 2 0.slots_without_a_twin
+     2 x part 2 file, ACC tests: test toggle 2 0.starts_with_a_1
+     2 x part 2 file, ACC tests: test toggle 2 0.where_wrong
+     2 x part 2 file, ACC tests: test toggle 2 0.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 2 1.F_min
+     2 x part 2 file, ACC tests: test toggle 2 1.last_slot_decided_not_written
+     2 x part 2 file, ACC tests: test toggle 2 1.levels_seen
+     2 x part 2 file, ACC tests: test toggle 2 1.lowest_right_without_the_stage_number
+     2 x part 2 file, ACC tests: test toggle 2 1.mean_shift
+     2 x part 2 file, ACC tests: test toggle 2 1.register_differs_from_ideal
+     2 x part 2 file, ACC tests: test toggle 2 1.slots_without_a_twin
+     2 x part 2 file, ACC tests: test toggle 2 1.starts_with_a_1
+     2 x part 2 file, ACC tests: test toggle 2 1.where_wrong
+     2 x part 2 file, ACC tests: test toggle 2 1.wrong_level_without_the_stage_number
+     2 x part 2 file, ACC without noise tests: test hold 0 0.F_min
+     2 x part 2 file, ACC without noise tests: test hold 0 0.last_slot_decided_not_written
+     2 x part 2 file, ACC without noise tests: test hold 0 0.levels_seen
+     2 x part 2 file, ACC without noise tests: test hold 0 0.mean_shift
+     2 x part 2 file, ACC without noise tests: test hold 0 0.register_differs_from_ideal
+     2 x part 2 file, ACC without noise tests: test hold 0 0.slots_without_a_twin
+     2 x part 2 file, ACC without noise tests: test hold 0 0.starts_with_a_1
+     2 x part 2 file, ACC without noise tests: test hold 0 0.where_wrong
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.F_min
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.last_slot_decided_not_written
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.levels_seen
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.mean_shift
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.register_differs_from_ideal
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.slots_without_a_twin
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.starts_with_a_1
+     2 x part 2 file, ACC without noise tests: test hold_96 0 0.where_wrong
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.F_min
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.last_slot_decided_not_written
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.levels_seen
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.mean_shift
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.register_differs_from_ideal
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.slots_without_a_twin
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.starts_with_a_1
+     2 x part 2 file, ACC without noise tests: test toggle 0 0.where_wrong
+     2 x part 2 file, ACC: set.mean_shift_tuning
+     2 x part 2 file, ACC: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 2 file, ACC: set.other_read_ends[0].rule_1_1
+     2 x part 2 file, ACC: set.other_read_ends[0].thresholds
+     2 x part 2 file, ACC: set.other_read_ends[0].wrong_noise_free
+     2 x part 2 file, ACC: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 2 file, ACC: set.other_read_ends[1].rule_1_1
+     2 x part 2 file, ACC: set.other_read_ends[1].thresholds
+     2 x part 2 file, ACC: set.other_read_ends[1].wrong_noise_free
+     2 x part 2 file, ACC: set.spread_by_level_tuning
+     2 x part 2 file, ACC: set.wrong_noise_free
+     2 x part 2 file, ACC: set.wrong_tuning_with_noise
+     2 x part 2 file, C0 tests: test x 1 None.mean_shift
+     2 x part 2 file, C0 tests: test x 1 None.slots_without_a_twin
+     2 x part 2 file, C0 tests: test x 2 None.mean_shift
+     2 x part 2 file, C0 tests: test x 2 None.slots_without_a_twin
+     2 x part 2 file, C0: set.density_min_tuning_with_noise
+     2 x part 2 file, C0: set.mean_shift_tuning
+     2 x part 2 file, C0: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 2 file, C0: set.other_read_ends[0].rule_1_1
+     2 x part 2 file, C0: set.other_read_ends[0].thresholds
+     2 x part 2 file, C0: set.other_read_ends[0].wrong_noise_free
+     2 x part 2 file, C0: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 2 file, C0: set.other_read_ends[1].rule_1_1
+     2 x part 2 file, C0: set.other_read_ends[1].thresholds
+     2 x part 2 file, C0: set.other_read_ends[1].wrong_noise_free
+     2 x part 2 file, C0: set.round_2_against_round_3_noise_free
+     2 x part 2 file, C0: set.speed_tuning_with_noise
+     2 x part 2 file, C0: set.spread_by_level_tuning
+     2 x part 2 file, C0: set.wrong_noise_free
+     2 x part 2 file, C0: set.wrong_tuning_with_noise
+     2 x part 2 file, G3 tests: test program_mode_1 1 None.mean_shift
+     2 x part 2 file, G3 tests: test program_mode_1 1 None.slots_without_a_twin
+     2 x part 2 file, G3 tests: test program_mode_1 2 None.mean_shift
+     2 x part 2 file, G3 tests: test program_mode_1 2 None.slots_without_a_twin
+     2 x part 2 file, G3 tests: test program_mode_2 1 None.mean_shift
+     2 x part 2 file, G3 tests: test program_mode_2 1 None.slots_without_a_twin
+     2 x part 2 file, G3 tests: test program_mode_2 2 None.mean_shift
+     2 x part 2 file, G3 tests: test program_mode_2 2 None.slots_without_a_twin
+     2 x part 2 file, G3 tests: test random 1 None.mean_shift
+     2 x part 2 file, G3 tests: test random 1 None.slots_without_a_twin
+     2 x part 2 file, G3 tests: test random 2 None.mean_shift
+     2 x part 2 file, G3 tests: test random 2 None.slots_without_a_twin
+     2 x part 2 file, G3: set.mean_shift_tuning
+     2 x part 2 file, G3: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 2 file, G3: set.other_read_ends[0].rule_1_1
+     2 x part 2 file, G3: set.other_read_ends[0].thresholds
+     2 x part 2 file, G3: set.other_read_ends[0].wrong_noise_free
+     2 x part 2 file, G3: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 2 file, G3: set.other_read_ends[1].rule_1_1
+     2 x part 2 file, G3: set.other_read_ends[1].thresholds
+     2 x part 2 file, G3: set.other_read_ends[1].wrong_noise_free
+     2 x part 2 file, G3: set.spread_by_level_tuning
+     2 x part 2 file, G3: set.wrong_tuning_with_noise
+     2 x part 2 file, G7 tests: test random 1 None.mean_shift
+     2 x part 2 file, G7 tests: test random 1 None.slots_without_a_twin
+     2 x part 2 file, G7 tests: test random 2 None.mean_shift
+     2 x part 2 file, G7 tests: test random 2 None.slots_without_a_twin
+     2 x part 2 file, G7: set.mean_shift_tuning
+     2 x part 2 file, G7: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 2 file, G7: set.other_read_ends[0].rule_1_1
+     2 x part 2 file, G7: set.other_read_ends[0].thresholds
+     2 x part 2 file, G7: set.other_read_ends[0].wrong_noise_free
+     2 x part 2 file, G7: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 2 file, G7: set.other_read_ends[1].rule_1_1
+     2 x part 2 file, G7: set.other_read_ends[1].thresholds
+     2 x part 2 file, G7: set.other_read_ends[1].wrong_noise_free
+     2 x part 2 file, G7: set.spread_by_level_tuning
+     2 x part 2 file, G7: set.wrong_tuning_with_noise
+     1 x part 2 file, HS clocks: clock 0.236.level_bounds
+     1 x part 2 file, HS clocks: clock 0.236.levels_noise_free
+     1 x part 2 file, HS clocks: clock 0.236.mean_shift_tuning
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[0].F
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[0].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[0].theta_deg
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[0].thresholds
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[0].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[1].F
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[1].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[1].theta_deg
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[1].thresholds
+     1 x part 2 file, HS clocks: clock 0.236.other_read_ends[1].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.236.single_arm
+     1 x part 2 file, HS clocks: clock 0.236.spread_by_level_tuning
+     1 x part 2 file, HS clocks: clock 0.260.level_bounds
+     1 x part 2 file, HS clocks: clock 0.260.levels_noise_free
+     1 x part 2 file, HS clocks: clock 0.260.mean_shift_tuning
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[0].F
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[0].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[0].theta_deg
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[0].thresholds
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[0].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[1].F
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[1].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[1].theta_deg
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[1].thresholds
+     1 x part 2 file, HS clocks: clock 0.260.other_read_ends[1].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.260.single_arm
+     1 x part 2 file, HS clocks: clock 0.260.spread_by_level_tuning
+     1 x part 2 file, HS clocks: clock 0.267.level_bounds
+     1 x part 2 file, HS clocks: clock 0.267.levels_noise_free
+     1 x part 2 file, HS clocks: clock 0.267.mean_shift_tuning
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[0].F
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[0].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[0].theta_deg
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[0].thresholds
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[0].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[1].F
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[1].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[1].theta_deg
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[1].thresholds
+     1 x part 2 file, HS clocks: clock 0.267.other_read_ends[1].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.267.single_arm
+     1 x part 2 file, HS clocks: clock 0.267.spread_by_level_tuning
+     1 x part 2 file, HS clocks: clock 0.338.level_bounds
+     1 x part 2 file, HS clocks: clock 0.338.levels_noise_free
+     1 x part 2 file, HS clocks: clock 0.338.mean_shift_tuning
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[0].F
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[0].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[0].theta_deg
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[0].thresholds
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[0].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[1].F
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[1].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[1].theta_deg
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[1].thresholds
+     1 x part 2 file, HS clocks: clock 0.338.other_read_ends[1].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.338.single_arm
+     1 x part 2 file, HS clocks: clock 0.338.spread_by_level_tuning
+     1 x part 2 file, HS clocks: clock 0.375.level_bounds
+     1 x part 2 file, HS clocks: clock 0.375.levels_noise_free
+     1 x part 2 file, HS clocks: clock 0.375.mean_shift_tuning
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[0].F
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[0].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[0].theta_deg
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[0].thresholds
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[0].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[1].F
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[1].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[1].theta_deg
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[1].thresholds
+     1 x part 2 file, HS clocks: clock 0.375.other_read_ends[1].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.375.single_arm
+     1 x part 2 file, HS clocks: clock 0.375.spread_by_level_tuning
+     1 x part 2 file, HS clocks: clock 0.380.level_bounds
+     1 x part 2 file, HS clocks: clock 0.380.levels_noise_free
+     1 x part 2 file, HS clocks: clock 0.380.mean_shift_tuning
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[0].F
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[0].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[0].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[0].theta_deg
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[0].thresholds
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[0].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[1].F
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[1].occurred_levels_inside_bounds
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[1].rule_1_1
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[1].theta_deg
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[1].thresholds
+     1 x part 2 file, HS clocks: clock 0.380.other_read_ends[1].wrong_noise_free
+     1 x part 2 file, HS clocks: clock 0.380.single_arm
+     1 x part 2 file, HS clocks: clock 0.380.spread_by_level_tuning
+     2 x part 2 file, HS tests: test random 1 None.mean_shift
+     2 x part 2 file, HS tests: test random 1 None.slots_without_a_twin
+     2 x part 2 file, HS tests: test random 2 None.mean_shift
+     2 x part 2 file, HS tests: test random 2 None.slots_without_a_twin
+     2 x part 2 file, HS: set.mean_shift_tuning
+     2 x part 2 file, HS: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 2 file, HS: set.other_read_ends[0].rule_1_1
+     2 x part 2 file, HS: set.other_read_ends[0].thresholds
+     2 x part 2 file, HS: set.other_read_ends[0].wrong_noise_free
+     2 x part 2 file, HS: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 2 file, HS: set.other_read_ends[1].rule_1_1
+     2 x part 2 file, HS: set.other_read_ends[1].thresholds
+     2 x part 2 file, HS: set.other_read_ends[1].wrong_noise_free
+     2 x part 2 file, HS: set.spread_by_level_tuning
+     2 x part 2 file, HS: set.wrong_tuning_with_noise
+     2 x part 2 file, SER tests: test words 1 0.F_min
+     2 x part 2 file, SER tests: test words 1 0.levels_seen
+     2 x part 2 file, SER tests: test words 1 0.lowest_right_without_the_stage_number
+     2 x part 2 file, SER tests: test words 1 0.mean_shift
+     2 x part 2 file, SER tests: test words 1 0.slot_0_level_wrong
+     2 x part 2 file, SER tests: test words 1 0.slots_without_a_twin
+     2 x part 2 file, SER tests: test words 1 0.where_wrong
+     2 x part 2 file, SER tests: test words 1 0.wrong_carries_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 1 0.wrong_carries_written
+     2 x part 2 file, SER tests: test words 1 0.wrong_level_without_the_stage_number
+     2 x part 2 file, SER tests: test words 1 0.wrong_sum_bits_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 1 0.wrong_words_against_the_bits_held
+     2 x part 2 file, SER tests: test words 1 1.F_min
+     2 x part 2 file, SER tests: test words 1 1.levels_seen
+     2 x part 2 file, SER tests: test words 1 1.lowest_right_without_the_stage_number
+     2 x part 2 file, SER tests: test words 1 1.mean_shift
+     2 x part 2 file, SER tests: test words 1 1.slot_0_level_wrong
+     2 x part 2 file, SER tests: test words 1 1.slots_without_a_twin
+     2 x part 2 file, SER tests: test words 1 1.where_wrong
+     2 x part 2 file, SER tests: test words 1 1.wrong_carries_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 1 1.wrong_carries_written
+     2 x part 2 file, SER tests: test words 1 1.wrong_level_without_the_stage_number
+     2 x part 2 file, SER tests: test words 1 1.wrong_sum_bits_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 1 1.wrong_words_against_the_bits_held
+     2 x part 2 file, SER tests: test words 2 0.F_min
+     2 x part 2 file, SER tests: test words 2 0.levels_seen
+     2 x part 2 file, SER tests: test words 2 0.lowest_right_without_the_stage_number
+     2 x part 2 file, SER tests: test words 2 0.mean_shift
+     2 x part 2 file, SER tests: test words 2 0.slot_0_level_wrong
+     2 x part 2 file, SER tests: test words 2 0.slots_without_a_twin
+     2 x part 2 file, SER tests: test words 2 0.where_wrong
+     2 x part 2 file, SER tests: test words 2 0.wrong_carries_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 2 0.wrong_carries_written
+     2 x part 2 file, SER tests: test words 2 0.wrong_level_without_the_stage_number
+     2 x part 2 file, SER tests: test words 2 0.wrong_sum_bits_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 2 0.wrong_words_against_the_bits_held
+     2 x part 2 file, SER tests: test words 2 1.F_min
+     2 x part 2 file, SER tests: test words 2 1.levels_seen
+     2 x part 2 file, SER tests: test words 2 1.lowest_right_without_the_stage_number
+     2 x part 2 file, SER tests: test words 2 1.mean_shift
+     2 x part 2 file, SER tests: test words 2 1.slot_0_level_wrong
+     2 x part 2 file, SER tests: test words 2 1.slots_without_a_twin
+     2 x part 2 file, SER tests: test words 2 1.where_wrong
+     2 x part 2 file, SER tests: test words 2 1.wrong_carries_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 2 1.wrong_carries_written
+     2 x part 2 file, SER tests: test words 2 1.wrong_level_without_the_stage_number
+     2 x part 2 file, SER tests: test words 2 1.wrong_sum_bits_against_the_exact_sum
+     2 x part 2 file, SER tests: test words 2 1.wrong_words_against_the_bits_held
+     2 x part 2 file, SER without noise tests: test words 0 0.F_min
+     2 x part 2 file, SER without noise tests: test words 0 0.levels_seen
+     2 x part 2 file, SER without noise tests: test words 0 0.mean_shift
+     2 x part 2 file, SER without noise tests: test words 0 0.slot_0_level_wrong
+     2 x part 2 file, SER without noise tests: test words 0 0.slots_without_a_twin
+     2 x part 2 file, SER without noise tests: test words 0 0.where_wrong
+     2 x part 2 file, SER without noise tests: test words 0 0.wrong_carries_against_the_exact_sum
+     2 x part 2 file, SER without noise tests: test words 0 0.wrong_carries_written
+     2 x part 2 file, SER without noise tests: test words 0 0.wrong_sum_bits_against_the_exact_sum
+     2 x part 2 file, SER without noise tests: test words 0 0.wrong_words_against_the_bits_held
+     2 x part 2 file, SER: set.mean_shift_tuning
+     2 x part 2 file, SER: set.other_read_ends[0].occurred_levels_inside_bounds
+     2 x part 2 file, SER: set.other_read_ends[0].rule_1_1
+     2 x part 2 file, SER: set.other_read_ends[0].thresholds
+     2 x part 2 file, SER: set.other_read_ends[0].wrong_noise_free
+     2 x part 2 file, SER: set.other_read_ends[1].occurred_levels_inside_bounds
+     2 x part 2 file, SER: set.other_read_ends[1].rule_1_1
+     2 x part 2 file, SER: set.other_read_ends[1].thresholds
+     2 x part 2 file, SER: set.other_read_ends[1].wrong_noise_free
+     2 x part 2 file, SER: set.spread_by_level_tuning
+     2 x part 2 file, SER: set.wrong_noise_free
+     2 x part 2 file, SER: set.wrong_tuning_with_noise
+
+Part VI's read, as the driver's file gives it:
+   C0-85 {"read_end": 38.864, "margin": {"SUM": 0.30489498948540517, "CARRY": 0.30484136276146917, "OR": 0.3055693966985848}, "F_tuning": {"SUM": 37.225478127540875, "CARRY": 38.82253426537665, "OR": 38.91525174378573}, "F": {"SUM": 36.47706756587915, "CARRY": 34.14908643055734, "OR": 34.23064260002767}, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F_scale_2": {"SUM": 17.484770529932735, "CARRY": 17.371965139003503, "OR": 17.41345353828441}, "wrong_scale_2": {"SUM": 0, "CARRY": 0, "OR": 0}, "source": "model2\\second\\result_second.json"}
+   C0-85 {"margin": {"SUM": 0.3054183681733817, "CARRY": 0.30543362115700845, "OR": 0.30587932235636384}, "F_tuning": {"SUM": 34.009002512425944, "CARRY": 39.51545335562578, "OR": 39.573115917091535}, "F": {"SUM": 35.861273511453525, "CARRY": 37.019534199853, "OR": 37.073554614272176}, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F_scale_2": {"SUM": 17.521368124916116, "CARRY": 17.84276900500243, "OR": 17.86880590138347}, "wrong_scale_2": {"SUM": 0, "CARRY": 0, "OR": 0}, "source": "Part VI's rules worked out again by tc1.py on the same rows"}
+   C0-40 {"read_end": 38.864, "margin": {"SUM": 0.2083516421280843, "CARRY": 0.20822389942210212, "OR": 0.2087473393665557}, "F_tuning": {"SUM": 24.644197674212684, "CARRY": 26.04428876295525, "OR": 26.109759734833357}, "F": {"SUM": 24.402432636808612, "CARRY": 23.547416724740472, "OR": 23.606610979274326}, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F_scale_2": {"SUM": 12.456063529866258, "CARRY": 11.488035034984868, "OR": 11.516914027440981}, "wrong_scale_2": {"SUM": 0, "CARRY": 0, "OR": 0}, "source": "model2\\second\\result_second.json"}
+   C0-40 {"margin": {"SUM": 0.20882828760391936, "CARRY": 0.2087152669013534, "OR": 0.2090947993990018}, "F_tuning": {"SUM": 24.220444999839447, "CARRY": 23.07825015587264, "OR": 23.120216160818284}, "F": {"SUM": 24.339059122588388, "CARRY": 24.047534392856416, "OR": 24.091262965882752}, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F_scale_2": {"SUM": 12.65889787750481, "CARRY": 12.410875805505203, "OR": 12.433444018949281}, "wrong_scale_2": {"SUM": 0, "CARRY": 0, "OR": 0}, "source": "Part VI's rules worked out again by tc1.py on the same rows"}

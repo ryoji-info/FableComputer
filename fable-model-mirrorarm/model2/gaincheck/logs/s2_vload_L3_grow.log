@@ -1,0 +1,14 @@
+﻿2026-12-24 19:59:46 grow name=L3 per=90 | cell 88.8 9.8 82.6 174.9 188.1 79.5 -0.078 0.126 0 0.376 311 0 0
+   period  10: x0.95 output 8.51e-17 at  -97 deg, speed 0.315, density 0.577   x1 output 6.03e-17 at  139 deg, speed 0.342, density 0.531   x1.05 output 1.24e-16 at   -4 deg, speed 0.369, density 0.462
+   period  20: x0.95 output 1.99e-17 at -179 deg, speed 0.317, density 0.575   x1 output 3.70e-16 at  -10 deg, speed 0.342, density 0.525   x1.05 output 1.80e-16 at  169 deg, speed 0.375, density 0.455
+   period  30: x0.95 output 5.04e-04 at   35 deg, speed 0.318, density 0.575   x1 output 1.32e-03 at   -1 deg, speed 0.343, density 0.525   x1.05 output 2.45e-03 at  -16 deg, speed 0.380, density 0.455
+   period  40: x0.95 output 2.35e-08 at -116 deg, speed 0.317, density 0.575   x1 output 4.99e-05 at   -0 deg, speed 0.343, density 0.525   x1.05 output 1.31e-03 at  -16 deg, speed 0.377, density 0.455
+   period  50: x0.95 output 1.34e-12 at -173 deg, speed 0.317, density 0.575   x1 output 1.88e-06 at   -0 deg, speed 0.342, density 0.525   x1.05 output 6.91e-04 at  -16 deg, speed 0.376, density 0.455
+   period  60: x0.95 output 3.50e-16 at   25 deg, speed 0.317, density 0.575   x1 output 7.09e-08 at   -0 deg, speed 0.342, density 0.525   x1.05 output 3.64e-04 at  -16 deg, speed 0.376, density 0.455
+   period  70: x0.95 output 3.86e-17 at -157 deg, speed 0.317, density 0.575   x1 output 2.67e-09 at   -0 deg, speed 0.342, density 0.525   x1.05 output 1.92e-04 at  -16 deg, speed 0.376, density 0.455
+   period  80: x0.95 output 4.89e-17 at -126 deg, speed 0.317, density 0.575   x1 output 1.01e-10 at   -0 deg, speed 0.342, density 0.525   x1.05 output 1.01e-04 at  -16 deg, speed 0.376, density 0.455
+   period  90: x0.95 output 3.45e-17 at -163 deg, speed 0.317, density 0.575   x1 output 3.79e-12 at   -0 deg, speed 0.342, density 0.525   x1.05 output 5.32e-05 at  -16 deg, speed 0.376, density 0.455
+   x0.95: growth between periods 36 and 46: -0.9346 per ps; end: output 0.0000, speed 0.317
+   x1: growth between periods 36 and 46: -0.3279 per ps; end: output 0.0000, speed 0.342
+   x1.05: growth between periods 36 and 46: -0.0635 per ps; end: output 0.0001, speed 0.376
+56 s

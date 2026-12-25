@@ -1,0 +1,32 @@
+﻿400 steps per half period, run to t = 157.67 in 34 s; largest speed 0.2813, lowest density 0.5958
+   ended at t = 160.986: lost True (161.01677784515866)
+   t 159.935  lowest density 0.7558 at 0.0 nm; largest speed 0.09963 (0.23227 of the ceiling) at 32.5 nm; h at the source 0.756 0.763 0.771 0.780 0.791 0.809; u -0.080 -0.079 -0.079 -0.081 -0.084 -0.088
+   t 160.016  lowest density 0.7422 at 0.0 nm; largest speed 0.17502 (0.40801 of the ceiling) at 0.0 nm; h at the source 0.742 0.761 0.777 0.791 0.802 0.817; u -0.175 -0.168 -0.159 -0.149 -0.139 -0.130
+   t 160.097  lowest density 0.7295 at 0.0 nm; largest speed 0.18963 (0.44208 of the ceiling) at 14.4 nm; h at the source 0.729 0.733 0.737 0.743 0.753 0.772; u -0.186 -0.185 -0.187 -0.189 -0.190 -0.187
+   t 160.178  lowest density 0.7179 at 0.0 nm; largest speed 0.23994 (0.55935 of the ceiling) at 0.0 nm; h at the source 0.718 0.729 0.738 0.746 0.755 0.768; u -0.240 -0.234 -0.224 -0.214 -0.204 -0.196
+   t 160.259  lowest density 0.7075 at 0.0 nm; largest speed 0.24156 (0.56312 of the ceiling) at 14.4 nm; h at the source 0.708 0.717 0.725 0.733 0.745 0.766; u -0.233 -0.231 -0.233 -0.238 -0.242 -0.240
+   t 160.340  lowest density 0.6987 at 0.0 nm; largest speed 0.29849 (0.69585 of the ceiling) at 0.0 nm; h at the source 0.699 0.716 0.734 0.751 0.771 0.795; u -0.298 -0.290 -0.280 -0.270 -0.260 -0.251
+   t 160.420  lowest density 0.6914 at 0.0 nm; largest speed 0.31996 (0.74590 of the ceiling) at 0.0 nm; h at the source 0.691 0.700 0.710 0.723 0.740 0.757; u -0.320 -0.315 -0.309 -0.302 -0.294 -0.285
+   t 160.501  lowest density 0.6859 at 0.0 nm; largest speed 0.33628 (0.78394 of the ceiling) at 0.0 nm; h at the source 0.686 0.698 0.709 0.720 0.732 0.739; u -0.336 -0.330 -0.325 -0.319 -0.313 -0.308
+   t 160.582  lowest density 0.6821 at 0.0 nm; largest speed 0.33419 (0.77907 of the ceiling) at 0.0 nm; h at the source 0.682 0.685 0.692 0.702 0.712 0.717; u -0.334 -0.332 -0.327 -0.320 -0.314 -0.311
+   t 160.663  lowest density 0.6802 at 0.0 nm; largest speed 0.34022 (0.79312 of the ceiling) at 0.0 nm; h at the source 0.680 0.695 0.705 0.715 0.721 0.725; u -0.340 -0.334 -0.332 -0.331 -0.331 -0.330
+   t 160.744  lowest density 0.6802 at 0.0 nm; largest speed 0.36624 (0.85378 of the ceiling) at 0.0 nm; h at the source 0.680 0.707 0.724 0.738 0.738 0.732; u -0.366 -0.353 -0.345 -0.340 -0.341 -0.343
+   t 160.825  lowest density 0.6509 at 3.6 nm; largest speed 0.38993 (0.90902 of the ceiling) at 0.0 nm; h at the source 0.682 0.651 0.702 0.709 0.706 0.701; u -0.390 -0.385 -0.354 -0.344 -0.339 -0.337
+   t 160.906  lowest density 0.5328 at 3.6 nm; largest speed 0.41265 (0.96197 of the ceiling) at 3.6 nm; h at the source 0.686 0.533 0.699 0.654 0.668 0.679; u -0.378 -0.413 -0.337 -0.356 -0.347 -0.338
+   t 160.986  lowest density 0.3177 at 3.6 nm; largest speed 0.42787 (0.99746 of the ceiling) at 3.6 nm; h at the source 0.691 0.318 0.941 0.725 0.675 0.666; u -0.383 -0.428 -0.177 -0.296 -0.333 -0.343
+800 steps per half period, run to t = 157.67 in 65 s; largest speed 0.2821, lowest density 0.5946
+   ended at t = 165.676: lost False (None)
+   t 164.625  lowest density 0.6821 at 0.0 nm; largest speed 0.29804 (0.69480 of the ceiling) at 0.0 nm; h at the source 0.682 0.685 0.686 0.687 0.692 0.701; u -0.298 -0.297 -0.295 -0.294 -0.291 -0.286
+   t 164.706  lowest density 0.6802 at 0.0 nm; largest speed 0.30361 (0.70779 of the ceiling) at 25.3 nm; h at the source 0.680 0.687 0.692 0.699 0.710 0.722; u -0.300 -0.298 -0.300 -0.301 -0.301 -0.300
+   t 164.787  lowest density 0.6802 at 0.0 nm; largest speed 0.34027 (0.79325 of the ceiling) at 0.0 nm; h at the source 0.680 0.699 0.712 0.724 0.730 0.730; u -0.340 -0.331 -0.323 -0.315 -0.312 -0.310
+   t 164.868  lowest density 0.6821 at 0.0 nm; largest speed 0.33730 (0.78633 of the ceiling) at 3.6 nm; h at the source 0.682 0.682 0.688 0.699 0.714 0.727; u -0.337 -0.337 -0.334 -0.328 -0.321 -0.316
+   t 164.948  lowest density 0.6859 at 0.0 nm; largest speed 0.34639 (0.80752 of the ceiling) at 0.0 nm; h at the source 0.686 0.697 0.702 0.704 0.707 0.714; u -0.346 -0.341 -0.338 -0.337 -0.334 -0.327
+   t 165.029  lowest density 0.6839 at 3.6 nm; largest speed 0.33404 (0.77872 of the ceiling) at 3.6 nm; h at the source 0.691 0.684 0.685 0.691 0.694 0.697; u -0.329 -0.334 -0.334 -0.330 -0.329 -0.328
+   t 165.110  lowest density 0.6811 at 18.1 nm; largest speed 0.32521 (0.75815 of the ceiling) at 10.8 nm; h at the source 0.699 0.698 0.693 0.687 0.684 0.681; u -0.321 -0.321 -0.323 -0.325 -0.325 -0.322
+   t 165.191  lowest density 0.6793 at 21.7 nm; largest speed 0.31632 (0.73740 of the ceiling) at 21.7 nm; h at the source 0.708 0.701 0.695 0.692 0.687 0.680; u -0.286 -0.291 -0.298 -0.302 -0.307 -0.314
+   t 165.272  lowest density 0.6671 at 46.9 nm; largest speed 0.30852 (0.71922 of the ceiling) at 32.5 nm; h at the source 0.718 0.717 0.719 0.717 0.712 0.710; u -0.277 -0.278 -0.277 -0.281 -0.285 -0.289
+   t 165.353  lowest density 0.6634 at 68.6 nm; largest speed 0.29885 (0.69669 of the ceiling) at 46.9 nm; h at the source 0.729 0.722 0.714 0.708 0.704 0.702; u -0.263 -0.266 -0.267 -0.266 -0.263 -0.261
+   t 165.434  lowest density 0.6262 at 68.6 nm; largest speed 0.27786 (0.64775 of the ceiling) at 57.8 nm; h at the source 0.742 0.741 0.737 0.730 0.722 0.719; u -0.216 -0.218 -0.225 -0.233 -0.241 -0.248
+   t 165.514  lowest density 0.6088 at 75.8 nm; largest speed 0.25132 (0.58588 of the ceiling) at 75.8 nm; h at the source 0.756 0.748 0.742 0.737 0.735 0.735; u -0.204 -0.207 -0.208 -0.207 -0.205 -0.201
+   t 165.595  lowest density 0.5789 at 111.9 nm; largest speed 0.22707 (0.52935 of the ceiling) at 93.9 nm; h at the source 0.770 0.759 0.748 0.736 0.726 0.716; u -0.145 -0.148 -0.153 -0.158 -0.163 -0.167
+   t 165.676  lowest density 0.5327 at 111.9 nm; largest speed 0.17448 (0.40675 of the ceiling) at 108.3 nm; h at the source 0.785 0.778 0.770 0.762 0.754 0.746; u -0.097 -0.100 -0.102 -0.105 -0.108 -0.112

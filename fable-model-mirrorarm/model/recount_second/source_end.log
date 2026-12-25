@@ -1,0 +1,37 @@
+﻿8 rows, 57344 steps
+QB0p   x 2 pair 25 arm A: failed at 30.0963.  Its last steps (first state: start of the step, second state: middle)
+      step  state    h at the face      u     X (root of it)   argument of acos     den        h and q that come out        first two cells after the step
+     26067  start      0.5655      1.745      1.3008        -0.2478      -0.0273      0.8419    0.7875   
+     26067  middle     0.4270      1.793      1.2984        -0.4180      -0.0226      0.8418    0.7954     0.7414   1.6368
+     26068  start      0.2937      1.887      1.3570        -0.6078      -0.0175      0.8417    0.5306   
+     26068  middle     0.1981      2.062      1.5475        -0.7636      -0.0130      0.8416    0.5512     0.5617   1.4528
+     26069  start      0.1162      2.414      2.0370        -0.8929      -0.0084      0.8415    0.2331   
+     26069  middle     0.0190      9.793     32.0248        -0.9989      -0.0008      0.8414    0.8794     0.6551   1.2550
+     26070  start      0.3551      1.871      1.3632        -0.5321      -0.0195      0.8413   -0.4699   
+     26070  middle    -0.0426    -12.691     53.7151         1.0015          nan         nan       nan        nan   1.2167
+QB0    x 2 pair 63 arm B: failed at 34.5028.  Its last steps (first state: start of the step, second state: middle)
+      step  state    h at the face      u     X (root of it)   argument of acos     den        h and q that come out        first two cells after the step
+     29884  start      0.3664      0.186      0.2128         0.4206      -0.1683      0.7752    0.0348   
+     29884  middle     0.3530      0.209      0.2102         0.4577      -0.1570      0.7751    0.0319     0.4253   0.6006
+     29885  start      0.3377      0.235      0.2076         0.4913      -0.1443      0.7750    0.0256   
+     29885  middle     0.3181      0.268      0.2048         0.5201      -0.1286      0.7749    0.0107     0.3926   0.6012
+     29886  start      0.2883      0.314      0.2010         0.5322      -0.1072      0.7748   -0.0246   
+     29886  middle     0.2490      0.388      0.2016         0.4883      -0.0806      0.7747   -0.1006     0.3078   0.6060
+     29887  start      0.1587      0.698      0.2758        -0.0826      -0.0339      0.7746   -0.4787   
+     29887  middle    -0.0370     -5.854     11.4536         1.0062          nan         nan       nan        nan   0.6163
+QB0    x 2 pair  6 arm B: failed at 66.1033.  Its last steps (first state: start of the step, second state: middle)
+      step  state    h at the face      u     X (root of it)   argument of acos     den        h and q that come out        first two cells after the step
+     57257  start      0.4568      0.258      0.2619         0.5451      -0.1838      0.8973    0.1090   
+     57257  middle     0.4451      0.293      0.2632         0.5861      -0.1684      0.8972    0.1054     0.5061   0.6562
+     57258  start      0.4310      0.329      0.2648         0.6178      -0.1516      0.8972    0.0998   
+     57258  middle     0.4114      0.369      0.2658         0.6355      -0.1328      0.8971    0.0778     0.4729   0.6642
+     57259  start      0.3772      0.421      0.2649         0.6265      -0.1084      0.8970    0.0302   
+     57259  middle     0.3310      0.497      0.2687         0.5553      -0.0810      0.8970   -0.0662     0.3724   0.6769
+     57260  start      0.2201      0.786      0.3453         0.0111      -0.0368      0.8969   -0.4747   
+     57260  middle     0.0020    134.212   6004.3270        -1.0000      -0.0000      0.8969 -107.5931   -47.7958   0.6935
+QB0    x 1 pair  0 arm A: ran to 66.1; smallest density at the face x = 0 (extrapolated from the first two cells): 0.637
+QB0    x 1 pair  0 arm B: ran to 66.1; smallest density at the face x = 0 (extrapolated from the first two cells): 0.632
+QB0    x 1 pair  1 arm A: ran to 66.1; smallest density at the face x = 0 (extrapolated from the first two cells): 0.633
+QB0p   x 1 pair  0 arm A: ran to 66.1; smallest density at the face x = 0 (extrapolated from the first two cells): 0.638
+QV150  x 1 pair  0 arm A: ran to 66.1; smallest density at the face x = 0 (extrapolated from the first two cells): 0.566
+177 s

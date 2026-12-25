@@ -1,0 +1,48 @@
+﻿28/6/50:So generation 30: stack 28.00/6.00/50.00 nm, lengths 339.5/202.0/57.8 nm, rest density Si 1.224 gap 1.224 So 1.224, So:2 0.3512@0.0
+   half.py  84 cells, smoothing 0.20: -0.069(0.37) spread 0.0000 | 4 s
+   half.py  84 cells, smoothing 0.05: -0.068(0.36) spread 0.0000 | 7 s
+   half.py 126 cells, smoothing 0.20: -0.077(0.37) spread 0.0000 | 13 s
+   half.py 126 cells, smoothing 0.05: -0.075(0.36) spread 0.0000 | 19 s
+   half.py 168 cells, smoothing 0.20: -0.080(0.37) spread 0.0000 | 27 s
+   half.py 168 cells, smoothing 0.05: -0.077(0.37) spread 0.0000 | 34 s
+   as found                           smoothing 0.20: -0.069(0.36)   0.05: -0.070(0.36)
+   friction 0.40 ps                   smoothing 0.20: -0.908(0.24)   0.05: -0.912(0.24)
+   friction 0.60 ps                   smoothing 0.20: -0.368(0.30)   0.05: -0.372(0.31)
+   friction 1.00 ps                   smoothing 0.20: +0.028(0.39)   0.05: +0.034(0.40)
+   friction 1.20 ps                   smoothing 0.20: +0.121(0.42)   0.05: +0.129(0.43)
+   friction 1.50 ps                   smoothing 0.20: +0.221(0.45)   0.05: +0.226(0.46)
+   friction 2.00 ps                   smoothing 0.20: +0.321(0.47)   0.05: +0.333(0.49)
+   friction 3.00 ps                   smoothing 0.20: +0.403(0.52)   0.05: +0.383(0.54)
+   voltages x 0.00                    smoothing 0.20: -0.690(0.00)   0.05: -0.690(0.00)
+   voltages x 0.25                    smoothing 0.20: -0.526(0.07)   0.05: -0.526(0.07)
+   voltages x 0.50                    smoothing 0.20: -0.370(0.16)   0.05: -0.367(0.16)
+   voltages x 0.75                    smoothing 0.20: -0.202(0.26)   0.05: -0.198(0.27)
+   voltages x 0.90                    smoothing 0.20: -0.111(0.31)   0.05: -0.122(0.33)
+   voltages x 1.10                    smoothing 0.20: -0.049(0.42)   0.05: -0.041(0.41)
+   voltages x 1.20                    smoothing 0.20: -0.017(0.45)   0.05: -0.009(0.46)
+   without Si                         smoothing 0.20: -0.069(0.36)   0.05: -0.070(0.36)
+   without So                         smoothing 0.20: -0.690(0.00)   0.05: -0.690(0.00)
+   without T                          smoothing 0.20: -0.069(0.36)   0.05: -0.070(0.36)
+   only Si                            smoothing 0.20: -0.690(0.00)   0.05: -0.690(0.00)
+   only So                            smoothing 0.20: -0.069(0.36)   0.05: -0.070(0.36)
+   only T                             smoothing 0.20: -0.690(0.00)   0.05: -0.690(0.00)
+   one phase                          smoothing 0.20: -0.069(0.36)   0.05: -0.070(0.36)
+   no levels                          smoothing 0.20: -0.204(0.36)   0.05: -0.228(0.37)
+   levels: mean density everywhere    smoothing 0.20: -0.069(0.36)   0.05: -0.070(0.36)
+   all lengths x 0.90                 smoothing 0.20: -0.533(0.37)   0.05: -0.574(0.38)
+   all lengths x 0.95                 smoothing 0.20: -0.267(0.43)   0.05: -0.261(0.44)
+   all lengths x 1.05                 smoothing 0.20: -0.389(0.31)   0.05: -0.333(0.32)
+   all lengths x 1.10                 smoothing 0.20: -0.638(0.24)   0.05: -0.659(0.25)
+   top gate distance x 0.80           smoothing 0.20: -0.223(0.30)   0.05: -0.222(0.32)
+   top gate distance x 1.25           smoothing 0.20: -0.071(0.43)   0.05: -0.070(0.45)
+   S gate distance x 0.80             smoothing 0.20: -0.861(0.28)   0.05: -0.624(0.30)
+   S gate distance x 1.25             smoothing 0.20: -0.341(0.44)   0.05: -0.326(0.45)
+   ground depth in the gap x 0.50     smoothing 0.20: -0.226(0.31)   0.05: -0.270(0.32)
+   ground depth in the gap x 2.00     smoothing 0.20: -0.047(0.42)   0.05: -0.059(0.43)
+   c50, exchange                      smoothing 0.20: -0.157(0.32)   0.05: -0.159(0.33)
+   c220, exchange                     smoothing 0.20: -0.440(0.26)   0.05: -0.442(0.27)
+61 s
+   cell.py  63 cells, smoothing 0.20: -0.074(0.36) spread 0.0000 | 84 s
+   cell.py  63 cells, smoothing 0.05: -0.081(0.37) spread 0.0000 | 107 s
+   cell.py  84 cells, smoothing 0.20: -0.076(0.36) spread 0.0000 | 137 s
+   cell.py  84 cells, smoothing 0.05: -0.079(0.37) spread 0.0001 | 168 s

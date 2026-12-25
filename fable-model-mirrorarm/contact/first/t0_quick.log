@@ -1,0 +1,16 @@
+﻿package   61.9 s
+copy      59.8 s
+wave     108.1 s
+copied step against the package's: largest difference of a phasor 0.0e+00, of a speed 0.0e+00
+no drift, 0.140, bit 0   new end 0.5168 at -123.96, speed 0.3866 | stored both     0.5145 at -125.09, speed 0.3717 | +0.44 %, +1.12 deg, +4.01 %
+no drift, 0.140, bit 0   new end 0.5168 at -123.96, speed 0.3866 | stored density  0.5185 at -123.93, speed 0.3893 | -0.33 %, -0.03 deg, -0.70 %
+no drift, 0.140, bit 0   new end 0.5168 at -123.96, speed 0.3866 | stored pressure 0.5092 at -124.89, speed 0.3623 | +1.48 %, +0.93 deg, +6.71 %
+no drift, 0.140, bit 1   new end 0.5638 at  -92.84, speed 0.2984 | stored both     0.5594 at  -93.82, speed 0.2943 | +0.79 %, +0.98 deg, +1.40 %
+no drift, 0.140, bit 1   new end 0.5638 at  -92.84, speed 0.2984 | stored density  0.5648 at  -92.76, speed 0.2998 | -0.17 %, -0.08 deg, -0.46 %
+no drift, 0.140, bit 1   new end 0.5638 at  -92.84, speed 0.2984 | stored pressure 0.5551 at  -93.80, speed 0.2919 | +1.56 %, +0.97 deg, +2.24 %
+final design, bit 0      new end 0.4285 at -130.89, speed 0.3581 | stored both     0.4264 at -132.17, speed 0.3547 | +0.49 %, +1.28 deg, +0.95 %
+final design, bit 0      new end 0.4285 at -130.89, speed 0.3581 | stored density  0.4307 at -131.12, speed 0.3579 | -0.53 %, +0.23 deg, +0.05 %
+final design, bit 0      new end 0.4285 at -130.89, speed 0.3581 | stored pressure 0.4262 at -131.74, speed 0.3532 | +0.52 %, +0.84 deg, +1.38 %
+final design, bit 1      new end 0.3570 at  -70.63, speed 0.2527 | stored both     0.3520 at  -71.70, speed 0.2491 | +1.41 %, +1.06 deg, +1.47 %
+final design, bit 1      new end 0.3570 at  -70.63, speed 0.2527 | stored density  0.3588 at  -71.11, speed 0.2536 | -0.52 %, +0.47 deg, -0.33 %
+final design, bit 1      new end 0.3570 at  -70.63, speed 0.2527 | stored pressure 0.3507 at  -71.75, speed 0.2483 | +1.78 %, +1.11 deg, +1.79 %

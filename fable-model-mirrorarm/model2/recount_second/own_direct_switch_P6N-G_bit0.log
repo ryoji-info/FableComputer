@@ -1,0 +1,5 @@
+﻿P6N-G bit 0, hard  : per quadrature, 0.686 um: 0.00788 (directions 0.00653, 0.00901), chance error 3.1 %; rows not finite 0; over 'hard': 1.0000
+P6N-G bit 0, smooth: per quadrature, 0.686 um: 0.00787 (directions 0.00652, 0.00900), chance error 3.1 %; rows not finite 0; over 'hard': 0.9985
+P6N-G bit 0, frozen: per quadrature, 0.686 um: 0.00824 (directions 0.00654, 0.00963), chance error 3.1 %; rows not finite 0; over 'hard': 1.0457
+chance error of the ratios to 'hard' (same random numbers, rows drawn again 2000 times): smooth 0.0016, frozen 0.0056; |y| without noise: hard 0.4912, smooth 0.4912
+2026-12-24 11:22:18  478 s

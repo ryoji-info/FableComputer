@@ -1,0 +1,13 @@
+﻿tuning rows 684, of these noisy 608; test rows 676
+  N, 0 ohm um, rule B: 36 rows, clocks [0.12, 0.14], seeds 5104000 ... 5105507, noise [0.0, 0.0038], J [0.0]
+  N, 20 ohm um, rule B: 90 rows, clocks [0.14, 0.2, 0.26, 0.32, 0.4], seeds 7022000 ... 7026507, noise [0.0, 0.004], J [0.0]
+  N, 57.2 ohm um, rule B: 90 rows, clocks [0.14, 0.2, 0.26, 0.32, 0.4], seeds 7052000 ... 7056507, noise [0.0, 0.005], J [0.0]
+  N, 100 ohm um, rule B: 90 rows, clocks [0.14, 0.2, 0.26, 0.32, 0.4], seeds 7062000 ... 7066507, noise [0.0, 0.006], J [0.0]
+  N, 150 ohm um, rule B: 90 rows, clocks [0.14, 0.2, 0.26, 0.32, 0.4], seeds 7072000 ... 7076507, noise [0.0, 0.007], J [0.0]
+  D, 0 ohm um, rule B: 18 rows, clocks [0.06], seeds 109000 ... 109507, noise [0.0, 0.0038], J [0.05975]
+  D, 57.2 ohm um, rule B: 90 rows, clocks [0.06, 0.1, 0.14, 0.2, 0.26], seeds 7250000 ... 7254507, noise [0.0, 0.005], J [0.05975]
+  N, 57.2 ohm um, rule A: 90 rows, clocks [0.14, 0.2, 0.26, 0.32, 0.4], seeds 7152000 ... 7156507, noise [0.0, 0.0038], J [0.0]
+  N, 100 ohm um, rule A: 90 rows, clocks [0.14, 0.2, 0.26, 0.32, 0.4], seeds 7162000 ... 7166507, noise [0.0, 0.0038], J [0.0]
+new seeds: 860, different 860
+seeds found in the package (first code): 2488; used again by the new rows: 0
+rows without a contact compared with source_rows.py: 618, different 0 (source_rows.py has 618)

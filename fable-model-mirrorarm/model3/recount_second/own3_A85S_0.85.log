@@ -1,0 +1,27 @@
+﻿A85S 0.85 ps W 1.0000 clock 0.000 lambda 0.0: y -0.00000 +0.00000i  |y| 0.0000 106.34 deg; speed 0.0000 density 0.8000; noise per quadrature at scale 1: 0.006570
+A85S 0.85 ps W 1.0000 clock 0.000 lambda 0.5: y 0.00000 -0.00000i  |y| 0.0000 -6.21 deg; speed 0.0000 density 1.0000; noise per quadrature at scale 1: 0.006688
+A85S 0.85 ps W 1.0000 clock 0.000 lambda 1.0: y 0.00000 +0.00000i  |y| 0.0000 27.92 deg; speed 0.0000 density 1.0000; noise per quadrature at scale 1: 0.006135
+A85S 0.85 ps W 1.0000 clock 0.260 lambda 0.0: y -0.48966 -0.29639i  |y| 0.5724 -148.81 deg; speed 0.3358 density 0.5000; noise per quadrature at scale 1: 0.005971
+A85S 0.85 ps W 1.0000 clock 0.260 lambda 0.5: y -0.38669 -0.59589i  |y| 0.7104 -122.98 deg; speed 0.3212 density 0.5799; noise per quadrature at scale 1: 0.006219
+A85S 0.85 ps W 1.0000 clock 0.260 lambda 1.0: y -0.00689 -0.61662i  |y| 0.6167 -90.64 deg; speed 0.3107 density 0.4799; noise per quadrature at scale 1: 0.005750
+   258 cells, 720 steps per period, 88 s
+A85S 0.85 ps W 1.2088 clock 0.000 lambda 0.0: y 0.00000 +0.00000i  |y| 0.0000 33.33 deg; speed 0.0000 density 0.8000; noise per quadrature at scale 1: 0.005980
+A85S 0.85 ps W 1.2088 clock 0.000 lambda 0.5: y -0.00000 +0.00000i  |y| 0.0000 108.32 deg; speed 0.0000 density 1.0000; noise per quadrature at scale 1: 0.006088
+A85S 0.85 ps W 1.2088 clock 0.000 lambda 1.0: y 0.00000 +0.00000i  |y| 0.0000 48.28 deg; speed 0.0000 density 1.0000; noise per quadrature at scale 1: 0.005582
+A85S 0.85 ps W 1.2088 clock 0.260 lambda 0.0: y -0.49478 -0.29612i  |y| 0.5766 -149.10 deg; speed 0.3400 density 0.4970; noise per quadrature at scale 1: 0.005425
+A85S 0.85 ps W 1.2088 clock 0.260 lambda 0.5: y -0.39085 -0.59976i  |y| 0.7159 -123.09 deg; speed 0.3277 density 0.5779; noise per quadrature at scale 1: 0.005666
+A85S 0.85 ps W 1.2088 clock 0.260 lambda 1.0: y -0.00494 -0.62044i  |y| 0.6205 -90.46 deg; speed 0.3181 density 0.4684; noise per quadrature at scale 1: 0.005228
+   258 cells, 720 steps per period, 175 s
+A85S 0.85 ps W 0.7912 clock 0.000 lambda 0.0: y 0.00000 -0.00000i  |y| 0.0000 -9.55 deg; speed 0.0000 density 0.8000; noise per quadrature at scale 1: 0.007378
+A85S 0.85 ps W 0.7912 clock 0.000 lambda 0.5: y 0.00000 -0.00000i  |y| 0.0000 -53.47 deg; speed 0.0000 density 1.0000; noise per quadrature at scale 1: 0.007509
+A85S 0.85 ps W 0.7912 clock 0.000 lambda 1.0: y 0.00000 +0.00000i  |y| 0.0000 80.51 deg; speed 0.0000 density 1.0000; noise per quadrature at scale 1: 0.006893
+A85S 0.85 ps W 0.7912 clock 0.260 lambda 0.0: y -0.48221 -0.29672i  |y| 0.5662 -148.40 deg; speed 0.3298 density 0.5041; noise per quadrature at scale 1: 0.006725
+A85S 0.85 ps W 0.7912 clock 0.260 lambda 0.5: y -0.38039 -0.59025i  |y| 0.7022 -122.80 deg; speed 0.3175 density 0.5827; noise per quadrature at scale 1: 0.006974
+A85S 0.85 ps W 0.7912 clock 0.260 lambda 1.0: y -0.00991 -0.61075i  |y| 0.6108 -90.93 deg; speed 0.2999 density 0.4965; noise per quadrature at scale 1: 0.006468
+   258 cells, 720 steps per period, 260 s
+A85S 0.85 ps W 1.0000 clock 0.236 lambda 0.0: y -0.45585 -0.28522i  |y| 0.5377 -147.97 deg; speed 0.3130 density 0.5206; noise per quadrature at scale 1: 0.006035
+A85S 0.85 ps W 1.0000 clock 0.236 lambda 1.0: y 0.01154 -0.57503i  |y| 0.5751 -88.85 deg; speed 0.2789 density 0.5308; noise per quadrature at scale 1: 0.005782
+A85S 0.85 ps W 1.0000 clock 0.267 lambda 0.0: y -0.49900 -0.29911i  |y| 0.5818 -149.06 deg; speed 0.3422 density 0.4941; noise per quadrature at scale 1: 0.005953
+A85S 0.85 ps W 1.0000 clock 0.267 lambda 1.0: y -0.01310 -0.62801i  |y| 0.6282 -91.19 deg; speed 0.3184 density 0.4609; noise per quadrature at scale 1: 0.005742
+   258 cells, 720 steps per period, 339 s
+model3\recount_second\own3_A85S_0.85_2.json

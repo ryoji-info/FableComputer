@@ -1,0 +1,120 @@
+﻿part 1 is the same in result3_first.json and c2_result3_first.json: True
+the 'part_1' entry names the hash of result3_first.json: True
+
+exact things compared: 4897, different: 0;   other numbers compared: 6393, different by more than 1e-09 (relative above 1): 0
+leaves in the driver's file: 12164; leaves of mine compared with it: 11326
+
+largest difference per kind of number:
+   x_star                                           4.64e-10   analogue/Q1/0.4_n2/thresholds/2/x_star
+   width                                            4.02e-10   analogue/Q1/0.4_n2/thresholds/2/width
+   F                                                4.63e-11   sets/C0, A85-G-85 at 0.185/part_VI_read/as_stored_in_round_2/F/OR
+   lowest_right                                     4.87e-13   sets/C0, A85-G-85 at 0.185/tests/n2/part_VI_read/as_stored_in_round_2/lowest_right/SUM
+   margin                                           4.02e-13   sets/C0, A40-G-40 at 0.255/part_VI_read/as_stored_in_round_2/margin/SUM
+   spread                                           4.89e-14   sets/C0, A85-G-85 at 0.185/tests/n2/part_VI_read/as_stored_in_round_2/spread/SUM
+   F_min                                            2.13e-14   sets/ACC-85/tests/toggle_n1_s1/F_min
+   F_min_with_the_stage                             1.42e-14   sets/ACC-85/tests/toggle_n1_s1/F_min_with_the_stage
+   mean_u                                           4.44e-16   analogue/Q1/0.4_n0/per_x/19/mean_u
+   mean_u_minus_x                                   2.34e-16   analogue/Q1/0.4_n2/per_x/2/mean_u_minus_x
+   u                                                2.22e-16   analogue/tables/A85S_0.4_1.2088/u/0
+   shift_mean_u_minus_x                             1.67e-16   analogue/Q1/0.4_n2/shift_mean_u_minus_x
+   across                                           1.11e-16   analogue/tables/A85_0.85_1.0/across/14
+   std_u_minus_x                                    4.86e-17   analogue/Q1/0.4_n2/per_x/4/std_u_minus_x
+   std_u                                            4.16e-17   analogue/Q1/0.85_n2/per_x/19/std_u
+   rms_of_the_read_less_y                           2.78e-17   analogue/Q3/A85_0.85_w0.5_1_5x5_uncorrected_n2/rms_of_the_read_less_y
+   mean_shift                                       8.67e-18   sets/ACC-85/tests/hold_n1_s0/mean_shift
+   spread_with_the_stage                            6.94e-18   sets/ACC-85/tests/toggle_n1_s1/spread_with_the_stage
+   width_std_u_minus_x                              6.94e-18   analogue/Q1/0.4_n1/width_std_u_minus_x
+   friction_ps                                      0.00e+00   sets/C0, A85-G-85 at 0.185/friction_ps
+   clock                                            0.00e+00   sets/C0, A85-G-85 at 0.185/clock
+   kappa                                            0.00e+00   sets/C0, A85-G-85 at 0.185/kappa
+   read_end                                         0.00e+00   sets/C0, A85-G-85 at 0.185/read_end
+   theta_deg                                        0.00e+00   sets/C0, A85-G-85 at 0.185/theta_deg
+   thresholds                                       0.00e+00   sets/C0, A85-G-85 at 0.185/thresholds/0
+   margins                                          0.00e+00   sets/C0, A85-G-85 at 0.185/margins/0
+   speed_noise_free                                 0.00e+00   sets/C0, A85-G-85 at 0.185/speed_noise_free
+   density_min_noise_free                           0.00e+00   sets/C0, A85-G-85 at 0.185/density_min_noise_free
+   arms                                             0.00e+00   sets/C0, A85-G-85 at 0.185/arms/0/W_over_W0
+   a0_min                                           0.00e+00   sets/C0, A85-G-85 at 0.185/single_arm/a0_min
+   a0_max                                           0.00e+00   sets/C0, A85-G-85 at 0.185/single_arm/a0_max
+   a1_min                                           0.00e+00   sets/C0, A85-G-85 at 0.185/single_arm/a1_min
+   a1_max                                           0.00e+00   sets/C0, A85-G-85 at 0.185/single_arm/a1_max
+   level_bounds                                     0.00e+00   sets/C0, A85-G-85 at 0.185/level_bounds/0/L
+   levels_noise_free                                0.00e+00   sets/C0, A85-G-85 at 0.185/levels_noise_free/0/v_min
+   rule_1_1                                         0.00e+00   sets/C0, A85-G-85 at 0.185/rule_1_1/theta_deg
+   speed_with_noise                                 0.00e+00   sets/C0, A85-G-85 at 0.185/tests/n1/speed_with_noise
+   density_min_with_noise                           0.00e+00   sets/C0, A85-G-85 at 0.185/tests/n1/density_min_with_noise
+   smallest_margin                                  0.00e+00   sets/G3-85/smallest_margin
+   size0                                            0.00e+00   sets/G3-85/size0
+   size1                                            0.00e+00   sets/G3-85/size1
+   angle_deg                                        0.00e+00   sets/G3-85/angle_deg
+   wave_unequal                                     0.00e+00   sets/G3-85/wave_unequal
+   W_um                                             0.00e+00   sets/G3-85/W_um
+   speed                                            0.00e+00   sets/G3-85/tests/random_n1/twins_without_noise/speed
+   density_min                                      0.00e+00   sets/G3-85/tests/random_n1/twins_without_noise/density_min
+   largest_distance_outside_the_bounds              0.00e+00   sets/G3-85/tests/random_n1/twins_without_noise/largest_distance_outside_the_bounds
+   nominal_clock                                    0.00e+00   sets/HS-85/nominal_clock
+   F_of_the_thresholds                              0.00e+00   sets/HS-85/clocks/0.236/F_of_the_thresholds/0
+   largest_difference_of_v_stored_and_v_from_y      0.00e+00   sets/ACC-85/tests/toggle_n0_s0/largest_difference_of_v_stored_and_v_from_y
+   stage_number_rms                                 0.00e+00   sets/ACC-85/tests/toggle_n0_s0/stage_number_rms
+   W_over_W0                                        0.00e+00   analogue/tables/A85_0.85_1.0/W_over_W0
+   P0                                               0.00e+00   analogue/tables/A85_0.85_1.0/P0/0
+   P1                                               0.00e+00   analogue/tables/A85_0.85_1.0/P1/0
+   M                                                0.00e+00   analogue/tables/A85_0.85_1.0/M
+   lambda                                           0.00e+00   analogue/tables/A85_0.85_1.0/lambda/0
+   g_c                                              0.00e+00   analogue/tables/A85_0.85_1.0/g_c
+   a                                                0.00e+00   analogue/cases/A85_0.85_0.7_corrected/a/0
+   v0                                               0.00e+00   analogue/cases/A85_0.85_0.7_corrected/v0
+   G                                                0.00e+00   analogue/cases/A85_0.85_0.7_corrected/G/0
+   v_unit                                           0.00e+00   analogue/cases/A85_0.85_0.7_corrected/v_unit
+   g                                                0.00e+00   analogue/cases/A85_0.85_0.7_corrected/g/0
+   T                                                0.00e+00   analogue/cases/A85_0.85_0.7_corrected/T
+   middle_of_the_bits                               0.00e+00   analogue/cases/A85_0.85_0.7_corrected/middle_of_the_bits
+   widths                                           0.00e+00   analogue/cases/A85_0.85_0.7_corrected/widths/0
+   x                                                0.00e+00   analogue/Q1/0.85_n0/per_x/0/x
+   r                                                0.00e+00   analogue/Q1/0.85_n0/thresholds/0/r
+   threshold                                        0.00e+00   analogue/Q1/0.85_n0/thresholds/0/threshold
+   share_above                                      0.00e+00   analogue/Q1/0.85_n0/thresholds/0/share_above/0
+   mean_of_the_read_less_y                          0.00e+00   analogue/Q2/A85_0.85_w0.7_1_11x11_corrected_n0/mean_of_the_read_less_y
+   largest_of_the_read_less_y                       0.00e+00   analogue/Q2/A85_0.85_w0.7_1_11x11_corrected_n0/largest_of_the_read_less_y
+   largest_abs_y_of_a_miss                          0.00e+00   analogue/Q2/A85_0.85_w0.7_1_11x11_corrected_n1/largest_abs_y_of_a_miss
+   x_A                                              0.00e+00   analogue/Q2/A85_0.85_w0.7_1_11x11_corrected_n1/misses/-0.4_0.6/x_A
+   x_B                                              0.00e+00   analogue/Q2/A85_0.85_w0.7_1_11x11_corrected_n1/misses/-0.4_0.6/x_B
+   y                                                0.00e+00   analogue/Q2/A85_0.85_w0.7_1_11x11_corrected_n1/misses/-0.4_0.6/y
+
+notes:
+   sets/ACC-85/tests/toggle_n0_s0/spread without noise: driver writes 0.0
+   sets/ACC-85/tests/toggle_n0_s0/F without noise: driver writes None
+   sets/ACC-85/tests/toggle_n0_s0/F_min without noise: driver writes None
+   sets/ACC-85/tests/toggle_n0_s0/spread_with_the_stage without noise: driver writes 0.0
+   sets/ACC-85/tests/toggle_n0_s0/F_min_with_the_stage without noise: driver writes None
+   sets/ACC-85/tests/toggle_n0_s0/mean_shift without noise: driver writes 0.0
+   sets/ACC-85/tests/hold_n0_s0/spread without noise: driver writes 0.0
+   sets/ACC-85/tests/hold_n0_s0/F without noise: driver writes None
+   sets/ACC-85/tests/hold_n0_s0/F_min without noise: driver writes None
+   sets/ACC-85/tests/hold_n0_s0/spread_with_the_stage without noise: driver writes 0.0
+   sets/ACC-85/tests/hold_n0_s0/F_min_with_the_stage without noise: driver writes None
+   sets/ACC-85/tests/hold_n0_s0/mean_shift without noise: driver writes 0.0
+   sets/ACC-40/tests/toggle_n0_s0/spread without noise: driver writes 0.0
+   sets/ACC-40/tests/toggle_n0_s0/F without noise: driver writes None
+   sets/ACC-40/tests/toggle_n0_s0/F_min without noise: driver writes None
+   sets/ACC-40/tests/toggle_n0_s0/spread_with_the_stage without noise: driver writes 0.0
+   sets/ACC-40/tests/toggle_n0_s0/F_min_with_the_stage without noise: driver writes None
+   sets/ACC-40/tests/toggle_n0_s0/mean_shift without noise: driver writes 0.0
+   sets/ACC-40/tests/hold_n0_s0/spread without noise: driver writes 0.0
+   sets/ACC-40/tests/hold_n0_s0/F without noise: driver writes None
+   sets/ACC-40/tests/hold_n0_s0/F_min without noise: driver writes None
+   sets/ACC-40/tests/hold_n0_s0/spread_with_the_stage without noise: driver writes 0.0
+   sets/ACC-40/tests/hold_n0_s0/F_min_with_the_stage without noise: driver writes None
+   sets/ACC-40/tests/hold_n0_s0/mean_shift without noise: driver writes 0.0
+   sets/SER-85/tests/words_n0_s0/spread without noise: driver writes 0.0
+   sets/SER-85/tests/words_n0_s0/F without noise: driver writes None
+   sets/SER-85/tests/words_n0_s0/F_min without noise: driver writes None
+   sets/SER-85/tests/words_n0_s0/spread_with_the_stage without noise: driver writes 0.0
+   sets/SER-85/tests/words_n0_s0/F_min_with_the_stage without noise: driver writes None
+   sets/SER-85/tests/words_n0_s0/mean_shift without noise: driver writes 0.0
+   sets/SER-40/tests/words_n0_s0/spread without noise: driver writes 0.0
+   sets/SER-40/tests/words_n0_s0/F without noise: driver writes None
+   sets/SER-40/tests/words_n0_s0/F_min without noise: driver writes None
+   sets/SER-40/tests/words_n0_s0/spread_with_the_stage without noise: driver writes 0.0
+   sets/SER-40/tests/words_n0_s0/F_min_with_the_stage without noise: driver writes None
+   sets/SER-40/tests/words_n0_s0/mean_shift without noise: driver writes 0.0

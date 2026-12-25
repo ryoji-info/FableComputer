@@ -1,0 +1,11 @@
+﻿      step 5000 of 36069, 56 s
+      step 10000 of 36069, 138 s
+      step 15000 of 36069, 201 s
+      step 20000 of 36069, 258 s
+      step 25000 of 36069, 332 s
+      step 30000 of 36069, 395 s
+      step 35000 of 36069, 457 s
+wall  0.85 ps W 1.0000, 200 cells: P0 -0.51647 -0.33528i P1 -0.00677 -0.67624i theta -33.78 deg M 0.30661; u rises everywhere True; u at lambda 0.25 0.5 0.75: -0.6891 -0.1191 0.5353; speed at most 0.3578 density at least 0.4652; after a change of level: largest |y - held| 0.00100, rms along the axis 0.00142 of M
+wall  0.85 ps W 1.2088, 200 cells: P0 -0.52245 -0.33480i P1 -0.00504 -0.68080i theta -33.77 deg M 0.31122; u rises everywhere True; u at lambda 0.25 0.5 0.75: -0.6908 -0.1202 0.5342; speed at most 0.3640 density at least 0.4614; after a change of level: largest |y - held| 0.00247, rms along the axis 0.00324 of M
+wall  0.85 ps W 0.7912, 200 cells: P0 -0.50788 -0.33589i P1 -0.00938 -0.66925i theta -33.77 deg M 0.29985; u rises everywhere True; u at lambda 0.25 0.5 0.75: -0.6860 -0.1160 0.5378; speed at most 0.3477 density at least 0.4705; after a change of level: largest |y - held| 0.00029, rms along the axis 0.00034 of M
+183 rows, 889 steps per period, 474 s, done 09:48:52

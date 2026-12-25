@@ -1,0 +1,25 @@
+﻿A85 0.85 ps clock 0.185 s 0.0: y -0.5211 -0.3371i size 0.6206 phase -147.10 deg | along the axis of the bits 0.0000, across +0.0000 | speed 0.3460 density 0.4664 noise 0.00541
+A85 0.85 ps clock 0.185 s 0.1: y -0.5312 -0.4020i size 0.6662 phase -142.88 deg | along the axis of the bits 0.0452, across -0.0948 | speed 0.3389 density 0.5466 noise 0.00552
+A85 0.85 ps clock 0.185 s 0.2: y -0.5259 -0.4696i size 0.7050 phase -138.24 deg | along the axis of the bits 0.1131, across -0.1792 | speed 0.3325 density 0.6179 noise 0.00557
+A85 0.85 ps clock 0.185 s 0.3: y -0.5037 -0.5369i size 0.7362 phase -133.17 deg | along the axis of the bits 0.2031, across -0.2481 | speed 0.3270 density 0.6086 noise 0.00557
+A85 0.85 ps clock 0.185 s 0.4: y -0.4640 -0.6003i size 0.7587 phase -127.70 deg | along the axis of the bits 0.3128, across -0.2959 | speed 0.3215 density 0.5811 noise 0.00554
+A85 0.85 ps clock 0.185 s 0.5: y -0.4073 -0.6554i size 0.7717 phase -121.86 deg | along the axis of the bits 0.4372, across -0.3175 | speed 0.3341 density 0.5569 noise 0.00548
+A85 0.85 ps clock 0.185 s 0.6: y -0.3361 -0.6978i size 0.7745 phase -115.72 deg | along the axis of the bits 0.5694, across -0.3092 | speed 0.3490 density 0.5361 noise 0.00540
+A85 0.85 ps clock 0.185 s 0.7: y -0.2544 -0.7238i size 0.7673 phase -109.37 deg | along the axis of the bits 0.7006, across -0.2699 | speed 0.3579 density 0.5199 noise 0.00531
+A85 0.85 ps clock 0.185 s 0.8: y -0.1677 -0.7313i size 0.7503 phase -102.92 deg | along the axis of the bits 0.8217, across -0.2015 | speed 0.3596 density 0.5093 noise 0.00520
+A85 0.85 ps clock 0.185 s 0.9: y -0.0822 -0.7195i size 0.7242 phase  -96.52 deg | along the axis of the bits 0.9239, across -0.1089 | speed 0.3541 density 0.5024 noise 0.00509
+A85 0.85 ps clock 0.185 s 1.0: y -0.0045 -0.6901i size 0.6901 phase  -90.37 deg | along the axis of the bits 1.0000, across +0.0000 | speed 0.3401 density 0.5008 noise 0.00497
+   straight line: slope 1.081, largest departure 0.074 of the step; from the diagonal 0.097; local slopes 0.45 0.68 0.90 1.10 1.24 1.32 1.31 1.21 1.02 0.76; largest value across 0.317; 28 s
+A85 0.40 ps clock 0.255 s 0.0: y -0.5281 -0.3483i size 0.6327 phase -146.59 deg | along the axis of the bits 0.0000, across +0.0000 | speed 0.3498 density 0.4865 noise 0.00529
+A85 0.40 ps clock 0.255 s 0.1: y -0.5281 -0.4018i size 0.6636 phase -142.73 deg | along the axis of the bits 0.0835, across -0.0935 | speed 0.3374 density 0.5728 noise 0.00537
+A85 0.40 ps clock 0.255 s 0.2: y -0.5179 -0.4527i size 0.6879 phase -138.84 deg | along the axis of the bits 0.1805, across -0.1665 | speed 0.3269 density 0.6507 noise 0.00542
+A85 0.40 ps clock 0.255 s 0.3: y -0.4982 -0.4995i size 0.7055 phase -134.93 deg | along the axis of the bits 0.2879, across -0.2177 | speed 0.3175 density 0.6473 noise 0.00542
+A85 0.40 ps clock 0.255 s 0.4: y -0.4700 -0.5410i size 0.7166 phase -130.98 deg | along the axis of the bits 0.4019, across -0.2462 | speed 0.3088 density 0.6248 noise 0.00541
+A85 0.40 ps clock 0.255 s 0.5: y -0.4345 -0.5759i size 0.7214 phase -127.03 deg | along the axis of the bits 0.5184, across -0.2520 | speed 0.3003 density 0.6063 noise 0.00537
+A85 0.40 ps clock 0.255 s 0.6: y -0.3933 -0.6035i size 0.7203 phase -123.10 deg | along the axis of the bits 0.6332, across -0.2360 | speed 0.2920 density 0.5907 noise 0.00532
+A85 0.40 ps clock 0.255 s 0.7: y -0.3484 -0.6229i size 0.7137 phase -119.22 deg | along the axis of the bits 0.7421, across -0.1999 | speed 0.2832 density 0.5780 noise 0.00526
+A85 0.40 ps clock 0.255 s 0.8: y -0.3015 -0.6341i size 0.7021 phase -115.43 deg | along the axis of the bits 0.8415, across -0.1464 | speed 0.2738 density 0.5687 noise 0.00519
+A85 0.40 ps clock 0.255 s 0.9: y -0.2546 -0.6371i size 0.6861 phase -111.78 deg | along the axis of the bits 0.9281, across -0.0786 | speed 0.2701 density 0.5626 noise 0.00511
+A85 0.40 ps clock 0.255 s 1.0: y -0.2094 -0.6324i size 0.6662 phase -108.32 deg | along the axis of the bits 1.0000, across +0.0000 | speed 0.2660 density 0.5597 noise 0.00502
+   straight line: slope 1.046, largest departure 0.033 of the step; from the diagonal 0.042; local slopes 0.84 0.97 1.07 1.14 1.17 1.15 1.09 0.99 0.87 0.72; largest value across 0.252; 56 s
+written model2\design\graded_response.json 2026-12-24 05:08:30

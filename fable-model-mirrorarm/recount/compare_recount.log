@@ -1,0 +1,18 @@
+The recount against the codes' own result files
+  contact test, first code             641 whole numbers,  1113 decimal numbers, largest relative difference 4.7e-12
+  round 1, first code                  236 whole numbers,   360 decimal numbers, largest relative difference 1.1e-11
+  round 2, the arms, first code        308 whole numbers,   552 decimal numbers, largest relative difference 0.0e+00
+  round 2, Part VI again, first code    44 whole numbers,    86 decimal numbers, largest relative difference 0.0e+00
+  round 3, first code                  304 whole numbers,   338 decimal numbers, largest relative difference 4.3e-12
+  analogue unit, first code             96 whole numbers,     8 decimal numbers, largest relative difference 1.3e-12
+  contact test, second code            631 whole numbers,  1099 decimal numbers, largest relative difference 4.9e-12
+  round 1, second code                 231 whole numbers,   346 decimal numbers, largest relative difference 1.0e-10
+  round 2, the arms, second code       296 whole numbers,   531 decimal numbers, largest relative difference 2.5e-09
+  round 2, Part VI again, second code    44 whole numbers,    88 decimal numbers, largest relative difference 4.7e-12
+  round 3, second code                 304 whole numbers,   318 decimal numbers, largest relative difference 1.9e-09
+  analogue unit, second code            96 whole numbers,     8 decimal numbers, largest relative difference 2.8e-12
+  together: 3231 whole and 4847 decimal numbers; differences: 0
+The recount against the paper as printed
+  The Fable Computer, Part VII, state of the text with the SHA-256 025aeb0981d2f09e4b893df31a728d1940e88dc19228186294b28d9523ed78d6
+  numbers compared: Table 1 126, Table 2 16, Table 6 91, Table B3 77, Table B4 126, Table B5 39, Table B1 237, Table B2 145, Table 8 52, Table 9 36, Table B8 116, Table B9 130, Table 11 34, Table 14 68, Table B10 138, Table B11 72, Table B13 144, Table D2 30, sentences 57
+  together: 1734 numbers; differences: 0

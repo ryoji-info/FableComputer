@@ -1,0 +1,33 @@
+﻿with_gpu: second_tc4_g340_1 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+[11:24:30] start: tests4.py run noise
+[11:25:35]     58 %, 60 s
+[11:26:19] noise at rest: rows 0 to 271, 35 reads per row, 103 s, lost 0
+[11:27:19]     58 %, 60 s
+[11:28:03] noise at rest: rows 272 to 543, 35 reads per row, 103 s, lost 0
+[11:28:55] noise at rest: rows 544 to 679, 35 reads per row, 52 s, lost 0
+[11:28:56] end: tests4.py run noise, exit code 0, 266 s
+[11:28:56] start: drive4.py go 480 tune:G3-40 freeze:G3-40 test:G3-40
+[11:28:56] tune:G3-40: 0 s gone, part 1 of 1, 48 rows, about 52 s
+[11:29:38]    A85: 48 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 36 s, 0 rows lost; largest speed 0.3984, lowest density 0.4222
+[11:29:38]    stored tune_G3-40_01.json, 48 rows, SHA-256 674b351f4f32a3fcd684d65d0b702421e764c1d7e9fa7ec1bbf8dd29cb4aaaed
+[11:29:38] G3-40 frozen at the clock 0.255: axis 318.5 deg, thresholds ['-0.2868', '0.1320', '0.5508'], margins ['0.2087', '0.2083', '0.2078'], spread 0.01180, F ['17.68', '17.65', '17.61']; SHA-256 19807ee470f06722c67cd685d5379438911eea1d59752d6bcd5491fdbb90e95a
+[11:29:38] test:G3-40: 42 s gone, part 1 of 3, 272 rows, about 182 s
+[11:30:39]     35 %, 60 s
+[11:31:39]     69 %, 120 s
+[11:32:34]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4256, lowest density 0.2645
+[11:32:34]    stored test_G3-40_01.json, 272 rows, SHA-256 d3ea899cef6f2d542801c23051422349921e59493645917e5f0e7c0ba5aec31e
+[11:32:34] test:G3-40: 218 s gone, part 2 of 3, 272 rows, about 182 s
+[11:33:35]     35 %, 60 s
+[11:34:35]     69 %, 120 s
+[11:35:30]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4281, lowest density 0.1627
+[11:35:30]    stored test_G3-40_02.json, 272 rows, SHA-256 3c19cc155fe3057bbda5f7d93ee1b055432c5d04fc22406cbe3c0c70698a94cb
+[11:35:30] test:G3-40: 394 s gone, part 3 of 3 (224 rows) needs about 160 s: left for the next job
+[11:35:30] end: drive4.py go 480 tune:G3-40 freeze:G3-40 test:G3-40, exit code 0, 395 s
+[11:35:30] start: loop4.py
+[11:35:42]    A85: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 305344 steps, 8 s, 0 rows lost; largest speed 0.3858, lowest density 0.4323
+[11:35:49] A85 loop: 8 s for 16 rows; in one go: 8 s
+[11:35:58]    A85S: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 305344 steps, 8 s, 0 rows lost; largest speed 0.4050, lowest density 0.3891
+[11:36:06] A85S loop: 8 s for 16 rows; in one go: 8 s
+[11:36:06] loop against one go: largest difference of an output, a read inside the loop, a speed or a density: 0.0e+00: PASSED (limit 1e-9)
+[11:36:06] end: loop4.py, exit code 0, 36 s
+with_gpu: second_tc4_g340_1 held the graphics processor for 696 s, exit code 0

@@ -1,0 +1,9 @@
+﻿estimate: thermal spread of the density of ONE grid cell at rest under the inner gate, sqrt(theta/(m K dx)), W = 0.686 um; electrons in that cell; lowest density without noise in the rows
+   M50   bit 0 rest density 0.80: 3.61 nm cells: 0.071 (noise x 2: 0.143), 19.8 electrons; 1.81 nm cells: 0.101 (noise x 2: 0.202), 9.9 electrons | lowest density without noise, arm A, B: 0.550 0.550
+   M50   bit 1 rest density 1.40: 3.61 nm cells: 0.076 (noise x 2: 0.152), 34.7 electrons; 1.81 nm cells: 0.107 (noise x 2: 0.214), 17.3 electrons 
+   M220  bit 0 rest density 0.80: 3.61 nm cells: 0.071 (noise x 2: 0.143), 19.8 electrons; 1.81 nm cells: 0.101 (noise x 2: 0.202), 9.9 electrons | lowest density without noise, arm A, B: 0.529 0.529
+   M220  bit 1 rest density 1.40: 3.61 nm cells: 0.076 (noise x 2: 0.152), 34.7 electrons; 1.81 nm cells: 0.107 (noise x 2: 0.214), 17.3 electrons 
+   MC1   bit 0 rest density 0.50: 3.61 nm cells: 0.068 (noise x 2: 0.135), 12.4 electrons; 1.80 nm cells: 0.095 (noise x 2: 0.191), 6.2 electrons | lowest density without noise, arm A, B: 0.338 0.338
+   MC1   bit 1 rest density 2.00: 3.61 nm cells: 0.078 (noise x 2: 0.156), 49.5 electrons; 1.80 nm cells: 0.111 (noise x 2: 0.221), 24.8 electrons 
+   MC2   bit 0 rest density 0.70: 3.61 nm cells: 0.070 (noise x 2: 0.141), 17.3 electrons; 1.80 nm cells: 0.100 (noise x 2: 0.199), 8.7 electrons | lowest density without noise, arm A, B: 0.497 0.497
+   MC2   bit 1 rest density 1.50: 3.61 nm cells: 0.076 (noise x 2: 0.153), 37.1 electrons; 1.80 nm cells: 0.108 (noise x 2: 0.216), 18.6 electrons 

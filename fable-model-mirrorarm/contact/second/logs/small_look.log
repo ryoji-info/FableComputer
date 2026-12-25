@@ -1,0 +1,20 @@
+﻿clock in the slot window, slot 5: change of the drain wave from the read end 38.864 to 42.864
+  8.42 %: 0 ohm um, bias 0.7, level -0.20, sizes 0.030599 and 0.032594
+  1.91 %: 0 ohm um, bias 0.7, level +0.00, sizes 0.035686 and 0.036376
+  1.83 %: 0 ohm um, bias 0.5, level -0.20, sizes 0.023143 and 0.023352
+  0.97 %: 0 ohm um, bias 0.5, level +0.00, sizes 0.022402 and 0.022620
+  0.77 %: 10 ohm um, bias 0.7, level -0.20, sizes 0.016147 and 0.016098
+  0.48 %: 0 ohm um, bias 0.7, level +0.40, sizes 0.014016 and 0.013974
+  0.26 %: 0 ohm um, bias 0.5, level +0.40, sizes 0.011721 and 0.011693
+  0.24 %: 10 ohm um, bias 0.7, level +0.00, sizes 0.014338 and 0.014369
+  0.15 %: 10 ohm um, bias 0.5, level -0.20, sizes 0.012301 and 0.012300
+drift gain in dB: clock on all the time, and in the slot window at 38.864 and 42.864
+  0.851 dB apart: 0 ohm um, bias 0.7, level -0.20: 9.231; 9.535 and 10.081
+  0.777 dB apart: 0 ohm um, bias 0.7, level +0.00: 10.852; 10.075 and 10.236
+  0.263 dB apart: 0 ohm um, bias 0.5, level +0.00: 6.293; 6.031 and 6.110
+  0.118 dB apart: 10 ohm um, bias 0.7, level -0.20: 6.724; 6.842 and 6.816
+  0.069 dB apart: 0 ohm um, bias 0.7, level +0.40: 4.034; 4.103 and 4.081
+  0.058 dB apart: 0 ohm um, bias 0.5, level -0.20: 7.127; 7.109 and 7.185
+  0.039 dB apart: 10 ohm um, bias 0.7, level +0.00: 5.501; 5.463 and 5.481
+  0.036 dB apart: 0 ohm um, bias 0.5, level +0.40: 2.514; 2.550 and 2.533
+  0.012 dB apart: 10 ohm um, bias 0.5, level +0.00: 3.483; 3.471 and 3.477

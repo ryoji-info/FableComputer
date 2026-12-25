@@ -1,0 +1,145 @@
+﻿A. 5761 noise-free rows with bits, 98465 outputs per read end, 1944 different (arm, clock, slot, last four bits), 638 of them with one row only
+   read end 38.864: largest distance of an output from the others with the same last four bits: 1.00e-12 (G3-40_c0.255_mode2_twin1_g3_a slot 11)
+   read end 42.864: largest distance of an output from the others with the same last four bits: 1.00e-12 (HS-85_c0.260_random_twin1_g1_b slot 7)
+   read end 46.864: largest distance of an output from the others with the same last four bits: 1.41e-12 (G3-40_c0.255_mode2_twin2_g21_a slot 5)
+B. 640 noise-free rows with levels between the bits; distance of an output at 42.864 from the table of held levels, in units of M:
+   ('A85', 0.4, 0.7912)           42 rows: largest 0.0008 M (Q3_40_w0.7_unc_n0_g1_B); the tables of two different widths are at least 0.0280 M apart somewhere
+   ('A85', 0.4, 1.0)             232 rows: largest 0.0034 M (Q3_40_w0.5_unc_n0_g1_A); the tables of two different widths are at least 0.0186 M apart somewhere
+   ('A85', 0.4, 1.2088)           42 rows: largest 0.0086 M (Q2_40_w0.7m_unc_n0_g7_A); the tables of two different widths are at least 0.0184 M apart somewhere
+   ('A85', 0.85, 0.7912)          42 rows: largest 0.0010 M (Q2_85_w0.7m_cor_n0_g6_B); the tables of two different widths are at least 0.0327 M apart somewhere
+   ('A85', 0.85, 1.0)            232 rows: largest 0.0036 M (Q1_85_twin2_r51); the tables of two different widths are at least 0.0221 M apart somewhere
+   ('A85', 0.85, 1.2088)          42 rows: largest 0.0086 M (Q2_85_w0.7p_unc_n0_g0_A); the tables of two different widths are at least 0.0217 M apart somewhere
+   ('A85S', 0.4, 0.7912)           2 rows: largest 0.0007 M (Q3S_40_w0.7_cor_n0_g1_B); the tables of two different widths are at least 0.0381 M apart somewhere
+   ('A85S', 0.4, 1.2088)           2 rows: largest 0.0073 M (Q3S_40_w0.7_cor_n0_g0_A); the tables of two different widths are at least 0.0371 M apart somewhere
+   ('A85S', 0.85, 0.7912)          2 rows: largest 0.0008 M (Q3S_85_w0.7_cor_n0_g1_B); the tables of two different widths are at least 0.0521 M apart somewhere
+   ('A85S', 0.85, 1.2088)          2 rows: largest 0.0072 M (Q3S_85_w0.7_cor_n0_g1_A); the tables of two different widths are at least 0.0503 M apart somewhere
+C. 11428 rows with noise; references: {'twin with the same levels': 6896, 'same last four bits': 0, 'table of held levels': 4532}
+   rms per quadrature / (scale sqrt(W0/W)), all rows of an arm and clock together: {"('A85', 0.4, 0.255)": 0.005906, "('A85', 0.85, 0.185)": 0.005943, "('A85S', 0.4, 0.375)": 0.005806, "('A85S', 0.85, 0.26)": 0.005947, "('A85S', 0.4, 0.338)": 0.00571, "('A85S', 0.4, 0.38)": 0.005731, "('A85S', 0.85, 0.236)": 0.005833, "('A85S', 0.85, 0.267)": 0.005653}
+   rms of one row over the expected one: smallest 0.601 (Q3_40_w0.7_cor_n1_g38_B), largest 1.475 (Q3_40_w0.5_cor_n1_g9_A); rows with 16 slots: standard deviation 0.128
+   rows whose noise lies nearer to the scale of the label than to half or twice of it: 11323 of 11428; exceptions ['G3-40_c0.255_mode1_n1_g0_b', 'G3-40_c0.255_mode1_n1_g6_p', 'G3-40_c0.255_mode1_n1_g28_p', 'G3-85_c0.185_mode1_n2_g1_a', 'G3-40_c0.255_mode2_n1_g17_b', 'G3-85_c0.185_mode2_n1_g4_p', 'G3-85_c0.185_mode2_n1_g12_a', 'G3-40_c0.255_mode2_n2_g15_b', 'G3-85_c0.185_mode2_n2_g20_p', 'G3-40_c0.255_random_n1_g23_p']
+   mean deviation of a row in units of its standard error (size of the complex mean over sqrt(2 / n) x rms): median 0.90, largest 3.40 (ACC-85_hold_96_n2_s1_g2_b); above 3: 12 (chance 127)
+   largest size of a mean deviation: 0.0130 (G7-40_c0.255_random_n2_g36_a2); one standard error of a row of 16 slots at scale 1 is about 0.0022
+   per file, noise scale and width: rms per quadrature over the expected one (chance about 1/sqrt(2 x 2 x slots) x 1.2); mean deviation along the real and imaginary axis over the rms:
+      c2_Q1_40.json                  scale 1 W 1.0000  2048 slots: 1.012   -0.011 +0.083   rows from 0.76 to 1.31
+      c2_Q1_40.json                  scale 2 W 1.0000  1024 slots: 1.010   -0.022 +0.153   rows from 0.70 to 1.38
+      c2_Q1_85.json                  scale 1 W 1.0000  2048 slots: 1.025   -0.087 +0.111   rows from 0.71 to 1.36
+      c2_Q1_85.json                  scale 2 W 1.0000  1024 slots: 1.012   -0.055 +0.213   rows from 0.62 to 1.35
+      c2_Q2_40_w0.5p_cor.json        scale 1 W 1.0000  1952 slots: 1.014   +0.005 +0.082   rows from 0.72 to 1.37
+      c2_Q2_40_w0.5p_cor.json        scale 2 W 1.0000  1952 slots: 1.022   -0.016 +0.185   rows from 0.68 to 1.31
+      c2_Q2_40_w0.5p_unc.json        scale 1 W 1.0000  1952 slots: 1.017   -0.031 +0.062   rows from 0.65 to 1.47
+      c2_Q2_40_w0.5p_unc.json        scale 2 W 1.0000  1952 slots: 1.001   -0.073 +0.167   rows from 0.68 to 1.33
+      c2_Q2_40_w0.7m_cor.json        scale 1 W 0.7912   976 slots: 1.013   +0.008 +0.113   rows from 0.71 to 1.36
+      c2_Q2_40_w0.7m_cor.json        scale 1 W 1.2088   976 slots: 1.006   -0.049 +0.070   rows from 0.65 to 1.31
+      c2_Q2_40_w0.7m_cor.json        scale 2 W 0.7912   976 slots: 1.022   -0.094 +0.207   rows from 0.72 to 1.25
+      c2_Q2_40_w0.7m_cor.json        scale 2 W 1.2088   976 slots: 1.045   -0.057 +0.208   rows from 0.80 to 1.27
+      c2_Q2_40_w0.7m_unc.json        scale 1 W 0.7912   976 slots: 1.006   -0.075 +0.153   rows from 0.68 to 1.34
+      c2_Q2_40_w0.7m_unc.json        scale 1 W 1.2088   976 slots: 1.030   -0.021 +0.054   rows from 0.70 to 1.30
+      c2_Q2_40_w0.7m_unc.json        scale 2 W 0.7912   976 slots: 1.005   +0.012 +0.195   rows from 0.72 to 1.24
+      c2_Q2_40_w0.7m_unc.json        scale 2 W 1.2088   976 slots: 1.012   -0.006 +0.130   rows from 0.76 to 1.29
+      c2_Q2_40_w0.7p_cor.json        scale 1 W 0.7912   976 slots: 1.038   -0.009 +0.100   rows from 0.73 to 1.37
+      c2_Q2_40_w0.7p_cor.json        scale 1 W 1.2088   976 slots: 1.054   -0.041 +0.128   rows from 0.68 to 1.36
+      c2_Q2_40_w0.7p_cor.json        scale 2 W 0.7912   976 slots: 1.003   -0.066 +0.201   rows from 0.71 to 1.37
+      c2_Q2_40_w0.7p_cor.json        scale 2 W 1.2088   976 slots: 1.003   -0.095 +0.142   rows from 0.68 to 1.33
+      c2_Q2_40_w0.7p_unc.json        scale 1 W 0.7912   976 slots: 1.019   -0.045 +0.090   rows from 0.67 to 1.45
+      c2_Q2_40_w0.7p_unc.json        scale 1 W 1.2088   976 slots: 1.019   -0.053 +0.108   rows from 0.67 to 1.25
+      c2_Q2_40_w0.7p_unc.json        scale 2 W 0.7912   976 slots: 1.027   -0.047 +0.164   rows from 0.81 to 1.27
+      c2_Q2_40_w0.7p_unc.json        scale 2 W 1.2088   976 slots: 1.021   -0.039 +0.095   rows from 0.73 to 1.31
+      c2_Q2_85_w0.5p_cor.json        scale 1 W 1.0000  1952 slots: 1.037   -0.046 +0.072   rows from 0.67 to 1.38
+      c2_Q2_85_w0.5p_cor.json        scale 2 W 1.0000  1952 slots: 1.036   -0.111 +0.183   rows from 0.69 to 1.43
+      c2_Q2_85_w0.5p_unc.json        scale 1 W 1.0000  1952 slots: 1.015   -0.031 +0.079   rows from 0.66 to 1.41
+      c2_Q2_85_w0.5p_unc.json        scale 2 W 1.0000  1952 slots: 1.024   -0.009 +0.145   rows from 0.68 to 1.30
+      c2_Q2_85_w0.7m_cor.json        scale 1 W 0.7912   976 slots: 0.985   -0.038 +0.109   rows from 0.65 to 1.33
+      c2_Q2_85_w0.7m_cor.json        scale 1 W 1.2088   976 slots: 1.020   -0.155 +0.079   rows from 0.85 to 1.36
+      c2_Q2_85_w0.7m_cor.json        scale 2 W 0.7912   976 slots: 1.038   -0.050 +0.200   rows from 0.72 to 1.37
+      c2_Q2_85_w0.7m_cor.json        scale 2 W 1.2088   976 slots: 1.007   -0.099 +0.156   rows from 0.62 to 1.39
+      c2_Q2_85_w0.7m_unc.json        scale 1 W 0.7912   976 slots: 1.041   -0.033 +0.081   rows from 0.84 to 1.40
+      c2_Q2_85_w0.7m_unc.json        scale 1 W 1.2088   976 slots: 1.027   -0.033 +0.066   rows from 0.79 to 1.31
+      c2_Q2_85_w0.7m_unc.json        scale 2 W 0.7912   976 slots: 1.029   -0.019 +0.231   rows from 0.75 to 1.28
+      c2_Q2_85_w0.7m_unc.json        scale 2 W 1.2088   976 slots: 1.020   -0.077 +0.129   rows from 0.78 to 1.31
+      c2_Q2_85_w0.7p_cor.json        scale 1 W 0.7912   976 slots: 1.028   -0.007 +0.073   rows from 0.72 to 1.32
+      c2_Q2_85_w0.7p_cor.json        scale 1 W 1.2088   976 slots: 1.039   -0.054 +0.018   rows from 0.73 to 1.34
+      c2_Q2_85_w0.7p_cor.json        scale 2 W 0.7912   976 slots: 1.042   -0.066 +0.201   rows from 0.69 to 1.41
+      c2_Q2_85_w0.7p_cor.json        scale 2 W 1.2088   976 slots: 1.036   -0.060 +0.132   rows from 0.73 to 1.33
+      c2_Q2_85_w0.7p_unc.json        scale 1 W 0.7912   976 slots: 1.022   -0.021 +0.130   rows from 0.78 to 1.28
+      c2_Q2_85_w0.7p_unc.json        scale 1 W 1.2088   976 slots: 1.019   -0.134 +0.104   rows from 0.70 to 1.37
+      c2_Q2_85_w0.7p_unc.json        scale 2 W 0.7912   976 slots: 1.037   -0.061 +0.210   rows from 0.86 to 1.35
+      c2_Q2_85_w0.7p_unc.json        scale 2 W 1.2088   976 slots: 1.051   -0.043 +0.105   rows from 0.72 to 1.35
+      c2_Q3S_40_w0.7_cor.json        scale 1 W 0.7912  1008 slots: 0.995   +0.003 +0.097   rows from 0.77 to 1.28
+      c2_Q3S_40_w0.7_cor.json        scale 1 W 1.2088  1008 slots: 1.040   -0.050 +0.045   rows from 0.79 to 1.31
+      c2_Q3S_40_w0.7_cor.json        scale 2 W 0.7912   208 slots: 1.077   -0.053 +0.342   rows from 0.88 to 1.19
+      c2_Q3S_40_w0.7_cor.json        scale 2 W 1.2088   208 slots: 1.055   -0.163 +0.154   rows from 0.75 to 1.27
+      c2_Q3S_85_w0.7_cor.json        scale 1 W 0.7912  1008 slots: 1.059   -0.047 +0.056   rows from 0.80 to 1.39
+      c2_Q3S_85_w0.7_cor.json        scale 1 W 1.2088  1008 slots: 1.047   -0.198 +0.076   rows from 0.69 to 1.37
+      c2_Q3S_85_w0.7_cor.json        scale 2 W 0.7912   208 slots: 0.976   +0.118 +0.199   rows from 0.73 to 1.15
+      c2_Q3S_85_w0.7_cor.json        scale 2 W 1.2088   208 slots: 0.982   -0.034 +0.222   rows from 0.79 to 1.16
+      c2_Q3_40_w0.5_cor.json         scale 1 W 1.0000  2016 slots: 1.010   -0.035 +0.100   rows from 0.66 to 1.48
+      c2_Q3_40_w0.5_cor.json         scale 2 W 1.0000   416 slots: 1.002   -0.087 +0.181   rows from 0.72 to 1.28
+      c2_Q3_40_w0.5_unc.json         scale 1 W 1.0000  2016 slots: 1.001   -0.037 +0.063   rows from 0.65 to 1.46
+      c2_Q3_40_w0.5_unc.json         scale 2 W 1.0000   416 slots: 1.019   -0.059 +0.183   rows from 0.88 to 1.19
+      c2_Q3_40_w0.7_cor.json         scale 1 W 0.7912  1008 slots: 1.005   -0.021 +0.109   rows from 0.60 to 1.29
+      c2_Q3_40_w0.7_cor.json         scale 1 W 1.2088  1008 slots: 1.000   -0.069 +0.081   rows from 0.64 to 1.29
+      c2_Q3_40_w0.7_cor.json         scale 2 W 0.7912   208 slots: 0.989   -0.018 +0.242   rows from 0.83 to 1.28
+      c2_Q3_40_w0.7_cor.json         scale 2 W 1.2088   208 slots: 1.003   -0.085 +0.203   rows from 0.80 to 1.14
+      c2_Q3_40_w0.7_unc.json         scale 1 W 0.7912  1008 slots: 0.994   -0.025 +0.098   rows from 0.75 to 1.35
+      c2_Q3_40_w0.7_unc.json         scale 1 W 1.2088  1008 slots: 1.020   -0.047 +0.087   rows from 0.66 to 1.34
+      c2_Q3_40_w0.7_unc.json         scale 2 W 0.7912   208 slots: 0.943   -0.162 +0.078   rows from 0.79 to 1.10
+      c2_Q3_40_w0.7_unc.json         scale 2 W 1.2088   208 slots: 1.041   -0.080 +0.209   rows from 0.83 to 1.22
+      c2_Q3_85_w0.5_cor.json         scale 1 W 1.0000  2016 slots: 1.018   -0.075 +0.040   rows from 0.70 to 1.36
+      c2_Q3_85_w0.5_cor.json         scale 2 W 1.0000   416 slots: 1.019   -0.045 +0.109   rows from 0.78 to 1.24
+      c2_Q3_85_w0.5_unc.json         scale 1 W 1.0000  2016 slots: 1.017   -0.050 +0.096   rows from 0.72 to 1.29
+      c2_Q3_85_w0.5_unc.json         scale 2 W 1.0000   416 slots: 1.045   +0.020 +0.131   rows from 0.72 to 1.33
+      c2_Q3_85_w0.7_cor.json         scale 1 W 0.7912  1008 slots: 1.039   -0.058 +0.116   rows from 0.72 to 1.36
+      c2_Q3_85_w0.7_cor.json         scale 1 W 1.2088  1008 slots: 1.035   -0.136 +0.040   rows from 0.72 to 1.31
+      c2_Q3_85_w0.7_cor.json         scale 2 W 0.7912   208 slots: 1.027   -0.049 +0.208   rows from 0.83 to 1.26
+      c2_Q3_85_w0.7_cor.json         scale 2 W 1.2088   208 slots: 1.012   -0.069 +0.096   rows from 0.84 to 1.25
+      c2_Q3_85_w0.7_unc.json         scale 1 W 0.7912  1008 slots: 0.972   -0.031 +0.131   rows from 0.70 to 1.27
+      c2_Q3_85_w0.7_unc.json         scale 1 W 1.2088  1008 slots: 1.018   -0.113 +0.028   rows from 0.71 to 1.38
+      c2_Q3_85_w0.7_unc.json         scale 2 W 0.7912   208 slots: 1.114   +0.075 +0.254   rows from 0.85 to 1.27
+      c2_Q3_85_w0.7_unc.json         scale 2 W 1.2088   208 slots: 1.006   -0.024 +0.191   rows from 0.88 to 1.15
+      c2_Q3n_40_w0.7_cor.json        scale 1 W 0.7912   336 slots: 1.024   -0.152 +0.083   rows from 0.81 to 1.31
+      c2_Q3n_40_w0.7_cor.json        scale 1 W 1.2088   336 slots: 1.019   -0.064 +0.079   rows from 0.86 to 1.22
+      c2_Q3n_85_w0.7_cor.json        scale 1 W 0.7912   336 slots: 1.029   +0.022 +0.059   rows from 0.81 to 1.29
+      c2_Q3n_85_w0.7_cor.json        scale 1 W 1.2088   336 slots: 1.051   -0.148 +0.027   rows from 0.78 to 1.32
+      c2_loop96_ACC-40.json          scale 1 W 1.0000   768 slots: 1.006   +0.064 +0.060   rows from 0.93 to 1.07
+      c2_loop96_ACC-40.json          scale 2 W 1.0000   768 slots: 1.011   -0.015 +0.197   rows from 0.89 to 1.10
+      c2_loop96_ACC-85.json          scale 1 W 1.0000   768 slots: 0.975   +0.087 +0.083   rows from 0.88 to 1.04
+      c2_loop96_ACC-85.json          scale 2 W 1.0000   768 slots: 0.999   +0.136 +0.231   rows from 0.92 to 1.05
+      c2_loop_ACC-40.json            scale 1 W 1.0000  4608 slots: 0.995   +0.020 +0.109   rows from 0.71 to 1.29
+      c2_loop_ACC-40.json            scale 2 W 1.0000  4608 slots: 0.986   +0.033 +0.174   rows from 0.76 to 1.28
+      c2_loop_ACC-85.json            scale 1 W 1.0000  4608 slots: 0.976   +0.027 +0.100   rows from 0.73 to 1.28
+      c2_loop_ACC-85.json            scale 2 W 1.0000  4608 slots: 0.995   +0.044 +0.159   rows from 0.73 to 1.35
+      c2_loop_SER-40.json            scale 1 W 1.0000  6144 slots: 0.987   -0.003 +0.089   rows from 0.68 to 1.36
+      c2_loop_SER-40.json            scale 2 W 1.0000  6144 slots: 0.993   -0.003 +0.146   rows from 0.63 to 1.38
+      c2_loop_SER-85.json            scale 1 W 1.0000  6144 slots: 0.961   -0.007 +0.069   rows from 0.62 to 1.35
+      c2_loop_SER-85.json            scale 2 W 1.0000  6144 slots: 0.985   -0.001 +0.154   rows from 0.62 to 1.39
+      c2_tune_ACC-40.json            scale 1 W 1.0000   256 slots: 1.029   +0.109 +0.060   rows from 0.76 to 1.15
+      c2_tune_ACC-85.json            scale 1 W 1.0000   256 slots: 1.010   -0.163 +0.137   rows from 0.72 to 1.29
+      c2_tune_SER-40.json            scale 1 W 1.0000   384 slots: 0.980   -0.056 +0.097   rows from 0.69 to 1.27
+      c2_tune_SER-85.json            scale 1 W 1.0000   384 slots: 0.967   -0.022 +0.067   rows from 0.78 to 1.17
+      mode1_1_G3-40.json             scale 1 W 1.0000  1536 slots: 0.995   -0.005 +0.134   rows from 0.65 to 1.35
+      mode1_1_G3-85.json             scale 1 W 1.0000  1536 slots: 0.984   +0.030 +0.057   rows from 0.72 to 1.35
+      mode1_2_G3-40.json             scale 2 W 1.0000  1536 slots: 0.983   -0.013 +0.192   rows from 0.71 to 1.34
+      mode1_2_G3-85.json             scale 2 W 1.0000  1536 slots: 0.978   +0.029 +0.129   rows from 0.70 to 1.22
+      mode2_1_G3-40.json             scale 1 W 1.0000  1536 slots: 0.998   +0.010 +0.114   rows from 0.69 to 1.41
+      mode2_1_G3-85.json             scale 1 W 1.0000  1536 slots: 0.964   +0.021 +0.081   rows from 0.63 to 1.29
+      mode2_2_G3-40.json             scale 2 W 1.0000  1536 slots: 0.994   +0.017 +0.126   rows from 0.70 to 1.26
+      mode2_2_G3-85.json             scale 2 W 1.0000  1536 slots: 0.992   +0.012 +0.121   rows from 0.67 to 1.30
+      random1_G3-40.json             scale 1 W 1.0000  3072 slots: 0.964   -0.014 +0.063   rows from 0.69 to 1.22
+      random1_G3-85.json             scale 1 W 1.0000  3072 slots: 0.982   +0.026 +0.063   rows from 0.72 to 1.30
+      random1_G7-40.json             scale 1 W 1.0000  7168 slots: 0.992   -0.001 +0.080   rows from 0.64 to 1.36
+      random1_G7-85.json             scale 1 W 1.0000  7168 slots: 0.979   +0.014 +0.082   rows from 0.69 to 1.42
+      random1_HS-40.json             scale 1 W 1.0000  2048 slots: 0.990   -0.031 +0.078   rows from 0.74 to 1.28
+      random1_HS-85.json             scale 1 W 1.0000  2048 slots: 1.019   +0.045 +0.099   rows from 0.61 to 1.36
+      random2_G3-40.json             scale 2 W 1.0000  3072 slots: 0.997   -0.019 +0.190   rows from 0.70 to 1.30
+      random2_G3-85.json             scale 2 W 1.0000  3072 slots: 0.978   +0.016 +0.130   rows from 0.64 to 1.35
+      random2_G7-40.json             scale 2 W 1.0000  7168 slots: 0.989   +0.003 +0.163   rows from 0.69 to 1.38
+      random2_G7-85.json             scale 2 W 1.0000  7168 slots: 0.990   -0.009 +0.145   rows from 0.62 to 1.33
+      random2_HS-40.json             scale 2 W 1.0000  2048 slots: 1.009   -0.031 +0.184   rows from 0.64 to 1.31
+      random2_HS-85.json             scale 2 W 1.0000  2048 slots: 1.011   -0.005 +0.110   rows from 0.69 to 1.27
+      tune_G3-40.json                scale 1 W 1.0000   384 slots: 0.966   -0.006 +0.161   rows from 0.74 to 1.21
+      tune_G3-85.json                scale 1 W 1.0000   384 slots: 0.968   +0.004 -0.024   rows from 0.68 to 1.21
+      tune_G7-40.json                scale 1 W 1.0000   896 slots: 0.991   -0.035 +0.090   rows from 0.69 to 1.27
+      tune_G7-85.json                scale 1 W 1.0000   896 slots: 1.008   -0.022 +0.119   rows from 0.66 to 1.29
+      tune_HS-40.json                scale 1 W 1.0000   768 slots: 1.002   -0.076 +0.091   rows from 0.64 to 1.22
+      tune_HS-85.json                scale 1 W 1.0000   768 slots: 0.989   +0.091 -0.012   rows from 0.77 to 1.26
+   83 unusual rows written to every_row3.json for an exact repetition

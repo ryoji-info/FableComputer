@@ -1,0 +1,4 @@
+﻿largest phasor difference per slot 0, 1, 2:  with drift [0.0059 0.0041 0.0053]  with drift and a contact [0.003  0.0041 0.0029]  no drift [0.002  0.0023 0.0022]
+over all rows 0.0059, with a contact 0.0041; as a part of the wave: 27.90 % and 27.90 %
+waves with a clock, all read ends: 0.000 to 0.571; largest speeds differ by at most 0.0030
+turns of the flow at x = 0 in one slot (second code, N, 57.2 ohm um): noise alone 275; clock 0.02 alone 134; with noise 274; with twice the noise 127; stages looked at 103936

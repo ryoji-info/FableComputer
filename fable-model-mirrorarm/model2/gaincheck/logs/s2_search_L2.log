@@ -1,0 +1,17 @@
+﻿2026-12-24 19:34:55 L2 file:s2_start_loaded2.json:0 {'dmin': 5.0, 'hmin': 0.3, 'umax': 0.36, 'N': 60, 'pop': 48, 'gens': 200, 'sigma': 0.15, 'seed': 7, 'three': 0, 'ft': 1.0, 'minutes': 12.0, 'lmin': 20.0, 'dSfix': 0.0, 'filt': 0.004, 'nset': 16, 'ramp': 12.0, 'cfl': 1.1, 'dTmax': 120.0, 'dBmax': 150.0, 'lmax': 700.0, 'load': 1.0, 'R': 57.2}
+python.exe : model2\gaincheck\s2_halfload.py:37: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:1916
++ ... HREADS='1'; & $py -B -X utf8 "$d\s2_search.py" L2 "file:s2_start_load ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+   gen   0    21 s: best -0.1162 (rate -0.1162, speed 0.3554, density 0.321) | 110.6 6.462 120 139.9 307.9 42.27 -0.2447 0.151 0 0.5016 288.1 0 0 | this one -0.1162, median -0.941, step 0.159, dead 2
+model2\gaincheck\s2_halfload.py:37: RuntimeWarning: invalid value encountered in sqrt
+  rh = np.sqrt(h)
+   gen   5   125 s: best -0.1162 (rate -0.1162, speed 0.3554, density 0.321) | 110.6 6.462 120 139.9 307.9 42.27 -0.2447 0.151 0 0.5016 288.1 0 0 | this one -0.1354, median -0.568, step 0.147, dead 7
+   gen  10   223 s: best -0.1158 (rate -0.1158, speed 0.3531, density 0.410) | 104.4 7.023 112.2 157.1 318.8 45.23 -0.09882 0.1731 0 0.5739 296.3 0 0 | this one -0.1395, median -0.385, step 0.124, dead 1
+   gen  15   319 s: best -0.1158 (rate -0.1158, speed 0.3531, density 0.410) | 104.4 7.023 112.2 157.1 318.8 45.23 -0.09882 0.1731 0 0.5739 296.3 0 0 | this one -0.1188, median -0.261, step 0.098, dead 0
+   gen  20   416 s: best -0.0824 (rate -0.0824, speed 0.3543, density 0.415) | 100.3 7.133 129.9 149.9 331 47.7 -0.07044 0.1621 0 0.5415 283.8 0 0 | this one -0.0867, median -0.213, step 0.087, dead 0

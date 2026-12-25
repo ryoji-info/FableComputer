@@ -1,0 +1,3 @@
+﻿arm rows 4384 Counter({'G7-40': 1008, 'G7-85': 1008, 'G3-40': 816, 'G3-85': 816, 'HS-40': 352, 'HS-85': 352, 'ref': 32})
+seeds 4096 different 4096
+faults: none | checks: ['arm type', 'bit seed not by the formula', 'bits are not the levels', 'friction time', 'length', 'mode 1', 'mode 2', 'name twice', 'noise seed', 'tuning pair', 'width in the noise', 'width, contact']

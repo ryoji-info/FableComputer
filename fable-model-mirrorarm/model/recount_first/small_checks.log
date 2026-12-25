@@ -1,0 +1,33 @@
+﻿F of the test rows at thermal noise (rule 7, about the noise-free value) over F about the mean of the noisy rows, SUM CARRY OR; root mean square over the slots of the mean shift over the margin
+   QB0     0.993 0.979 0.979   shift/margin 0.0117 0.0201 0.0201
+   QB150   0.999 1.001 1.001   shift/margin 0.0234 0.0000 0.0000
+   QV150   0.997 1.003 1.003   shift/margin 0.0710 0.0000 0.0000
+   M50     0.990 0.953 0.958   shift/margin 0.0351 0.0698 0.0642
+   M220    1.002 0.981 0.981   shift/margin 0.0000 0.0300 0.0300
+   MC1     0.998 0.975 0.975   shift/margin 0.0022 0.0091 0.0091
+   MC2     0.998 0.971 0.971   shift/margin 0.0048 0.0169 0.0169
+   QB0p    0.984 0.975 0.975   shift/margin 0.0172 0.0225 0.0225
+   QB150p  1.003 1.005 1.005   shift/margin 0.0000 0.0000 0.0000
+   QV150p  1.002 0.999 0.999   shift/margin 0.0000 0.0492 0.0492
+
+fine_MC1, failed rows: [('test', 'A', 15, 16.12), ('test', 'A', 16, 8.31), ('test', 'A', 18, 1.44), ('test', 'A', 26, 2.1), ('test', 'A', 33, 0.41), ('test', 'A', 40, 10.15), ('test', 'B', 48, 4.17), ('test', 'B', 49, 5.11), ('test', 'B', 52, 5.38), ('test', 'B', 59, 1.72)]
+   test_MC1 (thermal rows)    lowest density of the thermal test rows that did not fail: 0.138, median 0.191; rows 128
+   same_MC1                   lowest density of the thermal test rows that did not fail: 0.108, median 0.180; rows 128
+   own_MC1                    lowest density of the thermal test rows that did not fail: 0.075, median 0.139; rows 128
+   fine_MC1                   lowest density of the thermal test rows that did not fail: 0.014, median 0.099; rows 118
+   test_QB0   lowest density at thermal noise 0.314, median 0.366
+   same_QB0   lowest density at thermal noise 0.299, median 0.356
+   own_QB0    lowest density at thermal noise 0.268, median 0.320
+   fine_QB0   lowest density at thermal noise 0.236, median 0.299
+   test_M50   lowest density at thermal noise 0.357, median 0.403
+   same_M50   lowest density at thermal noise 0.349, median 0.396
+   own_M50    lowest density at thermal noise 0.299, median 0.359
+   fine_M50   lowest density at thermal noise 0.277, median 0.344
+   test_M220  lowest density at thermal noise 0.325, median 0.363
+   same_M220  lowest density at thermal noise 0.297, median 0.354
+   own_M220   lowest density at thermal noise 0.230, median 0.311
+   fine_M220  lowest density at thermal noise 0.215, median 0.292
+   test_MC2   lowest density at thermal noise 0.320, median 0.359
+   same_MC2   lowest density at thermal noise 0.304, median 0.351
+   own_MC2    lowest density at thermal noise 0.226, median 0.309
+   fine_MC2   lowest density at thermal noise 0.204, median 0.290

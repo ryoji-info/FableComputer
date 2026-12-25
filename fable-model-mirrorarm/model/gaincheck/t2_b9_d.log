@@ -1,0 +1,10 @@
+﻿steps per period 2576 elements (6, 4, 6) degree 5
+control bit 0  density   wave 0.5152 (third program 0.515)  speed 0.3856 (0.386)
+control bit 1  density   wave 0.5599 (third program 0.561)  speed 0.3409 (0.304)
+final bit 0    density   wave 0.4210 (third program 0.423)  speed 0.4377 (0.356)
+final bit 1    density   wave 0.3506 (third program 0.352)  speed 0.2503 (0.252)
+control bit 0  pressure  wave 0.5062 (third program 0.506)  speed 0.3595 (0.360)
+control bit 1  pressure  wave 0.5502 (third program 0.551)  speed 0.3209 (0.296)
+final bit 0    pressure  wave 0.4221 (third program 0.423)  speed 0.4430 (0.351)
+final bit 1    pressure  wave 0.3440 (third program 0.345)  speed 0.2455 (0.247)
+253 s

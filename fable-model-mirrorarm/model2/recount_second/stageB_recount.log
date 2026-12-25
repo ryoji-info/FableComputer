@@ -1,0 +1,396 @@
+﻿factors: |Z| x factor = wanted size in every period of every case, except 0 cases []
+cases: 881, lost 99, without a readable rate though not lost 70
+recount_stageB.json written 2026-12-24 09:11:57, SHA-256 ef6b87e4a72ede068f653425ade8690397610d5b1a7af737a4c113a8249c6aca
+
+law M 0.85 ps   0.0 ohm um, end control width 0, edge 0, 240 cells, wave 0.005: onset 0.14650 (speed 0.1176, density 0.7647, between 0.145 and 0.1475); by the other estimates 0.1050, 0.1465, 0.1465, 0.1465, 0.1465, 0.1465; lost at no pump
+law M 0.85 ps   0.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset 0.14624 (speed 0.1175, density 0.7651, between 0.145 and 0.1475); by the other estimates 0.1405, 0.1462, 0.1462, 0.1462, 0.1462, 0.1462; lost at no pump
+law M 0.85 ps  20.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset 0.29187 (speed 0.3156, density 0.5224, between 0.29 and 0.3); by the other estimates 0.1550, 0.2919, 0.2918, 0.2920, 0.2918, 0.2918; lost at no pump
+law M 0.85 ps  57.2 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.85 ps 150.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.40 ps   0.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset 0.25949 (speed 0.2302, density 0.5979, between 0.25 and 0.26); by the other estimates 0.2595, 0.2595, 0.2595, 0.2595, 0.2595, 0.2595; lost at no pump
+law G 0.85 ps   0.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset 0.27582 (speed 0.2134, density 0.5741, between 0.275 and 0.28); by the other estimates 0.2274, 0.2758, 0.2758, 0.2758, 0.2758, 0.2758; lost at [0.44, 0.48]
+law G 0.85 ps  20.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates 0.3679, -, -, -, -, -; lost at [0.4]
+law G 0.85 ps  57.2 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.34, 0.36, 0.38, 0.4]
+law G 0.85 ps 150.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.3, 0.32, 0.34, 0.36, 0.38, 0.4]
+law G 0.40 ps   0.0 ohm um, end control width 0, edge 10, 240 cells, wave 0.005: onset 0.39965 (speed 0.2864, density 0.4392, between 0.395 and 0.4); by the other estimates 0.2212, 0.3997, 0.3997, 0.3997, 0.3997, 0.3997; lost at [0.48]
+law M 0.85 ps   0.0 ohm um, end control width 0, edge 10, 480 cells, wave 0.005: onset 0.14634 (speed 0.1171, density 0.7657, between 0.145 and 0.1475); by the other estimates -, 0.1463, 0.1463, 0.1463, 0.1463, 0.1463; lost at no pump
+law M 0.85 ps  20.0 ohm um, end control width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.40 ps   0.0 ohm um, end control width 0, edge 10, 480 cells, wave 0.005: onset 0.27016 (speed 0.2449, density 0.5829, between 0.27 and 0.28); by the other estimates 0.2702, 0.2705, -, 0.2708, 0.2703, -; lost at no pump
+law G 0.85 ps   0.0 ohm um, end control width 0, edge 10, 480 cells, wave 0.005: onset 0.27637 (speed 0.2134, density 0.5734, between 0.27 and 0.28); by the other estimates 0.2764, 0.2764, 0.2764, 0.2764, 0.2764, 0.2764; lost at no pump
+law G 0.85 ps  20.0 ohm um, end control width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.4]
+law G 0.40 ps   0.0 ohm um, end control width 0, edge 10, 480 cells, wave 0.005: onset 0.40152 (speed 0.2895, density 0.4376, between 0.4 and 0.41); by the other estimates 0.4015, 0.4015, 0.4016, 0.4014, 0.4016, 0.4015; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 0, 240 cells, wave 0.002: onset 0.14517 (speed 0.1196, density 0.7469, between 0.145 and 0.1475); by the other estimates 0.1425, 0.1452, 0.1452, 0.1452, 0.1452, 0.1452; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 0, 240 cells, wave 0.005: onset 0.14343 (speed 0.1184, density 0.7498, between 0.1425 and 0.145); by the other estimates 0.1425, 0.1434, 0.1438, 0.1434, 0.1434, 0.1434; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 0, 240 cells, wave 0.02: onset 0.14611 (speed 0.1206, density 0.7454, between 0.145 and 0.1475); by the other estimates 0.1474, 0.1461, 0.1461, 0.1461, 0.1461, 0.1461; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.002: onset 0.14531 (speed 0.1198, density 0.7467, between 0.145 and 0.1475); by the other estimates 0.1473, 0.1453, 0.1453, 0.1454, 0.1453, 0.1453; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset 0.14384 (speed 0.1187, density 0.7491, between 0.1425 and 0.145); by the other estimates 0.1454, 0.1438, 0.1438, 0.1438, 0.1438, 0.1438; lost at no pump
+     p 0.0000 wide_M        rate -0.8569 (no cut -0.8569, recurrence -0.8571, slopes -0.8581 -0.8536, periods 11-40 -0.8570, 31-40 -0.8566; turn 5; scatter 0.048) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_M        rate -0.2967 (no cut -0.2967, recurrence -0.2968, slopes -0.2968 -0.2972, periods 11-40 -0.2965, 31-40 -0.2953; turn 0; scatter 0.016) speed 0.0814 density 0.8225 rest 2e-05
+     p 0.1250 near_M        rate -0.1406 (no cut -0.1406, recurrence -0.1406, slopes -0.1408 -0.1405, periods 11-40 -0.1405, 31-40 -0.1406; turn 0; scatter 0.006) speed 0.1013 density 0.7815 rest 2e-15
+     p 0.1300 near_M        rate -0.0977 (no cut -0.0977, recurrence -0.0977, slopes -0.0977 -0.0977, periods 11-40 -0.0977, 31-40 -0.0977; turn 0; scatter 0.000) speed 0.1052 density 0.7732 rest 3e-04; other: wide_M -0.0977
+     p 0.1350 near_M        rate -0.0599 (no cut -0.0599, recurrence -0.0599, slopes -0.0597 -0.0599, periods 11-40 -0.0598, 31-40 -0.0598; turn 0; scatter 0.003) speed 0.1096 density 0.7643 rest 2e-04
+     p 0.1400 near_M        rate -0.0358 (no cut -0.0358, recurrence -0.0357, slopes -0.0358 -0.0357, periods 11-40 -0.0359, 31-40 -0.0360; turn 0; scatter 0.003) speed 0.1155 density 0.7555 rest 2e-15; other: slow_M -0.0264
+     p 0.1425 near_M        rate -0.0073 (no cut -0.0073, recurrence -0.0073, slopes -0.0073 -0.0073, periods 11-40 -0.0073, 31-40 -0.0073; turn 0; scatter 0.000) speed 0.1179 density 0.7513 rest 2e-04; other: slow_M -0.0028
+     p 0.1450 near_M        rate +0.0063 (no cut -0.1064, recurrence +0.0063, slopes +0.0063 +0.0063, periods 11-40 +0.0063, 31-40 +0.0063; turn 0; scatter 0.000) speed 0.1194 density 0.7472 rest 2e-15; other: slow_M +0.0063
+     p 0.1475 near_M        rate +0.0266 (no cut +0.6049, recurrence +0.0266, slopes +0.0266 +0.0266, periods 11-40 +0.0266, 31-40 +0.0266; turn 0; scatter 0.000) speed 0.1222 density 0.7431 rest 3e-04; other: slow_M +0.0265
+     p 0.1500 near_M        rate +0.0425 (no cut +0.0425, recurrence +0.0425, slopes +0.0425 +0.0425, periods 11-40 +0.0425, 31-40 +0.0425; turn 0; scatter 0.001) speed 0.1241 density 0.7385 rest 2e-04
+     p 0.1600 wide_M        rate +0.1020 (no cut +0.1020, recurrence +0.1020, slopes +0.1020 +0.1020, periods 11-40 +0.1020, 31-40 +0.1020; turn 0; scatter 0.000) speed 0.1350 density 0.7190 rest 3e-04
+     p 0.2000 wide_M        rate +0.3216 (no cut +0.3218, recurrence +0.3216, slopes +0.3216 +0.3216, periods 11-40 +0.3216, 31-40 +0.3216; turn 0; scatter 0.000) speed 0.1904 density 0.6350 rest 6e-15
+     p 0.2400 wide_M        rate +0.5436 (no cut +0.5436, recurrence +0.5436, slopes +0.5436 +0.5436, periods 11-40 +0.5437, 31-40 +0.5436; turn 0; scatter 0.000) speed 0.2237 density 0.5647 rest 1e-02
+     p 0.2800 wide_M        rate +0.5330 (no cut +0.5330, recurrence +0.5358, slopes +0.4662 +0.6052, periods 11-40 +0.5222, 31-40 +0.5338; turn 0; scatter 0.211) speed 0.2712 density 0.5062 rest 1e-03
+     p 0.3200 wide_M        rate +0.8788 (no cut +0.8789, recurrence +0.8992, slopes +0.8784 +0.8790, periods 11-40 +0.8783, 31-40 +0.8792; turn 0; scatter 0.013) speed 0.3117 density 0.4332 rest 6e-03
+     p 0.3600 wide_M        rate +0.9908 (no cut +0.9908, recurrence +0.9908, slopes +0.9908 +0.9908, periods 11-40 +0.9908, 31-40 +0.9908; turn 0; scatter 0.000) speed 0.3483 density 0.3907 rest 9e-02
+     p 0.4000 wide_M        rate +1.1892 (no cut +1.1892, recurrence +1.1894, slopes +1.1907 +1.1907, periods 11-40 +1.1889, 31-40 +1.1889; turn 180; scatter 0.129) speed 0.3594 density 0.3494 rest 2e-01
+     p 0.4400 wide_M        rate +1.0754 (no cut +0.8601, recurrence +1.0754, slopes +1.0754 +1.0754, periods 11-40 +1.0754, 31-40 +1.0754; turn 0; scatter 0.000) speed 0.3980 density 0.3193 rest 2e-01
+     p 0.4800 wide_M        rate +1.1623 (no cut +1.1623, recurrence +1.1624, slopes +1.1622 +1.1623, periods 11-40 +1.1620, 31-40 +1.1623; turn 0; scatter 0.003) speed 0.4434 density 0.2970 rest 1e-04
+law M 0.85 ps  20.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset 0.27027 (speed 0.2607, density 0.5396, between 0.27 and 0.275); by the other estimates 0.2703, 0.2702, 0.2699, 0.2705, 0.2702, 0.2703; lost at no pump
+     p 0.0000 wide_M        rate -1.8853 (no cut -1.8853, recurrence -1.8912, slopes -1.8724 -1.8870, periods 11-40 -1.8859, 31-40 -1.8842; turn 5; scatter 0.101) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_M        rate -1.2213 (no cut -1.2213, recurrence -1.2225, slopes -1.2198 -1.2244, periods 11-40 -1.2211, 31-40 -1.2231; turn 0; scatter 0.044) speed 0.0819 density 0.8252 rest 2e-04
+     p 0.1300 wide_M        rate -0.9925 (no cut -0.9925, recurrence -0.9928, slopes -0.9920 -0.9955, periods 11-40 -0.9899, 31-40 -0.9926; turn 0; scatter 0.044) speed 0.1092 density 0.7751 rest 3e-04
+     p 0.1600 wide_M        rate -0.7228 (no cut -0.7233, recurrence -0.7228, slopes -0.7228 -0.7228, periods 11-40 -0.7230, 31-40 -0.7228; turn 0; scatter 0.000) speed 0.1410 density 0.7256 rest 5e-04
+     p 0.2000 wide_M        rate -0.4978 (no cut -0.5303, recurrence -0.4978, slopes -0.4978 -0.4978, periods 11-40 -0.4978, 31-40 -0.4978; turn 0; scatter 0.000) speed 0.1780 density 0.6624 rest 1e-04
+     p 0.2400 slow_M        rate -0.2818 (no cut -0.2818, recurrence -0.2818, slopes -0.2817 -0.2820, periods 11-40 -0.2816, 31-40 -0.2819; turn 0; scatter 0.001) speed 0.2171 density 0.5971 rest 4e-12; other: wide_M -0.2818
+     p 0.2500 slow_M        rate -0.1865 (no cut -0.1866, recurrence -0.1866, slopes -0.1865 -0.1867, periods 11-40 -0.1866, 31-40 -0.1865; turn 0; scatter 0.002) speed 0.2303 density 0.5743 rest 2e-13
+     p 0.2600 slow_M        rate -0.1009 (no cut -0.1009, recurrence -0.1009, slopes -0.1009 -0.1009, periods 11-40 -0.1009, 31-40 -0.1009; turn 0; scatter 0.001) speed 0.2432 density 0.5545 rest 3e-15
+     p 0.2650 slow_M        rate -0.0527 (no cut -0.0527, recurrence -0.0528, slopes -0.0528 -0.0528, periods 11-40 -0.0521, 31-40 -0.0528; turn 0; scatter 0.001) speed 0.2523 density 0.5472 rest 6e-04
+     p 0.2700 slow_M        rate -0.0014 (no cut -0.0014, recurrence -0.0008, slopes +0.0010 -0.0025, periods 11-40 -0.0011, 31-40 -0.0014; turn 0; scatter 0.020) speed 0.2602 density 0.5403 rest 9e-11
+     p 0.2750 slow_M        rate +0.0244 (no cut +0.0244, recurrence +0.0242, slopes +0.0221 +0.0245, periods 11-40 +0.0259, 31-40 +0.0248; turn 0; scatter 0.026) speed 0.2692 density 0.5286 rest 3e-10
+     p 0.2800 wide_M        rate +0.0892 (no cut +0.0892, recurrence +0.0891, slopes +0.0881 +0.0888, periods 11-40 +0.0884, 31-40 +0.1251; turn 0; scatter 0.041) speed 0.2791 density 0.5159 rest 6e-04; other: slow_M +0.0892
+     p 0.2900 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.2948 density 0.4937 rest 8e-04
+     p 0.3000 slow_M        rate +0.1082 (no cut +0.1082, recurrence +0.1120, slopes +0.1251 +0.1064, periods 11-40 +0.0974, 31-40 +0.1489; turn 0; scatter 0.466) speed 0.3141 density 0.4725 rest 4e-02
+     p 0.3100 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3147 density 0.4603 rest 8e-09
+     p 0.3200 wide_M        rate +0.3342 (no cut +0.3343, recurrence +0.3341, slopes +0.3342 +0.3340, periods 11-40 +0.3344, 31-40 +0.3341; turn 0; scatter 0.005) speed 0.3261 density 0.4426 rest 3e-02
+     p 0.3600 wide_M        rate +0.2743 (no cut +0.2743, recurrence +0.2742, slopes +0.2742 +0.2742, periods 11-40 +0.2750, 31-40 +0.2742; turn 0; scatter 0.001) speed 0.3773 density 0.3911 rest 1e-10
+     p 0.4000 wide_M        rate +0.7020 (no cut +0.7020, recurrence +0.7020, slopes +0.7020 +0.7019, periods 11-40 +0.7023, 31-40 +0.7020; turn 0; scatter 0.001) speed 0.4061 density 0.3429 rest 3e-07
+     p 0.4400 wide_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.4432 density 0.3086 rest 1e-01
+     p 0.4800 wide_M        rate +0.9071 (no cut +0.9071, recurrence +0.9071, slopes +0.9071 +0.9071, periods 11-40 +0.9071, 31-40 +0.9071; turn 0; scatter 0.000) speed 0.4682 density 0.2803 rest 1e-01
+law M 0.85 ps  57.2 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.44, 0.48]
+     p 0.0000 wide_M        rate -4.5499 (no cut -4.5499, recurrence -4.5561, slopes -4.5375 -4.5388, periods 11-40 -4.5489, 31-40 -4.5491; turn 40; scatter 0.420) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_M        rate -3.2399 (no cut -3.2399, recurrence -3.1937, slopes -3.1951 -3.2435, periods 11-40 -3.2411, 31-40 -3.2174; turn 0; scatter 0.563) speed 0.0817 density 0.8164 rest 2e-04
+     p 0.1300 wide_M        rate -3.0797 (no cut -3.0797, recurrence -3.0888, slopes -3.1337 -3.0955, periods 11-40 -3.0947, 31-40 -3.1043; turn 0; scatter 0.866) speed 0.1115 density 0.7613 rest 2e-03
+     p 0.1600 wide_M        rate -2.8487 (no cut -2.8487, recurrence -2.8031, slopes -2.9752 -2.9729, periods 11-40 -2.9666, 31-40 -2.9198; turn 0; scatter 2.100) speed 0.1452 density 0.7050 rest 2e-15
+     p 0.2000 wide_M        rate -2.7124 (no cut -2.7124, recurrence -2.8106, slopes -2.8582 -2.8945, periods 11-40 -2.7641, 31-40 -2.7355; turn 0; scatter 1.580) speed 0.2016 density 0.6250 rest 1e-04
+     p 0.2400 wide_M        rate -1.5637 (no cut -1.5637, recurrence -1.5691, slopes -1.5876 -1.5643, periods 11-40 -1.5648, 31-40 -1.5740; turn 0; scatter 0.142) speed 0.2590 density 0.5446 rest 2e-03
+     p 0.2800 wide_M        rate -1.4282 (no cut -1.4282, recurrence -1.4277, slopes -1.4289 -1.4281, periods 11-40 -1.4304, 31-40 -1.4315; turn 0; scatter 0.033) speed 0.3040 density 0.4700 rest 2e-03
+     p 0.3000 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3212 density 0.4374 rest 1e-03
+     p 0.3100 slow_M        rate -2.0540 (no cut -2.0540, recurrence -2.0492, slopes -2.0358 -2.0719, periods 11-40 -2.1574, 31-40 -2.0718; turn 0; scatter 0.244) speed 0.3297 density 0.4224 rest 2e-15
+     p 0.3200 wide_M        rate -4.5872 (no cut -4.5872, recurrence -3.9934, slopes -3.1151 -3.5248, periods 11-40 -4.1124, 31-40 -3.7378; turn 78; scatter 1.782) speed 0.3379 density 0.4121 rest 2e-15; other: slow_M -3.6782
+     p 0.3300 slow_M        rate -3.5643 (no cut -3.5643, recurrence -3.5895, slopes -3.0352 -2.9698, periods 11-40 -3.8824, 31-40 -4.1233; turn 180; scatter 1.635) speed 0.3476 density 0.3975 rest 5e-03
+     p 0.3400 slow_M        rate -2.8165 (no cut -2.8165, recurrence -2.8891, slopes -2.7532 -2.5281, periods 11-40 -2.8298, 31-40 -2.4213; turn 0; scatter 2.235) speed 0.3586 density 0.3818 rest 1e-02
+     p 0.3600 wide_M        rate -2.2959 (no cut -2.2959, recurrence -2.4010, slopes -2.6128 -2.3445, periods 11-40 -2.4330, 31-40 -2.3098; turn 0; scatter 1.975) speed 0.3864 density 0.3563 rest 6e-03; other: slow_M -2.2959
+     p 0.3800 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.4218 density 0.3326 rest 2e-14
+     p 0.4000 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.4701 density 0.3078 rest 2e-03; other: wide_M -
+     p 0.4200 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.5270 density 0.2832 rest 3e-03
+     p 0.4400 slow_M   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_M -
+     p 0.4800 wide_M   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+law M 0.85 ps 150.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.44, 0.48]
+     p 0.0000 wide_M        rate -2.3208 (no cut -2.4307, recurrence -2.3208, slopes -2.3208 -2.3208, periods 11-40 -2.3208, 31-40 -2.3208; turn 0; scatter 0.000) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_M        rate -2.4284 (no cut -2.4284, recurrence -2.4278, slopes -2.4281 -2.4286, periods 11-40 -2.4285, 31-40 -2.4284; turn 0; scatter 0.046) speed 0.1105 density 0.7826 rest 1e-15
+     p 0.1300 wide_M        rate -2.4827 (no cut -2.4827, recurrence -2.4788, slopes -2.4905 -2.4881, periods 11-40 -2.4830, 31-40 -2.4763; turn 0; scatter 0.131) speed 0.1427 density 0.7201 rest 1e-03
+     p 0.1600 wide_M        rate -2.4082 (no cut -2.4082, recurrence -2.4082, slopes -2.4084 -2.4084, periods 11-40 -2.4082, 31-40 -2.4082; turn 180; scatter 0.013) speed 0.1742 density 0.6611 rest 9e-04
+     p 0.2000 wide_M        rate -2.3709 (no cut -2.3709, recurrence -2.3717, slopes -2.4140 -2.3288, periods 11-40 -2.3676, 31-40 -2.3685; turn 0; scatter 0.078) speed 0.2147 density 0.5902 rest 6e-15
+     p 0.2400 wide_M        rate -2.4062 (no cut -2.4062, recurrence -2.4122, slopes -2.3808 -2.4574, periods 11-40 -2.4113, 31-40 -2.4023; turn 0; scatter 0.130) speed 0.2530 density 0.5229 rest 3e-15
+     p 0.2800 wide_M        rate -2.3651 (no cut -2.3651, recurrence -2.3651, slopes -2.3630 -2.3671, periods 11-40 -2.3650, 31-40 -2.3651; turn 180; scatter 0.154) speed 0.2877 density 0.4588 rest 3e-15
+     p 0.2900 slow_M        rate -2.3261 (no cut -2.3261, recurrence -2.3261, slopes -2.3273 -2.3273, periods 11-40 -2.3258, 31-40 -2.3261; turn 180; scatter 0.092) speed 0.2960 density 0.4432 rest 2e-15
+     p 0.3000 slow_M        rate -2.4281 (no cut -2.4281, recurrence -2.4281, slopes -2.4281 -2.4281, periods 11-40 -2.4281, 31-40 -2.4281; turn 0; scatter 0.000) speed 0.3054 density 0.4297 rest 1e-15
+     p 0.3100 slow_M        rate -2.7717 (no cut -2.6163, recurrence -2.7717, slopes -2.7717 -2.7717, periods 11-40 -2.7717, 31-40 -2.7717; turn 0; scatter 0.000) speed 0.3137 density 0.4155 rest 2e-15
+     p 0.3200 slow_M        rate -2.6042 (no cut -2.6042, recurrence -2.6042, slopes -2.6042 -2.6043, periods 11-40 -2.6042, 31-40 -2.6042; turn 0; scatter 0.005) speed 0.3209 density 0.4012 rest 4e-15; other: wide_M -2.6042
+     p 0.3600 wide_M        rate -3.5896 (no cut -3.5896, recurrence -3.7453, slopes -3.7479 -3.8475, periods 11-40 -3.5770, 31-40 -3.6672; turn 0; scatter 1.816) speed 0.3548 density 0.3510 rest 5e-15; other: slow_M -3.5896
+     p 0.4000 wide_M        rate -2.8150 (no cut -2.8150, recurrence -2.9037, slopes -2.7015 -3.3774, periods 11-40 -2.7965, 31-40 -2.7812; turn 0; scatter 0.672) speed 0.3875 density 0.3073 rest 2e-15; other: slow_M -2.8150
+     p 0.4200 slow_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.4249 density 0.2770 rest 2e-15
+     p 0.4400 slow_M   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_M -
+     p 0.4800 wide_M   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+law M 0.40 ps   0.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset 0.27137 (speed 0.2464, density 0.5424, between 0.27 and 0.275); by the other estimates 0.1207, 0.2714, 0.2715, 0.2712, 0.2714, 0.2713; lost at no pump
+     p 0.0000 wide_M        rate -1.5480 (no cut -1.5480, recurrence -1.5491, slopes -1.5501 -1.5472, periods 11-40 -1.5480, 31-40 -1.5477; turn 2; scatter 0.015) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_M        rate -0.9776 (no cut -0.9776, recurrence -0.9781, slopes -0.9795 -0.9789, periods 11-40 -0.9799, 31-40 -0.9802; turn 0; scatter 0.027) speed 0.0796 density 0.8259 rest 2e-15
+     p 0.1300 wide_M        rate -0.8000 (no cut +0.4407, recurrence -0.8000, slopes -0.8000 -0.8000, periods 11-40 -0.8000, 31-40 -0.8000; turn 0; scatter 0.000) speed 0.1037 density 0.7774 rest 2e-15
+     p 0.1600 wide_M        rate -0.6006 (no cut -0.6006, recurrence -0.6005, slopes -0.6033 -0.5978, periods 11-40 -0.5999, 31-40 -0.6012; turn 0; scatter 0.005) speed 0.1266 density 0.7297 rest 2e-04
+     p 0.2000 wide_M        rate -0.3419 (no cut -0.3419, recurrence -0.3419, slopes -0.3419 -0.3418, periods 11-40 -0.3418, 31-40 -0.3419; turn 180; scatter 0.002) speed 0.1611 density 0.6646 rest 4e-04
+     p 0.2400 wide_M        rate -0.1078 (no cut -0.1072, recurrence -0.1078, slopes -0.1078 -0.1078, periods 11-40 -0.1078, 31-40 -0.1078; turn 0; scatter 0.000) speed 0.2112 density 0.5888 rest 2e-14
+     p 0.2500 slow_M        rate -0.0716 (no cut -0.0716, recurrence -0.0716, slopes -0.0716 -0.0716, periods 11-40 -0.0716, 31-40 -0.0716; turn 0; scatter 0.000) speed 0.2178 density 0.5780 rest 2e-15
+     p 0.2600 slow_M        rate -0.0154 (no cut -0.0154, recurrence -0.0147, slopes -0.0154 -0.0154, periods 11-40 -0.0154, 31-40 -0.0154; turn 0; scatter 0.000) speed 0.2324 density 0.5615 rest 2e-15
+     p 0.2700 slow_M        rate -0.0053 (no cut -0.0052, recurrence -0.0052, slopes -0.0053 -0.0051, periods 11-40 -0.0056, 31-40 -0.0051; turn 0; scatter 0.002) speed 0.2435 density 0.5441 rest 2e-15
+     p 0.2750 slow_M        rate +0.0140 (no cut +0.0140, recurrence +0.0140, slopes +0.0128 +0.0152, periods 11-40 +0.0142, 31-40 +0.0140; turn 0; scatter 0.001) speed 0.2542 density 0.5379 rest 6e-15
+     p 0.2800 slow_M        rate +0.0205 (no cut +0.0205, recurrence +0.0205, slopes +0.0205 +0.0205, periods 11-40 +0.0206, 31-40 +0.0205; turn 0; scatter 0.000) speed 0.2647 density 0.5245 rest 4e-14; other: wide_M +0.0205
+     p 0.2900 slow_M        rate +0.1092 (no cut +0.1091, recurrence +0.1092, slopes +0.1092 +0.1092, periods 11-40 +0.1091, 31-40 +0.1092; turn 0; scatter 0.000) speed 0.2812 density 0.5007 rest 6e-09
+     p 0.3000 slow_M        rate +0.1510 (no cut +0.1510, recurrence +0.1510, slopes +0.1506 +0.1513, periods 11-40 +0.1510, 31-40 +0.1510; turn 0; scatter 0.024) speed 0.2921 density 0.4819 rest 1e-08
+     p 0.3200 wide_M        rate +0.4019 (no cut +0.4019, recurrence +0.4019, slopes +0.4018 +0.4020, periods 11-40 +0.4019, 31-40 +0.4018; turn 0; scatter 0.003) speed 0.3044 density 0.4578 rest 1e-13
+     p 0.3600 wide_M        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3309 density 0.4040 rest 6e-15
+     p 0.4000 wide_M        rate +0.2199 (no cut +0.2199, recurrence +0.2199, slopes +0.2199 +0.2199, periods 11-40 +0.2198, 31-40 +0.2199; turn 0; scatter 0.000) speed 0.3588 density 0.3576 rest 1e-01
+     p 0.4400 wide_M        rate +0.0793 (no cut +0.0793, recurrence +0.0771, slopes +0.0768 +0.0761, periods 11-40 +0.0801, 31-40 +0.0811; turn 180; scatter 0.116) speed 0.3777 density 0.3285 rest 7e-15
+     p 0.4800 wide_M        rate +0.2061 (no cut +0.2061, recurrence +0.2053, slopes +0.1913 +0.2126, periods 11-40 +0.0875, 31-40 +0.2003; turn 180; scatter 0.207) speed 0.4069 density 0.2983 rest 3e-15
+law G 0.85 ps   0.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset 0.27860 (speed 0.2240, density 0.5383, between 0.275 and 0.28); by the other estimates 0.2786, 0.2786, 0.2785, 0.2787, 0.2786, 0.2786; lost at [0.38, 0.4, 0.42, 0.44, 0.48]
+     p 0.0000 wide_G        rate -0.8569 (no cut -0.8569, recurrence -0.8572, slopes -0.8580 -0.8536, periods 11-40 -0.8570, 31-40 -0.8565; turn 5; scatter 0.048) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_G        rate -0.6260 (no cut -0.6260, recurrence -0.6245, slopes -0.6250 -0.6229, periods 11-40 -0.6250, 31-40 -0.6275; turn 0; scatter 0.061) speed 0.0810 density 0.8203 rest 5e-05
+     p 0.1300 wide_G        rate -0.5535 (no cut -0.5535, recurrence -0.5546, slopes -0.5527 -0.5576, periods 11-40 -0.5541, 31-40 -0.5541; turn 0; scatter 0.024) speed 0.1053 density 0.7685 rest 6e-14
+     p 0.1600 wide_G        rate -0.4530 (no cut -0.4530, recurrence -0.4527, slopes -0.4487 -0.4551, periods 11-40 -0.4517, 31-40 -0.4546; turn 0; scatter 0.021) speed 0.1290 density 0.7179 rest 2e-04
+     p 0.2000 wide_G        rate -0.3059 (no cut -0.3059, recurrence -0.3059, slopes -0.3023 -0.3099, periods 11-40 -0.3073, 31-40 -0.3063; turn 0; scatter 0.017) speed 0.1640 density 0.6560 rest 3e-04
+     p 0.2400 wide_G        rate -0.1573 (no cut -0.1573, recurrence -0.1573, slopes -0.1573 -0.1573, periods 11-40 -0.1573, 31-40 -0.1573; turn 0; scatter 0.000) speed 0.1928 density 0.5970 rest 2e-04
+     p 0.2600 slow_G        rate -0.0804 (no cut -0.0804, recurrence -0.0808, slopes -0.0861 -0.0776, periods 11-40 -0.0822, 31-40 -0.0796; turn 0; scatter 0.016) speed 0.2081 density 0.5683 rest 4e-04
+     p 0.2700 slow_G        rate -0.0292 (no cut -0.0292, recurrence -0.0290, slopes -0.0272 -0.0304, periods 11-40 -0.0297, 31-40 -0.0284; turn 0; scatter 0.010) speed 0.2166 density 0.5536 rest 5e-04
+     p 0.2750 slow_G        rate -0.0170 (no cut -0.0170, recurrence -0.0170, slopes -0.0162 -0.0183, periods 11-40 -0.0171, 31-40 -0.0174; turn 0; scatter 0.009) speed 0.2210 density 0.5449 rest 2e-15
+     p 0.2800 slow_G        rate +0.0066 (no cut +0.0066, recurrence +0.0067, slopes +0.0066 +0.0066, periods 11-40 +0.0066, 31-40 +0.0067; turn 0; scatter 0.001) speed 0.2252 density 0.5358 rest 2e-15; other: wide_G +0.0066
+     p 0.2850 slow_G        rate +0.0370 (no cut +0.0371, recurrence +0.0371, slopes +0.0371 +0.0371, periods 11-40 +0.0370, 31-40 +0.0370; turn 0; scatter 0.003) speed 0.2291 density 0.5262 rest 3e-14
+     p 0.2900 slow_G        rate +0.0698 (no cut +0.0698, recurrence +0.0698, slopes +0.0698 +0.0698, periods 11-40 +0.0699, 31-40 +0.0698; turn 0; scatter 0.000) speed 0.2348 density 0.5159 rest 1e-12
+     p 0.3000 slow_G        rate +0.1219 (no cut +0.1219, recurrence +0.1219, slopes +0.1219 +0.1219, periods 11-40 +0.1220, 31-40 +0.1219; turn 0; scatter 0.000) speed 0.2436 density 0.4965 rest 2e-04
+     p 0.3200 wide_G        rate +0.2364 (no cut +0.2364, recurrence +0.2364, slopes +0.2357 +0.2369, periods 11-40 +0.2364, 31-40 +0.2363; turn 0; scatter 0.003) speed 0.2570 density 0.4650 rest 3e-06; other: slow_G +0.2351
+     p 0.3600 slow_G        rate +0.5485 (no cut +0.5485, recurrence +0.5481, slopes +0.5479 +0.5494, periods 11-40 +0.5481, 31-40 +0.5482; turn 0; scatter 0.036) speed 0.3047 density 0.4015 rest 6e-02; other: wide_G +0.5237
+     p 0.3800 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4000 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.4200 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4400 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.4800 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+law G 0.85 ps  20.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.42, 0.44, 0.48]
+     p 0.0000 wide_G        rate -1.8852 (no cut -1.8852, recurrence -1.8913, slopes -1.8723 -1.8867, periods 11-40 -1.8858, 31-40 -1.8841; turn 5; scatter 0.102) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_G        rate -1.6665 (no cut -1.6665, recurrence -1.6648, slopes -1.6227 -1.5784, periods 11-40 -1.6646, 31-40 -1.6195; turn 5; scatter 0.534) speed 0.0794 density 0.8241 rest 2e-15
+     p 0.1300 wide_G        rate -1.5329 (no cut -1.5329, recurrence -1.5315, slopes -1.5290 -1.5303, periods 11-40 -1.5331, 31-40 -1.5334; turn 0; scatter 0.093) speed 0.1045 density 0.7739 rest 1e-04
+     p 0.1600 wide_G        rate -1.4074 (no cut -1.4074, recurrence -1.4069, slopes -1.4105 -1.4081, periods 11-40 -1.4051, 31-40 -1.4032; turn 0; scatter 0.129) speed 0.1299 density 0.7252 rest 2e-04
+     p 0.2000 wide_G        rate -1.1065 (no cut -1.1065, recurrence -1.1068, slopes -1.1080 -1.1091, periods 11-40 -1.1020, 31-40 -1.1122; turn 0; scatter 0.064) speed 0.1641 density 0.6620 rest 5e-04
+     p 0.2400 wide_G        rate -1.0439 (no cut -1.0439, recurrence -1.0437, slopes -1.0474 -1.0374, periods 11-40 -1.0443, 31-40 -1.0439; turn 0; scatter 0.050) speed 0.1977 density 0.6003 rest 2e-05
+     p 0.2800 wide_G        rate -0.7947 (no cut -0.7950, recurrence -0.7947, slopes -0.7949 -0.7949, periods 11-40 -0.7945, 31-40 -0.7950; turn 0; scatter 0.006) speed 0.2294 density 0.5440 rest 1e-03
+     p 0.3200 wide_G        rate -0.4843 (no cut -0.4843, recurrence -0.4843, slopes -0.4843 -0.4843, periods 11-40 -0.4844, 31-40 -0.4843; turn 0; scatter 0.000) speed 0.2627 density 0.4864 rest 2e-15
+     p 0.3600 wide_G        rate -0.2362 (no cut -0.2362, recurrence -0.2362, slopes -0.2362 -0.2362, periods 11-40 -0.2363, 31-40 -0.2362; turn 0; scatter 0.000) speed 0.2939 density 0.4324 rest 2e-15; other: slow_G -0.2362
+     p 0.3700 slow_G        rate -0.2099 (no cut -0.2068, recurrence -0.2099, slopes -0.2099 -0.2099, periods 11-40 -0.2098, 31-40 -0.2099; turn 0; scatter 0.000) speed 0.3010 density 0.4175 rest 2e-15
+     p 0.3800 slow_G        rate -0.2730 (no cut -0.2730, recurrence -0.2730, slopes -0.2729 -0.2814, periods 11-40 -0.2822, 31-40 -0.2729; turn 0; scatter 0.000) speed 0.3107 density 0.4054 rest 3e-15
+     p 0.3900 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3181 density 0.3913 rest 5e-04
+     p 0.4000 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3345 density 0.3745 rest 5e-15; other: wide_G -
+     p 0.4100 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3481 density 0.3591 rest 8e-04
+     p 0.4200 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4400 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.4800 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+law G 0.85 ps  57.2 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.35, 0.36, 0.37, 0.38, 0.4, 0.44, 0.48]
+     p 0.0000 wide_G        rate -4.5495 (no cut -4.5495, recurrence -4.5559, slopes -4.5384 -4.5384, periods 11-40 -4.5486, 31-40 -4.5477; turn 40; scatter 0.420) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_G        rate -2.7537 (no cut -2.7537, recurrence -2.7574, slopes -2.7463 -2.7626, periods 11-40 -2.7598, 31-40 -2.7488; turn 0; scatter 0.139) speed 0.0770 density 0.8201 rest 2e-15
+     p 0.1300 wide_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.1034 density 0.7680 rest 1e-15
+     p 0.1600 wide_G        rate -2.4411 (no cut -2.4411, recurrence -2.4420, slopes -2.4429 -2.4417, periods 11-40 -2.4387, 31-40 -2.4390; turn 0; scatter 0.069) speed 0.1313 density 0.7171 rest 2e-15
+     p 0.2000 wide_G        rate -3.2690 (no cut -3.2690, recurrence -2.9906, slopes -2.9081 -2.9424, periods 11-40 -3.1270, 31-40 -3.1134; turn 73; scatter 1.465) speed 0.1707 density 0.6509 rest 4e-04
+     p 0.2400 wide_G        rate -2.5088 (no cut -2.5088, recurrence -2.5386, slopes -2.5428 -2.5430, periods 11-40 -2.5154, 31-40 -2.5046; turn 0; scatter 0.300) speed 0.2125 density 0.5870 rest 8e-04
+     p 0.2800 wide_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.2585 density 0.5229 rest 1e-15
+     p 0.3200 slow_G        rate -1.7195 (no cut -1.7195, recurrence -1.7203, slopes -1.7090 -1.7312, periods 11-40 -1.7443, 31-40 -1.7216; turn 0; scatter 0.071) speed 0.3086 density 0.4581 rest 6e-04; other: wide_G -1.7195
+     p 0.3300 slow_G        rate -2.3002 (no cut -2.3002, recurrence -2.3066, slopes -2.3125 -2.3058, periods 11-40 -2.3013, 31-40 -2.2838; turn 0; scatter 0.279) speed 0.3185 density 0.4418 rest 3e-03
+     p 0.3400 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3280 density 0.4265 rest 2e-15
+     p 0.3500 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.3600 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.3700 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.3800 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4000 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.4400 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4800 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+law G 0.85 ps 150.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.3, 0.31, 0.32, 0.33, 0.34, 0.36, 0.4, 0.44, 0.48]
+     p 0.0000 wide_G        rate -2.3208 (no cut -1.8665, recurrence -2.3208, slopes -2.3208 -2.3208, periods 11-40 -2.3208, 31-40 -2.3208; turn 0; scatter 0.000) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_G        rate -2.3711 (no cut -2.3711, recurrence -2.3720, slopes -2.3726 -2.3714, periods 11-40 -2.3711, 31-40 -2.3718; turn 0; scatter 0.039) speed 0.1126 density 0.7876 rest 3e-04
+     p 0.1300 wide_G        rate -2.3044 (no cut -2.3044, recurrence -2.3036, slopes -2.3048 -2.3040, periods 11-40 -2.3044, 31-40 -2.3044; turn 0; scatter 0.040) speed 0.1468 density 0.7262 rest 2e-04
+     p 0.1600 wide_G        rate -2.2992 (no cut -2.2992, recurrence -2.2992, slopes -2.2992 -2.2993, periods 11-40 -2.2992, 31-40 -2.2992; turn 180; scatter 0.003) speed 0.1806 density 0.6678 rest 2e-15
+     p 0.2000 wide_G        rate -2.4405 (no cut -2.4405, recurrence -2.4405, slopes -2.4405 -2.4405, periods 11-40 -2.4405, 31-40 -2.4405; turn 0; scatter 0.000) speed 0.2247 density 0.5946 rest 2e-15
+     p 0.2400 wide_G        rate -2.3455 (no cut -2.3455, recurrence -2.3463, slopes -2.3343 -2.3594, periods 11-40 -2.3467, 31-40 -2.3457; turn 0; scatter 0.038) speed 0.2683 density 0.5261 rest 1e-03
+     p 0.2800 slow_G        rate -2.4793 (no cut -2.4793, recurrence -2.4934, slopes -2.4294 -2.5383, periods 11-40 -2.4834, 31-40 -2.4599; turn 0; scatter 0.643) speed 0.3099 density 0.4623 rest 2e-05; other: wide_G -2.5501
+     p 0.2900 slow_G        rate -2.4480 (no cut -2.4480, recurrence -2.4503, slopes -2.4518 -2.4488, periods 11-40 -2.4454, 31-40 -2.4401; turn 0; scatter 0.121) speed 0.3194 density 0.4440 rest 4e-15
+     p 0.3000 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.3100 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.3200 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.3300 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.3400 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.3600 slow_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -; other: wide_G -
+     p 0.4000 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4400 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+     p 0.4800 wide_G   LOST rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed - density - rest -
+law G 0.40 ps   0.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.005: onset 0.39016 (speed 0.3057, density 0.3899, between 0.39 and 0.395); by the other estimates 0.3902, 0.3902, 0.3902, 0.3902, 0.3902, 0.3902; lost at no pump
+     p 0.0000 wide_G        rate -1.5480 (no cut -1.5480, recurrence -1.5474, slopes -1.5501 -1.5472, periods 11-40 -1.5481, 31-40 -1.5478; turn 2; scatter 0.015) speed 0.0000 density 1.0000 rest 0e+00
+     p 0.1000 wide_G        rate -1.2897 (no cut -1.2897, recurrence -1.3008, slopes -1.3034 -1.2858, periods 11-40 -1.2986, 31-40 -1.2822; turn 0; scatter 0.222) speed 0.0788 density 0.8227 rest 8e-05
+     p 0.1300 wide_G        rate -1.3105 (no cut -1.3105, recurrence -1.3139, slopes -1.2714 -1.2776, periods 11-40 -1.2626, 31-40 -1.3272; turn 0; scatter 0.318) speed 0.1023 density 0.7726 rest 1e-04
+     p 0.1600 wide_G        rate -1.1583 (no cut -1.1583, recurrence -1.1580, slopes -1.1716 -1.1479, periods 11-40 -1.1543, 31-40 -1.1391; turn 0; scatter 0.204) speed 0.1253 density 0.7236 rest 4e-04
+     p 0.2000 wide_G        rate -1.0158 (no cut -1.0158, recurrence -1.0183, slopes -1.0269 -1.0026, periods 11-40 -1.0142, 31-40 -1.0147; turn 0; scatter 0.139) speed 0.1563 density 0.6609 rest 2e-15
+     p 0.2400 wide_G        rate -0.8628 (no cut -0.8628, recurrence -0.8635, slopes -0.8657 -0.8630, periods 11-40 -0.8669, 31-40 -0.8688; turn 0; scatter 0.043) speed 0.1861 density 0.6007 rest 4e-04
+     p 0.2800 wide_G        rate -0.7135 (no cut -0.7135, recurrence -0.7135, slopes -0.7134 -0.7135, periods 11-40 -0.7134, 31-40 -0.7135; turn 0; scatter 0.004) speed 0.2158 density 0.5424 rest 2e-15
+     p 0.3200 wide_G        rate -0.5078 (no cut -0.5078, recurrence -0.5078, slopes -0.5078 -0.5078, periods 11-40 -0.5078, 31-40 -0.5078; turn 0; scatter 0.000) speed 0.2455 density 0.4832 rest 2e-15
+     p 0.3600 wide_G        rate -0.2593 (no cut -0.2447, recurrence -0.2593, slopes -0.2593 -0.2593, periods 11-40 -0.2593, 31-40 -0.2593; turn 0; scatter 0.000) speed 0.2750 density 0.4308 rest 7e-04
+     p 0.3700 slow_G        rate -0.1821 (no cut -0.1821, recurrence -0.1849, slopes -0.1890 -0.1821, periods 11-40 -0.1821, 31-40 -0.1821; turn 0; scatter 0.000) speed 0.2825 density 0.4175 rest 5e-15
+     p 0.3800 slow_G        rate -0.1117 (no cut -0.1117, recurrence -0.1117, slopes -0.1117 -0.1117, periods 11-40 -0.1117, 31-40 -0.1117; turn 0; scatter 0.000) speed 0.2926 density 0.4040 rest 1e-10
+     p 0.3850 slow_G        rate -0.0513 (no cut -0.0513, recurrence -0.0513, slopes -0.0513 -0.0513, periods 11-40 -0.0513, 31-40 -0.0513; turn 0; scatter 0.000) speed 0.3009 density 0.3969 rest 3e-04
+     p 0.3900 slow_G        rate -0.0018 (no cut -0.0018, recurrence -0.0018, slopes -0.0018 -0.0018, periods 11-40 -0.0018, 31-40 -0.0017; turn 0; scatter 0.002) speed 0.3056 density 0.3901 rest 4e-04
+     p 0.3950 slow_G        rate +0.0541 (no cut +0.0541, recurrence +0.0541, slopes +0.0524 +0.0541, periods 11-40 +0.0536, 31-40 +0.0541; turn 0; scatter 0.000) speed 0.3089 density 0.3837 rest 2e-07
+     p 0.4000 slow_G        rate +0.0809 (no cut +0.0807, recurrence +0.0809, slopes +0.0809 +0.0809, periods 11-40 +0.0809, 31-40 +0.0809; turn 0; scatter 0.000) speed 0.3115 density 0.3771 rest 2e-04; other: wide_G +0.0821
+     p 0.4200 slow_G        rate +0.1829 (no cut +0.1862, recurrence +0.1849, slopes +0.1829 +0.1829, periods 11-40 +0.1828, 31-40 +0.1829; turn 0; scatter 0.000) speed 0.3205 density 0.3508 rest 3e-07
+     p 0.4400 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3360 density 0.3209 rest 2e-06; other: wide_G -
+     p 0.4600 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3516 density 0.2899 rest 4e-10
+     p 0.4800 slow_G        rate - (no cut -, recurrence -, slopes - -, periods 11-40 -, 31-40 -; turn -; scatter -) speed 0.3663 density 0.2554 rest 5e-04; other: wide_G -
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 10, 240 cells, wave 0.02: onset 0.14579 (speed 0.1203, density 0.7459, between 0.145 and 0.1475); by the other estimates 0.1458, 0.1458, 0.1458, 0.1458, 0.1458, 0.1458; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset 0.14622 (speed 0.1234, density 0.7432, between 0.145 and 0.1475); by the other estimates 0.1462, 0.1462, 0.1461, 0.1464, 0.1462, 0.1462; lost at no pump
+law M 0.85 ps  20.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.85 ps  57.2 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.85 ps 150.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.40 ps   0.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.85 ps   0.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.85 ps  20.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.85 ps  57.2 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.85 ps 150.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.40 ps   0.0 ohm um, end density width 0, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 0, 240 cells, wave 0.0005: onset 0.14546 (speed 0.1176, density 0.7464, between 0.145 and 0.1475); by the other estimates 0.1261, 0.1455, 0.1455, 0.1455, 0.1455, 0.1455; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 0, 240 cells, wave 0.002: onset 0.14547 (speed 0.1176, density 0.7464, between 0.145 and 0.1475); by the other estimates 0.1353, 0.1455, 0.1455, 0.1455, 0.1455, 0.1455; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 0, 240 cells, wave 0.005: onset 0.14554 (speed 0.1177, density 0.7463, between 0.145 and 0.1475); by the other estimates 0.1404, 0.1455, 0.1455, 0.1455, 0.1455, 0.1455; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 0, 240 cells, wave 0.02: onset 0.14635 (speed 0.1184, density 0.7450, between 0.145 and 0.1475); by the other estimates 0.1463, 0.1463, 0.1463, 0.1463, 0.1463, 0.1463; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.0005: onset 0.14518 (speed 0.1174, density 0.7469, between 0.145 and 0.1475); by the other estimates 0.1470, 0.1452, 0.1452, 0.1452, 0.1452, 0.1452; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.002: onset 0.14520 (speed 0.1174, density 0.7469, between 0.145 and 0.1475); by the other estimates 0.1332, 0.1452, 0.1452, 0.1452, 0.1452, 0.1452; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset 0.14527 (speed 0.1175, density 0.7467, between 0.145 and 0.1475); by the other estimates 0.1116, 0.1453, 0.1453, 0.1453, 0.1453, 0.1453; lost at no pump
+law M 0.85 ps  20.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset 0.26912 (speed 0.2593, density 0.5391, between 0.265 and 0.27); by the other estimates 0.2691, 0.2691, 0.2691, 0.2691, 0.2691, 0.2691; lost at no pump
+law M 0.85 ps  57.2 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.44, 0.48]
+law M 0.85 ps 150.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.44, 0.48]
+law M 0.40 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset 0.27044 (speed 0.2442, density 0.5428, between 0.27 and 0.275); by the other estimates 0.1879, 0.2704, 0.2704, 0.2704, 0.2704, 0.2704; lost at no pump
+law G 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset 0.27729 (speed 0.2231, density 0.5414, between 0.275 and 0.28); by the other estimates 0.2773, 0.2773, 0.2773, 0.2773, 0.2773, 0.2773; lost at [0.38, 0.4, 0.42, 0.44, 0.48]
+law G 0.85 ps  20.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.42, 0.44, 0.48]
+law G 0.85 ps  57.2 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.35, 0.36, 0.37, 0.38, 0.4, 0.44, 0.48]
+law G 0.85 ps 150.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at [0.3, 0.31, 0.32, 0.33, 0.34, 0.36, 0.4, 0.44, 0.48]
+law G 0.40 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.005: onset 0.39005 (speed 0.3056, density 0.3898, between 0.39 and 0.395); by the other estimates 0.3900, 0.3900, 0.3900, 0.3900, 0.3900, 0.3900; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 240 cells, wave 0.02: onset 0.14610 (speed 0.1182, density 0.7454, between 0.145 and 0.1475); by the other estimates 0.1355, 0.1461, 0.1461, 0.1461, 0.1461, 0.1461; lost at no pump
+law M 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset 0.14709 (speed 0.1214, density 0.7440, between 0.145 and 0.1475); by the other estimates 0.1471, 0.1471, 0.1471, 0.1471, 0.1471, 0.1471; lost at no pump
+law M 0.85 ps  20.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.85 ps  57.2 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.85 ps 150.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law M 0.40 ps   0.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset 0.28267 (speed 0.2620, density 0.5147, between 0.28 and 0.29); by the other estimates 0.2827, 0.2828, 0.2823, 0.2832, 0.2827, 0.2827; lost at no pump
+law G 0.85 ps   0.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, 0.2750, -, -, -; lost at no pump
+law G 0.85 ps  20.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.85 ps  57.2 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.85 ps 150.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+law G 0.40 ps   0.0 ohm um, end density width 0.01, edge 10, 480 cells, wave 0.005: onset none; by the other estimates -, -, -, -, -, -; lost at no pump
+
+cell_W law G, 734 cells: output without input 6.4e-15; zero of the rate None
+     rate at scale 0.85: -0.4356 (no cut -0.4356, recurrence -0.4356, slopes -0.4356 -0.4356, 11-40 -0.4357, 31-40 -0.4356) speed 0.2108 density 0.8701
+     rate at scale 0.90: -0.4195 (no cut -0.4195, recurrence -0.4195, slopes -0.4195 -0.4195, 11-40 -0.4195, 31-40 -0.4195) speed 0.2237 density 0.8454
+     rate at scale 0.95: -0.4039 (no cut -0.4039, recurrence -0.4039, slopes -0.4039 -0.4039, 11-40 -0.4039, 31-40 -0.4039) speed 0.2360 density 0.8204
+     rate at scale 1.00: -0.3888 (no cut -0.3888, recurrence -0.3888, slopes -0.3888 -0.3888, 11-40 -0.3888, 31-40 -0.3888) speed 0.2498 density 0.7931
+     one slot, scale 0.00, input 0.01: gains 2.0414 and 2.0410; speed 0.0064
+     one slot, scale 0.80, input 0.01: gains 3.2690 and 1.4427; speed 0.2384
+     one slot, scale 0.90, input 0.01: gains 3.5364 and 1.3651; speed 0.2713
+     one slot, scale 0.00, input 0.002: gains 2.0414 and 2.0410; speed 0.0013
+     one slot, scale 0.80, input 0.002: gains 3.2692 and 1.4427; speed 0.2354
+     one slot, scale 0.90, input 0.002: gains 3.5367 and 1.3651; speed 0.2682
+cell_W law G, 1468 cells: output without input 4.5e-15; zero of the rate None
+     rate at scale 0.85: -0.4354 (no cut -0.4354, recurrence -0.4354, slopes -0.4354 -0.4354, 11-40 -0.4353, 31-40 -0.4354) speed 0.2114 density 0.8687
+     rate at scale 0.90: -0.4192 (no cut -0.4192, recurrence -0.4192, slopes -0.4192 -0.4192, 11-40 -0.4192, 31-40 -0.4192) speed 0.2242 density 0.8442
+     rate at scale 0.95: -0.4035 (no cut -0.4035, recurrence -0.4035, slopes -0.4035 -0.4035, 11-40 -0.4035, 31-40 -0.4035) speed 0.2366 density 0.8189
+     rate at scale 1.00: -0.3886 (no cut -0.3886, recurrence -0.3886, slopes -0.3886 -0.3886, 11-40 -0.3886, 31-40 -0.3886) speed 0.2490 density 0.7935
+     one slot, scale 0.00, input 0.01: gains 2.0410 and 2.0406; speed 0.0064
+     one slot, scale 0.80, input 0.01: gains 3.2671 and 1.4416; speed 0.2384
+     one slot, scale 0.90, input 0.01: gains 3.5348 and 1.3636; speed 0.2718
+     one slot, scale 0.00, input 0.002: gains 2.0411 and 2.0407; speed 0.0013
+     one slot, scale 0.80, input 0.002: gains 3.2673 and 1.4416; speed 0.2354
+     one slot, scale 0.90, input 0.002: gains 3.5348 and 1.3637; speed 0.2687
+cell_W law M, 734 cells: output without input 5.2e-15; zero of the rate 0.912205218869911
+     rate at scale 0.85: -0.0541 (no cut -0.0541, recurrence -0.0541, slopes -0.0541 -0.0541, 11-40 -0.0541, 31-40 -0.0541) speed 0.3338 density 0.8172
+     rate at scale 0.90: -0.0102 (no cut +0.8211, recurrence -0.0102, slopes -0.0102 -0.0102, 11-40 -0.0102, 31-40 -0.0102) speed 0.3569 density 0.7941
+     rate at scale 0.95: +0.0315 (no cut +0.5015, recurrence +0.0315, slopes +0.0315 +0.0315, 11-40 +0.0315, 31-40 +0.0315) speed 0.3751 density 0.7715
+     rate at scale 1.00: +0.0798 (no cut +0.0798, recurrence +0.0798, slopes +0.0798 +0.0798, 11-40 +0.0798, 31-40 +0.0798) speed 0.3944 density 0.7472
+     one slot, scale 0.00, input 0.01: gains 2.0440 and 2.0436; speed 0.0064
+     one slot, scale 0.80, input 0.01: gains 8.2219 and 0.9778; speed 0.3400
+     one slot, scale 0.90, input 0.01: gains 10.9567 and 0.8997; speed 0.3864
+     one slot, scale 0.00, input 0.002: gains 2.0442 and 2.0438; speed 0.0013
+     one slot, scale 0.80, input 0.002: gains 8.2454 and 0.9775; speed 0.3379
+     one slot, scale 0.90, input 0.002: gains 11.1743 and 0.8985; speed 0.3842
+cell_W law M, 1468 cells: output without input 7.9e-15; zero of the rate 0.9050389679878258
+     rate at scale 0.85: -0.0548 (no cut -0.0548, recurrence -0.0548, slopes -0.0548 -0.0548, 11-40 -0.0548, 31-40 -0.0548) speed 0.3399 density 0.8129
+     rate at scale 0.90: -0.0042 (no cut -0.0042, recurrence -0.0042, slopes -0.0042 -0.0042, 11-40 -0.0042, 31-40 -0.0042) speed 0.3560 density 0.7897
+     rate at scale 0.95: +0.0373 (no cut +0.0373, recurrence +0.0373, slopes +0.0373 +0.0373, 11-40 +0.0373, 31-40 +0.0373) speed 0.3628 density 0.7678
+     rate at scale 1.00: +0.0837 (no cut +0.0837, recurrence +0.0837, slopes +0.0837 +0.0837, 11-40 +0.0837, 31-40 +0.0837) speed 0.3897 density 0.7460
+     one slot, scale 0.00, input 0.01: gains 2.0416 and 2.0412; speed 0.0064
+     one slot, scale 0.80, input 0.01: gains 8.2296 and 0.9733; speed 0.3361
+     one slot, scale 0.90, input 0.01: gains 11.1388 and 0.8962; speed 0.3870
+     one slot, scale 0.00, input 0.002: gains 2.0418 and 2.0414; speed 0.0013
+     one slot, scale 0.80, input 0.002: gains 8.2112 and 0.9728; speed 0.3349
+     one slot, scale 0.90, input 0.002: gains 11.3310 and 0.8965; speed 0.3829
+law_G_closed law G, 642 cells: output without input 1.3e-15; zero of the rate None
+     rate at scale 0.00: -0.6806 (no cut -0.6806, recurrence -0.6806, slopes -0.6809 -0.6801, 11-40 -0.6806, 31-40 -0.6806) speed 0.0003 density 2.1113
+     rate at scale 1.00: -0.4646 (no cut -0.4646, recurrence -0.4646, slopes -0.4646 -0.4646, 11-40 -0.4646, 31-40 -0.4646) speed 0.2677 density 1.1570
+     one slot, scale 0.00, input 0.01: gains 3.4661 and 3.4641; speed 0.0180
+     one slot, scale 0.80, input 0.01: gains 5.2747 and 3.0193; speed 0.2761
+     one slot, scale 0.90, input 0.01: gains 6.3392 and 2.8769; speed 0.3159
+     one slot, scale 1.00, input 0.01: gains 7.8509 and 2.5954; speed 0.3545
+     one slot, scale 0.00, input 0.002: gains 3.4641 and 3.4622; speed 0.0036
+     one slot, scale 0.80, input 0.002: gains 5.2252 and 3.0286; speed 0.2569
+     one slot, scale 0.90, input 0.002: gains 6.1408 and 2.9445; speed 0.3004
+     one slot, scale 1.00, input 0.002: gains 8.2002 and 2.5635; speed 0.3413
+law_G_closed law G, 1284 cells: output without input 7.5e-16; zero of the rate None
+     rate at scale 0.00: -0.6806 (no cut -0.6806, recurrence -0.6806, slopes -0.6809 -0.6801, 11-40 -0.6806, 31-40 -0.6806) speed 0.0003 density 2.1113
+     rate at scale 1.00: -0.4600 (no cut -0.4600, recurrence -0.4600, slopes -0.4600 -0.4600, 11-40 -0.4600, 31-40 -0.4600) speed 0.2689 density 1.1534
+     one slot, scale 0.00, input 0.01: gains 3.4660 and 3.4640; speed 0.0180
+     one slot, scale 0.80, input 0.01: gains 5.2722 and 3.0186; speed 0.2775
+     one slot, scale 0.90, input 0.01: gains 6.3321 and 2.8756; speed 0.3166
+     one slot, scale 1.00, input 0.01: gains 7.8269 and 2.5976; speed 0.3552
+     one slot, scale 0.00, input 0.002: gains 3.4641 and 3.4621; speed 0.0036
+     one slot, scale 0.80, input 0.002: gains 5.2225 and 3.0283; speed 0.2586
+     one slot, scale 0.90, input 0.002: gains 6.1343 and 2.9430; speed 0.3016
+     one slot, scale 1.00, input 0.002: gains 8.1935 and 2.5581; speed 0.3419
+run_B law G, 804 cells: output without input 1.1e-15; zero of the rate None
+     rate at scale 0.00: -0.6684 (no cut -0.6684, recurrence -0.6683, slopes -0.6674 -0.6694, 11-40 -0.6683, 31-40 -0.6684) speed 0.0004 density 1.2234
+     rate at scale 0.90: -0.6688 (no cut -0.6688, recurrence -0.6688, slopes -0.6921 -0.6719, 11-40 -0.6688, 31-40 -0.6688) speed 0.2160 density 0.9108
+     rate at scale 1.00: -0.6729 (no cut -0.6729, recurrence -0.6729, slopes -0.6884 -0.6683, 11-40 -0.6730, 31-40 -0.6729) speed 0.2368 density 0.8788
+     one slot, scale 0.00, input 0.01: gains 1.3710 and 1.3705; speed 0.0074
+     one slot, scale 0.90, input 0.01: gains 2.0173 and 0.9127; speed 0.2472
+     one slot, scale 1.00, input 0.01: gains 2.0812 and 0.8685; speed 0.2719
+     one slot, scale 0.00, input 0.002: gains 1.3711 and 1.3706; speed 0.0015
+     one slot, scale 0.90, input 0.002: gains 2.0178 and 0.9127; speed 0.2447
+     one slot, scale 1.00, input 0.002: gains 2.0818 and 0.8685; speed 0.2694
+run_B law G, 1608 cells: output without input 7.9e-16; zero of the rate None
+     rate at scale 0.00: -0.6684 (no cut -0.6684, recurrence -0.6683, slopes -0.6674 -0.6694, 11-40 -0.6683, 31-40 -0.6684) speed 0.0004 density 1.2234
+     rate at scale 0.90: -0.6694 (no cut -0.6694, recurrence -0.6694, slopes -0.6930 -0.6730, 11-40 -0.6694, 31-40 -0.6693) speed 0.2154 density 0.9108
+     rate at scale 1.00: -0.6717 (no cut -0.6717, recurrence -0.6717, slopes -0.6869 -0.6670, 11-40 -0.6718, 31-40 -0.6717) speed 0.2362 density 0.8781
+     one slot, scale 0.00, input 0.01: gains 1.3710 and 1.3705; speed 0.0074
+     one slot, scale 0.90, input 0.01: gains 2.0187 and 0.9137; speed 0.2472
+     one slot, scale 1.00, input 0.01: gains 2.0820 and 0.8691; speed 0.2719
+     one slot, scale 0.00, input 0.002: gains 1.3711 and 1.3706; speed 0.0015
+     one slot, scale 0.90, input 0.002: gains 2.0191 and 0.9138; speed 0.2447
+     one slot, scale 1.00, input 0.002: gains 2.0820 and 0.8693; speed 0.2694
+run_B law M, 804 cells: output without input 1.1e-15; zero of the rate None
+     rate at scale 0.00: -0.6684 (no cut -0.6684, recurrence -0.6683, slopes -0.6673 -0.6694, 11-40 -0.6683, 31-40 -0.6684) speed 0.0004 density 1.2234
+     rate at scale 0.90: -0.1086 (no cut -0.1086, recurrence -0.1086, slopes -0.1086 -0.1086, 11-40 -0.1086, 31-40 -0.1086) speed 0.3092 density 0.8688
+     rate at scale 1.00: -0.0769 (no cut -0.0064, recurrence -0.0769, slopes -0.0769 -0.0769, 11-40 -0.0769, 31-40 -0.0769) speed 0.3541 density 0.8340
+     one slot, scale 0.00, input 0.01: gains 1.3717 and 1.3712; speed 0.0074
+     one slot, scale 0.90, input 0.01: gains 4.7033 and 0.6337; speed 0.3376
+     one slot, scale 1.00, input 0.01: gains 5.2292 and 0.5815; speed 0.3954
+     one slot, scale 0.00, input 0.002: gains 1.3718 and 1.3713; speed 0.0015
+     one slot, scale 0.90, input 0.002: gains 4.7285 and 0.6362; speed 0.3347
+     one slot, scale 1.00, input 0.002: gains 5.2482 and 0.5866; speed 0.3935
+run_B law M, 1608 cells: output without input 1.2e-15; zero of the rate None
+     rate at scale 0.00: -0.6684 (no cut -0.6684, recurrence -0.6683, slopes -0.6673 -0.6694, 11-40 -0.6683, 31-40 -0.6684) speed 0.0004 density 1.2234
+     rate at scale 0.90: -0.1123 (no cut -0.1123, recurrence -0.1123, slopes -0.1123 -0.1123, 11-40 -0.1123, 31-40 -0.1123) speed 0.3102 density 0.8666
+     rate at scale 1.00: -0.0763 (no cut +2.1975, recurrence -0.0763, slopes -0.0763 -0.0763, 11-40 -0.0763, 31-40 -0.0763) speed 0.3570 density 0.8320
+     one slot, scale 0.00, input 0.01: gains 1.3712 and 1.3707; speed 0.0074
+     one slot, scale 0.90, input 0.01: gains 4.6696 and 0.6331; speed 0.3418
+     one slot, scale 1.00, input 0.01: gains 5.2341 and 0.5813; speed 0.3960
+     one slot, scale 0.00, input 0.002: gains 1.3713 and 1.3708; speed 0.0015
+     one slot, scale 0.90, input 0.002: gains 4.6888 and 0.6349; speed 0.3396
+     one slot, scale 1.00, input 0.002: gains 5.2646 and 0.5877; speed 0.3922
+loaded cell, 286 cells, scale 0.00, input 0.002: gains 0.8071 0.8070 (density at the wall 0.9174 0.9173), speed 0.0013
+loaded cell, 286 cells, scale 0.90, input 0.002: gains 3.1438 0.6457 (density at the wall 3.5304 0.7606), speed 0.3286
+loaded cell, 286 cells, scale 1.00, input 0.002: gains 3.5293 0.5517 (density at the wall 3.9768 0.6591), speed 0.3572
+loaded cell, 286 cells, scale 1.05, input 0.002: gains 3.2980 0.5677 (density at the wall 3.7204 0.6783), speed 0.3681
+loaded cell, 286 cells, scale 0.00, input 0.01: gains 0.8071 0.8070 (density at the wall 0.9174 0.9173), speed 0.0067
+loaded cell, 286 cells, scale 0.90, input 0.01: gains 3.1045 0.6446 (density at the wall 3.4865 0.7593), speed 0.3427
+loaded cell, 286 cells, scale 1.00, input 0.01: gains 3.5018 0.5637 (density at the wall 3.9431 0.6723), speed 0.3653
+loaded cell, 286 cells, scale 1.05, input 0.01: gains 3.2455 0.5660 (density at the wall 3.6583 0.6768), speed 0.3758
+loaded cell, 574 cells, scale 0.00, input 0.002: gains 0.8071 0.8070 (density at the wall 0.9180 0.9179), speed 0.0013
+loaded cell, 574 cells, scale 0.90, input 0.002: gains 3.1007 0.6439 (density at the wall 3.4933 0.7595), speed 0.3296
+loaded cell, 574 cells, scale 1.00, input 0.002: gains 3.5633 0.5521 (density at the wall 4.0304 0.6618), speed 0.3577
+loaded cell, 574 cells, scale 1.05, input 0.002: gains 3.2566 0.5581 (density at the wall 3.6880 0.6699), speed 0.3654
+loaded cell, 574 cells, scale 0.00, input 0.01: gains 0.8071 0.8071 (density at the wall 0.9180 0.9180), speed 0.0067
+loaded cell, 574 cells, scale 0.90, input 0.01: gains 3.0597 0.6435 (density at the wall 3.4484 0.7596), speed 0.3429
+loaded cell, 574 cells, scale 1.00, input 0.01: gains 3.4873 0.5592 (density at the wall 3.9416 0.6684), speed 0.3634
+loaded cell, 574 cells, scale 1.05, input 0.01: gains 3.2282 0.5569 (density at the wall 3.6533 0.6685), speed 0.3743
+loaded cell, phasor of the wire's voltage fitted by me to the stored time series against the stored phasor: {'law_G_loaded_286': 0.00034278284187750225, 'law_G_loaded_574': 5.012341647640662e-05}
+independent program G20_in_120   law G  20.0 ohm um 0.85 ps 120 cells wall in: onset -; slopes 0.28: -, 0.32: -, 0.36: -, 0.38: -, 0.4: -
+independent program G20_in_120b  law G  20.0 ohm um 0.85 ps 120 cells wall in: onset -; slopes 0.28: -0.799, 0.32: -0.461, 0.36: -0.063, 0.38: -, 0.4: -
+independent program G20_in_240b  law G  20.0 ohm um 0.85 ps 240 cells wall in: onset -; slopes 0.32: -0.293, 0.36: -, 0.38: -
+independent program G40_in_120   law G   0.0 ohm um 0.40 ps 120 cells wall in: onset -; slopes 0.36: -0.234, 0.38: -0.089, 0.39: -0.019, 0.4: -, 0.41: -, 0.42: -
+independent program G40_in_240   law G   0.0 ohm um 0.40 ps 240 cells wall in: onset -; slopes 0.36: -0.252, 0.38: -0.115, 0.39: -0.050, 0.4: -
+independent program G57_in_120b  law G  57.2 ohm um 0.85 ps 120 cells wall in: onset 0.2940; slopes 0.28: -0.040, 0.32: +0.074, 0.34: -, 0.36: -
+independent program G_all_240    law G   0.0 ohm um 0.85 ps 240 cells wall all: onset -; slopes 0.26: -0.508, 0.27: -0.859, 0.28: -1.078
+independent program G_in_120     law G   0.0 ohm um 0.85 ps 120 cells wall in: onset 0.2738; slopes 0.24: -0.145, 0.26: -0.074, 0.27: -0.018, 0.28: +0.029, 0.29: +0.083
+independent program G_in_240     law G   0.0 ohm um 0.85 ps 240 cells wall in: onset 0.2753; slopes 0.24: -0.178, 0.26: -0.078, 0.27: -0.027, 0.28: +0.024, 0.29: +0.076
+independent program M20_in_120   law M  20.0 ohm um 0.85 ps 120 cells wall in: onset -; slopes 0.24: -, 0.26: -, 0.27: -, 0.28: -, 0.3: -
+independent program M20_in_120b  law M  20.0 ohm um 0.85 ps 120 cells wall in: onset 0.2847; slopes 0.24: -0.227, 0.26: -0.161, 0.27: -0.000, 0.28: -0.042, 0.29: +0.047, 0.3: -, 0.32: -
+independent program M20_in_240b  law M  20.0 ohm um 0.85 ps 240 cells wall in: onset -; slopes 0.26: -0.022, 0.27: -, 0.28: -, 0.29: -, 0.3: -
+independent program M40_all_240  law M   0.0 ohm um 0.40 ps 240 cells wall all: onset -; slopes 0.25: -0.170, 0.26: -0.134, 0.27: -0.096, 0.28: -0.075
+independent program M40_in_120   law M   0.0 ohm um 0.40 ps 120 cells wall in: onset 0.2535; slopes 0.25: -0.027, 0.26: +0.050, 0.27: -, 0.28: -, 0.29: -, 0.3: -
+independent program M40_in_240   law M   0.0 ohm um 0.40 ps 240 cells wall in: onset -; slopes 0.25: -0.010, 0.26: -, 0.27: -, 0.28: -
+independent program M57_in_120b  law M  57.2 ohm um 0.85 ps 120 cells wall in: onset 0.3574; slopes 0.28: -0.197, 0.32: -0.067, 0.36: +0.005, 0.4: -0.000
+independent program M_in_120     law M   0.0 ohm um 0.85 ps 120 cells wall in: onset 0.1435; slopes 0.14: -0.011, 0.1425: -0.004, 0.145: +0.006, 0.1475: +0.023, 0.15: +0.038
+independent program M_in_240     law M   0.0 ohm um 0.85 ps 240 cells wall in: onset 0.1452; slopes 0.14: -0.038, 0.1425: -0.019, 0.145: -0.001, 0.1475: +0.019, 0.15: +0.035

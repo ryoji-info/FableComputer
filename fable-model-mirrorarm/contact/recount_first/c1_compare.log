@@ -1,0 +1,59 @@
+﻿sets: driver 14, mine 14, same names True
+same order True
+numbers compared: 1129 that must be equal, 2561 others
+differences: 29
+    ('N 0 law 0 B', 'clock 0.120', 'size0', 0.47047696853799353, 0.4704769704715147)
+    ('N 0 law 0 B', 'clock 0.120', 'size1', 0.5014205763222797, 0.501420726394846)
+    ('N 0 law 0 B', 'clock 0.120', 'wave_unequal', 0.27941509083550264, 0.27941573713537854)
+    ('N 0 law 0 B', 'clock 0.120', 'angle_deg', 33.22182955037064, 33.22178765791372)
+    ('N 0 law 0 B', 'clock 0.140', 'size0', 0.5167748408277039, 0.5167748307926151)
+    ('N 0 law 0 B', 'clock 0.140', 'size1', 0.5637708671109819, 0.5637706035646508)
+    ('N 0 law 0 B', 'clock 0.140', 'wave_unequal', 0.293426615652193, 0.29342741260054894)
+    ('N 0 law 0 B', 'clock 0.140', 'angle_deg', 31.12654776411203, 31.126501914417247)
+    ('D 0 law 0 B', 'set', 'chosen_note', '', 'at the end of the list')
+    ('D 0 law 0 B', 'clock 0.060', 'size0', 0.4277871688788716, 0.4277877934073979)
+    ('D 0 law 0 B', 'clock 0.060', 'size1', 0.3570187598812208, 0.3570175027539262)
+    ('D 0 law 0 B', 'clock 0.060', 'wave_unequal', 0.3980716582892944, 0.39808697828173434)
+    ('D 0 law 0 B', 'clock 0.060', 'angle_deg', 60.15686950895307, 60.15846674535585)
+    ('N 20 law 0 B', 'clock 0.140', 'wave_unequal', 0.11796014097792813, 0.11796014155115106)
+    ('N 20 law 0 B', 'clock 0.140', 'angle_deg', 17.93741772850295, 17.93741774937132)
+    ('N 20 law 0 B', 'clock 0.200', 'size1', 0.5009392777325269, 0.500939276733508)
+    ('N 20 law 0 B', 'clock 0.200', 'wave_unequal', 0.15727518209464866, 0.15727518337304355)
+    ('N 20 law 0 B', 'clock 0.200', 'angle_deg', 17.874422145778755, 17.87442206924071)
+    ('N 20 law 0 B', 'clock 0.260', 'wave_unequal', 0.17920348713249065, 0.17920348954166793)
+    ('N 20 law 0 B', 'clock 0.260', 'angle_deg', 16.57461931457869, 16.57461921424654)
+    ('N 20 law 0 B', 'clock 0.320', 'size1', 0.7326680074034685, 0.7326680052739794)
+    ('N 20 law 0 B', 'clock 0.320', 'wave_unequal', 0.1893084058060706, 0.18930841026669132)
+    ('N 20 law 0 B', 'clock 0.320', 'angle_deg', 14.966421331193963, 14.966422078592842)
+    ('N 20 law 0 B', 'clock 0.400', 'wave_unequal', 0.1950661225967129, 0.19506612282169677)
+    ('N 20 law 0 B', 'clock 0.400', 'angle_deg', 13.174227585900093, 13.17422754418505)
+    ('N 200 law 0 B', 'clock 0.140', 'wave_unequal', 0.012525857179877158, 0.012525857120840384)
+    ('N 200 law 0 B', 'clock 0.140', 'angle_deg', 0.5425610289296429, 0.5425610207242327)
+    ('N 200 law 0 B', 'clock 0.200', 'wave_unequal', 0.01785641510356836, 0.017856415034854398)
+    ('N 200 law 0 B', 'clock 0.200', 'angle_deg', 0.5640437227030267, 0.5640437170900505)
+largest relative difference per kind of number (relative, absolute, where):
+   angle_deg                                     1.6e-03  1.6e-03  D 0 law 0 B clock 0.060
+   wave_unequal                                  3.8e-05  1.5e-05  D 0 law 0 B clock 0.060
+   size1                                         3.5e-06  1.3e-06  D 0 law 0 B clock 0.060
+   size0                                         1.5e-06  6.2e-07  D 0 law 0 B clock 0.060
+   A_n                                           0.0e+00  0.0e+00  
+   R_bit0                                        0.0e+00  0.0e+00  
+   R_bit1                                        0.0e+00  0.0e+00  
+   speed_thermal                                 0.0e+00  0.0e+00  
+   speed_noise_free                              0.0e+00  0.0e+00  
+   slowest_wave                                  0.0e+00  0.0e+00  
+   margin                                        0.0e+00  0.0e+00  
+   F                                             0.0e+00  0.0e+00  
+   axis (degrees)                                0.0e+00  0.0e+00  
+   threshold (in units of the margin)            0.0e+00  0.0e+00  
+   margin again                                  0.0e+00  0.0e+00  
+   spread                                        0.0e+00  0.0e+00  
+   lowest right, tuning rows                     0.0e+00  0.0e+00  
+   smaller F at each of the five read ends       0.0e+00  0.0e+00  
+   A_n of the test rows                          0.0e+00  0.0e+00  
+   lowest_right                                  0.0e+00  0.0e+00  
+   F of the test rows                            0.0e+00  0.0e+00  
+   spread of the test rows                       0.0e+00  0.0e+00  
+   speed of the test rows                        0.0e+00  0.0e+00  
+wrong slots in my lists 2768 ; sets of test rows whose list has another length: 0
+example of a wrong slot of the driver [1, 6, [1, 1], 'SUM', -0.032]

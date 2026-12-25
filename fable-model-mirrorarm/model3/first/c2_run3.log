@@ -1,0 +1,34 @@
+﻿with_gpu: first_c2_run3 waits for the graphics processor, held by second_c2_5
+with_gpu: first_c2_run3 waits for the graphics processor, held by second_c2_5
+>>> c2_loop.py all SER-40 18:46:43
+==== c2_loop all SER-40 2026-12-24 18:46:44
+c2_rows\c2_tune_SER-40.json: 48 rows of 17 slots, 7.8 s on the card, rows lost 0, largest speed 0.3956, lowest density 0.4273, 2026-12-24 18:46:57, sha256 0c3d483db84f819ab172899b54978d61206780afac59621cb618a98fb887bb23
+FROZEN | `c2_cut_SER-40.json` | axis, thresholds, margins, spread of SER-40 | 2026-12-24 18:46:57 | `9d1e9934838d59b04b6ced08e9efa4e80c9988b7c4760c05b5985de0b04364e7` |
+SER-40: theta 318.5, thresholds [-0.28306  0.139    0.56106], margins [0.21063 0.21036 0.21009], spread 0.01060, F [19.87 19.84 19.82]; inside the bounds True; wrong without noise {'MAJ': 0, 'SUM': 0, 'CARRY': 0, 'level': 0} of 128, at scale 1 {'MAJ': 0, 'SUM': 0, 'CARRY': 0, 'level': 0} of 128; speed 0.3518, density 0.4861
+{"kind": "words", "noise_scale": 0, "s_stage": 0, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00001111100110000
+{"kind": "words", "noise_scale": 0, "s_stage": 0, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00000010000000001
+{"kind": "words", "noise_scale": 0, "s_stage": 0, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00011111100000111
+{"kind": "words", "noise_scale": 0, "s_stage": 0, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00111111101111111
+{"kind": "words", "noise_scale": 0, "s_stage": 0, "start": null, "made_up_level_added_in_slot": {"3": 1}, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00000000000000000
+{"kind": "words", "noise_scale": 0, "s_stage": 0, "start": null, "made_up_level_added_in_slot": {"3": 2}, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00001000000000000
+{"kind": "words", "noise_scale": 1, "s_stage": 1, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00000001000100011
+{"kind": "words", "noise_scale": 1, "s_stage": 1, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00001110001111111
+{"kind": "words", "noise_scale": 1, "s_stage": 1, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00111101100000000
+{"kind": "words", "noise_scale": 2, "s_stage": 1, "start": null, "made_up_level_added_in_slot": null, "levels_as_known_beforehand": true, "largest_difference_of_the_outputs": 0.0} register 00001111101111100
+SER-40: test of the loop PASSED; largest difference of an output 0.0e+00, of the end state 0.0e+00
+c2_rows\c2_loop_SER-40.json: 792 rows of 17 slots, 88.7 s on the card, rows lost 0, largest speed 0.4254, lowest density 0.3491, 2026-12-24 18:48:39, sha256 033059ceff51b048e7418d0274eb8807953f6b5d0ed68c10c91d9cac10076718
+c2_rows\c2_twin_SER-40.json: 749 rows of 17 slots, 76.9 s on the card, rows lost 0, largest speed 0.3518, lowest density 0.4861, 2026-12-24 18:49:57, sha256 e52b2a9856098bdb93530caabab71fe83225e75f75a7c30867cb307669904057
+>>> c2_analogue.py run Q1:0.85 Q1:0.40 18:49:58
+==== c2_analogue run Q1:0.85 Q1:0.40 2026-12-24 18:49:59
+c2_rows\c2_Q1_85.json: 384 rows of 17 slots, 44.5 s on the card, rows lost 0, largest speed 0.4122, lowest density 0.3417, 2026-12-24 18:50:50, sha256 e92eb2607f5072ce8b9f4d459cbb6ced714e39de07f97aa464ce69b334b694e2
+c2_rows\c2_Q1_40.json: 384 rows of 17 slots, 44.7 s on the card, rows lost 0, largest speed 0.4178, lowest density 0.3761, 2026-12-24 18:51:36, sha256 4a5ec7f9d3fe2192fd46f58f3dcb92bfcbc4f72428dadb187d289582dc22a2d3
+>>> c2_analogue.py run Q3n:0.85 Q3n:0.40 18:51:37
+==== c2_analogue run Q3n:0.85 Q3n:0.40 2026-12-24 18:51:38
+c2_rows\c2_Q3n_85_w0.7_cor.json: 54 rows of 17 slots, 7.7 s on the card, rows lost 0, largest speed 0.3815, lowest density 0.4187, 2026-12-24 18:51:52, sha256 20154eac830f2a0e0d81588f583971f7edf0c3145b6651b44258cd99e3ea63d3
+c2_rows\c2_Q3n_40_w0.7_cor.json: 54 rows of 17 slots, 7.9 s on the card, rows lost 0, largest speed 0.3919, lowest density 0.4433, 2026-12-24 18:52:01, sha256 e9f14d79c3842c30195e98c2c3527bdc75049604b9fd817f8386dd75c4a9a09e
+>>> c2_analogue.py run Q3S:0.85 Q3S:0.40 18:52:02
+==== c2_analogue run Q3S:0.85 Q3S:0.40 2026-12-24 18:52:03
+c2_rows\c2_Q3S_85_w0.7_cor.json: 156 rows of 17 slots, 20.1 s on the card, rows lost 0, largest speed 0.4119, lowest density 0.3158, 2026-12-24 18:52:29, sha256 61e018e142e7fb3e0b4320ea585ad208f3754512a87fe8aaf058a4fc6a52cb19
+c2_rows\c2_Q3S_40_w0.7_cor.json: 156 rows of 17 slots, 20.2 s on the card, rows lost 0, largest speed 0.4256, lowest density 0.2872, 2026-12-24 18:52:52, sha256 f3367f91c8c5eb9a4f5eee77884fd25c975f944644def342f0f26aff2e380652
+batch: 370 s
+with_gpu: first_c2_run3 held the graphics processor for 370 s, exit code 0

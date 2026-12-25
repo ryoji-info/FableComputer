@@ -1,0 +1,12 @@
+﻿clocks and test batches compared: 64
+largest difference, read end             0  (M220-M-85 0.100)
+largest difference, margin               1.05e-12  (A40-G-40 0.275)
+largest difference, threshold            1.1e-12  (MC2-M-85 0.130)
+largest difference, axis (degrees)       1.13e-10  (MC2-G-85 0.130)
+largest difference, wrong                0  (M220-M-85 0.100)
+largest difference, F                    4.62e-10  (A85-G-85 0.200)
+largest difference, sizes                2.29e-13  (A40-G-40 0.275)
+largest difference, wave                 3.51e-13  (M220-G-85 0.260)
+largest difference, admissible           0  (M220-M-85 0.100)
+largest difference, lowest right level   1.85e-11  (MC2-M-85 0.130 x2 test_)
+largest difference, slots read           0  (M220-M-85 0.140 x1 test_)

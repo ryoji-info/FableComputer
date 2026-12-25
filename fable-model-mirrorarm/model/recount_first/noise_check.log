@@ -1,0 +1,93 @@
+﻿linear thermal noise at rest, per quadrature, W = 1 um (bit 0, bit 1):
+   QB0     0.008028 0.008116 
+   QB0p    0.008028 0.008116 
+   QB150   0.005778 0.005677 
+   QB150p  0.005778 0.005677 
+   QV150   0.005778 0.005677 
+   QV150p  0.005778 0.005677 
+   M50     0.005676 0.005739 
+   M220    0.005653 0.005708 
+   MC1     0.004853 0.005251 driver's linear values 0.004732 0.005102
+   MC2     0.005243 0.005389 driver's linear values 0.005172 0.005339
+
+A. spread of ONE ARM per quadrature over the linear value at rest (n x 1/sqrt(0.686) x value of the bit), at the read end of the tuning, clock on
+set     clock  end    n    bit 0 (over rest)        bit 1 (over rest)        | after the clock (54.864, next bit the same): bit 0, bit 1 over rest
+QB0     0.120  42.864 1    0.00940 0.970 +- 0.015  0.00927 0.946 +- 0.014  | 0.977 +- 0.019  1.002 +- 0.023
+QB0     0.120  42.864 2    0.01840 0.949 +- 0.015  0.01873 0.956 +- 0.015  | 1.014 +- 0.022  0.957 +- 0.020
+QB150   0.400  38.864 1    0.00708 1.015 +- 0.016  0.00690 1.006 +- 0.016  | 1.010 +- 0.022  1.025 +- 0.021
+QB150   0.400  38.864 2    0.01355 0.971 +- 0.015  0.01360 0.992 +- 0.015  | 1.004 +- 0.022  1.018 +- 0.022
+QB150   0.400  38.864 0.5  0.00349 1.001 +- 0.016  0.00340 0.992 +- 0.015  | 0.984 +- 0.022  0.978 +- 0.023
+QV150   0.400  42.864 1    0.00696 0.998 +- 0.016  0.00679 0.991 +- 0.015  | 1.029 +- 0.023  1.024 +- 0.023
+QV150   0.400  42.864 2    0.01380 0.989 +- 0.016  0.01409 1.028 +- 0.015  | 0.985 +- 0.022  0.993 +- 0.022
+QV150   0.400  42.864 0.5  0.00341 0.978 +- 0.016  0.00341 0.995 +- 0.015  | 0.997 +- 0.021  1.031 +- 0.022
+M50     0.100  46.864 1    0.00645 0.942 +- 0.014  0.00663 0.957 +- 0.016  | 0.983 +- 0.022  1.020 +- 0.023
+M50     0.100  46.864 2    0.01289 0.940 +- 0.015  0.01388 1.002 +- 0.016  | 0.964 +- 0.019  0.992 +- 0.022
+M220    0.140  38.864 1    0.00646 0.947 +- 0.015  0.00662 0.960 +- 0.014  | 0.973 +- 0.022  1.007 +- 0.024
+M220    0.140  38.864 2    0.01241 0.909 +- 0.016  0.01260 0.914 +- 0.015  | 1.007 +- 0.021  0.997 +- 0.022
+MC1     0.155  38.864 1    0.00571 0.974 +- 0.017  0.00610 0.962 +- 0.015  | 0.998 +- 0.022  1.009 +- 0.022
+MC1     0.155  38.864 2    0.01009 0.861 +- 0.048  nan nan +- nan  | nan +- nan  nan +- nan
+MC2     0.150  38.864 1    0.00636 1.005 +- 0.015  0.00638 0.981 +- 0.016  | 0.964 +- 0.022  0.999 +- 0.022
+MC2     0.150  38.864 2    0.01214 0.959 +- 0.015  0.01274 0.979 +- 0.017  | 0.963 +- 0.022  1.005 +- 0.023
+QB0p    0.120  42.864 1    0.00894 0.922 +- 0.015  0.00948 0.967 +- 0.014  | 1.041 +- 0.023  0.991 +- 0.020
+QB0p    0.120  42.864 2    0.01841 0.950 +- 0.016  0.01874 0.956 +- 0.015  | 0.978 +- 0.022  0.987 +- 0.022
+QB150p  0.400  38.864 1    0.00696 0.998 +- 0.015  0.00695 1.014 +- 0.017  | 1.006 +- 0.022  0.976 +- 0.022
+QB150p  0.400  38.864 2    0.01410 1.011 +- 0.016  0.01404 1.024 +- 0.015  | 0.992 +- 0.020  1.006 +- 0.021
+QB150p  0.400  38.864 0.5  0.00345 0.988 +- 0.016  0.00354 1.032 +- 0.015  | 0.980 +- 0.022  1.041 +- 0.022
+QV150p  0.400  38.864 1    0.00679 0.974 +- 0.015  0.00685 0.999 +- 0.015  | 1.025 +- 0.022  1.007 +- 0.023
+QV150p  0.400  38.864 2    0.01376 0.987 +- 0.015  0.01416 1.033 +- 0.016  | 1.017 +- 0.020  1.009 +- 0.022
+QV150p  0.400  38.864 0.5  0.00345 0.989 +- 0.015  0.00348 1.015 +- 0.016  | 1.028 +- 0.022  1.005 +- 0.022
+
+B. scaling with the noise scale: spread per arm (both bits, clock on) at n over n x spread at n = 1; and after the clock
+   QB0     n = 2    clock on: bit 0 0.979, bit 1 1.010; after the clock: 1.038, 0.955
+   QB150   n = 0.5  clock on: bit 0 0.986, bit 1 0.986; after the clock: 0.974, 0.953
+   QB150   n = 2    clock on: bit 0 0.957, bit 1 0.986; after the clock: 0.994, 0.993
+   QV150   n = 0.5  clock on: bit 0 0.980, bit 1 1.004; after the clock: 0.969, 1.007
+   QV150   n = 2    clock on: bit 0 0.991, bit 1 1.037; after the clock: 0.958, 0.970
+   M50     n = 2    clock on: bit 0 0.998, bit 1 1.047; after the clock: 0.981, 0.972
+   M220    n = 2    clock on: bit 0 0.960, bit 1 0.952; after the clock: 1.035, 0.991
+   MC1     n = 2    clock on: bit 0 0.885, bit 1 nan; after the clock: nan, nan
+   MC2     n = 2    clock on: bit 0 0.954, bit 1 0.998; after the clock: 0.998, 1.006
+   QB0p    n = 2    clock on: bit 0 1.030, bit 1 0.989; after the clock: 0.939, 0.996
+   QB150p  n = 0.5  clock on: bit 0 0.990, bit 1 1.018; after the clock: 0.975, 1.066
+   QB150p  n = 2    clock on: bit 0 1.012, bit 1 1.010; after the clock: 0.986, 1.031
+   QV150p  n = 0.5  clock on: bit 0 1.016, bit 1 1.016; after the clock: 1.003, 0.999
+   QV150p  n = 2    clock on: bit 0 1.013, bit 1 1.034; after the clock: 0.993, 1.002
+
+C. spread of the PORTS along their axes (margin / F; about the noise-free pair, thresholds frozen) against two arms at rest: sqrt(mean over the slots of sigma_A^2 + sigma_B^2) x n / sqrt(0.686);
+   and the number of wrong outputs expected from a normal distribution of that spread around the noise-free value of each slot
+   QB0     n = 1    measured SUM 0.01414 CARRY 0.01376 OR 0.01376; at rest 0.01378; ratio 1.026 0.999 0.999 | wrong 0/0/0, expected 3.24e-20/1.27e-21/1.27e-21 of 1024
+   QB0     n = 2    measured SUM 0.02956 CARRY 0.02836 OR 0.02836; at rest 0.02757; ratio 1.072 1.029 1.029 | wrong 0/0/0, expected 0.00174/0.000319/0.000319 of 1014
+   QB150   n = 1    measured SUM 0.00995 CARRY 0.01015 OR 0.01015; at rest 0.00978; ratio 1.018 1.038 1.038 | wrong 32/19/22, expected 29.7/16.3/16.3 of 1024
+   QB150   n = 2    measured SUM 0.01946 CARRY 0.01954 OR 0.01954; at rest 0.01956; ratio 0.995 0.999 0.999 | wrong 248/115/127, expected 222/112/112 of 1024
+   QB150   n = 0.5  measured SUM 0.00494 CARRY 0.00510 OR 0.00510; at rest 0.00489; ratio 1.011 1.044 1.044 | wrong 0/0/0, expected 0.024/0.0213/0.0213 of 1024
+   QV150   n = 1    measured SUM 0.00984 CARRY 0.00993 OR 0.00993; at rest 0.00978; ratio 1.006 1.015 1.015 | wrong 241/130/121, expected 233/119/119 of 1024
+   QV150   n = 2    measured SUM 0.01989 CARRY 0.02008 OR 0.02008; at rest 0.01956; ratio 1.017 1.027 1.027 | wrong 448/278/245, expected 437/253/253 of 1024
+   QV150   n = 0.5  measured SUM 0.00482 CARRY 0.00479 OR 0.00479; at rest 0.00489; ratio 0.986 0.980 0.980 | wrong 29/16/11, expected 27.7/13.4/13.4 of 1024
+   M50     n = 1    measured SUM 0.01014 CARRY 0.01046 OR 0.01054; at rest 0.00975; ratio 1.040 1.073 1.082 | wrong 0/0/0, expected 0.00567/0.00168/0.000822 of 1024
+   M50     n = 2    measured SUM 0.02048 CARRY 0.02177 OR 0.02182; at rest 0.01949; ratio 1.051 1.117 1.119 | wrong 11/10/10, expected 8.79/6.18/5.75 of 1021
+   M220    n = 1    measured SUM 0.01008 CARRY 0.01038 OR 0.01038; at rest 0.00970; ratio 1.039 1.070 1.070 | wrong 0/0/0, expected 1.54e-08/2.79e-08/2.79e-08 of 1024
+   M220    n = 2    measured SUM 0.01993 CARRY 0.02076 OR 0.02076; at rest 0.01940; ratio 1.027 1.070 1.070 | wrong 1/0/3, expected 0.517/0.423/0.423 of 997
+   MC1     n = 1    measured SUM 0.00843 CARRY 0.00876 OR 0.00876; at rest 0.00863; ratio 0.977 1.015 1.015 | wrong 0/0/0, expected 9.51e-143/2.96e-132/2.49e-132 of 1024
+   MC1     n = 2    measured SUM 0.01210 CARRY 0.00955 OR 0.00955; at rest 0.01727; ratio 0.701 0.553 0.553 | wrong 0/0/0, expected 3.14e-71/1.12e-113/9.77e-114 of 4
+   MC2     n = 1    measured SUM 0.00957 CARRY 0.00972 OR 0.00972; at rest 0.00908; ratio 1.054 1.071 1.071 | wrong 0/0/0, expected 8.79e-45/1.33e-43/1.28e-43 of 1024
+   MC2     n = 2    measured SUM 0.01887 CARRY 0.02170 OR 0.02170; at rest 0.01816; ratio 1.039 1.195 1.195 | wrong 0/0/0, expected 1.47e-10/6.13e-08/6.09e-08 of 993
+   QB0p    n = 1    measured SUM 0.01331 CARRY 0.01394 OR 0.01394; at rest 0.01378; ratio 0.966 1.011 1.011 | wrong 0/0/0, expected 6.73e-22/4.19e-20/4.19e-20 of 1024
+   QB0p    n = 2    measured SUM 0.02987 CARRY 0.02852 OR 0.02852; at rest 0.02757; ratio 1.084 1.035 1.035 | wrong 0/0/0, expected 0.00363/0.000634/0.000634 of 1011
+   QB150p  n = 1    measured SUM 0.00993 CARRY 0.01012 OR 0.01012; at rest 0.00978; ratio 1.016 1.035 1.035 | wrong 27/21/16, expected 28.6/15.7/15.7 of 1024
+   QB150p  n = 2    measured SUM 0.02003 CARRY 0.02045 OR 0.02045; at rest 0.01956; ratio 1.024 1.045 1.045 | wrong 243/137/125, expected 231/120/120 of 1024
+   QB150p  n = 0.5  measured SUM 0.00503 CARRY 0.00486 OR 0.00486; at rest 0.00489; ratio 1.028 0.994 0.994 | wrong 0/0/0, expected 0.0297/0.00791/0.00791 of 1024
+   QV150p  n = 1    measured SUM 0.00966 CARRY 0.00963 OR 0.00963; at rest 0.00978; ratio 0.988 0.985 0.985 | wrong 232/127/117, expected 224/112/112 of 1024
+   QV150p  n = 2    measured SUM 0.02005 CARRY 0.02007 OR 0.02007; at rest 0.01956; ratio 1.025 1.026 1.026 | wrong 445/258/246, expected 437/252/252 of 1024
+   QV150p  n = 0.5  measured SUM 0.00490 CARRY 0.00508 OR 0.00508; at rest 0.00489; ratio 1.003 1.039 1.039 | wrong 29/15/18, expected 29.3/17.4/17.4 of 1024
+
+D. independence and shape at n = 1 (test rows, read end of the tuning): correlation of arm A with arm B, of neighbouring slots, mean fourth power over 3 x square^2 of the real and imaginary part, mean over its chance
+   QB0     A-B 0.007, slot to slot 0.037 0.020 (chance 0.031), fourth power 0.969, mean square of (mean of a slot over its chance) 4.51, anisotropy: long/short axis 1.183
+   QB150   A-B 0.007, slot to slot 0.046 0.034 (chance 0.031), fourth power 1.016, mean square of (mean of a slot over its chance) 1.45, anisotropy: long/short axis 1.034
+   QV150   A-B 0.006, slot to slot 0.031 0.044 (chance 0.031), fourth power 1.011, mean square of (mean of a slot over its chance) 1.52, anisotropy: long/short axis 1.063
+   M50     A-B 0.025, slot to slot 0.033 0.028 (chance 0.031), fourth power 0.982, mean square of (mean of a slot over its chance) 4.19, anisotropy: long/short axis 1.254
+   M220    A-B 0.038, slot to slot 0.026 0.020 (chance 0.031), fourth power 0.952, mean square of (mean of a slot over its chance) 3.18, anisotropy: long/short axis 1.332
+   MC1     A-B 0.013, slot to slot 0.007 0.065 (chance 0.031), fourth power 1.137, mean square of (mean of a slot over its chance) 6.45, anisotropy: long/short axis 1.048
+   MC2     A-B 0.010, slot to slot 0.049 0.020 (chance 0.031), fourth power 1.050, mean square of (mean of a slot over its chance) 3.50, anisotropy: long/short axis 1.185
+   QB0p    A-B 0.039, slot to slot 0.008 0.045 (chance 0.031), fourth power 0.981, mean square of (mean of a slot over its chance) 3.14, anisotropy: long/short axis 1.111
+   QB150p  A-B 0.012, slot to slot 0.013 0.041 (chance 0.031), fourth power 1.042, mean square of (mean of a slot over its chance) 1.24, anisotropy: long/short axis 1.048
+   QV150p  A-B 0.016, slot to slot 0.026 0.036 (chance 0.031), fourth power 1.020, mean square of (mean of a slot over its chance) 1.61, anisotropy: long/short axis 1.050

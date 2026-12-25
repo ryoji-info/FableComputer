@@ -1,0 +1,16 @@
+﻿tests
+  WH, omega tau = 1e-02: contact / (m vF/n e^2) = 0.81832-0.00065i   (2D Milne length 0.8183)
+  WH, omega tau = 1e-03: contact / (m vF/n e^2) = 0.81831-0.00006i   (2D Milne length 0.8183)
+  WH, omega tau = 1e-04: contact / (m vF/n e^2) = 0.81831-0.00001i   (2D Milne length 0.8183)
+  tau 0.15 ps, no e-e collisions: r WH -0.32246-0.18546i, COL -0.32246-0.18547i, q 0.81391+0.39082i / 0.81391+0.39082i
+  tau 0.30 ps, no e-e collisions: r WH -0.25669-0.11313i, COL -0.25639-0.11313i, q 0.74516+0.21344i / 0.74516+0.21344i
+  tau 0.85 ps, no e-e collisions: r WH -0.22998-0.04288i, COL -0.22998-0.04293i, q 0.71821+0.07816i / 0.71821+0.07816i
+  fast wave s = 5.07 vF: loss 1-|r|^2 = 0.4801 = 2.436 vF/s   (first order 16/(3 pi) = 1.698; 4 x 0.8183 = 3.273)
+  fast wave s = 10.04 vF: loss 1-|r|^2 = 0.2791 = 2.801 vF/s   (first order 16/(3 pi) = 1.698; 4 x 0.8183 = 3.273)
+  fast wave s = 22.38 vF: loss 1-|r|^2 = 0.1362 = 3.047 vF/s   (first order 16/(3 pi) = 1.698; 4 x 0.8183 = 3.273)
+
+convergence of COL at Part VI's values (tau 0.85 ps, tee 0.083 ps, 1 THz)
+  {'X': 4.0, 'nth': 12, 'p': 6}                speed 1.3074 vF | r -0.2316-0.0400i, |r|^2 0.055 | z 0.6222-0.0527i | contact 60.0-1.2i ohm um | in Part VI's model 64.2+0.5i
+  {'X': 6.0, 'nth': 20, 'p': 7}                speed 1.3074 vF | r -0.2316-0.0400i, |r|^2 0.055 | z 0.6222-0.0527i | contact 60.0-1.2i ohm um | in Part VI's model 64.2+0.5i
+  {'X': 6.0, 'nth': 32, 'p': 7}                speed 1.3074 vF | r -0.2316-0.0400i, |r|^2 0.055 | z 0.6222-0.0527i | contact 60.0-1.2i ohm um | in Part VI's model 64.2+0.5i
+  {'X': 8.0, 'nth': 20, 'p': 9, 'nel': 18}     speed 1.3074 vF | r -0.2316-0.0400i, |r|^2 0.055 | z 0.6222-0.0527i | contact 60.0-1.2i ohm um | in Part VI's model 64.2+0.5i

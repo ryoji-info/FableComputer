@@ -1,0 +1,24 @@
+﻿2026-12-24 19:03:29 L1 file:s2_start_loaded.json:0 {'dmin': 5.0, 'hmin': 0.3, 'umax': 0.36, 'N': 60, 'pop': 48, 'gens': 200, 'sigma': 0.15, 'seed': 6, 'three': 0, 'ft': 1.0, 'minutes': 13.0, 'lmin': 20.0, 'dSfix': 0.0, 'filt': 0.004, 'nset': 16, 'ramp': 12.0, 'cfl': 1.1, 'dTmax': 120.0, 'dBmax': 150.0, 'lmax': 700.0, 'load': 1.0, 'R': 57.2}
+python.exe : model2\gaincheck\s2_halfload.py:37: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:825
++ ... HREADS='1'; & $py -B -X utf8 "$d\s2_search.py" L1 "file:s2_start_load ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+model2\gaincheck\s2_halfload.py:37: RuntimeWarning: invalid value encountered in sqrt
+  rh = np.sqrt(h)
+model2\gaincheck\s2_halfload.py:28: RuntimeWarning: invalid value encountered in sqrt
+  rH = np.sqrt(H)
+   gen   0    26 s: best -0.1647 (rate -0.0894, speed 0.3610, density 0.408) | 91.4 8.434 78.27 150.4 178.4 76.45 -0.1419 0.1609 0 0.3951 309.2 0 0 | this one -0.1647, median -1.180, step 0.143, dead 8
+model2\gaincheck\s2_halfload.py:28: RuntimeWarning: invalid value encountered in sqrt
+  rH = np.sqrt(H)
+   gen   5   153 s: best -0.1204 (rate -0.1204, speed 0.3508, density 0.410) | 86.89 8.971 78.94 154.4 193.4 81.55 -0.1369 0.1694 0 0.3675 313.7 0 0 | this one -0.1669, median -0.515, step 0.143, dead 2
+   gen  10   282 s: best -0.0596 (rate -0.0596, speed 0.3550, density 0.424) | 77.49 8.18 88.4 150.6 189 77.38 -0.07032 0.1542 0 0.4213 307.5 0 0 | this one -0.1005, median -0.565, step 0.121, dead 0
+   gen  15   406 s: best -0.0596 (rate -0.0596, speed 0.3550, density 0.424) | 77.49 8.18 88.4 150.6 189 77.38 -0.07032 0.1542 0 0.4213 307.5 0 0 | this one -0.0603, median -0.265, step 0.101, dead 0
+   gen  20   533 s: best -0.0431 (rate -0.0431, speed 0.3571, density 0.449) | 77.9 8.622 84.92 159.1 185.8 78.37 -0.08562 0.145 0 0.3934 308.6 0 0 | this one -0.0458, median -0.207, step 0.090, dead 0
+   gen  25   652 s: best 0.2187 (rate 0.2187, speed 0.3530, density 0.437) | 78.63 8.816 82.63 160 192.8 79.06 -0.116 0.1253 0 0.3711 307.3 0 0 | this one -0.0499, median -0.108, step 0.071, dead 0
+   gen  30   762 s: best 0.2187 (rate 0.2187, speed 0.3530, density 0.437) | 78.63 8.816 82.63 160 192.8 79.06 -0.116 0.1253 0 0.3711 307.3 0 0 | this one -0.0342, median -0.104, step 0.064, dead 0
+end 19:16:31 after 32 generations, 781 s

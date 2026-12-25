@@ -1,0 +1,55 @@
+﻿1 THz.  D without a contact = 3.531 (sizes 5.32 and 4.78, angle 40.5 deg)
+ R (ohm um)  | same R for both bits: D, share of the ideal cell | R as n^(-1/2): R of bit 0 / bit 1, D, share | second / first
+    10.0     |  1.664    47.1 %                                  |  11.2 /   8.5    1.703    48.2 %             | 1.02
+    20.0     |  0.966    27.4 %                                  |  22.4 /  16.9    0.997    28.2 %             | 1.03
+    30.0     |  0.640    18.1 %                                  |  33.5 /  25.4    0.656    18.6 %             | 1.03
+    45.0     |  0.405    11.5 %                                  |  50.3 /  38.0    0.404    11.4 %             | 1.00
+    57.2     |  0.306     8.7 %                                  |  64.0 /  48.3    0.296     8.4 %             | 0.97
+    65.0     |  0.264     7.5 %                                  |  72.7 /  54.9    0.250     7.1 %             | 0.95
+   100.0     |  0.164     4.7 %                                  | 111.8 /  84.5    0.140     4.0 %             | 0.85
+   150.0     |  0.109     3.1 %                                  | 167.7 / 126.8    0.082     2.3 %             | 0.76
+   200.0     |  0.083     2.3 %                                  | 223.6 / 169.0    0.058     1.6 %             | 0.70
+  perfect contact at 353 K, kinetic values in form h (74.0+2.7i for bit 0, 54.6+1.7i for bit 1): D = 0.251 = 7.1 % of the ideal cell
+
+ third law, R = (R1 - 57.2) + 57.2 n^(-1/2):  R of bit 0 / bit 1, D, share of the ideal cell, D / D with the same R for both bits
+    57.2     |  64.0 /  48.3    0.296     8.4 %   0.97
+    65.0     |  71.8 /  56.1    0.235     6.7 %   0.89
+   100.0     | 106.8 /  91.1    0.110     3.1 %   0.67
+   150.0     | 156.8 / 141.1    0.066     1.9 %   0.61
+   200.0     | 206.8 / 191.1    0.053     1.5 %   0.65
+  Wang et al. 2013, Fig. 1D, electrons (own reading, uncertain by about a tenth): 195 at 1.0 and 150 at 2.75 x 10^12.  Limit at 296 K there: 61.8 and 35.5.  Rest: 133 and 114 ohm um.  Exponent of a plain power law: -0.26
+
+D against the frequency (0.8, 0.9, 1.0, 1.1, 1.2 THz), same R / R as n^(-1/2)
+     0.0   1.006 / 1.006   2.127 / 2.127   3.531 / 3.531   2.658 / 2.658   1.281 / 1.281
+    57.2   0.280 / 0.269   0.302 / 0.291   0.306 / 0.296   0.292 / 0.283   0.264 / 0.256
+   100.0   0.163 / 0.142   0.165 / 0.142   0.164 / 0.140   0.162 / 0.136   0.157 / 0.132
+   150.0   0.110 / 0.087   0.109 / 0.085   0.109 / 0.082   0.109 / 0.081   0.109 / 0.080
+   200.0   0.084 / 0.062   0.083 / 0.060   0.083 / 0.058   0.083 / 0.057   0.085 / 0.056
+
+D / D with one R for both bits, when R follows the bit's density as n^(-a), 1 THz
+       a =       0.00   0.05   0.10   0.15   0.20   0.26   0.30   0.40   0.50   0.57   0.70
+  R   57.2       1.00   0.96   0.92   0.89   0.87   0.87   0.87   0.90   0.97   1.03   1.19
+  R   65.0       1.00   0.95   0.90   0.87   0.84   0.83   0.83   0.87   0.95   1.02   1.20
+  R  100.0       1.00   0.91   0.83   0.77   0.72   0.68   0.67   0.72   0.85   0.97   1.24
+  R  114.1       1.00   0.90   0.81   0.74   0.67   0.63   0.62   0.68   0.82   0.95   1.24
+  R  150.0       1.00   0.88   0.77   0.68   0.59   0.53   0.51   0.58   0.76   0.92   1.25
+  R  170.0       1.00   0.88   0.76   0.65   0.56   0.48   0.46   0.54   0.73   0.90   1.25
+  R  200.0       1.00   0.87   0.74   0.63   0.52   0.43   0.41   0.49   0.70   0.88   1.25
+  R  225.6       1.00   0.86   0.73   0.61   0.50   0.40   0.37   0.45   0.68   0.87   1.25
+  (0.57 is about the exponent of the measured value of one contact at 353 K with the same open share for both bits: 129.7 / 94.2 at 0.8 / 1.4)
+
+The same with the sheet's own capacitance in the clock's swing (factor 0.966 for bit 0, 1.049 for bit 1);  D / D of the plan's law (a = 0, no such factor)
+       a =       0.00   0.05   0.10   0.15   0.20   0.26   0.30   0.40   0.50   0.57   0.70
+  R    0.0       1.00   1.00   1.00   1.00   1.00   1.00   1.00   1.00   1.00   1.00   1.00
+  R   57.2       0.85   0.84   0.84   0.85   0.87   0.90   0.94   1.04   1.16   1.26   1.46
+  R   65.0       0.82   0.80   0.80   0.81   0.83   0.87   0.91   1.03   1.17   1.28   1.50
+  R  100.0       0.72   0.67   0.65   0.65   0.68   0.74   0.79   0.96   1.17   1.33   1.63
+  R  150.0       0.63   0.56   0.51   0.49   0.52   0.60   0.67   0.90   1.15   1.34   1.71
+  R  200.0       0.59   0.49   0.42   0.39   0.42   0.51   0.60   0.85   1.13   1.34   1.73
+
+What D is made of, one R for both bits: size of bit 1's wave over bit 0's, angle between them, and the part of D that comes from the angle alone (equal sizes)
+  R    0.0   size ratio 0.899   angle 40.5 deg   D 3.531   from the angle alone 3.490
+  R   57.2   size ratio 0.877   angle 10.5 deg   D 0.306   from the angle alone 0.249
+  R  100.0   size ratio 0.864   angle 6.8 deg   D 0.164   from the angle alone 0.103
+  R  150.0   size ratio 0.856   angle 4.8 deg   D 0.109   from the angle alone 0.052
+  R  200.0   size ratio 0.851   angle 3.7 deg   D 0.083   from the angle alone 0.031

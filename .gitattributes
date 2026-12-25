@@ -21,3 +21,8 @@ fable-model-dualgate/** -text
 # text file with the line ends it was written with: LF in most, CR LF or both in some). Switch line-end conversion off
 # for the folder, so that the hashes hold on every checkout.
 fable-model-driftgate/** -text
+
+# fable-model-mirrorarm/ is checked against its MANIFEST.sha256 in the same way (the .json files gzip-compressed, every
+# other file with the line ends it was written with: LF in most programs, CR LF in most logs, both in some files). Switch
+# line-end conversion off for the folder, so that the hashes hold on every checkout.
+fable-model-mirrorarm/** -text

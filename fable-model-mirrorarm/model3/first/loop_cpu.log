@@ -1,0 +1,2 @@
+﻿{"program": "cpu", "arm": "A85", "levels_set_right": true, "largest_difference_of_the_outputs": 0.0, "of_the_state": 0.0, "read_in_the_loop_against_the_read_at_the_end": 0.0, "slots_read": 5}
+{"program": "cpu", "arm": "A85S", "levels_set_right": true, "largest_difference_of_the_outputs": 0.0, "of_the_state": 0.0, "read_in_the_loop_against_the_read_at_the_end": 0.0, "slots_read": 5}

@@ -1,0 +1,14 @@
+﻿friction 0.85 ps  steps 10.0 nm wide:  wave for unequal bits per clock  4.0476 4.0347 4.0314 (400, 800, 1600 cells per half)   against 10 nm 1.000
+friction 0.85 ps  steps 20.0 nm wide:  wave for unequal bits per clock  4.6542 4.6519 4.6514 (400, 800, 1600 cells per half)   against 10 nm 1.154
+friction 0.85 ps  steps 15.0 nm wide:  wave for unequal bits per clock  4.4294 4.4247 4.4235 (400, 800, 1600 cells per half)   against 10 nm 1.097
+friction 0.85 ps  steps  7.5 nm wide:  wave for unequal bits per clock  3.7391 3.7139 3.7074 (400, 800, 1600 cells per half)   against 10 nm 0.920
+friction 0.85 ps  steps  5.0 nm wide:  wave for unequal bits per clock  3.2807 3.2208 3.2051 (400, 800, 1600 cells per half)   against 10 nm 0.795
+friction 0.85 ps  steps  3.0 nm wide:  wave for unequal bits per clock  2.7466 2.5952 2.5530 (400, 800, 1600 cells per half)   against 10 nm 0.633
+friction 0.85 ps  steps  2.0 nm wide:  wave for unequal bits per clock  2.4342 2.1570 2.0739 (400, 800, 1600 cells per half)   against 10 nm 0.514
+friction 0.40 ps  steps 10.0 nm wide:  wave for unequal bits per clock  1.8337 1.8297 1.8287 (400, 800, 1600 cells per half)   against 10 nm 1.000
+friction 0.40 ps  steps 20.0 nm wide:  wave for unequal bits per clock  2.0174 2.0168 2.0166 (400, 800, 1600 cells per half)   against 10 nm 1.103
+friction 0.40 ps  steps 15.0 nm wide:  wave for unequal bits per clock  1.9508 1.9494 1.9490 (400, 800, 1600 cells per half)   against 10 nm 1.066
+friction 0.40 ps  steps  7.5 nm wide:  wave for unequal bits per clock  1.7352 1.7270 1.7248 (400, 800, 1600 cells per half)   against 10 nm 0.943
+friction 0.40 ps  steps  5.0 nm wide:  wave for unequal bits per clock  1.5814 1.5606 1.5551 (400, 800, 1600 cells per half)   against 10 nm 0.850
+friction 0.40 ps  steps  3.0 nm wide:  wave for unequal bits per clock  1.3898 1.3329 1.3168 (400, 800, 1600 cells per half)   against 10 nm 0.720
+friction 0.40 ps  steps  2.0 nm wide:  wave for unequal bits per clock  1.2710 1.1609 1.1270 (400, 800, 1600 cells per half)   against 10 nm 0.616

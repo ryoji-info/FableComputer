@@ -1,0 +1,27 @@
+with_gpu: second_c2_6 waits for the graphics processor, held by first_c2_run3
+[18:52:58] Q2-40 part 1, 272 rows: 2 s gone, about 181 s
+[18:54:03]     35 %, 60 s
+[18:55:03]     69 %, 120 s
+[18:55:59]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4222, lowest density 0.3439
+[18:56:00]    stored c2_Q2-40_01.json, 272 rows, SHA-256 65823c522cd93adf8652a2dc92525ab5087072beb722d5ec47e3b7805f4971d8
+[18:56:00] Q2-40 part 1, 272 rows done in 181 s
+[18:56:00] Q2-40 part 1, 272 rows: 184 s gone, about 181 s
+[18:57:01]     34 %, 60 s
+[18:58:01]     69 %, 120 s
+[18:58:58]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 175 s, 0 rows lost; largest speed 0.4239, lowest density 0.3091
+[18:58:59]    stored c2_Q2-40_02.json, 272 rows, SHA-256 91998505d396c6f3a5c06f84f8d9b4773f02bbca307596856147cb19b4b2a1eb
+[18:58:59] Q2-40 part 1, 272 rows done in 178 s
+[18:58:59] Q2-40 part 1, 272 rows: 363 s gone, about 181 s
+[19:00:00]     34 %, 60 s
+[19:01:00]     68 %, 120 s
+[19:01:57]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 176 s, 0 rows lost; largest speed 0.4255, lowest density 0.2741
+[19:01:58]    stored c2_Q2-40_03.json, 272 rows, SHA-256 300e9d3f22e62e009ff79f461b6985dd526e175ff4916c391e069e664e89c1a0
+[19:01:58] Q2-40 part 1, 272 rows done in 178 s
+[19:01:58] Q2-40 part 1, 272 rows: 542 s gone, about 181 s
+[19:02:59]     34 %, 60 s
+[19:03:59]     69 %, 120 s
+[19:04:56]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 175 s, 0 rows lost; largest speed 0.4240, lowest density 0.3191
+[19:04:57]    stored c2_Q2-40_04.json, 272 rows, SHA-256 b3f94313b56a88bf13ab21583b3b9e6c490874f17f76e5767ef3d5afccdaa4b9
+[19:04:57] Q2-40 part 1, 272 rows done in 179 s
+[19:04:58] Q2-40 part 1, 272 rows: 722 s gone, the part needs about 181 s: left for the next job
+with_gpu: second_c2_6 held the graphics processor for 723 s, exit code 0

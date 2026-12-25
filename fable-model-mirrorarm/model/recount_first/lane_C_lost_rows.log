@@ -1,0 +1,66 @@
+﻿note: Predictions of lane C for the sets with noise of lanes A and B. One program. No count of A or B was known to this lane when this was written.
+in words: ['All numbers are for grids of about 100 cells per half of a mirrored arm (100 cells per quarter cell; QB150 and QV150: 75). The loss of rows (density reaches zero) grows on finer grids and with the noise.', 'Noise 1: M50 and M220 give no wrong output (M50 with a chance of about 2 in 100 of one or more among 3,072 decisions), MC1 and MC2 none, QB0 none; QB150 and QV150 fail (F about 2 and 1).', 'Clock by rule 9: M50 0.140 (3 in 4) or 0.100; M220 0.100 or 0.140, about even; MC1 0.120, or 0.140 if by chance no tuning row is lost there; MC2 0.165 or 0.150; the differences of F between these clocks are smaller than the chance of 8 pairs.', 'MC1: at 0.140 about 1 row in 20 is lost at 100 cells per half, all at 200 cells; at 0.120 none of 64 at 100 cells, 6 of 16 within 5 slots at 200 cells. On 200 cells or more per half rule 9 should choose 0.100 or find no admissible clock.', 'Noise 2: on 100 cells per half nearly every row of every mirrored set is lost before its 16 slots are over (M50 at 0.100: 18 of 32; all others 28 to 32 of 32), so the count at noise 2 will show the loss of rows and not F. The numbers of wrong outputs for noise 2 below hold only if no row is lost.', 'QB0 at noise 2: 9 of 32 rows lost on 75 cells; the wrong outputs of the rows that live should be about 0.01 to 0.1 in 1,024 slots.']
+method: C3, second sitting: predictions for the sets with noise of lanes A and B, from this lane's own noisy rows (nr_M, nr_M2, nr_C, nr_C2, nr_Q; programs mir3.py and noisy2.py, 100 cells per half),
+made before any count of A or B is known to this lane (lane C).    usage: predict3.py <out.json>
+
+How:
+- wave, axes, thresholds and margins from the noise-free pair (Part VI, Appendix C, rules 1 to 5);
+- noise of one arm in bit b along the axis of the unequal bits from the rows with noise and the clock on: 
+M50 | cells 100 | chosen 0.14
+    clock 0.06 n=1 lost 0 of None rows, lowest density 0.451
+    clock 0.1 n=1 lost 0 of None rows, lowest density 0.347; n=2 lost 18 of None rows, lowest density 0.068
+    clock 0.14 n=1 lost 0 of None rows, lowest density 0.244; n=2 lost 32 of None rows, lowest density None
+    clock 0.18 n=1 lost 0 of None rows, lowest density 0.152
+    clock 0.24 n=1 lost 32 of None rows, lowest density None
+M220 | cells 100 | chosen 0.14
+    clock 0.06 n=1 lost 0 of None rows, lowest density 0.494
+    clock 0.1 n=1 lost 0 of None rows, lowest density 0.394; n=2 lost 28 of None rows, lowest density 0.133
+    clock 0.14 n=1 lost 0 of None rows, lowest density 0.314; n=2 lost 32 of None rows, lowest density None
+    clock 0.18 n=1 lost 0 of None rows, lowest density 0.223
+    clock 0.24 n=1 lost 32 of None rows, lowest density None
+MC1 | cells 100 | chosen 0.12
+    clock 0.1 n=1 lost 0 of None rows, lowest density 0.205; n=2 lost 32 of None rows, lowest density None
+    clock 0.12 n=1 lost 0 of None rows, lowest density 0.165; n=2 lost 32 of None rows, lowest density None
+    clock 0.14 n=1 lost 3 of None rows, lowest density 0.125; n=2 lost 32 of None rows, lowest density None
+    clock 0.155 n=1 lost 5 of None rows, lowest density 0.074
+    clock 0.175 n=1 lost 32 of None rows, lowest density None
+MC2 | cells 100 | chosen 0.165
+    clock 0.11 n=1 lost 0 of None rows, lowest density 0.385
+    clock 0.13 n=1 lost 0 of None rows, lowest density 0.374
+    clock 0.15 n=1 lost 0 of None rows, lowest density 0.348; n=2 lost 32 of None rows, lowest density None
+    clock 0.165 n=1 lost 0 of None rows, lowest density 0.316; n=2 lost 32 of None rows, lowest density None
+    clock 0.185 n=1 lost 0 of None rows, lowest density 0.29
+QB0 | cells 100 | chosen 0.12
+    clock 0.12 n=1 lost 0 of None rows, lowest density 0.288
+QB150 | cells 75 | chosen 0.4
+    clock 0.4 n=1 lost 0 of None rows, lowest density 0.49; n=2 lost 0 of None rows, lowest density 0.27
+QV150 | cells 75 | chosen 0.4
+    clock 0.4 n=1 lost 0 of None rows, lowest density 0.513; n=2 lost 0 of None rows, lowest density 0.179
+QB0 (75 cells) | cells None | chosen None
+    clock 0.12 n=2 lost 9 of 32 rows, lowest density None
+loss_of_rows
+    {'name': 'MC1 0.120', 'cells': 200, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 6, 'row_slots_lived': 62.87, 'lost_per_row_slot': 0.095, 'lowest_quiet': 0.368, 'lowest_noisy': 0.124, 'median_lowest': 0.147, 'speed_quiet': 0.265, 'speed_noisy': 0.644, 'speed_40fs': 0.364, 'read_noise_per_quadrature': 0.019}
+    {'name': 'MC1 0.140', 'cells': 200, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 16, 'row_slots_lived': 17.489, 'lost_per_row_slot': 0.915, 'lowest_quiet': 0.35, 'lowest_noisy': None, 'median_lowest': 0.062, 'speed_quiet': 0.309, 'speed_noisy': None, 'speed_40fs': None, 'read_noise_per_quadrature': None}
+    {'name': 'MC2 0.165', 'cells': 200, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.481, 'lowest_noisy': 0.262, 'median_lowest': 0.296, 'speed_quiet': 0.339, 'speed_noisy': 0.599, 'speed_40fs': 0.394, 'read_noise_per_quadrature': 0.017}
+    {'name': 'M220 0.140', 'cells': 200, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.53, 'lowest_noisy': 0.281, 'median_lowest': 0.327, 'speed_quiet': 0.304, 'speed_noisy': 0.602, 'speed_40fs': 0.387, 'read_noise_per_quadrature': 0.02}
+    {'name': 'M50 0.140', 'cells': 200, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.454, 'lowest_noisy': 0.206, 'median_lowest': 0.266, 'speed_quiet': 0.31, 'speed_noisy': 0.653, 'speed_40fs': 0.397, 'read_noise_per_quadrature': 0.019}
+    {'name': 'MC1 0.120', 'cells': 100, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.37, 'lowest_noisy': 0.199, 'median_lowest': 0.235, 'speed_quiet': 0.267, 'speed_noisy': 0.534, 'speed_40fs': 0.39, 'read_noise_per_quadrature': 0.013, 'wall_read_noise': 0.007}
+    {'name': 'MC1 0.120', 'cells': 100, 'filter_nm': 0.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 16, 'row_slots_lived': 1.747, 'lost_per_row_slot': 9.158, 'lowest_quiet': 0.37, 'lowest_noisy': None, 'median_lowest': 0.022, 'speed_quiet': 0.267, 'speed_noisy': None, 'speed_40fs': None, 'read_noise_per_quadrature': None, 'wall_read_noise': None}
+    {'name': 'MC1 0.140', 'cells': 100, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 1, 'row_slots_lived': 78.435, 'lost_per_row_slot': 0.013, 'lowest_quiet': 0.352, 'lowest_noisy': 0.147, 'median_lowest': 0.218, 'speed_quiet': 0.312, 'speed_noisy': 0.677, 'speed_40fs': 0.407, 'read_noise_per_quadrature': 0.013, 'wall_read_noise': 0.007}
+    {'name': 'MC1 0.140', 'cells': 100, 'filter_nm': 0.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 16, 'row_slots_lived': 1.38, 'lost_per_row_slot': 11.597, 'lowest_quiet': 0.352, 'lowest_noisy': None, 'median_lowest': 0.022, 'speed_quiet': 0.312, 'speed_noisy': None, 'speed_40fs': None, 'read_noise_per_quadrature': None, 'wall_read_noise': None}
+    {'name': 'MC2 0.165', 'cells': 100, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.482, 'lowest_noisy': 0.314, 'median_lowest': 0.366, 'speed_quiet': 0.345, 'speed_noisy': 0.477, 'speed_40fs': 0.406, 'read_noise_per_quadrature': 0.012, 'wall_read_noise': 0.007}
+    {'name': 'MC2 0.165', 'cells': 100, 'filter_nm': 0.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 16, 'row_slots_lived': 2.81, 'lost_per_row_slot': 5.693, 'lowest_quiet': 0.482, 'lowest_noisy': None, 'median_lowest': 0.063, 'speed_quiet': 0.345, 'speed_noisy': None, 'speed_40fs': None, 'read_noise_per_quadrature': None, 'wall_read_noise': None}
+    {'name': 'M220 0.140', 'cells': 100, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.527, 'lowest_noisy': 0.343, 'median_lowest': 0.387, 'speed_quiet': 0.305, 'speed_noisy': 0.479, 'speed_40fs': 0.385, 'read_noise_per_quadrature': 0.015, 'wall_read_noise': 0.008}
+    {'name': 'M220 0.140', 'cells': 100, 'filter_nm': 0.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 16, 'row_slots_lived': 5.055, 'lost_per_row_slot': 3.165, 'lowest_quiet': 0.527, 'lowest_noisy': None, 'median_lowest': 0.07, 'speed_quiet': 0.305, 'speed_noisy': None, 'speed_40fs': None, 'read_noise_per_quadrature': None, 'wall_read_noise': None}
+    {'name': 'M50 0.140', 'cells': 100, 'filter_nm': 0.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.452, 'lowest_noisy': 0.283, 'median_lowest': 0.316, 'speed_quiet': 0.313, 'speed_noisy': 0.451, 'speed_40fs': 0.38, 'read_noise_per_quadrature': 0.015, 'wall_read_noise': 0.008}
+    {'name': 'M50 0.140', 'cells': 100, 'filter_nm': 0.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 16, 'row_slots_lived': 4.228, 'lost_per_row_slot': 3.784, 'lowest_quiet': 0.452, 'lowest_noisy': None, 'median_lowest': 0.057, 'speed_quiet': 0.313, 'speed_noisy': None, 'speed_40fs': None, 'read_noise_per_quadrature': None, 'wall_read_noise': None}
+    {'name': 'MC1 0.120', 'cells': 100, 'filter_nm': 30.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.37, 'lowest_noisy': 0.33, 'median_lowest': 0.347, 'speed_quiet': 0.267, 'speed_noisy': 0.293, 'speed_40fs': 0.289, 'read_noise_per_quadrature': 0.006, 'wall_read_noise': 0.006}
+    {'name': 'MC1 0.120', 'cells': 100, 'filter_nm': 30.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.37, 'lowest_noisy': 0.296, 'median_lowest': 0.311, 'speed_quiet': 0.267, 'speed_noisy': 0.364, 'speed_40fs': 0.34, 'read_noise_per_quadrature': 0.011, 'wall_read_noise': 0.011}
+    {'name': 'MC1 0.140', 'cells': 100, 'filter_nm': 30.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.352, 'lowest_noisy': 0.323, 'median_lowest': 0.332, 'speed_quiet': 0.312, 'speed_noisy': 0.342, 'speed_40fs': 0.337, 'read_noise_per_quadrature': 0.006, 'wall_read_noise': 0.006}
+    {'name': 'MC1 0.140', 'cells': 100, 'filter_nm': 30.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.352, 'lowest_noisy': 0.285, 'median_lowest': 0.3, 'speed_quiet': 0.312, 'speed_noisy': 0.439, 'speed_40fs': 0.401, 'read_noise_per_quadrature': 0.012, 'wall_read_noise': 0.011}
+    {'name': 'MC2 0.165', 'cells': 100, 'filter_nm': 30.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.482, 'lowest_noisy': 0.444, 'median_lowest': 0.461, 'speed_quiet': 0.345, 'speed_noisy': 0.375, 'speed_40fs': 0.347, 'read_noise_per_quadrature': 0.006, 'wall_read_noise': 0.007}
+    {'name': 'MC2 0.165', 'cells': 100, 'filter_nm': 30.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.482, 'lowest_noisy': 0.398, 'median_lowest': 0.42, 'speed_quiet': 0.345, 'speed_noisy': 0.404, 'speed_40fs': 0.384, 'read_noise_per_quadrature': 0.012, 'wall_read_noise': 0.012}
+    {'name': 'M220 0.140', 'cells': 100, 'filter_nm': 30.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.527, 'lowest_noisy': 0.471, 'median_lowest': 0.496, 'speed_quiet': 0.305, 'speed_noisy': 0.344, 'speed_40fs': 0.34, 'read_noise_per_quadrature': 0.007, 'wall_read_noise': 0.007}
+    {'name': 'M220 0.140', 'cells': 100, 'filter_nm': 30.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.527, 'lowest_noisy': 0.408, 'median_lowest': 0.445, 'speed_quiet': 0.305, 'speed_noisy': 0.388, 'speed_40fs': 0.381, 'read_noise_per_quadrature': 0.014, 'wall_read_noise': 0.013}
+    {'name': 'M50 0.140', 'cells': 100, 'filter_nm': 30.0, 'noise': 1.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.452, 'lowest_noisy': 0.405, 'median_lowest': 0.423, 'speed_quiet': 0.313, 'speed_noisy': 0.343, 'speed_40fs': 0.333, 'read_noise_per_quadrature': 0.006, 'wall_read_noise': 0.006}
+    {'name': 'M50 0.140', 'cells': 100, 'filter_nm': 30.0, 'noise': 2.0, 'rows': 16, 'slots': 5, 'lost': 0, 'row_slots_lived': 80.0, 'lost_per_row_slot': 0.0, 'lowest_quiet': 0.452, 'lowest_noisy': 0.356, 'median_lowest': 0.391, 'speed_quiet': 0.313, 'speed_noisy': 0.386, 'speed_40fs': 0.382, 'read_noise_per_quadrature': 0.013, 'wall_read_noise': 0.012}

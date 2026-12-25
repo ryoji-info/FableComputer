@@ -1,0 +1,3 @@
+SUM   38912 values; beyond 2 spreads 1768 (normal 1770.5); beyond 3 spreads 97 (normal 105.1); beyond 3.5 spreads 21 (normal 18.1); beyond 4 spreads 2 (normal 2.5); excess kurtosis -0.019 (chance 0.025)
+CARRY 38912 values; beyond 2 spreads 1783 (normal 1770.5); beyond 3 spreads 132 (normal 105.1); beyond 3.5 spreads 26 (normal 18.1); beyond 4 spreads 6 (normal 2.5); excess kurtosis +0.093 (chance 0.025)
+OR    38912 values; beyond 2 spreads 1783 (normal 1770.5); beyond 3 spreads 132 (normal 105.1); beyond 3.5 spreads 26 (normal 18.1); beyond 4 spreads 6 (normal 2.5); excess kurtosis +0.093 (chance 0.025)

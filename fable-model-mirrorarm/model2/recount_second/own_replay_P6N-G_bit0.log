@@ -1,0 +1,8 @@
+﻿noise-free run, 42 s
+backward, per quadrature, 0.686 um: hard 0.00898, smooth 0.00855; 129 s
+hard: directions 0.00667, 0.01081; chance error of the size from R rows: 0.548 / sqrt(R)
+smooth: directions 0.00666, 0.01009; chance error of the size from R rows: 0.537 / sqrt(R)
+random numbers of own_direct.py, 128 rows: hard 0.00796 (-2.3 chance errors from the backward value), smooth 0.00752 (-2.5); 148 s
+random numbers of own_direct_switch.py, 256 rows: hard 0.00823 (-2.4 chance errors from the backward value), smooth 0.00787 (-2.4); 168 s
+random numbers of a third one, 1024 rows, 1024 rows: hard 0.00901 (+0.2 chance errors from the backward value), smooth 0.00859 (+0.3); 247 s
+2026-12-24 11:32:37  247 s

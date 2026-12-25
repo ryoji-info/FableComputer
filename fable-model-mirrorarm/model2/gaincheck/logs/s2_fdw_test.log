@@ -1,0 +1,8 @@
+﻿2026-12-24 19:28:26 test
+   100 cells, x 0.0: gain 0.807 / 0.807, largest speed 0.001, at the ends 0.000 | 6 s, 1456 steps
+   100 cells, x 0.9: gain 2.710 / 0.636, largest speed 0.329, at the ends 0.199 | 12 s, 1456 steps
+   100 cells, x 1.0: gain 3.319 / 0.542, largest speed 0.357, at the ends 0.254 | 18 s, 1456 steps
+   200 cells, x 0.0: gain 0.807 / 0.807, largest speed 0.001, at the ends 0.000 | 14 s, 2912 steps
+   200 cells, x 0.9: gain 2.612 / 0.631, largest speed 0.330, at the ends 0.197 | 29 s, 2912 steps
+   200 cells, x 1.0: gain 3.191 / 0.536, largest speed 0.360, at the ends 0.249 | 44 s, 2912 steps
+   noise at rest: <U^2> X / theta = 0.848 (equipartition: 1; about 0.95 expected with the smoothed noise), lost rows 0

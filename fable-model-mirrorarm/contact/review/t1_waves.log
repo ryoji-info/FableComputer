@@ -1,0 +1,22 @@
+﻿k = nu0/tau_ee = 0.046007
+
+speeds of admissible rows: u from -0.39 to 0.39
+  against numpy.roots, largest error of (fast speed, slow speed, stress fast, stress slow): first 3.0e-01 1.5e+00 4.1e-01 3.1e+00 | second 2.0e-15 4.2e-16 3.3e-15 4.4e-16
+  first against second, largest (median) difference, flow slower than the wave: fast speed 1.6e-01 (2.2e-04), slow speed 4.6e-01 (2.5e-05), stress fast 2.0e-01 (2.8e-04), stress slow 4.5e-01 (8.8e-06)
+  typical sizes: fast speed 0.628, slow speed 0.0236, stress fast 0.0463, stress slow 0.3220
+  state at x = 0, fluid flows in: largest difference between the codes h 8.2e+00, q 8.0e+00, P 0.0e+00; contact law missed by first 5.6e-16, second 8.9e-16; |P| first 0.0e+00, second 0.0e+00; size of the correction h 0.189, q 0.155
+  state at x = 0, fluid flows out: largest difference between the codes h 7.7e-03, q 4.7e-03, P 5.4e-03; contact law missed by first 4.4e-16, second 1.0e-15; |P| first 3.7e-02, second 3.4e-02; size of the correction h 0.073, q 0.042
+
+small speeds, where noise turns the flow: u from -0.02 to 0.02
+  against numpy.roots, largest error of (fast speed, slow speed, stress fast, stress slow): first 3.2e-05 1.3e-08 2.6e-05 3.7e-10 | second 6.7e-16 6.9e-18 1.0e-15 4.4e-16
+  first against second, largest (median) difference, flow slower than the wave: fast speed 3.2e-05 (6.9e-07), slow speed 1.5e-08 (5.5e-12), stress fast 2.6e-05 (9.2e-07), stress slow 4.2e-10 (1.0e-13)
+  typical sizes: fast speed 0.636, slow speed 0.0011, stress fast 0.0460, stress slow 0.3591
+  state at x = 0, fluid flows in: largest difference between the codes h 4.9e-06, q 4.4e-06, P 0.0e+00; contact law missed by first 4.4e-16, second 4.4e-16; |P| first 0.0e+00, second 0.0e+00; size of the correction h 0.137, q 0.080
+  state at x = 0, fluid flows out: largest difference between the codes h 5.6e-07, q 1.0e-06, P 8.9e-07; contact law missed by first 4.4e-16, second 4.4e-16; |P| first 3.2e-02, second 3.2e-02; size of the correction h 0.077, q 0.050
+
+fast rows: u from -0.60 to 0.60
+  against numpy.roots, largest error of (fast speed, slow speed, stress fast, stress slow): first 3.9e-01 1.8e+10 6.7e-01 3.3e+20 | second 2.0e-15 6.1e-16 3.2e-15 4.4e-16
+  first against second, largest (median) difference, flow slower than the wave: fast speed 2.0e-01 (3.3e-04), slow speed 8.6e-01 (1.8e-04), stress fast 3.4e-01 (4.2e-04), stress slow 1.5e+00 (8.7e-05)
+  typical sizes: fast speed 0.634, slow speed 0.0348, stress fast 0.0460, stress slow 0.2958
+  state at x = 0, fluid flows in: largest difference between the codes h 6.0e+02, q 4.6e+02, P 0.0e+00; contact law missed by first 3.5e-14, second 8.9e-16; |P| first 0.0e+00, second 0.0e+00; size of the correction h 0.171, q 0.178
+  state at x = 0, fluid flows out: largest difference between the codes h 6.5e-03, q 6.1e-03, P 9.7e-03; contact law missed by first 4.4e-16, second 1.1e-15; |P| first 3.9e-02, second 3.5e-02; size of the correction h 0.069, q 0.036

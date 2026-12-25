@@ -1,0 +1,89 @@
+======== 2026-12-23 18:36:27   t_second.py card 1 2 3 4
+---------------- test 1, second sitting, on the graphics processor, 18:36:30
+46 held rows: Part VI's read against the stored phasors 1.0e-15, largest speed 2.7e-15; read of part A less Part VI's read: largest 0.02325 (0.0581 of the clock); less the clock's swing at the wall x nu^ s/(K + nu^ s): 0.00644
+wave for unequal bits at 42.864, part A over Part VI: smallest 0.99999, largest 1.00428
+test 1 (card, second sitting): passed
+2 s
+---------------- test 2, second sitting, on the graphics processor, 18:36:31
+R  57.2 form P: wave for unequal bits 0.09555 (part A), 0.09555 (Part VI's read), reference 0.09532; ratios 1.0024, 1.0024; speed 0.4119 (0.4075)
+R  57.2 form V: wave for unequal bits 0.08074 (part A), 0.08074 (Part VI's read), reference 0.08091; ratios 0.9979, 0.9979; speed 0.4078 (0.4036)
+R   100 form P: wave for unequal bits 0.05562 (part A), 0.05562 (Part VI's read), reference 0.05578; ratios 0.9972, 0.9972; speed 0.2758 (0.2745)
+R   100 form V: wave for unequal bits 0.03583 (part A), 0.03583 (Part VI's read), reference 0.03607; ratios 0.9935, 0.9935; speed 0.2721 (0.2709)
+R   150 form P: wave for unequal bits 0.04116 (part A), 0.04116 (Part VI's read), reference 0.04113; ratios 1.0008, 1.0008; speed 0.1959 (0.1951)
+R   150 form V: wave for unequal bits 0.02023 (part A), 0.02023 (Part VI's read), reference 0.02016; ratios 1.0032, 1.0032; speed 0.1929 (0.1923)
+test 2 (card, second sitting): passed
+1 s
+---------------- test 3, second sitting, on the graphics processor, 18:36:32
+quarter cell with the density kept, part A: distance of the mirrored arm from it, form P, bit 0, bit 1, level 0: 2.18 %, 2.33 %, 2.21 %; form V: 2.03 %, 2.40 %, 2.15 %
+quarter cell with the density kept, Part VI: distance of the mirrored arm from it, form P, bit 0, bit 1, level 0: 2.15 %, 2.31 %, 2.19 %; form V: 2.01 %, 2.38 %, 2.13 %
+quarter cell with the pressure kept, part A: distance of the mirrored arm from it, form P, bit 0, bit 1, level 0: 0.05 %, 0.02 %, 0.04 %; form V: 0.05 %, 0.02 %, 0.04 %
+quarter cell with the pressure kept, Part VI: distance of the mirrored arm from it, form P, bit 0, bit 1, level 0: 0.04 %, 0.02 %, 0.03 %; form V: 0.04 %, 0.02 %, 0.04 %
+test 3 (card, second sitting): FAILED
+   with the pressure kept: passed
+3 s
+---------------- test 4, second sitting, on the graphics processor, 18:36:35
+contact none noise 0: charge at the start 1.145263, largest change 2.665e-15, largest charge that came in through the contact 0.000e+00, largest difference of the two 2.7e-15
+contact none noise 1: charge at the start 1.145263, largest change 4.663e-15, largest charge that came in through the contact 0.000e+00, largest difference of the two 4.7e-15
+contact c50  noise 0: charge at the start 1.145263, largest change 3.150e-01, largest charge that came in through the contact 3.150e-01, largest difference of the two 4.6e-15
+contact c50  noise 1: charge at the start 1.145263, largest change 3.172e-01, largest charge that came in through the contact 3.172e-01, largest difference of the two 8.0e-15
+contact c220 noise 0: charge at the start 1.145263, largest change 3.092e-01, largest charge that came in through the contact 3.092e-01, largest difference of the two 1.4e-14
+contact c220 noise 1: charge at the start 1.145263, largest change 3.160e-01, largest charge that came in through the contact 3.160e-01, largest difference of the two 2.1e-14
+test 4 (card, second sitting): passed
+3 s
+======== exit code 0, 12 s
+======== 2026-12-23 18:40:29   t_second.py card 5a 5b 5c
+---------------- test 5a, second sitting, on the graphics processor, 18:40:33
+quarter, R = 0, level 0, density kept             99 cells: part A 0.008271, ratio 1.0048 +- 0.0045; Part VI's y 0.008259, ratio 1.0033; 21760 reads, failed 0; speed any node 0.100, 40-fs mean 0.057 : passed
+quarter, R = 57.2, level 0, density kept          99 cells: part A 0.006921, ratio 1.0075 +- 0.0034; Part VI's y 0.006908, ratio 1.0055; 21760 reads, failed 0; speed any node 0.102, 40-fs mean 0.054 : passed
+quarter, R = 150, level 0, density kept           99 cells: part A 0.005875, ratio 1.0138 +- 0.0032; Part VI's y 0.005857, ratio 1.0107; 21760 reads, failed 0; speed any node 0.093, 40-fs mean 0.050 : passed
+quarter, R = 0, level 0, pressure kept            99 cells: part A 0.008320, ratio 1.0107 +- 0.0040; Part VI's y 0.008307, ratio 1.0092; 21760 reads, failed 0; speed any node 0.105, 40-fs mean 0.059 : passed
+quarter, R = 57.2, level 0, pressure kept         99 cells: part A 0.006853, ratio 0.9975 +- 0.0033; Part VI's y 0.006838, ratio 0.9954; 21760 reads, failed 0; speed any node 0.097, 40-fs mean 0.048 : passed
+quarter, R = 150, level 0, pressure kept          99 cells: part A 0.005839, ratio 1.0076 +- 0.0031; Part VI's y 0.005820, ratio 1.0043; 21760 reads, failed 0; speed any node 0.093, 40-fs mean 0.047 : passed
+quarter, R = 0, level 0, density kept            198 cells: part A 0.008169, ratio 0.9924 +- 0.0060; Part VI's y 0.008155, ratio 0.9907; 10880 reads, failed 0; speed any node 0.124, 40-fs mean 0.065 : passed
+quarter, R = 57.2, level 0, density kept         198 cells: part A 0.006857, ratio 0.9981 +- 0.0048; Part VI's y 0.006843, ratio 0.9961; 10880 reads, failed 0; speed any node 0.108, 40-fs mean 0.049 : passed
+quarter, R = 150, level 0, density kept          198 cells: part A 0.005798, ratio 1.0006 +- 0.0052; Part VI's y 0.005779, ratio 0.9972; 10880 reads, failed 0; speed any node 0.108, 40-fs mean 0.050 : passed
+quarter, R = 0, level 0, pressure kept           198 cells: part A 0.008148, ratio 0.9898 +- 0.0061; Part VI's y 0.008135, ratio 0.9883; 10880 reads, failed 0; speed any node 0.117, 40-fs mean 0.054 : passed
+quarter, R = 57.2, level 0, pressure kept        198 cells: part A 0.006870, ratio 1.0000 +- 0.0047; Part VI's y 0.006855, ratio 0.9978; 10880 reads, failed 0; speed any node 0.108, 40-fs mean 0.048 : passed
+quarter, R = 150, level 0, pressure kept         198 cells: part A 0.005796, ratio 1.0002 +- 0.0047; Part VI's y 0.005776, ratio 0.9967; 10880 reads, failed 0; speed any node 0.108, 40-fs mean 0.047 : passed
+two grids, R = 0, density kept: 198 over 99 cells 0.9877 +- 0.0075: passed
+two grids, R = 0, pressure kept: 198 over 99 cells 0.9793 +- 0.0073: passed
+two grids, R = 57.2, density kept: 198 over 99 cells 0.9907 +- 0.0059: passed
+two grids, R = 57.2, pressure kept: 198 over 99 cells 1.0024 +- 0.0057: passed
+two grids, R = 150, density kept: 198 over 99 cells 0.9869 +- 0.0061: passed
+two grids, R = 150, pressure kept: 198 over 99 cells 0.9926 +- 0.0057: passed
+test 5a (card, second sitting): passed
+219 s
+---------------- test 5b, second sitting, on the graphics processor, 18:44:11
+mirror, contact none, level +0.00                198 cells: part A 0.005784, ratio 0.9940 +- 0.0064; Part VI's y 0.005781, ratio 0.9934; 10880 reads, failed 0; speed any node 0.086, 40-fs mean 0.046 ; over lane C's value 0.9937: passed
+mirror, contact none, level -0.20                198 cells: part A 0.005582, ratio 0.9962 +- 0.0065; Part VI's y 0.005581, ratio 0.9960; 10880 reads, failed 0; speed any node 0.100, 40-fs mean 0.054 ; over lane C's value 0.9834: passed
+mirror, contact none, level +0.40                198 cells: part A 0.005699, ratio 1.0083 +- 0.0059; Part VI's y 0.005680, ratio 1.0049; 10880 reads, failed 0; speed any node 0.084, 40-fs mean 0.046 ; over lane C's value 0.9929: passed
+mirror, contact c50, level +0.00                 198 cells: part A 0.005787, ratio 0.9945 +- 0.0063; Part VI's y 0.005778, ratio 0.9930; 10880 reads, failed 0; speed any node 0.092, 40-fs mean 0.049 ; over lane C's value 0.9943: passed
+mirror, contact c50, level -0.20                 198 cells: part A 0.005598, ratio 0.9990 +- 0.0057; Part VI's y 0.005597, ratio 0.9988; 10880 reads, failed 0; speed any node 0.105, 40-fs mean 0.054 ; over lane C's value 0.9862: passed
+mirror, contact c50, level +0.40                 198 cells: part A 0.005736, ratio 1.0150 +- 0.0063; Part VI's y 0.005719, ratio 1.0120; 10880 reads, failed 0; speed any node 0.083, 40-fs mean 0.047 ; over lane C's value 0.9996: passed
+mirror, contact c220, level +0.00                198 cells: part A 0.005778, ratio 0.9973 +- 0.0062; Part VI's y 0.005770, ratio 0.9960; 10880 reads, failed 0; speed any node 0.090, 40-fs mean 0.047 ; over lane C's value 0.9971: passed
+mirror, contact c220, level -0.20                198 cells: part A 0.005555, ratio 0.9937 +- 0.0047; Part VI's y 0.005549, ratio 0.9926; 10880 reads, failed 0; speed any node 0.110, 40-fs mean 0.064 ; over lane C's value 0.9827: passed
+mirror, contact c220, level +0.40                198 cells: part A 0.005644, ratio 1.0025 +- 0.0061; Part VI's y 0.005624, ratio 0.9990; 10880 reads, failed 0; speed any node 0.085, 40-fs mean 0.046 ; over lane C's value 0.9887: passed
+test 5b (card, second sitting): passed
+57 s
+---------------- test 5c, second sitting, on the graphics processor, 18:45:08
+mirror, contact none, level +0.00                396 cells: part A 0.005717, ratio 0.9824 +- 0.0064; Part VI's y 0.005730, ratio 0.9847; 8160 reads, failed 0; speed any node 0.095, 40-fs mean 0.046 ; over lane C's value 0.9822: passed
+mirror, contact none, level -0.20                396 cells: part A 0.005477, ratio 0.9774 +- 0.0068; Part VI's y 0.005503, ratio 0.9820; 8160 reads, failed 0; speed any node 0.115, 40-fs mean 0.054 ; over lane C's value 0.9648: passed
+mirror, contact none, level +0.40                396 cells: part A 0.005607, ratio 0.9921 +- 0.0070; Part VI's y 0.005617, ratio 0.9938; 8160 reads, failed 0; speed any node 0.103, 40-fs mean 0.050 ; over lane C's value 0.9770: passed
+mirror, contact c50, level +0.00                 396 cells: part A 0.005631, ratio 0.9676 +- 0.0072; Part VI's y 0.005652, ratio 0.9713; 8160 reads, failed 0; speed any node 0.098, 40-fs mean 0.047 ; over lane C's value 0.9674: passed
+mirror, contact c50, level -0.20                 396 cells: part A 0.005469, ratio 0.9759 +- 0.0061; Part VI's y 0.005493, ratio 0.9802; 8160 reads, failed 0; speed any node 0.116, 40-fs mean 0.058 ; over lane C's value 0.9634: passed
+mirror, contact c50, level +0.40                 396 cells: part A 0.005611, ratio 0.9929 +- 0.0075; Part VI's y 0.005626, ratio 0.9954; 8160 reads, failed 0; speed any node 0.101, 40-fs mean 0.046 ; over lane C's value 0.9778: passed
+mirror, contact c220, level +0.00                396 cells: part A 0.005648, ratio 0.9749 +- 0.0062; Part VI's y 0.005670, ratio 0.9787; 8160 reads, failed 0; speed any node 0.108, 40-fs mean 0.050 ; over lane C's value 0.9747: passed
+mirror, contact c220, level -0.20                396 cells: part A 0.005499, ratio 0.9838 +- 0.0062; Part VI's y 0.005519, ratio 0.9874; 8160 reads, failed 0; speed any node 0.123, 40-fs mean 0.061 ; over lane C's value 0.9729: passed
+mirror, contact c220, level +0.40                396 cells: part A 0.005559, ratio 0.9874 +- 0.0070; Part VI's y 0.005564, ratio 0.9883; 8160 reads, failed 0; speed any node 0.100, 40-fs mean 0.048 ; over lane C's value 0.9738: passed
+two grids, contact none, level +0.00: 396 over 198 cells 0.9884 +- 0.0091: passed
+two grids, contact none, level -0.20: 396 over 198 cells 0.9811 +- 0.0095: passed
+two grids, contact none, level +0.40: 396 over 198 cells 0.9839 +- 0.0092: passed
+two grids, contact c50, level +0.00: 396 over 198 cells 0.9729 +- 0.0098: passed
+two grids, contact c50, level -0.20: 396 over 198 cells 0.9769 +- 0.0085: passed
+two grids, contact c50, level +0.40: 396 over 198 cells 0.9782 +- 0.0098: passed
+two grids, contact c220, level +0.00: 396 over 198 cells 0.9775 +- 0.0089: passed
+two grids, contact c220, level -0.20: 396 over 198 cells 0.9900 +- 0.0079: passed
+two grids, contact c220, level +0.40: 396 over 198 cells 0.9849 +- 0.0093: passed
+test 5c (card, second sitting): passed
+146 s
+======== exit code 0, 426 s

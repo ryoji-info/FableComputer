@@ -1,0 +1,6 @@
+﻿noise-free run, 40 s
+backward, per quadrature, 0.686 um: hard 0.00898, smooth 0.00855; 123 s
+frozen: 64 rows forward 0.00891; backward with the same random numbers 0.00889; row by row they differ by 0.00026; slope forward over backward 1.0025
+smooth: 64 rows forward 0.00858; backward with the same random numbers 0.00857; row by row they differ by 0.00010; slope forward over backward 1.0011
+hard  : 64 rows forward 0.00864; backward with the same random numbers 0.00889; row by row they differ by 0.00102; slope forward over backward 0.9655
+2026-12-24 11:27:49  240 s

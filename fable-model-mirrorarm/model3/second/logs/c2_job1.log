@@ -1,0 +1,67 @@
+﻿[12:37:39] zero part 1, 16 rows: 1 s gone, about 30 s
+[12:37:58]    A85: 12 rows on 518 cells (1 blocks per row), m 1751 (needed 1548), 863520 steps, 15 s, 0 rows lost; largest speed 0.3447, lowest density 0.5473
+[12:38:14]    A85S: 4 rows on 518 cells (1 blocks per row), m 1751 (needed 1548), 863520 steps, 15 s, 0 rows lost; largest speed 0.3320, lowest density 0.5665
+[12:38:14]    stored c2_zero_01.json, 16 rows, SHA-256 0fdb7f304cb14de441d9b7067f65d1266a8186ea2065af77ca29b24b5e0b2146
+[12:38:14] zero part 1, 16 rows done in 35 s
+[12:38:14] cases: 36 s gone, about 2 s
+[12:38:14] 16 cases frozen in c2_cases.json, SHA-256 badd8794fe9fd8a0ebaedb116a469c6e33896868128c32f9b685fc572d8267d9
+[12:38:14] cases done in 0 s
+[12:38:15] Q3-85 part 1, 272 rows: 36 s gone, about 181 s
+[12:39:16]     35 %, 60 s
+[12:40:16]     69 %, 120 s
+[12:41:11]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4151, lowest density 0.3535
+[12:41:11]    stored c2_Q3-85_01.json, 272 rows, SHA-256 f347a2a405e98a1cfa794f79907bb9693acdd0220bd75b1ee87fe41519e0571c
+[12:41:11] Q3-85 part 1, 272 rows done in 177 s
+[12:41:11] Q3-85 part 1, 272 rows: 213 s gone, about 181 s
+[12:42:12]     34 %, 60 s
+[12:43:12]     69 %, 120 s
+[12:44:08]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4225, lowest density 0.3444
+[12:44:08]    stored c2_Q3-85_02.json, 272 rows, SHA-256 eb0014cc0a7d96f6376b53bb2f4dd2c5e68c39f4a3e49cb2a116b6bc677596a1
+[12:44:08] Q3-85 part 1, 272 rows done in 177 s
+[12:44:09] Q3-85 part 1, 80 rows: 390 s gone, about 73 s
+[12:45:09]     92 %, 60 s
+[12:45:15]    A85: 80 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 65 s, 0 rows lost; largest speed 0.4156, lowest density 0.3607
+[12:45:15]    stored c2_Q3-85_03.json, 80 rows, SHA-256 23ae80f5ea72735c9ea868b94b476b781690044dd4600285e683bffcc1e251c4
+[12:45:15] Q3-85 part 1, 80 rows done in 67 s
+[12:45:15] tuning rows, 160: 457 s gone, about 115 s
+[12:46:16]     63 %, 60 s
+[12:46:52]    A85: 160 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 95 s, 0 rows lost; largest speed 0.4016, lowest density 0.3981
+[12:46:52]    stored c2_tune_ACC-85_01.json, 32 rows, SHA-256 d82155ca0924bf1f27b8cfaa636d8e4972040f65bdef9113137086d1def314af
+[12:46:52]    stored c2_tune_ACC-40_01.json, 32 rows, SHA-256 397dc9e6580161929f50410cbc74ba2b4e98e4e2710312d9ed49bb629fcba9d6
+[12:46:52]    stored c2_tune_SER-85_01.json, 48 rows, SHA-256 efaeb9682bd8f49a49e3fe872599a7744bc4d8afab2f7a94b45d3202b33548dd
+[12:46:52]    stored c2_tune_SER-40_01.json, 48 rows, SHA-256 f22d0baffe7f2c669efc0c4e74b498e827be04d7c43cdea6ed9e8f485ddd5bd1
+[12:46:52] tuning rows, 160 done in 97 s
+[12:46:52] freeze: 554 s gone, about 3 s
+[12:46:52] ACC-85 frozen: axis 326.0 deg, thresholds ['-0.1771', '0.4354'], margins ['0.3055', '0.3048'], spread 0.00875, F ['34.89', '34.82']; SHA-256 cbcd466106499e9d1a6d18123b3ee4d101d19651b2c9718a6bb7241c5e06c000
+[12:46:53] ACC-40 frozen: axis 318.5 deg, thresholds ['-0.1215', '0.2973'], margins ['0.2088', '0.2084'], spread 0.00897, F ['23.28', '23.23']; SHA-256 482314ff76392728b29730f9c8b16c47fbfac49547c9a488202bab8d04d44783
+[12:46:53] SER-85 frozen: axis 326.0 deg, thresholds ['-0.4185', '0.1939', '0.8063'], margins ['0.3053', '0.3046', '0.3040'], spread 0.00945, F ['32.31', '32.24', '32.17']; SHA-256 cbae362f29e74b72854934a1630aca947f80ad978c22841c867dbd6df7deecb8
+[12:46:53] SER-40 frozen: axis 318.5 deg, thresholds ['-0.2868', '0.1320', '0.5508'], margins ['0.2087', '0.2083', '0.2078'], spread 0.00984, F ['21.21', '21.16', '21.12']; SHA-256 e0c24af2e2c49d516f3fc1fe3a86fae7f7c88ab3fd7ef6b60b0d24dc1137e602
+[12:46:53] freeze done in 1 s
+[12:46:53] loop test ACC: 555 s gone, about 78 s
+[12:47:16]    loop: 8 groups, 16 arm rows of 25 slots, 23 s, 0 rows lost; largest speed 0.3486, lowest density 0.4662
+[12:47:38]    A85: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 1269472 steps, 21 s, 0 rows lost; largest speed 0.3486, lowest density 0.4662
+[12:47:38]    stored c2_loop_ACC-85_01.json, 8 rows, SHA-256 1647eba18c68196b9dbff439826bf51fc1ea25204f7180c3339caebc93b7f7ad
+[12:47:38]    stored c2_loop_ACC-40_01.json, 8 rows, SHA-256 9a28bf124acdf49eb9a07bcf372802890e365aafa3c51d4ec89698c57c15de92
+[12:47:38]    stored c2_plain_ACC-85_01.json, 8 rows, SHA-256 d2e73181423e86ca97716f95861bdcf28945b7c01073210f638e853e7d490044
+[12:47:38]    stored c2_plain_ACC-40_01.json, 8 rows, SHA-256 5de411e2e7f406e216f7f79cffbac0331afb8893a94e11fee97f4dc1e9f8694d
+[12:47:38] LOOP TEST ACC: 16 arm rows; the levels that the stage wrote are the ideal ones: True; largest difference of an output, speed or density between loop and plain rows: 0.0e+00: PASSED (limit 1e-9)
+[12:47:38] loop test ACC done in 45 s
+[12:47:38] loop test SER: 600 s gone, about 57 s
+[12:47:53]    loop: 8 groups, 24 arm rows of 17 slots, 15 s, 0 rows lost; largest speed 0.3485, lowest density 0.4667
+[12:48:09]    A85: 24 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 15 s, 0 rows lost; largest speed 0.3485, lowest density 0.4667
+[12:48:09]    stored c2_loop_SER-85_01.json, 12 rows, SHA-256 29c90279a390accc3a497529eb7bf0d0a112a55eb4747c985d91ad6e740b7305
+[12:48:09]    stored c2_loop_SER-40_01.json, 12 rows, SHA-256 cd091ea672916f34ba735c72667988580fae66de976789487308dcf0a9b73285
+[12:48:09]    stored c2_plain_SER-85_01.json, 12 rows, SHA-256 0fa567982af4a1c8757dfebd49cef48b1cd0e6110a259b1c8c6f856cdc61f33e
+[12:48:09]    stored c2_plain_SER-40_01.json, 12 rows, SHA-256 9f16e1674a91b02e5e894439b666ecb7c33aed0418f2e2ccb6d0018b08332424
+[12:48:09] LOOP TEST SER: 24 arm rows; the levels that the stage wrote are the ideal ones: True; largest difference of an output, speed or density between loop and plain rows: 0.0e+00: PASSED (limit 1e-9)
+[12:48:09] loop test SER done in 31 s
+[12:48:09] ACC-85 1:0, 48 groups: 631 s gone, about 104 s
+[12:49:47]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.3965, lowest density 0.3966
+[12:49:47]    stored c2_ACC-85_01.json, 96 rows, SHA-256 3d1f79e0f55cfe08bd5c389d8744e43ac413568ef8288f012439be6b14b0118f
+[12:49:47] ACC-85 1:0, 48 groups done in 98 s
+[12:49:47] ACC-85 1:1, 48 groups: 729 s gone, about 104 s
+[12:51:25]    loop: 48 groups, 96 arm rows of 25 slots, 98 s, 0 rows lost; largest speed 0.4017, lowest density 0.3938
+[12:51:26]    stored c2_ACC-85_02.json, 96 rows, SHA-256 cc14612475d6aac2571211daa6223ed0a762a1ccca9239a3651004aaf97a8a60
+[12:51:26] ACC-85 1:1, 48 groups done in 99 s
+[12:51:26] ACC-85 2:0, 48 groups: 827 s gone, the part needs about 104 s: left for the next job
+with_gpu: second_c2_1 held the graphics processor for 829 s, exit code 0

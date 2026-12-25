@@ -1,0 +1,18 @@
+﻿0.85 ps slot 1 bit 0: y -0.48966 -0.29639i, noise per quadrature 0.005975, directions 0.005069 0.006761
+0.85 ps slot 1 bit 1: y -0.00689 -0.61662i, noise per quadrature 0.005756, directions 0.005363 0.006123
+   56 s
+0.85 ps slot 8 bit 0: y -0.48966 -0.29639i, noise per quadrature 0.005980, directions 0.005108 0.006740
+0.85 ps slot 8 bit 1: y -0.00689 -0.61662i, noise per quadrature 0.005805, directions 0.005301 0.006269
+   111 s
+0.85 ps slot 16 bit 0: y -0.48966 -0.29639i, noise per quadrature 0.005946, directions 0.005281 0.006544
+0.85 ps slot 16 bit 1: y -0.00689 -0.61662i, noise per quadrature 0.005847, directions 0.005281 0.006364
+   169 s
+0.40 ps slot 1 bit 0: y -0.51316 -0.27750i, noise per quadrature 0.005796, directions 0.004982 0.006509
+0.40 ps slot 1 bit 1: y -0.23135 -0.56380i, noise per quadrature 0.005657, directions 0.005369 0.005931
+   226 s
+0.40 ps slot 8 bit 0: y -0.51316 -0.27749i, noise per quadrature 0.005817, directions 0.004929 0.006586
+0.40 ps slot 8 bit 1: y -0.23135 -0.56380i, noise per quadrature 0.005691, directions 0.005254 0.006097
+   279 s
+0.40 ps slot 16 bit 0: y -0.51316 -0.27749i, noise per quadrature 0.005803, directions 0.005001 0.006506
+0.40 ps slot 16 bit 1: y -0.23134 -0.56380i, noise per quadrature 0.005715, directions 0.005202 0.006185
+   334 s

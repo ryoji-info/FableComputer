@@ -115,6 +115,13 @@ of degrees, with little change of its size, when a static voltage is put on the 
 gate at the source end, first without a drift current and then with one that amplifies
 the wave. Part I's G1 is the prerequisite of the second step. SG1's pass threshold is
 not yet set.
+Part VII, on graphene with neither a drift current nor a pump, states one gate of its
+own, MG1 (its Section 14.1), in three steps with one mirrored cell at room temperature,
+whose metal contacts touch the middle of its side edges: driven near 1 THz through the
+two halves of its top gate it shows a resonance; two sets of voltages on its three
+segment gates turn the phase of its wave by tens of degrees, with little change of its
+size; and the same sheet with its contacts at one end, in the path of the wave, loses
+the resonance. MG1's pass threshold is not yet set.
 A promoted note proposes re-issuing G1 as G1a (existence) and G1b (a knee
 report) with every convention pinned; adoption is the maintainer's, and Part I's
 repository copy keeps one pre-registered G1 row and records the re-issue as a

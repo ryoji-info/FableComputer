@@ -1,0 +1,7 @@
+﻿kw 0 x 0.75    rate -0.2055 turn 0.0 (next [(-1.734, 180), (-1.929, 42)]) speed 0.2341 lowest density 0.924 drift 3.6e-06 residual 1e-09 
+kw 0 x 1.00    rate -0.0976 turn 0.0 (next [(-1.53, 0), (-1.945, -147)]) speed 0.3454 lowest density 0.830 drift 1.1e-06 residual 8e-11 
+kw 10 x 0.75   rate -0.1915 turn 0.0 (next [(-1.713, 180), (-1.909, 50)]) speed 0.2292 lowest density 0.924 drift 4.8e-06 residual 3e-09 
+kw 10 x 1.00   rate -0.0805 turn 0.0 (next [(-1.64, 0), (-1.918, -139)]) speed 0.3401 lowest density 0.834 drift 1.2e-06 residual 7e-11 
+kw 20 x 0.75   rate -0.1844 turn 0.0 (next [(-1.451, 0), (-1.99, 156)]) speed 0.2336 lowest density 0.925 drift 2.9e-06 residual 3e-09 
+kw 20 x 1.00   rate -0.0851 turn 0.0 (next [(-2.243, 138), (-2.243, -138)]) speed 0.3404 lowest density 0.838 drift 6.0e-07 residual 9e-12 
+steps per period 1072 13 s

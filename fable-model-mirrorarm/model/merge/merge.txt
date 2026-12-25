@@ -1,0 +1,219 @@
+PART VII MODEL WORK, ROUND 1: the two codes, their recounts, lane C's predictions
+Files: first\result2_first.json, second\result_second.json, recount_first\recount_first.json,
+       recount_second\recount_second.json, mirror\predictions.json
+
+1. EACH DRIVER AGAINST ITS BLIND RECOUNT (chosen clock, read end, tuning, test rows at scale 1)
+   first  QB0     equal
+   first  QB150   equal
+   first  QV150   equal
+   first  M50     DIFFERENT: size0 0.288483 / 0.287741; size1 0.299405 / 0.300001; angle_deg 22.4271 / 22.1443; wave_unequal 0.114825 / 0.117403
+   first  M220    DIFFERENT: angle_deg 18.9882 / 18.9883; wave_unequal 0.135202 / 0.135203
+   first  MC1     DIFFERENT: wave_unequal 0.433201 / 0.4332
+   first  MC2     DIFFERENT: angle_deg 29.8804 / 29.8804; wave_unequal 0.277374 / 0.277373
+   first  QB0p    equal
+   first  QB150p  equal
+   first  QV150p  equal
+   second QB0     equal
+   second QB150   equal
+   second QV150   equal
+   second M50     equal
+   second M220    equal
+   second MC1     equal
+   second MC2     equal
+   second QB0p    equal
+   second QB150p  equal
+   second QV150p  equal
+
+2. THE TWO CODES SIDE BY SIDE (first ; second)
+   set      clock          read end        wave unequal      tuning F (smaller)   test x1 wrong S/C/O      test F S/C/O (x1)                 works
+   QB0      0.120 ; 0.120  42.864 ; 42.864  0.2794 ; 0.2777   10.55 ;  9.34        0/0/0      ; 0/0/0       9.88/10.15/10.15 ; 9.70/8.87/8.88   True ; True
+   QB150    0.400 ; 0.400  38.864 ; 42.864  0.0412 ; 0.0410    2.09 ;  2.07        32/19/22   ; 41/14/23    2.07/2.03/2.03  ; 1.98/2.01/2.01   False ; False
+   QV150    0.400 ; 0.400  42.864 ; 38.864  0.0202 ; 0.0202    1.09 ;  0.99        241/130/121 ; 230/137/128  1.03/1.02/1.02  ; 1.02/1.01/1.01   False ; False
+   M50      0.100 ; 0.100  46.864 ; 46.864  0.1148 ; 0.1110    4.30 ;  3.59        0/0/0      ; 0/0/0       4.08/4.34/4.47  ; 3.82/3.48/2.95   True ; True
+   M220     0.140 ; 0.140  38.864 ; 38.864  0.1352 ; 0.1308    6.59 ;  6.59        0/0/0      ; 0/0/0       6.70/6.51/6.51  ; 6.57/6.34/6.32   True ; True
+   MC1      0.155 ; 0.140  38.864 ; 38.864  0.4332 ; 0.4065   24.59 ; 23.32        0/0/0      ; 0/0/0       25.66/24.69/24.70 ; 22.51/23.43/23.43  True ; True
+   MC2      0.150 ; 0.130  38.864 ; 42.864  0.2774 ; 0.2592   14.19 ; 13.90        0/0/0      ; 0/0/0       14.47/14.25/14.26 ; 12.81/13.07/13.12  True ; True
+   QB0p     0.120 ; 0.120  42.864 ; 38.864  0.2732 ; 0.2718    9.26 ;  8.90        0/0/0      ; 0/0/0       10.26/9.80/9.80 ; 9.57/9.11/9.10   True ; True
+   QB150p   0.400 ; 0.400  38.864 ; 38.864  0.0414 ; 0.0413    2.20 ;  1.88        27/21/16   ; 27/9/23     2.08/2.04/2.04  ; 2.08/1.99/1.99   False ; False
+   QV150p   0.400 ; 0.400  38.864 ; 42.864  0.0203 ; 0.0203    1.02 ;  0.99        232/127/117 ; 254/109/127  1.05/1.06/1.06  ; 0.98/1.01/1.01   False ; False
+
+   Ratios second/first: wave for unequal bits and the smaller F of SUM and CARRY in the test rows
+   QB0     wave 0.994   F 0.898   
+   QB150   wave 0.995   F 0.977   
+   QV150   wave 0.999   F 0.991   
+   M50     wave 0.967   F 0.854   
+   M220    wave 0.968   F 0.975   
+   MC1     wave 0.938   F 0.912   (different clocks: 0.155 ; 0.140)
+   MC2     wave 0.934   F 0.899   (different clocks: 0.150 ; 0.130)
+   QB0p    wave 0.995   F 0.929   
+   QB150p  wave 0.998   F 0.974   
+   QV150p  wave 0.999   F 0.934   
+
+   Every clock that both codes ran: wave for unequal bits, smaller tuning F, admissible (first ; second)
+   QB0     0.120  wave 0.2794 ; 0.2777   F  10.55 ;   9.34   speed without noise 0.346 ; 0.345   failed rows 0 ; 0   admissible True ; True
+   QB150   0.400  wave 0.0412 ; 0.0410   F   2.09 ;   2.07   speed without noise 0.196 ; 0.196   failed rows 0 ; 0   admissible True ; True
+   QV150   0.400  wave 0.0202 ; 0.0202   F   1.09 ;   0.99   speed without noise 0.194 ; 0.195   failed rows 0 ; 0   admissible True ; True
+   M50     0.060  wave 0.0984 ; 0.0969   F   3.66 ;   3.21   speed without noise 0.172 ; 0.172   failed rows 0 ; 0   admissible True ; True
+   M50     0.100  wave 0.1148 ; 0.1110   F   4.30 ;   3.59   speed without noise 0.241 ; 0.240   failed rows 0 ; 0   admissible True ; True
+   M50     0.140  wave 0.1175 ; 0.1105   F   4.15 ;   3.44   speed without noise 0.307 ; 0.329   failed rows 0 ; 0   admissible True ; True
+   M50     0.180  wave 0.1165 ; 0.1086   F   4.52 ;   3.83   speed without noise 0.379 ; 0.412   failed rows 0 ; 0   admissible False ; False
+   M50     0.240  wave 0.1170 ; 0.1102   F   5.13 ;   5.02   speed without noise 0.481 ; 0.521   failed rows 0 ; 0   admissible False ; False
+   M220    0.060  wave 0.1067 ; 0.1055   F   5.61 ;   5.21   speed without noise 0.163 ; 0.162   failed rows 0 ; 0   admissible True ; True
+   M220    0.100  wave 0.1274 ; 0.1230   F   6.23 ;   6.20   speed without noise 0.237 ; 0.235   failed rows 0 ; 0   admissible True ; True
+   M220    0.140  wave 0.1352 ; 0.1308   F   6.59 ;   6.59   speed without noise 0.306 ; 0.305   failed rows 0 ; 0   admissible True ; True
+   M220    0.180  wave 0.1396 ; 0.1338   F   6.93 ;   6.76   speed without noise 0.372 ; 0.370   failed rows 0 ; 0   admissible False ; False
+   M220    0.240  wave 0.1476 ; 0.1412   F   7.50 ;   7.70   speed without noise 0.466 ; 0.471   failed rows 0 ; 0   admissible False ; False
+   MC1     0.100  wave 0.3253 ; 0.3231   F  19.59 ;  18.81   speed without noise 0.224 ; 0.224   failed rows 0 ; 0   admissible True ; True
+   MC1     0.120  wave 0.3699 ; 0.3680   F  22.62 ;  20.20   speed without noise 0.269 ; 0.268   failed rows 0 ; 0   admissible True ; True
+   MC1     0.140  wave 0.4082 ; 0.4065   F  23.81 ;  23.32   speed without noise 0.314 ; 0.312   failed rows 0 ; 0   admissible True ; True
+   MC1     0.155  wave 0.4332 ; 0.4316   F  24.59 ;  23.03   speed without noise 0.348 ; 0.345   failed rows 0 ; 0   admissible True ; True
+   MC1     0.175  wave 0.4626 ; 0.4607   F  23.97 ;  26.05   speed without noise 0.392 ; 0.387   failed rows 0 ; 0   admissible False ; False
+   MC2     0.110  wave 0.2361 ; 0.2358   F  12.87 ;  11.58   speed without noise 0.244 ; 0.258   failed rows 0 ; 0   admissible True ; True
+   MC2     0.130  wave 0.2591 ; 0.2592   F  14.13 ;  13.90   speed without noise 0.285 ; 0.306   failed rows 0 ; 0   admissible True ; True
+   MC2     0.150  wave 0.2774 ; 0.2773   F  14.19 ;  13.57   speed without noise 0.320 ; 0.344   failed rows 0 ; 0   admissible True ; True
+   MC2     0.165  wave 0.2887 ; 0.2878   F  13.68 ;  13.11   speed without noise 0.344 ; 0.371   failed rows 0 ; 0   admissible True ; False
+   MC2     0.185  wave 0.3011 ; 0.2983   F  14.51 ;  14.79   speed without noise 0.370 ; 0.399   failed rows 0 ; 0   admissible False ; False
+   QB0p    0.120  wave 0.2732 ; 0.2718   F   9.26 ;   8.90   speed without noise 0.326 ; 0.325   failed rows 0 ; 0   admissible True ; True
+   QB150p  0.400  wave 0.0414 ; 0.0413   F   2.20 ;   1.88   speed without noise 0.193 ; 0.193   failed rows 0 ; 0   admissible True ; True
+   QV150p  0.400  wave 0.0203 ; 0.0203   F   1.02 ;   0.99   speed without noise 0.193 ; 0.194   failed rows 0 ; 0   admissible True ; True
+
+3. TEST ROWS AT TWICE AND AT HALF THE THERMAL NOISE (driver's own way of counting; first ; second)
+   QB0     x 2   wrong 7/3/3        ; 0/0/0         failed rows 1 ; 44  slots 1024 ; 432
+   QB150   x 2   wrong 248/115/127  ; 234/114/126   failed rows 0 ; 1  slots 1024 ; 1008
+   QB150   x 0.5 wrong 0/0/0        ; 0/0/0         failed rows 0 ; 0  slots 1024 ; 1024
+   QV150   x 2   wrong 448/278/245  ; 453/266/241   failed rows 0 ; 2  slots 1024 ; 992
+   QV150   x 0.5 wrong 29/16/11     ; 49/24/16      failed rows 0 ; 0  slots 1024 ; 1024
+   M50     x 2   wrong 13/12/10     ; 12/5/14       failed rows 1 ; 11  slots 1024 ; 848
+   M220    x 2   wrong 20/10/12     ; 0/0/0         failed rows 3 ; 93  slots 1024 ; 80
+   MC1     x 2   wrong 495/255/746  ; -             failed rows 128 ; 128  slots 1024 ; 0
+   MC2     x 2   wrong 18/10/8      ; 0/0/0         failed rows 3 ; 22  slots 1024 ; 720
+   QB0p    x 2   wrong 8/4/4        ; 0/0/0         failed rows 1 ; 20  slots 1024 ; 720
+   QB150p  x 2   wrong 243/137/125  ; 242/121/137   failed rows 0 ; 0  slots 1024 ; 1024
+   QB150p  x 0.5 wrong 0/0/0        ; 0/0/0         failed rows 0 ; 0  slots 1024 ; 1024
+   QV150p  x 2   wrong 445/258/246  ; 440/240/259   failed rows 0 ; 0  slots 1024 ; 1024
+   QV150p  x 0.5 wrong 29/15/18     ; 34/24/15      failed rows 0 ; 0  slots 1024 ; 1024
+
+4. LANE C'S PREDICTIONS (one program, stored 20:24:17 before it knew a count) AGAINST THE TWO CODES
+   QB0     expected clock 0.12, read end 38.864, works yes
+           counted: clocks 0.120 ; 0.120   wrong 0/0/0 ; 0/0/0   F 9.88/10.15/10.15 ; 9.70/8.87/8.88
+           predicted admissible_without_noise           True
+           predicted angle_deg                          33.801618167014595
+           predicted clock                              0.12
+           predicted lowest_density_noise_free          0.5158527493476868
+           predicted margin                             {"SUM": 0.14070259742511762, "CARRY": 0.14070132473730929, "OR": 0.14070647031500425}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.01159500118573264, 0.010943697764128107], "F": {"SUM": 8.760987165329581, "CARRY": 8.885355732175393, "OR": 8.885680677859826}, "own_pairs": 32, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 512, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 2.4291137274611678e-15, "CARRY": 2.797963275641103e-16, "OR": 1.2047944487760042e-15}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.4739675223827362, "speed_largest_40fs": 0.4110824167728424, "lowest_density_of_rows_that_lived": 0.28781965374946594}, "2": {"noise_from": "twice the noise at 1 (not run)", "one_arm_along_the_axis": [0.02319000237146528, 0.021887395528256214], "F": {"SUM": 4.380493582664791, "CARRY": 4.442677866087696, "OR": 4.442840338929913}, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 0.008576911509500901, "CARRY": 0.003315163163216479, "OR": 0.004895529996912255}, "expected_rows_lost_of_128": null}}
+           predicted read_end                           38.864
+           predicted size0                              0.46396407734853823
+           predicted size1                              0.497681744866785
+           predicted speed_noise_free                   0.34488964080810547
+           predicted speed_noise_free_40fs              0.3441585898399353
+           predicted wave_unequal                       0.2814208410207449
+           at the first code's clock 0.120 lane C has: read_end 38.86, size0 0.464, size1 0.4977, angle_deg 33.8, wave_unequal 0.2814, speed_noise_free 0.3449, speed_noise_free_40fs 0.3442, lowest_density_noise_free 0.5159, admissible_without_noise 1
+           at the second code's clock 0.120 lane C has: read_end 38.86, size0 0.464, size1 0.4977, angle_deg 33.8, wave_unequal 0.2814, speed_noise_free 0.3449, speed_noise_free_40fs 0.3442, lowest_density_noise_free 0.5159, admissible_without_noise 1
+   QB150   expected clock 0.4, read end 42.864, works no
+           counted: clocks 0.400 ; 0.400   wrong 32/19/22 ; 41/14/23   F 2.07/2.03/2.03 ; 1.98/2.01/2.01
+           predicted admissible_without_noise           True
+           predicted angle_deg                          1.4097225167976035
+           predicted clock                              0.4
+           predicted lowest_density_noise_free          0.6484770774841309
+           predicted margin                             {"SUM": 0.020552618587127654, "CARRY": 0.020552558955393874, "OR": 0.020552532367635046}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.007492683434151869, 0.007297551905041667], "F": {"SUM": 1.8784985521163864, "CARRY": 2.0645050661627637, "OR": 2.064502395421718}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 10, "CARRY": 0, "OR": 2}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 37.95578149229317, "CARRY": 18.59207861593558, "OR": 19.359967174281174}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.37161341309547424, "speed_largest_40fs": 0.25426048040390015, "lowest_density_of_rows_that_lived": 0.4901556670665741}, "2": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.014118040081186622, 0.014908021834857392], "F": {"SUM": 1.009167777621492, "CARRY": 0.9928347610349364, "OR": 0.992833476657101}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 62, "CARRY": 32, "OR": 26}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 242.45532408357707, "CARRY": 123.55989330189152, "OR": 120.37213606655096}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.5840499997138977, "speed_largest_40fs": 0.33057674765586853, "lowest_density_of_rows_that_lived": 0.27026426792144775}}
+           predicted read_end                           42.864
+           predicted size0                              0.5034606224519127
+           predicted size1                              0.46411343385927656
+           predicted speed_noise_free                   0.1947147250175476
+           predicted speed_noise_free_40fs              0.19416691362857819
+           predicted wave_unequal                       0.04110531534178329
+           at the first code's clock 0.400 lane C has: read_end 42.86, size0 0.5035, size1 0.4641, angle_deg 1.41, wave_unequal 0.04111, speed_noise_free 0.1947, speed_noise_free_40fs 0.1942, lowest_density_noise_free 0.6485, admissible_without_noise 1
+           at the second code's clock 0.400 lane C has: read_end 42.86, size0 0.5035, size1 0.4641, angle_deg 1.41, wave_unequal 0.04111, speed_noise_free 0.1947, speed_noise_free_40fs 0.1942, lowest_density_noise_free 0.6485, admissible_without_noise 1
+   QV150   expected clock 0.4, read end 42.864, works no
+           counted: clocks 0.400 ; 0.400   wrong 241/130/121 ; 230/137/128   F 1.03/1.02/1.02 ; 1.02/1.01/1.01
+           predicted admissible_without_noise           True
+           predicted angle_deg                          0.14681485245605225
+           predicted clock                              0.4
+           predicted lowest_density_noise_free          0.6609058380126953
+           predicted margin                             {"SUM": 0.009948308742873455, "CARRY": 0.00994826979979474, "OR": 0.009948274389523726}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.007488492824384989, 0.007592767317350695], "F": {"SUM": 0.9051042985862936, "CARRY": 0.9635665580639661, "OR": 0.9635670026145714}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 71, "CARRY": 31, "OR": 28}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 268.15649776839706, "CARRY": 135.78353907930304, "OR": 135.00983448722013}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.36548930406570435, "speed_largest_40fs": 0.24502308666706085, "lowest_density_of_rows_that_lived": 0.5133498907089233}, "2": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.015383285696114548, 0.014848465069385728], "F": {"SUM": 0.46344642211270143, "CARRY": 0.46736830265255475, "OR": 0.4673685182773708}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 117, "CARRY": 89, "OR": 64}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 451.1004693154889, "CARRY": 267.419486217022, "OR": 267.0256463944646}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.6442375183105469, "speed_largest_40fs": 0.40527212619781494, "lowest_density_of_rows_that_lived": 0.17912240326404572}}
+           predicted read_end                           42.864
+           predicted size0                              0.5114349905722279
+           predicted size1                              0.4915797463034062
+           predicted speed_noise_free                   0.1966044008731842
+           predicted speed_noise_free_40fs              0.19516456127166748
+           predicted wave_unequal                       0.019896770236353202
+           at the first code's clock 0.400 lane C has: read_end 42.86, size0 0.5114, size1 0.4916, angle_deg 0.1468, wave_unequal 0.0199, speed_noise_free 0.1966, speed_noise_free_40fs 0.1952, lowest_density_noise_free 0.6609, admissible_without_noise 1
+           at the second code's clock 0.400 lane C has: read_end 42.86, size0 0.5114, size1 0.4916, angle_deg 0.1468, wave_unequal 0.0199, speed_noise_free 0.1966, speed_noise_free_40fs 0.1952, lowest_density_noise_free 0.6609, admissible_without_noise 1
+   M50     expected clock 0.14, read end 46.864, works yes
+           counted: clocks 0.100 ; 0.100   wrong 0/0/0 ; 0/0/0   F 4.08/4.34/4.47 ; 3.82/3.48/2.95
+           predicted admissible_without_noise           True
+           predicted angle_deg                          17.45808934391388
+           predicted clock                              0.14
+           predicted lowest_density_noise_free          0.4515042304992676
+           predicted margin                             {"SUM": 0.040157074112848884, "CARRY": 0.044981537013333184, "OR": 0.04529377990126192}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.007276094252144744, 0.007378044495600326], "F": {"SUM": 3.898824102562307, "CARRY": 4.376864867544432, "OR": 4.375623842851983}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 0.013387032886247728, "CARRY": 0.0019988032769324825, "OR": 0.0011656664132910998}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.47400274872779846, "speed_largest_40fs": 0.3804773688316345, "lowest_density_of_rows_that_lived": 0.24365422129631042}, "2": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [NaN, NaN], "F": {"SUM": null, "CARRY": null, "OR": null}, "own_pairs": 16, "own_rows_lost": 32, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 0, "expected_rows_lost_of_128": 128.0, "expected_pairs_lost_of_64": 64.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 10.903572122334898, "CARRY": 5.3289544074498, "OR": 5.041231487227533}, "wrong_expected_from": "noise at 1, times 2", "speed_largest": 2.9038262367248535, "speed_largest_40fs": null, "lowest_density_of_rows_that_lived": null}}
+           predicted read_end                           46.864
+           predicted size0                              0.3409554597057599
+           predicted size1                              0.36797898297143056
+           predicted speed_noise_free                   0.3134152293205261
+           predicted speed_noise_free_40fs              0.3056509494781494
+           predicted wave_unequal                       0.11085528651491486
+           at the first code's clock 0.100 lane C has: read_end 46.86, size0 0.2858, size1 0.2999, angle_deg 21.69, wave_unequal 0.1111, speed_noise_free 0.2406, speed_noise_free_40fs 0.2403, lowest_density_noise_free 0.5494, admissible_without_noise 1
+           at the second code's clock 0.100 lane C has: read_end 46.86, size0 0.2858, size1 0.2999, angle_deg 21.69, wave_unequal 0.1111, speed_noise_free 0.2406, speed_noise_free_40fs 0.2403, lowest_density_noise_free 0.5494, admissible_without_noise 1
+   M220    expected clock 0.14, read end 38.864, works yes
+           counted: clocks 0.140 ; 0.140   wrong 0/0/0 ; 0/0/0   F 6.70/6.51/6.51 ; 6.57/6.34/6.32
+           predicted admissible_without_noise           True
+           predicted angle_deg                          18.71349859789647
+           predicted clock                              0.14
+           predicted lowest_density_noise_free          0.5269140601158142
+           predicted margin                             {"SUM": 0.06622826884664548, "CARRY": 0.06624155508511351, "OR": 0.06623489632520313}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.007235111415757552, 0.008173106376089824], "F": {"SUM": 6.116372404237249, "CARRY": 6.021039516231105, "OR": 6.020434266905392}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 2.815021027373491e-06, "CARRY": 1.5625528359358473e-06, "OR": 3.325969798602466e-07}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.4752562940120697, "speed_largest_40fs": 0.3949654996395111, "lowest_density_of_rows_that_lived": 0.31353360414505005}, "2": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [NaN, NaN], "F": {"SUM": null, "CARRY": null, "OR": null}, "own_pairs": 16, "own_rows_lost": 32, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 0, "expected_rows_lost_of_128": 128.0, "expected_pairs_lost_of_64": 64.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 1.9740919696367818, "CARRY": 1.1404847110291694, "OR": 0.7651337102296456}, "wrong_expected_from": "noise at 1, times 2", "speed_largest": 2.922302007675171, "speed_largest_40fs": null, "lowest_density_of_rows_that_lived": null}}
+           predicted read_end                           38.864
+           predicted size0                              0.39562544248650916
+           predicted size1                              0.41308199401307333
+           predicted speed_noise_free                   0.30499616265296936
+           predicted speed_noise_free_40fs              0.30435508489608765
+           predicted wave_unequal                       0.1326040270873307
+           at the first code's clock 0.140 lane C has: read_end 38.86, size0 0.3956, size1 0.4131, angle_deg 18.71, wave_unequal 0.1326, speed_noise_free 0.305, speed_noise_free_40fs 0.3044, lowest_density_noise_free 0.5269, admissible_without_noise 1
+           at the second code's clock 0.140 lane C has: read_end 38.86, size0 0.3956, size1 0.4131, angle_deg 18.71, wave_unequal 0.1326, speed_noise_free 0.305, speed_noise_free_40fs 0.3044, lowest_density_noise_free 0.5269, admissible_without_noise 1
+   MC1     expected clock 0.12, read end 42.864, works yes
+           counted: clocks 0.155 ; 0.140   wrong 0/0/0 ; 0/0/0   F 25.66/24.69/24.70 ; 22.51/23.43/23.43
+           predicted admissible_without_noise           True
+           predicted angle_deg                          52.43764025013837
+           predicted clock                              0.12
+           predicted lowest_density_noise_free          0.3699406683444977
+           predicted margin                             {"SUM": 0.18417963800224382, "CARRY": 0.18417373335253004, "OR": 0.18424104614272405}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.006653331818463958, 0.00642191780717874], "F": {"SUM": 19.86914457037869, "CARRY": 19.965902742627414, "OR": 19.973199986365074}, "own_pairs": 32, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 512, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 4.8046314910786816e-83, "CARRY": 6.276181072676459e-86, "OR": 2.7958386262932693e-83}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.5809548497200012, "speed_largest_40fs": 0.38684970140457153, "lowest_density_of_rows_that_lived": 0.1653517186641693}, "2": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [NaN, NaN], "F": {"SUM": null, "CARRY": null, "OR": null}, "own_pairs": 16, "own_rows_lost": 32, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 0, "expected_rows_lost_of_128": 128.0, "expected_pairs_lost_of_64": 64.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 3.1129842795140586e-20, "CARRY": 5.6674174373054226e-21, "OR": 1.5720594735965614e-20}, "wrong_expected_from": "noise at 1, times 2", "speed_largest": 2.993351697921753, "speed_largest_40fs": null, "lowest_density_of_rows_that_lived": null}}
+           predicted read_end                           42.864
+           predicted size0                              0.31597819763938256
+           predicted size1                              0.4630351903526328
+           predicted speed_noise_free                   0.2697528302669525
+           predicted speed_noise_free_40fs              0.2690744400024414
+           predicted wave_unequal                       0.3685873909117476
+           at the second code's clock 0.140 lane C has: read_end 46.86, size0 0.2767, size1 0.4479, angle_deg 59.25, wave_unequal 0.3879, speed_noise_free 0.3148, speed_noise_free_40fs 0.3138, lowest_density_noise_free 0.3519, admissible_without_noise 1
+           at the first code's clock 0.155 lane C has: read_end 42.86, size0 0.3947, size1 0.5505, angle_deg 50.91, wave_unequal 0.4299, speed_noise_free 0.3481, speed_noise_free_40fs 0.3464, lowest_density_noise_free 0.3393, admissible_without_noise 1
+   MC2     expected clock 0.165, read end 42.864, works yes
+           counted: clocks 0.150 ; 0.130   wrong 0/0/0 ; 0/0/0   F 14.47/14.25/14.26 ; 12.81/13.07/13.12
+           predicted admissible_without_noise           True
+           predicted angle_deg                          28.381399545055285
+           predicted clock                              0.165
+           predicted lowest_density_noise_free          0.48218417167663574
+           predicted margin                             {"SUM": 0.1404724528052782, "CARRY": 0.1404682880435075, "OR": 0.1404888876901068}
+           predicted noise                              {"1": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [0.007433956964831124, 0.00770503053963383], "F": {"SUM": 12.801845763358724, "CARRY": 13.464040957869981, "OR": 13.46601545680774}, "own_pairs": 16, "own_rows_lost": 0, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 256, "expected_rows_lost_of_128": 0.0, "expected_pairs_lost_of_64": 0.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 1.1350309530212678e-35, "CARRY": 5.809244882380493e-37, "OR": 1.1660593779784125e-38}, "wrong_expected_from": "rows at this noise", "speed_largest": 0.5002840161323547, "speed_largest_40fs": 0.4287254512310028, "lowest_density_of_rows_that_lived": 0.3160569369792938}, "2": {"noise_from": "own rows at this noise", "one_arm_along_the_axis": [NaN, NaN], "F": {"SUM": null, "CARRY": null, "OR": null}, "own_pairs": 16, "own_rows_lost": 32, "own_wrong_in_pairs_that_lived": {"SUM": 0, "CARRY": 0, "OR": 0}, "own_slots_that_lived": 0, "expected_rows_lost_of_128": 128.0, "expected_pairs_lost_of_64": 64.0, "expected_wrong_in_1024_if_no_row_is_lost": {"SUM": 4.774460170382303e-08, "CARRY": 2.7614952037191864e-08, "OR": 1.624197525491373e-08}, "wrong_expected_from": "noise at 1, times 2", "speed_largest": 2.990629196166992, "speed_largest_40fs": null, "lowest_density_of_rows_that_lived": null}}
+           predicted read_end                           42.864
+           predicted size0                              0.482106885668082
+           predicted size1                              0.5870312609558042
+           predicted speed_noise_free                   0.3448437452316284
+           predicted speed_noise_free_40fs              0.3236750364303589
+           predicted wave_unequal                       0.28114676658825827
+           at the second code's clock 0.130 lane C has: read_end 42.86, size0 0.398, size1 0.5037, angle_deg 29.91, wave_unequal 0.2541, speed_noise_free 0.2823, speed_noise_free_40fs 0.2681, lowest_density_noise_free 0.5205, admissible_without_noise 1
+           at the first code's clock 0.150 lane C has: read_end 42.86, size0 0.4479, size1 0.5534, angle_deg 29.08, wave_unequal 0.2714, speed_noise_free 0.3195, speed_noise_free_40fs 0.3012, lowest_density_noise_free 0.4982, admissible_without_noise 1
+
+Problems between a driver and its recount, or a different verdict between the codes: 9
+   - first M50: size0 0.288483 / 0.287741
+   - first M50: size1 0.299405 / 0.300001
+   - first M50: angle_deg 22.4271 / 22.1443
+   - first M50: wave_unequal 0.114825 / 0.117403
+   - first M220: angle_deg 18.9882 / 18.9883
+   - first M220: wave_unequal 0.135202 / 0.135203
+   - first MC1: wave_unequal 0.433201 / 0.4332
+   - first MC2: angle_deg 29.8804 / 29.8804
+   - first MC2: wave_unequal 0.277374 / 0.277373

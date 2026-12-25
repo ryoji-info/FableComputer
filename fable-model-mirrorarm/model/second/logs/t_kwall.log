@@ -1,0 +1,4 @@
+﻿MC1 bit 0, h_s 2.00 at the wall: K 0.2240 (at 1: 0.3610), m K over K(1) 0.8774 | own linear read (part A) 0.003589, exact divisor 0.003675, divisor of density 1 (V over K(1) + nu s) 0.003207 | lane C 0.004853: over these 1.3520, 1.3204, 1.5134
+MC1 bit 1, h_s 1.10 at the wall: K 0.3375 (at 1: 0.3610), m K over K(1) 0.9803 | own linear read (part A) 0.005313, exact divisor 0.005328, divisor of density 1 (V over K(1) + nu s) 0.005219 | lane C 0.005251: over these 0.9884, 0.9856, 1.0062
+MC2 bit 0, h_s 1.50 at the wall: K 0.2720 (at 1: 0.3610), m K over K(1) 0.9229 | own linear read (part A) 0.005124, exact divisor 0.005190, divisor of density 1 (V over K(1) + nu s) 0.004774 | lane C 0.005243: over these 1.0233, 1.0102, 1.0982
+MC2 bit 1, h_s 1.05 at the wall: K 0.3487 (at 1: 0.3610), m K over K(1) 0.9898 | own linear read (part A) 0.005343, exact divisor 0.005351, divisor of density 1 (V over K(1) + nu s) 0.005294 | lane C 0.005389: over these 1.0086, 1.0072, 1.0180

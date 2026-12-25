@@ -1,0 +1,76 @@
+﻿TESTS
+  equal densities, t = 1.000: this solver -0.31345+1.13976i ; p1_cell.py -0.31345+1.13976i
+  equal densities, t = 0.552: this solver -0.11540+0.53383i ; p1_cell.py -0.11540+0.53383i
+  n1 = 0.8: sum of the weights per region 1.000000 1.000000 1.000000 (must be 1) ; current left / right of the step 1.000000 ; current at the drain 1.0e-18
+            convergence (12 angles, coarse / 20, normal / 28, fine): -0.34816+1.03696i / -0.34816+1.03696i / -0.34816+1.03696i
+  n1 = 1.4: sum of the weights per region 1.000000 1.000000 1.000000 (must be 1) ; current left / right of the step 1.000000 ; current at the drain 2.5e-19
+            convergence (12 angles, coarse / 20, normal / 28, fine): -0.22867+1.24299i / -0.22867+1.24299i / -0.22867+1.24299i
+  hydrodynamic limit (tee 0.004 ps), no contact ('odd'): kinetic against the fluid line 2 with the same tee
+     n1 = 0.8: -2.870+2.513i ; -3.028+2.511i ; size ratio 0.970
+     n1 = 1.0: -3.083+3.591i ; -3.070+3.603i ; size ratio 1.000
+     n1 = 1.4: -1.550+5.136i ; -1.860+5.707i ; size ratio 0.894
+  (time so far 60 s)
+
+T = 0 K, 1 THz.  Sizes of the answers for bit 0 and bit 1, angle between them, D
+  no contact (mirrored cell): zero-frequency R at density 1 / 0.8 / 1.4 = 0.0 / 0.0 / 0.0 ohm um
+      kinetic                        3.501  4.655    27.6 deg   D 2.2440   = 100.0 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           5.321  4.784    40.5 deg   D 3.5308   = 100.0 % of the same description without a contact;  D kinetic / D here 0.64
+      fluid line 2, same R           3.787  4.960    32.6 deg   D 2.6998   = 100.0 % of the same description without a contact;  D kinetic / D here 0.83
+  perfect contact: zero-frequency R at density 1 / 0.8 / 1.4 = 59.6 / 66.6 / 50.4 ohm um
+      kinetic                        1.094  1.264     8.1 deg   D 0.2382   =  10.6 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           1.408  1.234    10.2 deg   D 0.2921   =   8.3 % of the same description without a contact;  D kinetic / D here 0.82
+      fluid line 1, R of each bit    1.296  1.399    11.1 deg   D 0.2805   =   7.9 % of the same description without a contact;  D kinetic / D here 0.85
+      fluid line 2, same R           1.244  1.163    10.5 deg   D 0.2348   =   8.7 % of the same description without a contact;  D kinetic / D here 1.01
+      fluid line 2, R of each bit    1.149  1.319     9.7 deg   D 0.2687   =  10.0 % of the same description without a contact;  D kinetic / D here 0.89
+  contact, t = 0.728: zero-frequency R at density 1 / 0.8 / 1.4 = 103.1 / 115.2 / 87.1 ohm um
+      kinetic                        0.719  0.824     5.2 deg   D 0.1261   =   5.6 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           0.916  0.790     6.6 deg   D 0.1592   =   4.5 % of the same description without a contact;  D kinetic / D here 0.79
+      fluid line 1, R of each bit    0.834  0.911     7.3 deg   D 0.1343   =   3.8 % of the same description without a contact;  D kinetic / D here 0.94
+      fluid line 2, same R           0.823  0.746     7.1 deg   D 0.1234   =   4.6 % of the same description without a contact;  D kinetic / D here 1.02
+      fluid line 2, R of each bit    0.751  0.859     6.5 deg   D 0.1406   =   5.2 % of the same description without a contact;  D kinetic / D here 0.90
+  contact, t = 0.552: zero-frequency R at density 1 / 0.8 / 1.4 = 153.5 / 171.7 / 129.8 ohm um
+      kinetic                        0.514  0.586     3.6 deg   D 0.0808   =   3.6 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           0.652  0.557     4.7 deg   D 0.1064   =   3.0 % of the same description without a contact;  D kinetic / D here 0.76
+      fluid line 1, R of each bit    0.590  0.647     5.2 deg   D 0.0800   =   2.3 % of the same description without a contact;  D kinetic / D here 1.01
+      fluid line 2, same R           0.590  0.527     5.2 deg   D 0.0806   =   3.0 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 2, R of each bit    0.535  0.612     4.7 deg   D 0.0896   =   3.3 % of the same description without a contact;  D kinetic / D here 0.90
+  contact, t = 0.445: zero-frequency R at density 1 / 0.8 / 1.4 = 203.8 / 227.9 / 172.3 ohm um
+      kinetic                        0.400  0.455     2.8 deg   D 0.0596   =   2.7 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           0.506  0.431     3.7 deg   D 0.0811   =   2.3 % of the same description without a contact;  D kinetic / D here 0.73
+      fluid line 1, R of each bit    0.457  0.502     4.1 deg   D 0.0566   =   1.6 % of the same description without a contact;  D kinetic / D here 1.05
+      fluid line 2, same R           0.460  0.408     4.1 deg   D 0.0608   =   2.3 % of the same description without a contact;  D kinetic / D here 0.98
+      fluid line 2, R of each bit    0.416  0.475     3.7 deg   D 0.0659   =   2.4 % of the same description without a contact;  D kinetic / D here 0.90
+
+T = 353 K, 1 THz.  Sizes of the answers for bit 0 and bit 1, angle between them, D
+  no contact (mirrored cell): zero-frequency R at density 1 / 0.8 / 1.4 = 0.0 / 0.0 / 0.0 ohm um
+      kinetic                        2.927  4.143    24.3 deg   D 1.9061   = 100.0 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           5.321  4.784    40.5 deg   D 3.5308   = 100.0 % of the same description without a contact;  D kinetic / D here 0.54
+      fluid line 2, same R           3.159  4.526    29.4 deg   D 2.3534   = 100.0 % of the same description without a contact;  D kinetic / D here 0.81
+  perfect contact: zero-frequency R at density 1 / 0.8 / 1.4 = 66.0 / 74.9 / 54.4 ohm um
+      kinetic                        1.028  1.206     8.3 deg   D 0.2395   =  12.6 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           1.306  1.140     9.4 deg   D 0.2599   =   7.4 % of the same description without a contact;  D kinetic / D here 0.92
+      fluid line 1, R of each bit    1.184  1.321    10.4 deg   D 0.2657   =   7.5 % of the same description without a contact;  D kinetic / D here 0.90
+      fluid line 2, same R           1.186  1.103    11.8 deg   D 0.2493   =  10.6 % of the same description without a contact;  D kinetic / D here 0.96
+      fluid line 2, R of each bit    1.087  1.272    10.2 deg   D 0.2785   =  11.8 % of the same description without a contact;  D kinetic / D here 0.86
+  contact, t = 0.728: zero-frequency R at density 1 / 0.8 / 1.4 = 114.1 / 129.7 / 94.2 ohm um
+      kinetic                        0.684  0.791     5.4 deg   D 0.1279   =   6.7 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           0.841  0.724     6.1 deg   D 0.1432   =   4.1 % of the same description without a contact;  D kinetic / D here 0.89
+      fluid line 1, R of each bit    0.755  0.853     6.8 deg   D 0.1369   =   3.9 % of the same description without a contact;  D kinetic / D here 0.93
+      fluid line 2, same R           0.796  0.710     8.1 deg   D 0.1366   =   5.8 % of the same description without a contact;  D kinetic / D here 0.94
+      fluid line 2, R of each bit    0.719  0.833     6.9 deg   D 0.1470   =   6.2 % of the same description without a contact;  D kinetic / D here 0.87
+  contact, t = 0.552: zero-frequency R at density 1 / 0.8 / 1.4 = 170.0 / 193.1 / 140.3 ohm um
+      kinetic                        0.491  0.566     3.7 deg   D 0.0821   =   4.3 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           0.596  0.508     4.3 deg   D 0.0965   =   2.7 % of the same description without a contact;  D kinetic / D here 0.85
+      fluid line 1, R of each bit    0.531  0.604     4.8 deg   D 0.0872   =   2.5 % of the same description without a contact;  D kinetic / D here 0.94
+      fluid line 2, same R           0.574  0.502     6.0 deg   D 0.0914   =   3.9 % of the same description without a contact;  D kinetic / D here 0.90
+      fluid line 2, R of each bit    0.515  0.595     5.0 deg   D 0.0937   =   4.0 % of the same description without a contact;  D kinetic / D here 0.88
+  contact, t = 0.445: zero-frequency R at density 1 / 0.8 / 1.4 = 225.6 / 256.3 / 186.2 ohm um
+      kinetic                        0.383  0.440     2.8 deg   D 0.0606   =   3.2 % of the same description without a contact;  D kinetic / D here 1.00
+      fluid line 1, same R           0.461  0.392     3.4 deg   D 0.0737   =   2.1 % of the same description without a contact;  D kinetic / D here 0.82
+      fluid line 1, R of each bit    0.410  0.468     3.8 deg   D 0.0645   =   1.8 % of the same description without a contact;  D kinetic / D here 0.94
+      fluid line 2, same R           0.449  0.389     4.8 deg   D 0.0698   =   3.0 % of the same description without a contact;  D kinetic / D here 0.87
+      fluid line 2, R of each bit    0.401  0.463     4.0 deg   D 0.0690   =   2.9 % of the same description without a contact;  D kinetic / D here 0.88
+
+D of the mirrored cell in the kinetic picture against the frequency (353 K): 0.80 THz: 1.72, 0.85 THz: 2.30, 0.90 THz: 2.61, 0.95 THz: 2.44, 1.00 THz: 1.91, 1.05 THz: 1.37, 1.10 THz: 0.97
+D of the cell with a perfect contact (353 K):                                   0.80 THz: 0.259, 0.85 THz: 0.260, 0.90 THz: 0.256, 0.95 THz: 0.250, 1.00 THz: 0.239, 1.05 THz: 0.227, 1.10 THz: 0.213
+time 207 s

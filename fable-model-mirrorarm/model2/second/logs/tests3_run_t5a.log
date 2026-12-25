@@ -1,0 +1,10 @@
+﻿[04:33:13]     74 %, 60 s
+[04:33:36] t5_q_M_1: law M, 384 rows on 240 cells (1 blocks per row), m 1751 (needed 1542), 507456 steps, 81 s; lost 0; largest speed 0.1165, lowest density 0.8381
+[04:34:37]     67 %, 60 s
+[04:35:09] t5_m_M_1: law M, 288 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 507456 steps, 89 s; lost 0; largest speed 0.0726, lowest density 0.7154
+[04:36:10]     49 %, 60 s
+[04:37:10]     97 %, 120 s
+[04:37:16] t5_q_G_1: law G, 384 rows on 240 cells (1 blocks per row), m 1751 (needed 1542), 507456 steps, 123 s; lost 0; largest speed 0.1142, lowest density 0.8304
+[04:38:17]     56 %, 60 s
+[04:39:06] t5_m_G_1: law G, 288 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 507456 steps, 107 s; lost 0; largest speed 0.0638, lowest density 0.7105
+with_gpu: second_t5a held the graphics processor for 419 s, exit code 0

@@ -1,0 +1,9 @@
+﻿A85-G-85   kap1_A85-G-85.json     214 cells,  400 steps: largest difference of a phasor 3.24e-02 of its size; 10 s, 11:51:04
+A40-G-40   kap1_A40-G-40.json     214 cells,  400 steps: largest difference of a phasor 2.80e-02 of its size; 10 s, 11:51:13
+P6N-G      half_P6N-G.json         99 cells,  800 steps: largest difference of a phasor 3.21e-02 of its size; 54 s, 11:52:07
+P6N-M      fine_P6N-M.json        198 cells,  800 steps: largest difference of a phasor 2.46e-02 of its size; 38 s, 11:52:45
+P6N-G      fine_P6N-G.json        198 cells,  800 steps: largest difference of a phasor 3.44e-02 of its size; 61 s, 11:53:46
+A85-G-85   fine_A85-G-85.json     428 cells,  800 steps: largest difference of a phasor 3.38e-02 of its size; 26 s, 11:54:12
+P6D-M      fine_P6D-M.json        198 cells,  800 steps: largest difference of a phasor 1.15e-02 of its size; 60 s, 11:55:12
+P6D-G      fine_P6D-G.json        198 cells,  800 steps: largest difference of a phasor 3.35e-02 of its size; 98 s, 11:56:49
+P6N-G      finehalf_P6N-G.json    198 cells, 1600 steps: largest difference of a phasor 3.44e-02 of its size; 108 s, 11:58:37

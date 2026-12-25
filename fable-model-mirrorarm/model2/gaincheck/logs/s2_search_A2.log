@@ -1,0 +1,24 @@
+﻿2026-12-24 18:00:22 A2 best {'dmin': 2.0, 'hmin': 0.3, 'umax': 0.36, 'N': 48, 'pop': 96, 'gens': 120, 'sigma': 0.3, 'seed': 1, 'three': 0, 'ft': 1.0, 'minutes': 14.0, 'lmin': 20.0, 'dSfix': 0.0, 'filt': 0.004, 'nset': 14}
+python.exe : model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:727
++ ... gaincheck"; & $py -B -X utf8 "$d\s2_search.py" A2 best dmin=2 minutes ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value encountered in sqrt
+  rh = np.sqrt(h)
+   gen   0     9 s: best -0.1157 (rate -0.0851, speed 0.3546, density 0.551) | 65.95 5.059 75.4 314.3 347.4 20 0.0393 0.1982 0 0.2189 275.7 0 0 | this one -0.1157, median -0.682, step 0.297, dead 16
+   gen   5    54 s: best -0.0224 (rate -0.0224, speed 0.3499, density 0.310) | 73.52 5.721 88.84 284.4 458.8 20.33 0.003065 0.3217 0 0.3659 279.1 0 0 | this one -0.0293, median -0.258, step 0.229, dead 2
+   gen  10    97 s: best 0.0011 (rate 0.0039, speed 0.3581, density 0.395) | 71.62 5.044 84.38 286 414.2 21.11 0.04166 0.263 0 0.347 273.4 0 0 | this one -0.0198, median -0.132, step 0.220, dead 0
+   gen  15   137 s: best 0.0011 (rate 0.0039, speed 0.3581, density 0.395) | 71.62 5.044 84.38 286 414.2 21.11 0.04166 0.263 0 0.347 273.4 0 0 | this one -0.0029, median -0.063, step 0.196, dead 0
+   gen  20   176 s: best 0.0222 (rate 0.0222, speed 0.3548, density 0.393) | 67.12 5.288 90.51 286.8 433.6 21.07 -0.02565 0.3036 0 0.3912 266.2 0 0 | this one 0.0123, median -0.029, step 0.276, dead 0
+   gen  25   214 s: best 0.0510 (rate 0.0510, speed 0.3577, density 0.385) | 87.69 5.523 92.74 279.4 479.4 23.48 0.03442 0.3031 0 0.4441 245 0 0 | this one 0.0510, median -0.032, step 0.336, dead 0
+   gen  30   252 s: best 0.0738 (rate 0.0772, speed 0.3581, density 0.407) | 82.08 4.611 107.6 266.1 468.3 22.37 -0.07052 0.2778 0 0.5527 241.5 0 0 | this one 0.0738, median 0.002, step 0.344, dead 0
+   gen  35   291 s: best 0.0808 (rate 0.0808, speed 0.3569, density 0.364) | 93.34 3.707 85.77 245.7 466.9 22.09 -0.0108 0.2867 0 0.6585 221.5 0 0 | this one 0.0687, median 0.004, step 0.352, dead 0
+   gen  40   329 s: best 0.0970 (rate 0.0970, speed 0.3559, density 0.336) | 98.18 3.99 100.7 252 485.8 21.47 -0.06093 0.297 0 0.6078 229.3 0 0 | this one 0.0900, median 0.047, step 0.331, dead 0
+   gen  45   366 s: best 0.1047 (rate 0.1047, speed 0.3578, density 0.334) | 100 4.067 105.7 253.9 487.4 22.33 -0.087 0.2965 0 0.6058 233.9 0 0 | this one 0.1047, median 0.060, step 0.335, dead 0
+   gen  50   403 s: best 0.1047 (rate 0.1047, speed 0.3578, density 0.334) | 100 4.067 105.7 253.9 487.4 22.33 -0.087 0.2965 0 0.6058 233.9 0 0 | this one 0.0990, median 0.073, step 0.257, dead 0
+   gen  55   439 s: best 0.1075 (rate 0.1075, speed 0.3575, density 0.347) | 102.1 3.931 103.8 252.1 486.7 20.54 -0.1182 0.2774 0 0.6153 228.8 0 0 | this one 0.1071, median 0.095, step 0.241, dead 0

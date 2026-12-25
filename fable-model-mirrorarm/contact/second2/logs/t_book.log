@@ -1,0 +1,15 @@
+﻿yes  tuning rows 1134, test rows 3328, step 4b 512 for 2 set(s); largest batch 666 rows
+yes  14 sets, clocks as in the plan
+yes  step 4b only for sets with a wrong output at the plain noise size: N_150, D_150
+yes  slots: 128 per tuning clock; tests 1,024 and 1,024 (and 512, 512 without a contact); step 4b 1,024 and 1,024
+yes  works: no wrong output at the plain size; null for rule A
+yes  every key of result_schema.md is there
+yes  second read against the driver's: 14 sets, 4974 rows, 1876 values compared
+yes  a second call runs nothing again and keeps the choice
+yes  the tables are written without an error
+yes  a changed noise size is refused
+yes  a noisy tuning row of N_20 at 0.200 fails: named, not hidden; the choice and the read go through; the second read agrees
+yes  a noise-free row of N_20 at 0.200 fails: named, not hidden; the choice and the read go through; the second read agrees
+yes  a test row of D_57.2 at the plain noise fails: named, not hidden; the choice and the read go through; the second read agrees
+yes  no clock of N_57.2 is admissible: named, not hidden; the choice and the read go through; the second read agrees
+made-up rows removed; passed

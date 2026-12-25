@@ -1,0 +1,61 @@
+﻿G3-85 tune rows 48 with noise 24 share of ones in the counted slots 0.521 G3-85_c0.185_tune_nf_g0_a G3-85_c0.185_tune_n1_g7_p
+G3-85 random1 rows 384 with noise 192 share of ones in the counted slots 0.499 G3-85_c0.185_random_n1_g0_a G3-85_c0.185_random_twin1_g63_p
+G3-85 random2 rows 384 with noise 192 share of ones in the counted slots 0.503 G3-85_c0.185_random_n2_g0_a G3-85_c0.185_random_twin2_g63_p
+G3-85 mode1_1 rows 192 with noise 96 share of ones in the counted slots 0.513 G3-85_c0.185_mode1_n1_g0_a G3-85_c0.185_mode1_twin1_g31_p
+G3-85 mode1_2 rows 192 with noise 96 share of ones in the counted slots 0.499 G3-85_c0.185_mode1_n2_g0_a G3-85_c0.185_mode1_twin2_g31_p
+G3-85 mode2_1 rows 192 with noise 96 share of ones in the counted slots 0.491 G3-85_c0.185_mode2_n1_g0_a G3-85_c0.185_mode2_twin1_g31_p
+G3-85 mode2_2 rows 192 with noise 96 share of ones in the counted slots 0.488 G3-85_c0.185_mode2_n2_g0_a G3-85_c0.185_mode2_twin2_g31_p
+G3-40 tune rows 48 with noise 24 share of ones in the counted slots 0.495 G3-40_c0.255_tune_nf_g0_a G3-40_c0.255_tune_n1_g7_p
+G3-40 random1 rows 384 with noise 192 share of ones in the counted slots 0.506 G3-40_c0.255_random_n1_g0_a G3-40_c0.255_random_twin1_g63_p
+G3-40 random2 rows 384 with noise 192 share of ones in the counted slots 0.491 G3-40_c0.255_random_n2_g0_a G3-40_c0.255_random_twin2_g63_p
+G3-40 mode1_1 rows 192 with noise 96 share of ones in the counted slots 0.507 G3-40_c0.255_mode1_n1_g0_a G3-40_c0.255_mode1_twin1_g31_p
+G3-40 mode1_2 rows 192 with noise 96 share of ones in the counted slots 0.493 G3-40_c0.255_mode1_n2_g0_a G3-40_c0.255_mode1_twin2_g31_p
+G3-40 mode2_1 rows 192 with noise 96 share of ones in the counted slots 0.514 G3-40_c0.255_mode2_n1_g0_a G3-40_c0.255_mode2_twin1_g31_p
+G3-40 mode2_2 rows 192 with noise 96 share of ones in the counted slots 0.503 G3-40_c0.255_mode2_n2_g0_a G3-40_c0.255_mode2_twin2_g31_p
+G7-85 tune rows 112 with noise 56 share of ones in the counted slots 0.525 G7-85_c0.185_tune_nf_g0_a1 G7-85_c0.185_tune_n1_g7_a7
+G7-85 random1 rows 896 with noise 448 share of ones in the counted slots 0.511 G7-85_c0.185_random_n1_g0_a1 G7-85_c0.185_random_twin1_g63_a7
+G7-85 random2 rows 896 with noise 448 share of ones in the counted slots 0.486 G7-85_c0.185_random_n2_g0_a1 G7-85_c0.185_random_twin2_g63_a7
+G7-40 tune rows 112 with noise 56 share of ones in the counted slots 0.509 G7-40_c0.255_tune_nf_g0_a1 G7-40_c0.255_tune_n1_g7_a7
+G7-40 random1 rows 896 with noise 448 share of ones in the counted slots 0.501 G7-40_c0.255_random_n1_g0_a1 G7-40_c0.255_random_twin1_g63_a7
+G7-40 random2 rows 896 with noise 448 share of ones in the counted slots 0.501 G7-40_c0.255_random_n2_g0_a1 G7-40_c0.255_random_twin2_g63_a7
+HS-85 tune rows 96 with noise 48 share of ones in the counted slots 0.484 HS-85_c0.236_tune_nf_g0_a HS-85_c0.267_tune_n1_g7_b
+HS-85 random1 rows 256 with noise 128 share of ones in the counted slots 0.472 HS-85_c0.260_random_n1_g0_a HS-85_c0.260_random_twin1_g63_b
+HS-85 random2 rows 256 with noise 128 share of ones in the counted slots 0.515 HS-85_c0.260_random_n2_g0_a HS-85_c0.260_random_twin2_g63_b
+HS-40 tune rows 96 with noise 48 share of ones in the counted slots 0.574 HS-40_c0.338_tune_nf_g0_a HS-40_c0.380_tune_n1_g7_b
+HS-40 random1 rows 256 with noise 128 share of ones in the counted slots 0.490 HS-40_c0.375_random_n1_g0_a HS-40_c0.375_random_twin1_g63_b
+HS-40 random2 rows 256 with noise 128 share of ones in the counted slots 0.492 HS-40_c0.375_random_n2_g0_a HS-40_c0.375_random_twin2_g63_b
+rows in all 8192 ; rows with noise 4096 different seeds 4096 from 5100000000 to 5611106301 ; tags different: True
+mode1 group 0 (rows a, b, p; slot 0 first)
+[[0 1 1 1 1 0 0 1 1 1 1 1 1 1 1 1 1]
+ [0 0 0 0 0 1 1 1 1 1 1 0 0 0 0 1 1]
+ [0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0]]
+mode1 group 1 (rows a, b, p; slot 0 first)
+[[0 1 1 1 1 0 0 0 0 1 1 0 0 0 0 1 1]
+ [1 0 0 1 1 1 1 1 1 1 1 0 0 1 1 1 1]
+ [1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1]]
+mode2 group 0 (rows a, b, p; slot 0 first)
+[[0 1 1 0 0 0 1 1 0 0 0 0 0 1 1 1 1]
+ [0 1 1 0 1 0 0 0 1 1 1 0 0 0 1 1 1]
+ [0 1 1 1 1 0 0 0 0 1 1 1 1 0 0 0 0]]
+mode2 group 1 (rows a, b, p; slot 0 first)
+[[0 1 0 0 0 0 0 1 0 0 1 1 0 0 1 0 1]
+ [0 1 0 0 0 0 1 1 0 1 1 0 1 1 1 0 0]
+ [1 0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1]]
+G3-85 tuning: slots per level [13, 49, 47, 19]
+   test rows, scale 1: slots per level [132, 371, 401, 120]
+   test rows, scale 2: slots per level [141, 358, 389, 136]
+G3-40 tuning: slots per level [15, 50, 49, 14]
+   test rows, scale 1: slots per level [115, 398, 376, 135]
+   test rows, scale 2: slots per level [128, 398, 385, 113]
+G7-85 tuning: slots per level [0, 6, 23, 33, 29, 20, 16, 1]
+   test rows, scale 1: slots per level [7, 59, 175, 241, 272, 189, 72, 9]
+   test rows, scale 2: slots per level [10, 62, 181, 277, 302, 134, 52, 6]
+G7-40 tuning: slots per level [1, 4, 21, 30, 45, 23, 3, 1]
+   test rows, scale 1: slots per level [4, 60, 145, 312, 280, 162, 52, 9]
+   test rows, scale 2: slots per level [9, 61, 171, 271, 258, 189, 59, 6]
+HS-85 tuning: slots per level [36, 60, 32]
+   test rows, scale 1: slots per level [286, 509, 229]
+   test rows, scale 2: slots per level [232, 530, 262]
+HS-40 tuning: slots per level [24, 61, 43]
+   test rows, scale 1: slots per level [264, 517, 243]
+   test rows, scale 2: slots per level [257, 526, 241]
