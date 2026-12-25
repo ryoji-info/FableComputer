@@ -1,0 +1,6 @@
+﻿step over 0 nm, 63 cells per half: So 1.36 -> 5.32; 0.60 (0.363)   T 1.38 -> 5.13; 0.70 (0.333) | 6 s
+step over 0 nm, 126 cells per half: So 1.36 -> 5.32; 0.60 (0.377)   T 1.38 -> 4.78; 0.71 (0.328) | 19 s
+step over 10 nm, 63 cells per half: So 1.36 -> 5.13; 0.58 (0.375)   T 1.40 -> 5.74; 0.65 (0.368) | 26 s
+step over 10 nm, 126 cells per half: So 1.37 -> 5.18; 0.58 (0.384)   T 1.40 -> 5.69; 0.65 (0.365) | 39 s
+step over 20 nm, 63 cells per half: So 1.36 -> 4.84; 0.56 (0.366)   T 1.41 -> 5.84; 0.60 (0.387) | 45 s
+step over 20 nm, 126 cells per half: So 1.36 -> 4.94; 0.56 (0.379)   T 1.41 -> 5.76; 0.61 (0.405) | 60 s

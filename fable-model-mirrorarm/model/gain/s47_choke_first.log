@@ -1,0 +1,17 @@
+﻿stopped_gen10_h2_085 555:k15:lev               search   -0.426 | half.py   -0.423 (speed 0.26) | cell.py   -0.409 (speed 0.26) | largest M^2 at the middle 0.25, in the cell 0.22, head relation missed by 1.0e-03
+stopped_gen10_h2_085 222:k15:lev               search  +21.957 | half.py   -1.455 (speed 0.26) | cell.py   -1.602 (speed 0.32) | largest M^2 at the middle 0.67, in the cell 0.29, head relation missed by 1.9e-02
+stopped_gen10_h2_085 free:k15:lev              search   +5.155 | half.py   fails  (speed 0.59) | cell.py   -1.385 (speed 0.78) | largest M^2 at the middle 0.39, in the cell 2.38, head relation missed by 4.3e-03
+stopped_gen10_h2_085 free:k0:lev               search  +14.123 | half.py   -1.044 (speed 0.41) | cell.py   -1.094 (speed 0.59) | largest M^2 at the middle 1.10, in the cell 0.37, head relation missed by 5.8e-02
+stopped_gen10_h1_085 555:k15:lev               search   -0.465 | half.py   -0.439 (speed 0.28) | cell.py   -0.436 (speed 0.32) | largest M^2 at the middle 0.39, in the cell 0.24, head relation missed by 4.3e-03
+stopped_gen10_h1_085 222:k15:lev               search   -0.480 | half.py   -0.481 (speed 0.22) | cell.py   -0.481 (speed 0.22) | largest M^2 at the middle 0.08, in the cell 0.30, head relation missed by 2.0e-05
+stopped_gen10_h1_085 free:k15:lev              search   +3.250 | half.py   +9.535 (speed 0.39) | cell.py   -0.987 (speed 0.54) | largest M^2 at the middle 1.63, in the cell 0.36, head relation missed by 1.2e-01
+stopped_gen10_h1_085 free:k0:lev               search   +9.779 | half.py  +32.695 (speed 0.30) | cell.py   -1.165 (speed 0.48) | largest M^2 at the middle 1.77, in the cell 0.27, head relation missed by 1.4e-01
+g2_085 555:k15:lev                             search   +0.052 | half.py   -0.225 (speed 0.45) | cell.py   -0.381 (speed 0.49) | largest M^2 at the middle 0.72, in the cell 0.81, head relation missed by 2.3e-02
+g2_085 222:k15:lev                             search   -0.613 | half.py   -0.686 (speed 0.28) | cell.py   -0.424 (speed 0.38) | largest M^2 at the middle 0.69, in the cell 0.47, head relation missed by 2.1e-02
+g2_085 free:k15:lev                            search   -0.360 | half.py   -0.339 (speed 0.38) | cell.py   -0.340 (speed 0.38) | largest M^2 at the middle 0.06, in the cell 0.42, head relation missed by 4.5e-06
+g2_085 free:k0:lev                             search   -0.672 | half.py   -0.670 (speed 0.32) | cell.py   -0.636 (speed 0.33) | largest M^2 at the middle 0.25, in the cell 0.22, head relation missed by 1.0e-03
+g1_085 555:k15:lev                             search   -0.402 | half.py   -0.380 (speed 0.29) | cell.py   -0.373 (speed 0.32) | largest M^2 at the middle 0.38, in the cell 0.23, head relation missed by 4.2e-03
+g1_085 222:k15:lev                             search   -0.458 | half.py   -0.453 (speed 0.27) | cell.py   -0.455 (speed 0.27) | largest M^2 at the middle 0.11, in the cell 0.44, head relation missed by 6.6e-05
+g1_085 free:k15:lev                            search   -0.853 | half.py   -0.980 (speed 0.31) | cell.py   -0.754 (speed 0.37) | largest M^2 at the middle 0.63, in the cell 0.38, head relation missed by 1.6e-02
+g1_085 free:k0:lev                             search   -0.953 | half.py   -0.814 (speed 0.23) | cell.py   -0.813 (speed 0.23) | largest M^2 at the middle 0.19, in the cell 0.18, head relation missed by 3.9e-04
+87 s

@@ -1,0 +1,5 @@
+﻿tune_MC2-G-85.json: 90 rows on 230 cells, 13.2 s on the card, rows lost 0, 04:27:09
+tune_M220-M-85.json: 36 rows on 198 cells, 4.4 s on the card, rows lost 0, 04:27:15
+tune_MC2-M-85.json: 36 rows on 230 cells, 4.7 s on the card, rows lost 0, 04:27:21
+tune_M220-G-85.json: 90 rows on 198 cells, 11.7 s on the card, rows lost 0, 04:27:34
+with_gpu: first_tune_a held the graphics processor for 45 s, exit code 0

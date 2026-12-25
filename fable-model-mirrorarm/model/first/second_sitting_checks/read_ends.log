@@ -1,0 +1,72 @@
+﻿M50_c0.060
+   38.864: unequal 0.0933, memory of the bit before 0.0237/0.0204, min F 2.27, margins 0.0243 0.0279 0.0247
+   42.864: unequal 0.0971, memory of the bit before 0.0194/0.0167, min F 2.91, margins 0.0303 0.0331 0.0307
+   46.864: unequal 0.0977, memory of the bit before 0.0132/0.0092, min F 3.66, margins 0.0354 0.0387 0.0418
+   50.864: unequal 0.0839, memory of the bit before 0.0078/0.0061, min F 3.07, margins 0.0334 0.0304 0.0341
+   54.864: unequal 0.0556, memory of the bit before 0.0056/0.0054, min F 2.51, margins 0.0238 0.0224 0.0250
+M50_c0.100
+   38.864: unequal 0.1097, memory of the bit before 0.0264/0.0240, min F 2.63, margins 0.0290 0.0335 0.0294
+   42.864: unequal 0.1136, memory of the bit before 0.0216/0.0198, min F 3.32, margins 0.0357 0.0391 0.0360
+   46.864: unequal 0.1135, memory of the bit before 0.0135/0.0093, min F 4.30, margins 0.0413 0.0454 0.0471
+   50.864: unequal 0.0985, memory of the bit before 0.0070/0.0056, min F 3.24, margins 0.0392 0.0340 0.0377
+   54.864: unequal 0.0670, memory of the bit before 0.0057/0.0062, min F 2.53, margins 0.0284 0.0260 0.0295
+M50_c0.140
+   38.864: unequal 0.1139, memory of the bit before 0.0266/0.0252, min F 3.14, margins 0.0312 0.0363 0.0320
+   42.864: unequal 0.1174, memory of the bit before 0.0217/0.0208, min F 3.45, margins 0.0376 0.0413 0.0382
+   46.864: unequal 0.1158, memory of the bit before 0.0125/0.0081, min F 4.15, margins 0.0426 0.0471 0.0474
+   50.864: unequal 0.1013, memory of the bit before 0.0052/0.0048, min F 3.10, margins 0.0402 0.0325 0.0360
+   54.864: unequal 0.0710, memory of the bit before 0.0051/0.0066, min F 2.58, margins 0.0300 0.0270 0.0306
+M50_c0.180
+   38.864: unequal 0.1139, memory of the bit before 0.0252/0.0249, min F 3.58, margins 0.0335 0.0390 0.0351
+   42.864: unequal 0.1168, memory of the bit before 0.0207/0.0206, min F 4.52, margins 0.0392 0.0430 0.0401
+   46.864: unequal 0.1129, memory of the bit before 0.0114/0.0069, min F 4.00, margins 0.0421 0.0469 0.0462
+   50.864: unequal 0.0982, memory of the bit before 0.0028/0.0043, min F 2.54, margins 0.0391 0.0271 0.0315
+   54.864: unequal 0.0711, memory of the bit before 0.0039/0.0068, min F 2.57, margins 0.0290 0.0268 0.0294
+M50_c0.240
+   38.864: unequal 0.1153, memory of the bit before 0.0222/0.0229, min F 4.76, margins 0.0393 0.0443 0.0417
+   42.864: unequal 0.1173, memory of the bit before 0.0180/0.0189, min F 5.13, margins 0.0436 0.0469 0.0449
+   46.864: unequal 0.1079, memory of the bit before 0.0107/0.0074, min F 4.70, margins 0.0421 0.0447 0.0426
+   50.864: unequal 0.0882, memory of the bit before 0.0039/0.0051, min F 1.43, margins 0.0354 0.0150 0.0153
+   54.864: unequal 0.0684, memory of the bit before 0.0029/0.0072, min F 2.41, margins 0.0270 0.0256 0.0275
+M220_c0.060
+   38.864: unequal 0.1067, memory of the bit before 0.0001/0.0001, min F 5.61, margins 0.0533 0.0533 0.0533
+   42.864: unequal 0.1067, memory of the bit before 0.0000/0.0000, min F 5.09, margins 0.0533 0.0533 0.0533
+   46.864: unequal 0.1043, memory of the bit before 0.0046/0.0047, min F 4.03, margins 0.0530 0.0428 0.0430
+   50.864: unequal 0.0864, memory of the bit before 0.0042/0.0048, min F 3.20, margins 0.0436 0.0314 0.0334
+   54.864: unequal 0.0537, memory of the bit before 0.0013/0.0014, min F 2.32, margins 0.0260 0.0233 0.0233
+M220_c0.100
+   38.864: unequal 0.1274, memory of the bit before 0.0001/0.0001, min F 5.95, margins 0.0636 0.0637 0.0636
+   42.864: unequal 0.1274, memory of the bit before 0.0000/0.0000, min F 6.23, margins 0.0637 0.0637 0.0637
+   46.864: unequal 0.1241, memory of the bit before 0.0075/0.0077, min F 4.93, margins 0.0633 0.0484 0.0486
+   50.864: unequal 0.1049, memory of the bit before 0.0063/0.0076, min F 3.46, margins 0.0529 0.0342 0.0378
+   54.864: unequal 0.0673, memory of the bit before 0.0019/0.0020, min F 3.09, margins 0.0325 0.0287 0.0287
+M220_c0.140
+   38.864: unequal 0.1352, memory of the bit before 0.0001/0.0001, min F 6.59, margins 0.0675 0.0675 0.0675
+   42.864: unequal 0.1352, memory of the bit before 0.0000/0.0000, min F 6.35, margins 0.0676 0.0676 0.0676
+   46.864: unequal 0.1307, memory of the bit before 0.0102/0.0108, min F 4.89, margins 0.0666 0.0500 0.0501
+   50.864: unequal 0.1117, memory of the bit before 0.0079/0.0098, min F 2.89, margins 0.0564 0.0325 0.0374
+   54.864: unequal 0.0740, memory of the bit before 0.0023/0.0024, min F 3.45, margins 0.0357 0.0311 0.0311
+M220_c0.180
+   38.864: unequal 0.1396, memory of the bit before 0.0001/0.0001, min F 6.76, margins 0.0698 0.0698 0.0698
+   42.864: unequal 0.1396, memory of the bit before 0.0000/0.0000, min F 6.93, margins 0.0698 0.0698 0.0698
+   46.864: unequal 0.1332, memory of the bit before 0.0124/0.0136, min F 5.92, margins 0.0677 0.0511 0.0516
+   50.864: unequal 0.1135, memory of the bit before 0.0093/0.0114, min F 2.94, margins 0.0574 0.0294 0.0351
+   54.864: unequal 0.0777, memory of the bit before 0.0027/0.0026, min F 3.30, margins 0.0373 0.0323 0.0321
+M220_c0.240
+   38.864: unequal 0.1476, memory of the bit before 0.0001/0.0001, min F 7.50, margins 0.0738 0.0738 0.0738
+   42.864: unequal 0.1476, memory of the bit before 0.0000/0.0000, min F 7.34, margins 0.0738 0.0738 0.0738
+   46.864: unequal 0.1374, memory of the bit before 0.0148/0.0172, min F 7.06, margins 0.0692 0.0566 0.0560
+   50.864: unequal 0.1136, memory of the bit before 0.0112/0.0133, min F 2.62, margins 0.0578 0.0251 0.0308
+   54.864: unequal 0.0807, memory of the bit before 0.0032/0.0028, min F 3.77, margins 0.0383 0.0334 0.0327
+QB150_c0.400
+   38.864: unequal 0.0412, memory of the bit before 0.0000/0.0000, min F 2.09, margins 0.0206 0.0206 0.0206
+   42.864: unequal 0.0412, memory of the bit before 0.0000/0.0000, min F 1.92, margins 0.0206 0.0206 0.0206
+   46.864: unequal 0.0220, memory of the bit before 0.0218/0.0214, min F -1.14, margins 0.0164 -0.0109 -0.0247
+   50.864: unequal 0.0007, memory of the bit before 0.0018/0.0018, min F -0.07, margins 0.0001 -0.0007 -0.0010
+   54.864: unequal 0.0080, memory of the bit before 0.0076/0.0148, min F -1.57, margins -0.0160 -0.0052 -0.0087
+QB0_c0.120
+   38.864: unequal 0.2794, memory of the bit before 0.0000/0.0000, min F 9.38, margins 0.1397 0.1397 0.1397
+   42.864: unequal 0.2794, memory of the bit before 0.0000/0.0000, min F 10.55, margins 0.1397 0.1397 0.1397
+   46.864: unequal 0.2686, memory of the bit before 0.0119/0.0189, min F 5.92, margins 0.1365 0.0886 0.0849
+   50.864: unequal 0.2176, memory of the bit before 0.0096/0.0071, min F 5.48, margins 0.1077 0.0833 0.0811
+   54.864: unequal 0.1348, memory of the bit before 0.0035/0.0040, min F 3.34, margins 0.0620 0.0568 0.0573

@@ -1,0 +1,11 @@
+﻿  D_0, clock 0.060, test: 384 rows, largest difference of the drain wave 9.8e-03 at the read ends 38.864 and 42.864 (slots 1 to 16), 9.9e-03 anywhere; of the fluid speed 3.1e-03
+  D_0, clock 0.060, tune: 18 rows, largest difference of the drain wave 8.0e-03 at the read ends 38.864 and 42.864 (slots 1 to 16), 8.0e-03 anywhere; of the fluid speed 2.5e-03
+  N_0, clock 0.120, test: 384 rows, largest difference of the drain wave 8.0e-03 at the read ends 38.864 and 42.864 (slots 1 to 16), 8.0e-03 anywhere; of the fluid speed 1.6e-03
+  N_0, clock 0.120, tune: 18 rows, largest difference of the drain wave 7.0e-03 at the read ends 38.864 and 42.864 (slots 1 to 16), 7.0e-03 anywhere; of the fluid speed 1.5e-03
+  N_0, clock 0.140, tune: 18 rows, largest difference of the drain wave 8.5e-03 at the read ends 38.864 and 42.864 (slots 1 to 16), 8.5e-03 anywhere; of the fluid speed 1.2e-03
+  D_0, clock 0.060, test: what the noise adds, per unit of the plain noise: root mean square 0.01625 here, difference from the package's rows 0.00030 (1.8 %), correlation 0.99994
+  D_0, clock 0.060, tune: what the noise adds, per unit of the plain noise: root mean square 0.01626 here, difference from the package's rows 0.00031 (1.9 %), correlation 0.99993
+  N_0, clock 0.120, test: what the noise adds, per unit of the plain noise: root mean square 0.00986 here, difference from the package's rows 0.00024 (2.4 %), correlation 0.99976
+  N_0, clock 0.120, tune: what the noise adds, per unit of the plain noise: root mean square 0.00983 here, difference from the package's rows 0.00032 (3.2 %), correlation 0.99951
+  N_0, clock 0.140, tune: what the noise adds, per unit of the plain noise: root mean square 0.00920 here, difference from the package's rows 0.00078 (8.4 %), correlation 0.99650
+rows without a contact compared with the package's: 822.  The package's rows have the density kept at x = 0, but the published drain end (half a grid cell outside) and the state at x = 0 from the start of the step; here both are corrected (this morning's T1 and T2).  passed (correlation of the noise parts above 0.99)

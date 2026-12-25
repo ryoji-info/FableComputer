@@ -1,0 +1,31 @@
+﻿held, no drift, 0.140, bit 0   wave 0.4790, difference 5.6e-17; largest fluid speed, difference 1.1e-15
+held, no drift, 0.140, bit 1   wave 0.5383, difference 4.7e-16; largest fluid speed, difference 2.2e-16
+held, final design, bit 0      wave 0.4161, difference 4.6e-16; largest fluid speed, difference 1.1e-15
+held, final design, bit 1      wave 0.3473, difference 2.0e-16; largest fluid speed, difference 4.4e-16
+
+24 rows of 17 slots, m 1751 (stored m 1751), cuda
+  arm_A.json phase           G09      nf   row   0 arm A  seed None  largest difference of a phasor 9.0e-16 (of 85), of the largest fluid speed 1.7e-16
+  arm_A.json phase           G09      nf   row   0 arm B  seed None  largest difference of a phasor 9.6e-16 (of 85), of the largest fluid speed 1.0e-15
+  arm_A.json phase           G09      th   row   1 arm A  seed 109010  largest difference of a phasor 7.8e-16 (of 85), of the largest fluid speed 2.8e-16
+  arm_A.json phase           G09      th   row   1 arm B  seed 109011  largest difference of a phasor 8.9e-16 (of 85), of the largest fluid speed 5.6e-16
+  arm_A.json phase           G09      th   row   2 arm A  seed 109020  largest difference of a phasor 9.4e-16 (of 85), of the largest fluid speed 7.8e-16
+  arm_A.json phase           G09      th   row   2 arm B  seed 109021  largest difference of a phasor 8.9e-16 (of 85), of the largest fluid speed 1.2e-15
+  arm_A.json phase           D1_test  th   row   1 arm A  seed 3100010  largest difference of a phasor 1.1e-15 (of 85), of the largest fluid speed 2.2e-16
+  arm_A.json phase           D1_test  th   row   1 arm B  seed 3100011  largest difference of a phasor 7.5e-16 (of 85), of the largest fluid speed 5.0e-16
+  arm_A.json phase           D1_test  th   row   2 arm A  seed 3100020  largest difference of a phasor 8.3e-16 (of 85), of the largest fluid speed 7.2e-16
+  arm_A.json phase           D1_test  th   row   2 arm B  seed 3100021  largest difference of a phasor 7.2e-16 (of 85), of the largest fluid speed 1.1e-15
+  arm_A.json phase           D1_test  th4  row 301 arm A  seed 3103010  largest difference of a phasor 9.4e-16 (of 85), of the largest fluid speed 1.1e-15
+  arm_A.json phase           D1_test  th4  row 301 arm B  seed 3103011  largest difference of a phasor 7.8e-16 (of 85), of the largest fluid speed 1.4e-15
+  tune.json control          C5       nf   row   0 arm A  seed None  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C5       nf   row   0 arm B  seed None  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C5       th   row   1 arm A  seed 6105010  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C5       th   row   1 arm B  seed 6105011  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C5       th   row   2 arm A  seed 6105020  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C5       th   row   2 arm B  seed 6105021  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C4       nf   row   0 arm A  seed None  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C4       nf   row   0 arm B  seed None  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C4       th   row   1 arm A  seed 6104010  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C4       th   row   1 arm B  seed 6104011  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C4       th   row   2 arm A  seed 6104020  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+  tune.json control          C4       th   row   2 arm B  seed 6104021  largest difference of a phasor 0.0e+00 (of 85), of the largest fluid speed 0.0e+00
+largest difference: phasor 1.1e-15, fluid speed 1.4e-15

@@ -1,0 +1,7 @@
+﻿elements per half (4, 3, 2), degree 4; 2026-12-24 12:23:01
+b  5/5/5 main     free odd wave: law M -0.76300 per ps, turn 2.510;  law G -0.76300, 2.510   (exact with a sharp step -0.7631)
+b  2/2/2 Part V   free odd wave: law M -0.85734 per ps, turn 5.058;  law G -0.85734, 5.058   (exact with a sharp step -0.8574)
+b  run B          free odd wave: law M -0.66842 per ps, turn 12.361;  law G -0.66842, 12.361   (exact with a sharp step -0.6691)
+b  lane D best    free odd wave: law M -0.66917 per ps, turn 41.833;  law G -0.66917, 41.833
+b  lane D loaded  free odd wave: law M -0.71314 per ps, turn -140.329;  law G -0.71314, -140.329
+91 s

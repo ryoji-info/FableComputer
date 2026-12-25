@@ -1,0 +1,3 @@
+﻿kinds of check rows in my file: ['fine', 'own', 'same', 'step'] | keys ['name', 'geometry', 'design', 'contact', 'R_ohm_um', 'form', 'noise', 'W_um', 'cells', 'steps_per_half_period', 'source_end', 'fast_at_the_first_clock', 'levels_bit0', 'levels_bit1', 'check', 'chosen_clock']
+sets seen ['QB0', 'QB150', 'QV150', 'M50', 'M220', 'MC1', 'MC2', 'QB0p', 'QB150p', 'QV150p']
+numbers of the summary that agree 182, that do not 0

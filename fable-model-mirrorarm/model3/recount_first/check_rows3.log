@@ -1,0 +1,114 @@
+﻿rows: {'with noise': 11428, 'without noise': 6401}, seeds 11428, smallest 5100000000, largest 8752400632
+random1_G3-85.json     ones 0.4969 (-0.35 standard errors), neighbouring slots -0.29, pairs of arms at most 1.21
+random2_G3-85.json     ones 0.5037 (0.42 standard errors), neighbouring slots 1.95, pairs of arms at most 1.52
+mode1_1_G3-85.json     a, b change at the start of the slots [1, 3, 5, 7, 9, 11, 13, 15]; p of slot 1: {1: 16, 0: 16}
+mode1_2_G3-85.json     a, b change at the start of the slots [1, 3, 5, 7, 9, 11, 13, 15]; p of slot 1: {1: 16, 0: 16}
+mode2_1_G3-85.json     p changes at the start of the slots [1, 5, 9, 13]; a new pair (a, b) that differs from the last one in 0.738 of the slots (new random bits every slot: 0.75 expected)
+mode2_2_G3-85.json     p changes at the start of the slots [1, 5, 9, 13]; a new pair (a, b) that differs from the last one in 0.746 of the slots (new random bits every slot: 0.75 expected)
+random1_G3-40.json     ones 0.5070 (0.81 standard errors), neighbouring slots 0.22, pairs of arms at most 0.61
+random2_G3-40.json     ones 0.4933 (-0.77 standard errors), neighbouring slots 0.25, pairs of arms at most 1.27
+mode1_1_G3-40.json     a, b change at the start of the slots [1, 3, 5, 7, 9, 11, 13, 15]; p of slot 1: {1: 16, 0: 16}
+mode1_2_G3-40.json     a, b change at the start of the slots [1, 3, 5, 7, 9, 11, 13, 15]; p of slot 1: {1: 16, 0: 16}
+mode2_1_G3-40.json     p changes at the start of the slots [1, 5, 9, 13]; a new pair (a, b) that differs from the last one in 0.773 of the slots (new random bits every slot: 0.75 expected)
+mode2_2_G3-40.json     p changes at the start of the slots [1, 5, 9, 13]; a new pair (a, b) that differs from the last one in 0.748 of the slots (new random bits every slot: 0.75 expected)
+random1_G7-85.json     ones 0.5131 (2.29 standard errors), neighbouring slots -0.12, pairs of arms at most 2.06
+random2_G7-85.json     ones 0.4863 (-2.38 standard errors), neighbouring slots 0.94, pairs of arms at most 1.76
+random1_G7-40.json     ones 0.4993 (-0.11 standard errors), neighbouring slots 0.05, pairs of arms at most 1.88
+random2_G7-40.json     ones 0.5012 (0.21 standard errors), neighbouring slots -0.07, pairs of arms at most 2.61
+random1_HS-85.json     ones 0.4710 (-2.70 standard errors), neighbouring slots -1.94, pairs of arms at most 0.18
+random2_HS-85.json     ones 0.5119 (1.11 standard errors), neighbouring slots 0.22, pairs of arms at most 1.33
+random1_HS-40.json     ones 0.4867 (-1.24 standard errors), neighbouring slots 0.44, pairs of arms at most 0.18
+random2_HS-40.json     ones 0.4913 (-0.81 standard errors), neighbouring slots 1.15, pairs of arms at most 1.15
+Q1 85: x differs from the slot before in 1.0000 of the slots; reads per value of x: 128 to 167 (chi square 11.3 for 20 degrees of freedom)
+Q1 40: x differs from the slot before in 1.0000 of the slots; reads per value of x: 132 to 176 (chi square 18.1 for 20 degrees of freedom)
+SER-85: 1024 words, mean 126.6 (127.5 expected, standard error 2.3), different values 250 of 256
+SER-40: 1024 words, mean 128.7 (127.5 expected, standard error 2.3), different values 250 of 256
+stage's random numbers: 19856, mean +0.0009 (standard error 0.0071), standard deviation 0.9917 (standard error 0.0050), fourth moment 3.002 (3 expected), different rows 912 of 912
+times: c2_held_raw.json 2026-12-24 12:51:40, c2_tables.json 2026-12-24 12:51:40, strip tables 2026-12-24 12:51:51, held x 2026-12-24 18:01:08, cases 2026-12-24 18:01:11
+first analogue row file written 2026-12-24 18:01:37 after 19 s on the card (c2_Q3_85_w0.7_cor.json)
+cut file ACC-85 written 2026-12-24 18:02:47, tuning rows 2026-12-24 18:02:47, loop rows 2026-12-24 18:04:05
+cut file ACC-40 written 2026-12-24 18:30:07, tuning rows 2026-12-24 18:30:07, loop rows 2026-12-24 18:31:27
+cut file SER-85 written 2026-12-24 18:05:08, tuning rows 2026-12-24 18:05:08, loop rows 2026-12-24 18:06:48
+cut file SER-40 written 2026-12-24 18:46:57, tuning rows 2026-12-24 18:46:57, loop rows 2026-12-24 18:48:38
+
+
+looked at                                                                                          values     wrong
+every row file is in the lists                                                                          1         0
+SHA-256 of the file as listed                                                                          68         0
+job: code                                                                                              68         0
+job: law                                                                                               68         0
+job: read_ends                                                                                         68         0
+job: slot                                                                                              68         0
+job: Tset                                                                                              68         0
+job: lengths_nm                                                                                        68         0
+job: stack_nm                                                                                          68         0
+job: k_edge_nm                                                                                         68         0
+job: noise_sigma_nm                                                                                    68         0
+job: arm                                                                                               68         0
+job: strip and slit                                                                                    68         0
+job: cells                                                                                             68         0
+job: dx                                                                                                68         0
+job: dt                                                                                                68         0
+job: slots                                                                                             68         0
+row: friction time                                                                                  17829         0
+row: clock                                                                                          17829         0
+row: electrodes of the clock                                                                        17829         0
+row: form, contact length, exchange                                                                 17829         0
+row: levels of the bits                                                                             17829         0
+row: width over W0                                                                                  17829         0
+row: width in um                                                                                    17829         0
+row: contact g_c = 0.5279 W0/W                                                                      17829         0
+row: number of levels                                                                               17829         0
+row: levels between 0 and 1                                                                         17829         0
+row: every slot read at the three read ends                                                         17829         0
+row: not lost                                                                                       17829         0
+seed used once                                                                                      11428         0
+outputs of a row with noise appear once                                                             11428         0
+seed 0 without noise                                                                                 6401         0
+tuning: rows per clock, noise scale and arm                                                             6         0
+tuning: with and without noise carry the same bits                                                     80         0
+tuning: the clocks carry the same bits                                                                  6         0
+test: rows per noise scale and arm, at the nominal clock                                               20         0
+test: twin carries the same bits                                                                     1024         0
+seed as the rule in ROWS3.md says                                                                    3840         0
+random bits: share of ones, neighbouring slots, pairs of arms within 4 standard errors                 12         0
+test: no group has the bits of another group                                                           20         0
+mode 1: p changes every slot                                                                            4         0
+mode 1: a and b are held for two slots                                                                  4         0
+program modes: all 8 combinations of a, b, p occur                                                      8         0
+mode 2: p changes every 4 slots, in every group                                                         4         0
+Q1: rows per noise scale                                                                                2         0
+Q1: x is one of the 21 values                                                                           2         0
+Q1: slots 1 to 16 are counted                                                                           2         0
+Q1: x changes in every slot                                                                             2         0
+Q1: twins carry the same inputs                                                                         4         0
+analogue: weight, sign, variant as the file's name                                                   4788         0
+analogue: noise scales                                                                                 24         0
+analogue: arms A and B are counted in the same slots                                                 2394         0
+analogue: slot 0 is not counted                                                                      2394         0
+analogue: every point of the grid the planned number of times                                          70         0
+analogue: read numbers 0, 1, 2 ... in order                                                            70         0
+analogue: both inputs change from slot to slot                                                         70         0
+analogue: every repetition holds every point once                                                     704         0
+analogue: the points do not come in the order of the grid                                              70         0
+seed as the rule in c2_ROWS3.md says                                                                 6868         0
+loop tuning: rows per noise scale and arm                                                               4         0
+loop tuning: the same bits with and without noise                                                      32         0
+loop: the register is set by the stage, the others by the input                                       936         0
+ACC: a of slot 0 is the start value                                                                   408         0
+ACC: b follows the plan                                                                               408         0
+ACC: start values alternate or are half and half                                                      408         0
+loop: groups per kind, noise scale and s_stage                                                          4         0
+ACC: half of the rows start with a = 1                                                                  2         0
+SER: slot 0 is a = b = c = 0                                                                          528         0
+SER: c = 0 in the slots 1 and 9                                                                       528         0
+SER: a and b are the two words                                                                        528         0
+stage's random numbers look like standard normal ones                                                   1         0
+stage: no row of random numbers is used twice                                                           1         0
+analogue files name the hash of the frozen tables                                                      26         0
+analogue files name the hash of the frozen cases                                                       26         0
+analogue rows were started after the tables and cases were written                                     26         0
+loop files name the hash of the cut file                                                                6         0
+loop rows were started after the cut file was written                                                   6         0
+test rows of part 1 were started after the cut file was written                                        20         0
+together                                                                                           270684         0

@@ -1,0 +1,33 @@
+﻿M220-M-85  0.100  tuning: F 6.65 at 38.864, 7.33 at 42.864 (+10 %), chosen 42.864
+M220-M-85  0.140  tuning: F 7.41 at 38.864, 7.52 at 42.864 (+1 %), chosen 42.864; test rows: 7.41, 7.56 (+2.0 %)
+MC2-M-85   0.130  tuning: F 12.51 at 38.864, 13.40 at 42.864 (+7 %), chosen 42.864; test rows: 12.68, 12.93 (+1.9 %)
+MC2-M-85   0.150  tuning: F 14.81 at 38.864, 13.58 at 42.864 (-8 %), chosen 38.864; test rows: 13.49, 13.69 (+1.5 %)  the other one is larger there
+M220-G-85  0.100  tuning: F 10.10 at 38.864, 10.09 at 42.864 (-0 %), chosen 38.864
+M220-G-85  0.140  tuning: F 12.55 at 38.864, 13.38 at 42.864 (+7 %), chosen 42.864; test rows: 14.07, 13.39 (-4.8 %)  the other one is larger there
+M220-G-85  0.180  tuning: F 15.50 at 38.864, 16.74 at 42.864 (+8 %), chosen 42.864
+M220-G-85  0.220  tuning: F 17.28 at 38.864, 19.05 at 42.864 (+10 %), chosen 42.864
+MC2-G-85   0.130  tuning: F 16.38 at 38.864, 16.31 at 42.864 (-0 %), chosen 38.864
+MC2-G-85   0.150  tuning: F 17.29 at 38.864, 16.98 at 42.864 (-2 %), chosen 38.864
+MC2-G-85   0.170  tuning: F 18.66 at 38.864, 20.32 at 42.864 (+9 %), chosen 42.864
+MC2-G-85   0.190  tuning: F 20.73 at 38.864, 20.74 at 42.864 (+0 %), chosen 42.864; test rows: 21.62, 21.89 (+1.2 %)
+MC2-G-85   0.210  tuning: F 21.28 at 38.864, 23.47 at 42.864 (+10 %), chosen 42.864
+A85-G-85   0.125  tuning: F 26.22 at 38.864, 25.04 at 42.864 (-4 %), chosen 38.864
+A85-G-85   0.145  tuning: F 30.89 at 38.864, 28.53 at 42.864 (-8 %), chosen 38.864
+A85-G-85   0.165  tuning: F 34.69 at 38.864, 33.32 at 42.864 (-4 %), chosen 38.864
+A85-G-85   0.185  tuning: F 37.23 at 38.864, 34.01 at 42.864 (-9 %), chosen 38.864; test rows: 34.15, 35.86 (+5.0 %)  the other one is larger there
+A85-G-85   0.200  tuning: F 37.65 at 38.864, 42.63 at 42.864 (+13 %), chosen 42.864
+A40-G-40   0.165  tuning: F 15.34 at 38.864, 15.31 at 42.864 (-0 %), chosen 38.864
+A40-G-40   0.195  tuning: F 18.51 at 38.864, 18.15 at 42.864 (-2 %), chosen 38.864
+A40-G-40   0.225  tuning: F 21.73 at 38.864, 22.33 at 42.864 (+3 %), chosen 42.864
+A40-G-40   0.255  tuning: F 24.64 at 38.864, 23.08 at 42.864 (-6 %), chosen 38.864; test rows: 23.55, 24.05 (+2.1 %)  the other one is larger there
+A40-G-40   0.275  tuning: F 27.51 at 38.864, 27.47 at 42.864 (-0 %), chosen 38.864
+MC2-G-40   0.150  tuning: F 9.95 at 38.864, 9.49 at 42.864 (-5 %), chosen 38.864
+MC2-G-40   0.190  tuning: F 11.79 at 38.864, 11.39 at 42.864 (-3 %), chosen 38.864
+MC2-G-40   0.230  tuning: F 14.33 at 38.864, 13.51 at 42.864 (-6 %), chosen 38.864
+MC2-G-40   0.270  tuning: F 14.45 at 38.864, 15.84 at 42.864 (+10 %), chosen 42.864; test rows: 17.32, 17.10 (-1.3 %)  the other one is larger there
+MC2-G-40   0.310  tuning: F 18.82 at 38.864, 18.30 at 42.864 (-3 %), chosen 38.864
+P6N-M      0.120  tuning: F 9.62 at 38.864, 10.96 at 42.864 (+14 %), chosen 42.864; test rows: 10.48, 10.39 (-0.8 %)  the other one is larger there
+P6N-G      0.120  tuning: F 13.30 at 38.864, 12.65 at 42.864 (-5 %), chosen 38.864; test rows: 13.48, 13.22 (-2.0 %)
+P6D-M      0.060  tuning: F 9.33 at 38.864, 9.72 at 42.864 (+4 %), chosen 46.864; test rows: 10.98, 10.88 (-0.9 %)  the other one is larger there
+P6D-G      0.060  tuning: F 9.57 at 38.864, 8.53 at 42.864 (-11 %), chosen 38.864; test rows: 9.76, 9.59 (-1.8 %)
+32 clocks; rms of the difference 6.9 %; chance error of one F from 128 slots 6.2 %, of a ratio of two independent ones 8.8 %

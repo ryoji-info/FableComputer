@@ -1,0 +1,15 @@
+﻿TEST  stub with the cell's gates, 0.85 ps, length 250 / 330 / 400 nm: kinetic   13.6+37.3i /   18.3 -0.2i /   26.9-31.5i ; fluid line   13.9+37.8i /   18.5 +0.2i /   27.0-31.0i ohm um
+
+1  cell's own gates: value at the source end against the length and the momentum time in the stub
+   tau 0.85 ps: 260 nm   14.0+32.2i | 300 nm   16.1+13.2i | 340 nm   19.2 -4.6i | 380 nm   23.8-22.4i
+   tau 0.40 ps: 260 nm   24.2+32.8i | 300 nm   29.0+14.6i | 340 nm   35.4 -1.8i | 380 nm   44.0-17.0i
+   tau 0.20 ps: 260 nm   43.0+35.7i | 300 nm   52.2+20.2i | 340 nm   63.2 +8.1i | 380 nm   76.4 -0.4i
+
+2  under the metal of a top contact (0.33 nm away), no current into the metal
+   tau 0.85 ps: 200 nm   13.1+27.3i | 240 nm   15.0 +8.4i | 280 nm   18.4 -9.1i
+   tau 0.40 ps: 200 nm   20.7+27.7i | 240 nm   25.2 +9.7i | 280 nm   32.0 -6.1i
+   tau 0.20 ps: 200 nm   34.7+29.7i | 240 nm   43.6+14.4i | 280 nm   54.8 +3.6i
+   tau 0.10 ps: 200 nm   61.0+37.8i | 240 nm   74.4+30.2i | 280 nm   86.5+29.8i
+
+3  the same as 1, 340 nm, but with a perfect metal contact at the far end of the stub (a path for a steady current):  128.7+20.6i ohm um
+4  frequency: stub 1 of 340 nm, 0.85 ps, at 0.90 / 0.95 / 1.00 / 1.05 / 1.10 THz:   17.6+10.3i /   18.3 +2.8i /   19.2 -4.6i /   20.3-12.1i /   21.5-19.6i

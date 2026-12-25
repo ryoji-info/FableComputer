@@ -1,0 +1,26 @@
+﻿test: plates 5 nm apart, no edges: C_ab/(C0 A) = 1.002500 ; C_aa + C_ab (to the far walls) 0.0835 of it (expected 5/60 = 0.0833)
+C0 = 5.879 mF/m^2 = 5.88 fF per um^2.  One plate at 5 nm.  Columns: potential of the strip per potential of sheet 1; density ASKED for in cell 2 by plates, per density swing under the strip; in dB; density really moved in cell 2 per density swing in cell 1; capacitance that sheet 1 feels there, over that with a held gate; [parallel plates: asked per swing]
+   d1 5 nm, strip  60 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.306  asked 0.159 (-16.0 dB)  moved 0.106  C 2.25 -> 1.93  [plates 0.200]  strip's whole capacitance 1.26 fF per um of width
+   d1 5 nm, strip 110 nm over cell 1, 110 nm under cell 2:  Vs/phi1 0.324  asked 0.180 (-14.9 dB)  moved 0.122  C 2.14 -> 1.80  [plates 0.200]  strip's whole capacitance 2.14 fF per um of width
+   d1 5 nm, strip 110 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.441  asked 0.262 (-11.6 dB)  moved 0.174  C 2.14 -> 1.68  [plates 0.314]  strip's whole capacitance 1.55 fF per um of width
+   d1 5 nm, strip 136 nm over cell 1, 136 nm under cell 2:  Vs/phi1 0.328  asked 0.185 (-14.7 dB)  moved 0.127  C 2.11 -> 1.78  [plates 0.200]  strip's whole capacitance 2.60 fF per um of width
+   d1 5 nm, strip 136 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.492  asked 0.306 (-10.3 dB)  moved 0.204  C 2.11 -> 1.61  [plates 0.362]  strip's whole capacitance 1.71 fF per um of width
+   d1 5 nm, strip 200 nm over cell 1, 110 nm under cell 2:  Vs/phi1 0.462  asked 0.288 (-10.8 dB)  moved 0.196  C 2.07 -> 1.61  [plates 0.312]  strip's whole capacitance 2.67 fF per um of width
+   d1 5 nm, strip 200 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.585  asked 0.395 (-8.1 dB)  moved 0.263  C 2.07 -> 1.48  [plates 0.455]  strip's whole capacitance 2.09 fF per um of width
+   d1 5 nm, strip 300 nm over cell 1, 110 nm under cell 2:  Vs/phi1 0.561  asked 0.378 (-8.5 dB)  moved 0.257  C 2.05 -> 1.48  [plates 0.405]  strip's whole capacitance 3.27 fF per um of width
+   d1 5 nm, strip 300 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.677  asked 0.495 (-6.1 dB)  moved 0.330  C 2.05 -> 1.37  [plates 0.556]  strip's whole capacitance 2.68 fF per um of width
+   d1 2 nm, strip  60 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.516  asked 0.213 (-13.4 dB)  moved 0.142  C 3.76 -> 2.42  [plates 0.263]  strip's whole capacitance 1.82 fF per um of width
+   d1 2 nm, strip 110 nm over cell 1, 110 nm under cell 2:  Vs/phi1 0.540  asked 0.239 (-12.4 dB)  moved 0.162  C 3.64 -> 2.26  [plates 0.263]  strip's whole capacitance 3.15 fF per um of width
+   d1 2 nm, strip 110 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.657  asked 0.335 (-9.5 dB)  moved 0.223  C 3.64 -> 1.96  [plates 0.396]  strip's whole capacitance 2.56 fF per um of width
+   d1 2 nm, strip 136 nm over cell 1, 136 nm under cell 2:  Vs/phi1 0.546  asked 0.245 (-12.2 dB)  moved 0.168  C 3.61 -> 2.23  [plates 0.263]  strip's whole capacitance 3.84 fF per um of width
+   d1 2 nm, strip 136 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.702  asked 0.384 (-8.3 dB)  moved 0.255  C 3.61 -> 1.83  [plates 0.447]  strip's whole capacitance 2.94 fF per um of width
+   d1 2 nm, strip 200 nm over cell 1, 110 nm under cell 2:  Vs/phi1 0.678  asked 0.364 (-8.8 dB)  moved 0.248  C 3.58 -> 1.86  [plates 0.394]  strip's whole capacitance 4.47 fF per um of width
+   d1 2 nm, strip 200 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.775  asked 0.478 (-6.4 dB)  moved 0.318  C 3.58 -> 1.62  [plates 0.543]  strip's whole capacitance 3.89 fF per um of width
+   d1 2 nm, strip 300 nm over cell 1, 110 nm under cell 2:  Vs/phi1 0.759  asked 0.462 (-6.7 dB)  moved 0.315  C 3.55 -> 1.64  [plates 0.493]  strip's whole capacitance 5.95 fF per um of width
+   d1 2 nm, strip 300 nm over cell 1,  60 nm under cell 2:  Vs/phi1 0.836  asked 0.578 (-4.8 dB)  moved 0.385  C 3.55 -> 1.45  [plates 0.641]  strip's whole capacitance 5.36 fF per um of width
+detail (136/60): strip to sheet 1 1.020 of plates, strip to other electrodes in A 0.142 C0 l1, strip to sheet 2 0.998 of plates, strip to other electrodes in B 1.207 C0 l2 (plates: 1)
+   with 0.05 fF per um of width in the lead between the cells (200/60, 5 nm): asked 0.382 (-8.4 dB)
+   with 0.10 fF per um of width in the lead between the cells (200/60, 5 nm): asked 0.370 (-8.6 dB)
+   with 0.20 fF per um of width in the lead between the cells (200/60, 5 nm): asked 0.347 (-9.2 dB)
+   with 0.50 fF per um of width in the lead between the cells (200/60, 5 nm): asked 0.294 (-10.6 dB)
+time 25 s

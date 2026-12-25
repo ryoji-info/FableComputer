@@ -1,0 +1,55 @@
+﻿checks
+step  QB0     cells 99 npp 1600 end 42.864 margin 0.1396/0.1396/0.1397 Ftune 10.96/10.52/10.52 | test wrong 0/0/0 of 1024 F 9.83/10.04/10.04 lowest 0.662/0.626/0.694 speed 0.496 failed 0
+step  QB150   cells 99 npp 1600 end 38.864 margin 0.0206/0.0206/0.0206 Ftune 2.17/2.06/2.06 | test wrong 32/21/21 of 1024 F 2.07/2.01/2.01 lowest 0.007/0.018/0.006 speed 0.324 failed 0
+step  QV150   cells 99 npp 1600 end 42.864 margin 0.0101/0.0101/0.0101 Ftune 1.08/1.11/1.11 | test wrong 248/131/120 of 1024 F 1.02/1.01/1.01 lowest 0.002/0.001/0.005 speed 0.330 failed 0
+step  M50     cells 198 npp 1600 end 46.864 margin 0.0408/0.0448/0.0465 Ftune 4.47/4.31/4.41 | test wrong 0/0/0 of 1024 F 4.01/4.39/4.49 lowest 0.348/0.359/0.394 speed 0.379 failed 0
+step  M220    cells 198 npp 1600 end 38.864 margin 0.0669/0.0669/0.0669 Ftune 6.59/6.87/6.86 | test wrong 0/0/0 of 1024 F 6.58/6.53/6.53 lowest 0.493/0.586/0.485 speed 0.506 failed 0
+same  QB0     cells 198 npp 800 end 42.864 margin 0.1387/0.1387/0.1387 Ftune 10.80/10.38/10.38 | test wrong 0/0/0 of 1024 F 9.86/10.05/10.05 lowest 0.666/0.632/0.667 speed 0.484 failed 0
+same  QB150   cells 198 npp 800 end 38.864 margin 0.0205/0.0205/0.0205 Ftune 2.21/2.12/2.12 | test wrong 31/18/21 of 1024 F 2.07/2.03/2.03 lowest 0.001/0.039/0.039 speed 0.349 failed 0
+same  QV150   cells 198 npp 800 end 42.864 margin 0.0101/0.0101/0.0101 Ftune 1.08/1.13/1.13 | test wrong 239/123/117 of 1024 F 1.03/1.03/1.03 lowest 0.001/0.004/0.015 speed 0.328 failed 0
+same  M50     cells 396 npp 800 end 46.864 margin 0.0411/0.0450/0.0466 Ftune 4.49/4.32/4.42 | test wrong 0/0/0 of 1024 F 4.08/4.39/4.50 lowest 0.337/0.363/0.415 speed 0.372 failed 0
+same  M220    cells 396 npp 800 end 38.864 margin 0.0671/0.0671/0.0671 Ftune 6.57/6.79/6.79 | test wrong 0/0/0 of 1024 F 6.70/6.54/6.54 lowest 0.512/0.594/0.436 speed 0.479 failed 0
+same  MC1     cells 460 npp 800 end 38.864 margin 0.2134/0.2134/0.2135 Ftune 24.74/25.87/25.89 | test wrong 0/0/0 of 1024 F 25.61/24.59/24.60 lowest 0.856/0.889/0.851 speed 0.630 failed 0
+same  MC2     cells 460 npp 800 end 38.864 margin 0.1374/0.1374/0.1375 Ftune 14.14/15.63/15.64 | test wrong 0/0/0 of 1024 F 14.42/14.35/14.36 lowest 0.780/0.764/0.766 speed 0.462 failed 0
+same  QB0p    cells 198 npp 800 end 42.864 margin 0.1356/0.1356/0.1356 Ftune 9.68/9.22/9.22 | test wrong 0/0/0 of 1024 F 10.33/9.71/9.71 lowest 0.674/0.734/0.696 speed 0.448 failed 0
+same  QB150p  cells 198 npp 800 end 38.864 margin 0.0206/0.0206/0.0206 Ftune 2.28/2.21/2.21 | test wrong 30/20/16 of 1024 F 2.09/2.04/2.04 lowest 0.005/0.007/0.009 speed 0.323 failed 0
+same  QV150p  cells 198 npp 800 end 38.864 margin 0.0101/0.0101/0.0101 Ftune 1.02/1.08/1.08 | test wrong 225/131/116 of 1024 F 1.05/1.06/1.06 lowest 0.003/0.003/0.005 speed 0.332 failed 0
+own   QB0     cells 198 npp 800 end 38.864 margin 0.1387/0.1387/0.1387 Ftune 8.37/7.81/7.81 | test wrong 0/0/0 of 1024 F 8.05/8.48/8.48 lowest 0.579/0.600/0.581 speed 0.485 failed 0
+own   QB150   cells 198 npp 800 end 42.864 margin 0.0205/0.0205/0.0205 Ftune 2.11/2.06/2.06 | test wrong 27/9/21 of 1024 F 2.14/2.04/2.04 lowest 0.012/0.020/0.021 speed 0.342 failed 0
+own   QV150   cells 198 npp 800 end 42.864 margin 0.0101/0.0101/0.0101 Ftune 1.14/1.11/1.11 | test wrong 242/143/142 of 1024 F 1.00/0.95/0.95 lowest 0.001/0.002/0.020 speed 0.349 failed 0
+own   M50     cells 396 npp 800 end 46.864 margin 0.0411/0.0450/0.0466 Ftune 3.81/3.69/3.99 | test wrong 0/0/0 of 1024 F 3.90/3.43/3.71 lowest 0.290/0.087/0.347 speed 0.407 failed 0
+own   M220    cells 396 npp 800 end 38.864 margin 0.0671/0.0671/0.0671 Ftune 7.41/5.31/5.31 | test wrong 0/0/0 of 1024 F 7.15/5.13/5.13 lowest 0.500/0.362/0.309 speed 0.526 failed 0
+own   MC1     cells 460 npp 800 end 42.864 margin 0.2136/0.2136/0.2136 Ftune 22.41/19.55/19.55 | test wrong 0/0/0 of 1024 F 21.73/19.93/19.94 lowest 0.848/0.796/0.866 speed 0.741 failed 0
+own   MC2     cells 460 npp 800 end 38.864 margin 0.1374/0.1374/0.1375 Ftune 13.22/11.95/11.96 | test wrong 0/0/0 of 1024 F 13.65/11.59/11.60 lowest 0.772/0.740/0.763 speed 0.525 failed 0
+own   QB0p    cells 198 npp 800 end 38.864 margin 0.1356/0.1356/0.1356 Ftune 8.47/8.13/8.13 | test wrong 0/0/0 of 1024 F 8.47/8.27/8.27 lowest 0.591/0.588/0.659 speed 0.455 failed 0
+own   QB150p  cells 198 npp 800 end 42.864 margin 0.0206/0.0206/0.0206 Ftune 2.26/2.22/2.22 | test wrong 35/12/16 of 1024 F 2.07/2.06/2.06 lowest 0.005/0.003/0.016 speed 0.342 failed 0
+own   QV150p  cells 198 npp 800 end 42.864 margin 0.0101/0.0101/0.0101 Ftune 1.15/0.98/0.98 | test wrong 257/119/131 of 1024 F 1.04/1.03/1.03 lowest 0.004/0.004/0.004 speed 0.329 failed 0
+fine  QB0     cells 198 npp 3200 end 38.864 margin 0.1387/0.1387/0.1387 Ftune 10.09/9.38/9.38 | test wrong 0/0/0 of 1024 F 9.31/9.71/9.71 lowest 0.641/0.598/0.670 speed 0.531 failed 0
+fine  QB150   cells 198 npp 3200 end 42.864 margin 0.0205/0.0205/0.0205 Ftune 2.09/2.07/2.07 | test wrong 25/13/20 of 1024 F 2.13/2.02/2.02 lowest 0.001/0.028/0.020 speed 0.353 failed 0
+fine  QV150   cells 198 npp 3200 end 42.864 margin 0.0101/0.0101/0.0101 Ftune 1.12/1.11/1.11 | test wrong 244/142/144 of 1024 F 0.99/0.94/0.94 lowest 0.014/0.002/0.000 speed 0.356 failed 0
+fine  M50     cells 396 npp 3200 end 46.864 margin 0.0406/0.0445/0.0461 Ftune 3.72/4.36/4.50 | test wrong 0/0/0 of 1024 F 3.89/4.16/4.28 lowest 0.227/0.210/0.449 speed 0.433 failed 0
+fine  M220    cells 396 npp 3200 end 38.864 margin 0.0666/0.0666/0.0666 Ftune 7.31/6.88/6.88 | test wrong 0/0/0 of 1024 F 6.99/6.40/6.40 lowest 0.502/0.443/0.396 speed 0.608 failed 0
+fine  MC1     cells 460 npp 3200 end 42.864 margin 0.2134/0.2134/0.2134 Ftune 27.89/25.89/25.90 | test wrong 0/0/0 of 907 F 25.97/24.31/24.31 lowest 0.878/0.862/0.887 speed 1.574 failed 10 | driver reading 43/23/20 F 2.71/2.67/2.67 | without failed pairs 0/0/0 of 864 F 26.05/24.18/24.19
+fine  MC2     cells 460 npp 3200 end 38.864 margin 0.1374/0.1374/0.1374 Ftune 14.34/13.93/13.93 | test wrong 0/0/0 of 1024 F 14.38/13.25/13.25 lowest 0.774/0.800/0.784 speed 0.564 failed 0
+fine  QB0p    cells 198 npp 3200 end 38.864 margin 0.1355/0.1355/0.1355 Ftune 10.25/9.09/9.09 | test wrong 0/0/0 of 1024 F 9.95/9.27/9.27 lowest 0.627/0.603/0.658 speed 0.503 failed 0
+more
+M50   0.060 n=1 wrong 0/0/0 of 1024 F 3.43/3.81/4.11 lowest 0.161/0.252/0.416 failed 0
+M50   0.060 n=2 wrong 28/11/17 of 1024 F 1.71/1.82/1.97 lowest 0.000/0.015/0.024 failed 0
+M50   0.140 n=1 wrong 0/0/0 of 1024 F 4.10/4.65/4.62 lowest 0.267/0.454/0.464 failed 0
+M50   0.140 n=2 wrong 8/5/2 of 961 F 2.21/2.18/2.20 lowest 0.007/0.004/0.027 failed 8 | driver reading 43/26/41 F 1.45/0.91/1.03
+M220  0.060 n=1 wrong 0/0/0 of 1024 F 5.33/5.20/5.20 lowest 0.448/0.417/0.347 failed 0
+M220  0.060 n=2 wrong 2/4/3 of 1024 F 2.78/2.58/2.58 lowest 0.024/0.002/0.001 failed 0
+M220  0.100 n=1 wrong 0/0/0 of 1024 F 6.48/6.33/6.33 lowest 0.487/0.481/0.517 failed 0
+M220  0.100 n=2 wrong 0/1/1 of 1024 F 3.38/3.14/3.14 lowest 0.104/0.177/0.077 failed 0
+MC1   0.100 n=1 wrong 0/0/0 of 1024 F 19.07/19.13/19.13 lowest 0.832/0.838/0.847 failed 0
+MC1   0.100 n=2 wrong 0/0/0 of 75 F 10.46/8.51/8.51 lowest 0.735/0.752/0.682 failed 111 | driver reading 450/244/514 F 0.78/0.54/0.54
+MC1   0.120 n=1 wrong 0/0/0 of 1024 F 21.94/21.01/21.02 lowest 0.843/0.835/0.836 failed 0
+MC1   0.120 n=2 wrong 0/0/0 of 18 F 13.22/11.51/11.51 lowest 0.833/0.943/0.851 failed 124 | driver reading 474/255/661 F 0.74/0.48/0.48
+MC1   0.140 n=1 wrong 0/0/0 of 1024 F 24.18/22.79/22.79 lowest 0.864/0.866/0.829 failed 0
+MC1   0.140 n=2 wrong 0/0/0 of 11 F 16.11/10.65/10.65 lowest 0.867/0.834/0.847 failed 127 | driver reading 488/256/716 F 0.73/0.48/0.48
+MC2   0.110 n=1 wrong 0/0/0 of 1024 F 12.39/12.04/12.04 lowest 0.695/0.758/0.707 failed 0
+MC2   0.110 n=2 wrong 0/0/0 of 1024 F 6.24/5.74/5.74 lowest 0.402/0.481/0.491 failed 0
+MC2   0.130 n=1 wrong 0/0/0 of 1024 F 13.74/13.25/13.26 lowest 0.701/0.775/0.748 failed 0
+MC2   0.130 n=2 wrong 0/0/0 of 998 F 6.85/6.18/6.18 lowest 0.495/0.505/0.467 failed 2 | driver reading 8/4/4 F 3.88/3.57/3.57
+MC2   0.165 n=1 wrong 0/0/0 of 1024 F 15.47/15.07/15.07 lowest 0.781/0.793/0.756 failed 0
+MC2   0.165 n=2 wrong 0/0/0 of 978 F 7.65/6.75/6.75 lowest 0.520/0.595/0.527 failed 4 | driver reading 26/15/11 F 2.46/2.36/2.36

@@ -1,0 +1,163 @@
+
+== N R=0 law=0 rule B
+  clock 0.120 end 38.864  size 0.4705 0.5014 angle  33.22 wave 0.2794  margin 0.1397 0.1397 0.1397  F 13.922 13.882 13.882  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3596 (nf 0.3460) admissible <== chosen
+  clock 0.140 end 38.864  size 0.5168 0.5638 angle  31.13 wave 0.2934  margin 0.1467 0.1467 0.1467  F 16.683 14.596 14.596  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.4009 (nf 0.3879) NOT: fluid speed 0.4009 over 0.386 
+  chosen 0.12 
+  test x1    size 0.003800 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.702 0.796 0.796 F 13.092 13.341 13.341 speed 0.3626 failed 0
+  test x2    size 0.007600 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.478 0.583 0.476 F 6.750 6.706 6.706 speed 0.3850 failed 0
+  test x3    size 0.011400 pairs 32 slots 512 wrong 0/0/0 lowest right 0.321 0.438 0.316 F 4.669 4.604 4.604 speed 0.3946 failed 0
+  test x4    size 0.015200 pairs 32 slots 512 wrong 1/0/0 lowest right 0.225 0.234 0.026 F 3.332 3.409 3.409 speed 0.4169 failed 0
+  works: True
+
+== D R=0 law=0 rule B
+  clock 0.060 end 42.864  size 0.4278 0.3570 angle  60.16 wave 0.3981  margin 0.1989 0.1990 0.1988  F 11.886 11.419 11.412  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3724 (nf 0.3609) admissible <== chosen
+  chosen 0.06 at the end of the list
+  test x1    size 0.003800 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.737 0.753 0.692 F 12.017 12.461 12.453 speed 0.3815 failed 0
+  test x2    size 0.007600 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.430 0.494 0.410 F 6.316 6.343 6.338 speed 0.4035 failed 0
+  test x3    size 0.011400 pairs 32 slots 512 wrong 0/0/0 lowest right 0.092 0.121 0.173 F 4.019 3.911 3.909 speed 0.4155 failed 0
+  test x4    size 0.015200 pairs 32 slots 512 wrong 2/3/0 lowest right 0.047 0.115 0.104 F 3.051 3.028 3.026 speed 0.4384 failed 0
+  works: True
+
+== N R=20 law=0 rule B
+  clock 0.140 end 42.864  size 0.3826 0.3585 angle  17.94 wave 0.1180  margin 0.0590 0.0590 0.0590  F  5.444  5.562  5.562  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2748 (nf 0.2577) admissible 
+  clock 0.200 end 38.864  size 0.5099 0.5009 angle  17.87 wave 0.1573  margin 0.0786 0.0786 0.0786  F  7.511  7.592  7.592  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3664 (nf 0.3517) admissible <== chosen
+  clock 0.260 end 38.864  size 0.6134 0.6266 angle  16.57 wave 0.1792  margin 0.0896 0.0896 0.0896  F  9.229  9.497  9.497  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.4594 (nf 0.4430) NOT: fluid speed 0.4594 over 0.386 
+  clock 0.320 end 38.864  size 0.7018 0.7327 angle  14.97 wave 0.1893  margin 0.0947 0.0947 0.0947  F 10.462 10.265 10.265  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.5586 (nf 0.5388) NOT: fluid speed 0.5586 over 0.386 
+  clock 0.400 end 38.864  size 0.8062 0.8505 angle  13.17 wave 0.1951  margin 0.0975 0.0975 0.0975  F 13.432 13.064 13.064  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.7053 (nf 0.6808) NOT: fluid speed 0.7053 over 0.386 
+  chosen 0.2 
+  test x1    size 0.005868 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.520 0.597 0.572 F 7.276 7.135 7.135 speed 0.3733 failed 0
+  test x2    size 0.011736 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.166 0.214 0.069 F 3.680 3.668 3.668 speed 0.3988 failed 0
+  works: True
+
+== N R=57.2 law=0 rule B
+  clock 0.140 end 42.864  size 0.2577 0.2317 angle   6.39 wave 0.0377  margin 0.0189 0.0189 0.0189  F  1.777  1.774  1.774  wrong nf 0/0/0 th 7/3/3 of 128  speed 0.1643 (nf 0.1455) admissible 
+  clock 0.200 end 42.864  size 0.3643 0.3304 angle   6.84 wave 0.0535  margin 0.0267 0.0267 0.0267  F  2.450  2.358  2.358  wrong nf 0/0/0 th 1/0/0 of 128  speed 0.2268 (nf 0.2074) admissible 
+  clock 0.260 end 38.864  size 0.4662 0.4282 angle   7.32 wave 0.0685  margin 0.0342 0.0342 0.0342  F  3.361  3.183  3.183  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2894 (nf 0.2683) admissible 
+  clock 0.320 end 38.864  size 0.5618 0.5245 angle   7.73 wave 0.0821  margin 0.0411 0.0411 0.0411  F  3.969  4.072  4.072  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3544 (nf 0.3290) admissible <== chosen
+  clock 0.400 end 38.864  size 0.6778 0.6490 angle   7.87 wave 0.0955  margin 0.0478 0.0478 0.0478  F  5.144  5.378  5.378  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.4334 (nf 0.4119) NOT: fluid speed 0.4334 over 0.386 
+  chosen 0.32 
+  test x1    size 0.009305 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.024 0.138 0.098 F 3.893 3.911 3.911 speed 0.3568 failed 0
+  test x2    size 0.018610 pairs 64 slots 1024 wrong 39/29/24 lowest right 0.009 0.011 0.014 F 1.883 1.894 1.894 speed 0.3824 failed 0
+  works: True
+
+== N R=100 law=0 rule B
+  clock 0.140 end 38.864  size 0.2074 0.1886 angle   2.52 wave 0.0207  margin 0.0104 0.0104 0.0104  F  0.991  1.036  1.036  wrong nf 0/0/0 th 28/18/9 of 128  speed 0.1153 (nf 0.0945) admissible 
+  clock 0.200 end 42.864  size 0.2956 0.2693 angle   2.66 wave 0.0294  margin 0.0147 0.0147 0.0147  F  1.460  1.334  1.334  wrong nf 0/0/0 th 13/6/12 of 128  speed 0.1555 (nf 0.1359) admissible 
+  clock 0.260 end 42.864  size 0.3831 0.3500 angle   2.85 wave 0.0378  margin 0.0189 0.0189 0.0189  F  1.750  1.795  1.795  wrong nf 0/0/0 th 9/1/4 of 128  speed 0.1960 (nf 0.1775) admissible 
+  clock 0.320 end 42.864  size 0.4695 0.4306 angle   3.09 wave 0.0458  margin 0.0229 0.0229 0.0229  F  2.398  2.599  2.599  wrong nf 0/0/0 th 2/0/1 of 128  speed 0.2383 (nf 0.2193) admissible 
+  clock 0.400 end 38.864  size 0.5820 0.5376 angle   3.43 wave 0.0556  margin 0.0278 0.0278 0.0278  F  2.659  2.898  2.898  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3027 (nf 0.2758) admissible <== chosen
+  chosen 0.4 at the end of the list
+  test x1    size 0.012873 pairs 64 slots 1024 wrong 2/3/0 lowest right 0.078 0.057 0.013 F 2.938 2.760 2.760 speed 0.3045 failed 0
+  test x2    size 0.025746 pairs 64 slots 1024 wrong 126/57/45 lowest right 0.002 0.001 0.011 F 1.383 1.402 1.402 speed 0.3242 failed 0
+  quarter x0.5  size 0.006437 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.427 0.438 0.457 F 5.517 5.516 5.516 speed 0.2884 failed 0
+  quarter x0.25 size 0.003218 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.705 0.739 0.641 F 11.010 11.370 11.370 speed 0.2811 failed 0
+  works: False
+
+== N R=150 law=0 rule B
+  clock 0.140 end 42.864  size 0.1838 0.1693 angle   1.06 wave 0.0149  margin 0.0074 0.0074 0.0074  F  0.728  0.756  0.756  wrong nf 0/0/0 th 43/17/22 of 128  speed 0.0889 (nf 0.0670) admissible 
+  clock 0.200 end 42.864  size 0.2625 0.2419 angle   1.11 wave 0.0212  margin 0.0106 0.0106 0.0106  F  1.155  1.253  1.253  wrong nf 0/0/0 th 26/6/8 of 128  speed 0.1160 (nf 0.0963) admissible 
+  clock 0.260 end 42.864  size 0.3410 0.3145 angle   1.17 wave 0.0274  margin 0.0137 0.0137 0.0137  F  1.527  1.393  1.393  wrong nf 0/0/0 th 13/4/9 of 128  speed 0.1459 (nf 0.1258) admissible 
+  clock 0.320 end 38.864  size 0.4193 0.3871 angle   1.26 wave 0.0334  margin 0.0167 0.0167 0.0167  F  1.925  1.874  1.874  wrong nf 0/0/0 th 3/2/5 of 128  speed 0.1744 (nf 0.1555) admissible 
+  clock 0.400 end 42.864  size 0.5232 0.4839 angle   1.41 wave 0.0412  margin 0.0206 0.0206 0.0206  F  2.210  2.203  2.203  wrong nf 0/0/0 th 2/1/4 of 128  speed 0.2149 (nf 0.1959) admissible <== chosen
+  chosen 0.4 at the end of the list
+  test x1    size 0.016690 pairs 64 slots 1024 wrong 27/17/15 lowest right 0.001 0.010 0.027 F 2.139 2.047 2.047 speed 0.2200 failed 0
+  test x2    size 0.033380 pairs 64 slots 1024 wrong 214/99/118 lowest right 0.002 0.003 0.017 F 1.108 1.045 1.045 speed 0.2430 failed 0
+  quarter x0.5  size 0.008345 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.141 0.289 0.182 F 4.467 4.294 4.294 speed 0.2060 failed 0
+  quarter x0.25 size 0.004172 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.598 0.684 0.671 F 8.946 8.946 8.946 speed 0.2011 failed 0
+  works: False
+
+== N R=200 law=0 rule B
+  clock 0.140 end 38.864  size 0.1728 0.1603 angle   0.54 wave 0.0125  margin 0.0063 0.0063 0.0063  F  0.734  0.717  0.717  wrong nf 0/0/0 th 43/31/22 of 128  speed 0.0691 (nf 0.0525) admissible 
+  clock 0.200 end 38.864  size 0.2468 0.2291 angle   0.56 wave 0.0179  margin 0.0089 0.0089 0.0089  F  1.004  1.066  1.066  wrong nf 0/0/0 th 36/15/12 of 128  speed 0.0913 (nf 0.0751) admissible 
+  clock 0.260 end 42.864  size 0.3208 0.2979 angle   0.59 wave 0.0231  margin 0.0116 0.0116 0.0116  F  1.198  1.282  1.282  wrong nf 0/0/0 th 22/12/8 of 128  speed 0.1154 (nf 0.0980) admissible 
+  clock 0.320 end 42.864  size 0.3947 0.3667 angle   0.64 wave 0.0284  margin 0.0142 0.0142 0.0142  F  1.649  1.638  1.638  wrong nf 0/0/0 th 12/8/3 of 128  speed 0.1406 (nf 0.1210) admissible 
+  clock 0.400 end 42.864  size 0.4932 0.4585 angle   0.70 wave 0.0352  margin 0.0176 0.0176 0.0176  F  2.049  1.903  1.903  wrong nf 0/0/0 th 4/4/2 of 128  speed 0.1687 (nf 0.1520) admissible <== chosen
+  chosen 0.4 at the end of the list
+  test x1    size 0.020255 pairs 64 slots 1024 wrong 37/19/24 lowest right 0.005 0.003 0.009 F 2.006 1.924 1.924 speed 0.1710 failed 0
+  test x2    size 0.040510 pairs 64 slots 1024 wrong 241/108/134 lowest right 0.000 0.001 0.008 F 0.967 0.984 0.984 speed 0.1986 failed 0
+  quarter x0.5  size 0.010127 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.091 0.175 0.273 F 3.981 3.972 3.972 speed 0.1645 failed 0
+  quarter x0.25 size 0.005064 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.603 0.538 0.629 F 7.761 7.823 7.823 speed 0.1559 failed 0
+  works: False
+
+== N R=65 law=0.5 rule B
+  clock 0.140 end 38.864  size 0.2336 0.2356 angle  11.35 wave 0.0464  margin 0.0232 0.0232 0.0232  F  1.926  2.004  2.004  wrong nf 0/0/0 th 3/1/3 of 128  speed 0.1403 (nf 0.1220) admissible 
+  clock 0.200 end 42.864  size 0.3319 0.3359 angle  11.39 wave 0.0664  margin 0.0332 0.0332 0.0332  F  2.867  2.934  2.934  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.1923 (nf 0.1748) admissible 
+  clock 0.260 end 38.864  size 0.4279 0.4352 angle  11.42 wave 0.0862  margin 0.0431 0.0431 0.0431  F  4.155  4.217  4.217  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2458 (nf 0.2274) admissible 
+  clock 0.320 end 42.864  size 0.5205 0.5327 angle  11.40 wave 0.1053  margin 0.0527 0.0527 0.0527  F  5.410  5.414  5.414  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2969 (nf 0.2798) admissible 
+  clock 0.400 end 42.864  size 0.6372 0.6582 angle  11.24 wave 0.1286  margin 0.0643 0.0643 0.0643  F  7.390  7.267  7.267  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3707 (nf 0.3511) admissible <== chosen
+  chosen 0.4 at the end of the list
+  test x1    size 0.009862 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.434 0.584 0.520 F 7.103 7.066 7.066 speed 0.3794 failed 0
+  test x2    size 0.019724 pairs 64 slots 1024 wrong 0/0/1 lowest right 0.022 0.033 0.191 F 3.455 3.606 3.606 speed 0.4041 failed 0
+  works: True
+
+== N R=150 law=0.26 rule B
+  clock 0.140 end 38.864  size 0.1813 0.1727 angle   4.12 wave 0.0153  margin 0.0077 0.0077 0.0077  F  0.770  0.793  0.793  wrong nf 0/0/0 th 37/25/18 of 128  speed 0.0818 (nf 0.0637) admissible 
+  clock 0.200 end 42.864  size 0.2589 0.2468 angle   4.14 wave 0.0219  margin 0.0110 0.0110 0.0110  F  1.106  1.265  1.265  wrong nf 0/0/0 th 25/7/9 of 128  speed 0.1082 (nf 0.0914) admissible 
+  clock 0.260 end 38.864  size 0.3364 0.3208 angle   4.17 wave 0.0285  margin 0.0143 0.0143 0.0143  F  1.586  1.474  1.474  wrong nf 0/0/0 th 10/8/4 of 128  speed 0.1365 (nf 0.1195) admissible 
+  clock 0.320 end 38.864  size 0.4137 0.3949 angle   4.21 wave 0.0352  margin 0.0176 0.0176 0.0176  F  2.171  1.968  1.968  wrong nf 0/0/0 th 1/3/2 of 128  speed 0.1692 (nf 0.1477) admissible 
+  clock 0.400 end 42.864  size 0.5163 0.4936 angle   4.28 wave 0.0441  margin 0.0220 0.0220 0.0220  F  2.349  2.565  2.565  wrong nf 0/0/0 th 1/2/2 of 128  speed 0.2023 (nf 0.1860) admissible <== chosen
+  chosen 0.4 at the end of the list
+  test x1    size 0.016620 pairs 64 slots 1024 wrong 19/12/10 lowest right 0.009 0.011 0.027 F 2.279 2.279 2.279 speed 0.2093 failed 0
+  test x2    size 0.033240 pairs 64 slots 1024 wrong 196/81/99 lowest right 0.003 0.001 0.002 F 1.163 1.191 1.191 speed 0.2289 failed 0
+  quarter x0.5  size 0.008310 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.148 0.324 0.419 F 4.485 4.539 4.539 speed 0.1973 failed 0
+  quarter x0.25 size 0.004155 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.634 0.636 0.682 F 9.187 9.289 9.289 speed 0.1918 failed 0
+  works: False
+
+== D R=57.2 law=0 rule B
+  clock 0.060 end 42.864  size 0.1235 0.1015 angle   3.69 wave 0.0231  margin 0.0116 0.0116 0.0116  F  0.831  0.904  0.904  wrong nf 0/0/0 th 40/13/21 of 128  speed 0.1720 (nf 0.1456) admissible 
+  clock 0.100 end 42.864  size 0.2053 0.1696 angle   4.18 wave 0.0382  margin 0.0191 0.0191 0.0191  F  1.567  1.416  1.416  wrong nf 0/0/0 th 12/8/5 of 128  speed 0.2196 (nf 0.1911) admissible 
+  clock 0.140 end 42.864  size 0.2857 0.2375 angle   4.77 wave 0.0529  margin 0.0265 0.0265 0.0265  F  1.681  2.056  2.056  wrong nf 0/0/0 th 9/3/1 of 128  speed 0.2561 (nf 0.2348) admissible 
+  clock 0.200 end 38.864  size 0.4019 0.3389 angle   5.86 wave 0.0734  margin 0.0367 0.0367 0.0367  F  2.814  3.023  3.023  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3207 (nf 0.2996) admissible 
+  clock 0.260 end 42.864  size 0.5097 0.4395 angle   6.94 wave 0.0906  margin 0.0453 0.0453 0.0453  F  3.987  4.001  4.001  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3792 (nf 0.3628) admissible <== chosen
+  chosen 0.26 at the end of the list
+  test x1    size 0.009305 pairs 64 slots 1024 wrong 0/0/2 lowest right 0.027 0.107 0.220 F 3.620 3.694 3.694 speed 0.3825 failed 0
+  test x2    size 0.018610 pairs 64 slots 1024 wrong 42/22/30 lowest right 0.004 0.009 0.006 F 1.853 1.829 1.829 speed 0.4187 failed 0
+  quarter x0.5  size 0.004653 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.512 0.498 0.545 F 7.441 7.467 7.467 speed 0.3734 failed 0
+  quarter x0.25 size 0.002326 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.771 0.760 0.708 F 14.609 14.694 14.694 speed 0.3675 failed 0
+  works: False
+
+== D R=150 law=0 rule B
+  clock 0.100 end 38.864  size 0.1283 0.1172 angle  -0.69 wave 0.0112  margin 0.0056 0.0056 0.0056  F  0.502  0.567  0.567  wrong nf 0/0/0 th 53/29/29 of 128  speed 0.1420 (nf 0.1255) admissible 
+  clock 0.140 end 42.864  size 0.1797 0.1641 angle  -0.66 wave 0.0157  margin 0.0079 0.0079 0.0079  F  0.828  0.694  0.694  wrong nf 0/0/0 th 41/19/27 of 128  speed 0.1632 (nf 0.1461) admissible 
+  clock 0.200 end 42.864  size 0.2569 0.2346 angle  -0.58 wave 0.0224  margin 0.0112 0.0112 0.0112  F  1.063  1.091  1.091  wrong nf 0/0/0 th 26/11/17 of 128  speed 0.1963 (nf 0.1772) admissible 
+  clock 0.260 end 42.864  size 0.3341 0.3051 angle  -0.49 wave 0.0290  margin 0.0145 0.0145 0.0145  F  1.360  1.424  1.424  wrong nf 0/0/0 th 13/8/6 of 128  speed 0.2227 (nf 0.2086) admissible 
+  clock 0.320 end 38.864  size 0.4113 0.3758 angle  -0.37 wave 0.0356  margin 0.0178 0.0178 0.0178  F  1.868  1.709  1.709  wrong nf 0/0/0 th 5/4/6 of 128  speed 0.2574 (nf 0.2407) admissible <== chosen
+  chosen 0.32 at the end of the list
+  test x1    size 0.016690 pairs 64 slots 1024 wrong 73/29/40 lowest right 0.004 0.006 0.003 F 1.644 1.698 1.698 speed 0.2616 failed 0
+  test x2    size 0.033380 pairs 64 slots 1024 wrong 291/141/149 lowest right 0.000 0.019 0.013 F 0.822 0.822 0.822 speed 0.2962 failed 0
+  quarter x0.5  size 0.008345 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.108 0.113 0.060 F 3.355 3.569 3.569 speed 0.2474 failed 0
+  quarter x0.25 size 0.004172 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.493 0.535 0.459 F 6.752 6.824 6.824 speed 0.2452 failed 0
+  works: False
+
+== D R=65 law=0.5 rule B
+  clock 0.060 end 38.864  size 0.1066 0.1036 angle   9.62 wave 0.0179  margin 0.0089 0.0089 0.0089  F  0.709  0.673  0.673  wrong nf 0/0/0 th 44/19/23 of 128  speed 0.1540 (nf 0.1326) admissible 
+  clock 0.100 end 38.864  size 0.1776 0.1731 angle   9.82 wave 0.0304  margin 0.0152 0.0152 0.0152  F  1.257  1.219  1.219  wrong nf 0/0/0 th 22/14/10 of 128  speed 0.1921 (nf 0.1704) admissible 
+  clock 0.140 end 42.864  size 0.2482 0.2424 angle   9.99 wave 0.0431  margin 0.0216 0.0216 0.0216  F  1.564  1.544  1.544  wrong nf 0/0/0 th 8/8/3 of 128  speed 0.2271 (nf 0.2073) admissible 
+  clock 0.200 end 42.864  size 0.3526 0.3459 angle  10.31 wave 0.0631  margin 0.0316 0.0316 0.0316  F  2.749  2.414  2.414  wrong nf 0/0/0 th 0/0/2 of 128  speed 0.2838 (nf 0.2614) admissible 
+  clock 0.260 end 42.864  size 0.4537 0.4483 angle  10.67 wave 0.0840  margin 0.0420 0.0420 0.0420  F  3.499  3.389  3.389  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3353 (nf 0.3181) admissible <== chosen
+  chosen 0.26 at the end of the list
+  test x1    size 0.009862 pairs 64 slots 1024 wrong 0/0/0 lowest right 0.165 0.271 0.226 F 3.621 3.581 3.581 speed 0.3419 failed 0
+  test x2    size 0.019724 pairs 64 slots 1024 wrong 70/39/38 lowest right 0.001 0.014 0.006 F 1.697 1.682 1.682 speed 0.3610 failed 0
+  works: True
+
+== N R=57.2 law=0 rule A
+  clock 0.140 end 38.864  size 0.2577 0.2317 angle   6.39 wave 0.0377  margin 0.0189 0.0189 0.0189  F  4.168  3.941  3.941  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.1535 (nf 0.1455) admissible 
+  clock 0.200 end 42.864  size 0.3643 0.3304 angle   6.84 wave 0.0535  margin 0.0267 0.0267 0.0267  F  5.869  6.555  6.555  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2150 (nf 0.2074) admissible 
+  clock 0.260 end 42.864  size 0.4662 0.4282 angle   7.32 wave 0.0685  margin 0.0342 0.0342 0.0342  F  8.412  7.578  7.578  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2768 (nf 0.2683) admissible 
+  clock 0.320 end 42.864  size 0.5618 0.5245 angle   7.73 wave 0.0821  margin 0.0411 0.0411 0.0411  F  9.764  9.989  9.989  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.3365 (nf 0.3290) admissible <== chosen
+  clock 0.400 end 38.864  size 0.6778 0.6490 angle   7.87 wave 0.0955  margin 0.0478 0.0478 0.0478  F 12.751 11.853 11.853  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.4186 (nf 0.4119) NOT: fluid speed 0.4186 over 0.386 
+  chosen 0.32 
+  works: None
+
+== N R=100 law=0 rule A
+  clock 0.140 end 38.864  size 0.2074 0.1886 angle   2.52 wave 0.0207  margin 0.0104 0.0104 0.0104  F  3.662  3.516  3.516  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.0999 (nf 0.0945) admissible 
+  clock 0.200 end 38.864  size 0.2956 0.2693 angle   2.66 wave 0.0294  margin 0.0147 0.0147 0.0147  F  5.318  5.585  5.585  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.1412 (nf 0.1359) admissible 
+  clock 0.260 end 38.864  size 0.3831 0.3500 angle   2.85 wave 0.0378  margin 0.0189 0.0189 0.0189  F  6.187  6.097  6.097  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.1828 (nf 0.1775) admissible 
+  clock 0.320 end 38.864  size 0.4695 0.4306 angle   3.09 wave 0.0458  margin 0.0229 0.0229 0.0229  F  8.055  7.636  7.636  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2254 (nf 0.2193) admissible 
+  clock 0.400 end 38.864  size 0.5820 0.5376 angle   3.43 wave 0.0556  margin 0.0278 0.0278 0.0278  F  9.877 10.394 10.394  wrong nf 0/0/0 th 0/0/0 of 128  speed 0.2824 (nf 0.2758) admissible <== chosen
+  chosen 0.4 at the end of the list
+  works: None
+
+groups of rows that no set of the plan uses: 0
+382248941ae341342626641ffb3c6305b44d0b06e05d56a5de0db1579ee708a1  2026-12-23 15:24:54  recount_first.json
+a5fb959994f8544d00263fddaaaabff80d7a0acc3532feba92db81cf25cd6da5  2026-12-23 15:24:54  recount_first_details.json

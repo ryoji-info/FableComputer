@@ -1,0 +1,6 @@
+﻿small waves at rest: law G speeds [-0.60085962  0.60085962]  sqrt(K) = 0.6008596216724209
+small flow, law G: mean of the two speeds over u = 0.5000013588561961 (the plan: 1/2)
+critical speed of the flow, density kept at the rest density h = h_s (source end, density condition):
+  level -0.20 (bit 0)    law G: |u| = 0.3701 (0.863 of v_F)   law M: |u| = sqrt(h K) = 0.5823
+  level 0                law G: |u| = 0.3724 (0.868 of v_F)   law M: |u| = sqrt(h K) = 0.6009
+  level +0.40 (bit 1)    law G: |u| = 0.3760 (0.877 of v_F)   law M: |u| = sqrt(h K) = 0.6319

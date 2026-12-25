@@ -1,0 +1,11 @@
+﻿(e) u from p against u: largest difference 1.1e-16;  G against (1-b^2)^(-1/4): 1.1e-15
+(a) d(hu)/dh - dB/dp: largest 9.0e-11
+(b) a: 2.9e-11;  c2: 1.7e-10
+    cubic at the eigenvalues of the 3 x 3 matrix: largest 1.6e-10
+(c) c2 at rest against K h_s: 4.4e-16;  n against nu0/tau_ee: 6.9e-18
+(d) g of 5/5/5: 2.3359.  Fluid with pressure and plate capacitor: c^2 = v^2 (1 + g)/2
+    law G: 0.1594 (report 0.159), 0.3225 (report 0.323), 0.4933 (report 0.493) per ps;  frequency at rest 1.0250 THz
+       the same from the determinant (no friction, no viscosity): 0.1594, 0.3225, 0.4933
+    law M: 0.3162 (report 0.316), 0.6247 (report 0.625), 0.9177 (report 0.918) per ps;  frequency at rest 1.0250 THz
+       the same from the determinant (no friction, no viscosity): 0.3162, 0.6247, 0.9177
+stiffness of 5/5/5 over S, gap: 0.361032 0.430923 (plan 0.361032, 0.430922);  V0 = 0.6340 V

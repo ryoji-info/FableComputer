@@ -1,0 +1,58 @@
+﻿numbers and words that must be equal: 1000 compared, 14 differ
+   DIFFERS: ('P6N-M', 'kappa', None, 0.0)
+   DIFFERS: ("P6N-M test 0.120 x1 ''", 'why', 'published clock', 'nominal and own choice')
+   DIFFERS: ("P6N-M test 0.120 x1 'twice the cells'", 'why', 'published clock', 'nominal and own choice')
+   DIFFERS: ('P6N-G', 'kappa', None, 0.0)
+   DIFFERS: ("P6N-G test 0.120 x1 ''", 'why', 'published clock', 'nominal and own choice')
+   DIFFERS: ("P6N-G test 0.120 x1 'twice the cells'", 'why', 'published clock', 'nominal and own choice')
+   DIFFERS: ("P6N-G test 0.120 x1 'half the time step'", 'why', 'published clock', 'nominal and own choice')
+   DIFFERS: ('P6D-M', 'kappa', None, 0.0)
+   DIFFERS: ('P6D-M', 'chosen_clock', 0.06, None)
+   DIFFERS: ("P6D-M test 0.060 x1 ''", 'why', 'published clock', 'nominal')
+   DIFFERS: ("P6D-M test 0.060 x1 'twice the cells'", 'why', 'published clock', 'nominal')
+   DIFFERS: ('P6D-G', 'kappa', None, 0.0)
+   DIFFERS: ("P6D-G test 0.060 x1 ''", 'why', 'published clock', 'nominal and own choice')
+   DIFFERS: ("P6D-G test 0.060 x1 'twice the cells'", 'why', 'published clock', 'nominal and own choice')
+other numbers: 895 compared; largest differences:
+   F                            5e-11 (relative 1.5e-12)  at A85-G-85 tuning 0.165 (33.6415103064, 33.641510306350014)
+   angle_deg                    0.00287 (relative 5.2e-05)  at P6D-G tuning 0.060 (54.9395473605, 54.94241270333933)
+   density_min_noise_free       0 (relative 0)  at M220-M-85 tuning 0.100 (0.623483834285, 0.623483834285)
+   density_min_with_noise       0 (relative 0)  at M220-M-85 tuning 0.100 (0.544346897848, 0.544346897848)
+   frozen axis in degrees       5.68e-14  at MC2-M-85 tuning 0.130 CARRY 
+   frozen margin                0  at M220-M-85 tuning 0.100 SUM 
+   frozen threshold             0  at M220-M-85 tuning 0.100 SUM 
+   lowest_right                 4.99e-13 (relative 6.7e-13)  at MC2-M-85 test 0.130 x1 '' (0.742501322538, 0.7425013225384994)
+   margin                       4.93e-13 (relative 3.4e-12)  at A40-G-40 tuning 0.165 (0.145136758526, 0.14513675852550703)
+   size0                        3.83e-06 (relative 1e-05)  at P6D-G tuning 0.060 (0.366441251688, 0.3664450775499486)
+   size1                        8.04e-06 (relative 1.5e-05)  at P6N-G tuning 0.120 (0.55146580241, 0.551457761850896)
+   speed_noise_free             0 (relative 0)  at M220-M-85 tuning 0.100 (0.219563728244, 0.219563728244)
+   speed_with_noise             0 (relative 0)  at M220-M-85 tuning 0.100 (0.275929481163, 0.275929481163)
+   spread                       4.95e-14 (relative 3.2e-12)  at P6D-G test 0.060 x1 'twice the cells' (0.0152628762709, 0.015262876270949525)
+   wave_unequal                 5.32e-05 (relative 0.00016)  at P6D-G tuning 0.060 (0.324985522754, 0.32503873281474993)
+notes:
+    M220-G-85 tuning 0.180: not admissible. driver: 'largest fluid speed 0.3761 above 0.36; lowest density 0.3924 below 0.45' | mine: 'speed without noise 0.3761 over 0.36; density without noise 0.3924 under 0.45'
+    M220-G-85 tuning 0.220: not admissible. driver: 'largest fluid speed 0.4150 above 0.36; lowest density 0.2870 below 0.45' | mine: 'speed without noise 0.4150 over 0.36; density without noise 0.2870 under 0.45'
+    M220-G-85 tuning 0.260: not admissible. driver: 'largest fluid speed 0.4255 above 0.36; lowest density 0.2311 below 0.45' | mine: 'speed without noise 0.4255 over 0.36; density without noise 0.2311 under 0.45'
+    MC2-G-85 tuning 0.210: not admissible. driver: 'lowest density 0.4291 below 0.45' | mine: 'density without noise 0.4291 under 0.45'
+    A85-G-85 tuning 0.200: not admissible. driver: 'largest fluid speed 0.3721 above 0.36; lowest density 0.4434 below 0.45' | mine: 'speed without noise 0.3721 over 0.36; density without noise 0.4434 under 0.45'
+    A40-G-40 tuning 0.275: not admissible. driver: 'largest fluid speed 0.3750 above 0.36' | mine: 'speed without noise 0.3750 over 0.36'
+    MC2-G-40 tuning 0.310: not admissible. driver: 'largest fluid speed 0.3719 above 0.36; lowest density 0.4225 below 0.45' | mine: 'speed without noise 0.3719 over 0.36; density without noise 0.4225 under 0.45'
+    A85-G-40 tuning 0.275: not admissible. driver: 'largest fluid speed 0.3750 above 0.36' | mine: 'speed without noise 0.3750 over 0.36'
+    P6N-G: 3 test batches in the driver's file, 4 in mine: driver [(0.12, 1, ''), (0.12, 1, 'twice the cells'), (0.12, 1, 'half the time step')] | mine [(0.12, 1.0, ''), (0.12, 1, 'half the time step'), (0.12, 1, 'twice the cells'), (0.12, 1, 'twice the cells, half the time step of that grid')]
+    P6D-M tuning 0.060: not admissible. driver: 'largest fluid speed 0.3616 above 0.36' | mine: 'speed without noise 0.3616 over 0.36'
+keys of the driver without a counterpart in my file:
+    set: nominal_from in 8 places; first: M220-M-85
+    set: chosen_note in 8 places; first: M220-M-85
+    set: arm_details in 8 places; first: M220-M-85
+    set: one_change_at_a_time in 2 places; first: M220-M-85
+    clock: min_F in 38 places; first: M220-M-85 tuning 0.100
+    clock: read_index in 38 places; first: M220-M-85 tuning 0.100
+    clock: wave_unequal_part_VI_read in 38 places; first: M220-M-85 tuning 0.100
+    test: wrong_slots in 33 places; first: ("M220-M-85 test 0.140 x1 ''", [])
+    test: lost_rows in 33 places; first: ("M220-M-85 test 0.140 x1 ''", [])
+    test: noise_free in 3 places; first: ("A85-G-85 test 0.185 x1 'kappa 1'", {'wave_unequal': 0.575124747259, 'margin': {'SUM': 0.286401332471, 'CARRY': 0.286387513638, 'OR': 0.287154230599}, 'speed': 0.333110872843, 'density_min': 0.486465389298})
+    test: axes in 3 places; first: ("A85-G-85 test 0.185 x1 'kappa 1'", {'th_S': -34.053399098249436, 'c_S': 0.2879095831016044, 'm_S': 0.2864013324712519, 'th_C': 326.0, 'c_C': 0.41642881888318894, 'm_C': 0.28638751363755777, 'th_O': 326.0, 'c_O': -0.15867647748408925, 'm_O': 0.2871542305987063})
+    test: tuning in 6 places; first: ("A85-G-85 test 0.185 x1 'twice the cells'", {'clock': 0.185, 'read_end': 42.864, 'size0': 0.615166089406, 'size1': 0.674467969443, 'angle_deg': 56.2751252543, 'wave_unequal': 0.610422700955, 'margin': {'SUM': 0.304478228941, 'CARRY': 0.30447364864, 'OR': 0.304927269312}, 'F': {'SUM': 36.6372144093,
+    set: design in 4 places; first: P6N-M
+    set: source_end in 4 places; first: P6N-M
+    set: clock_form in 4 places; first: P6N-M

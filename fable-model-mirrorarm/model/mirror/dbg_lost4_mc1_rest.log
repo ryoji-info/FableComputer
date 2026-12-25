@@ -1,0 +1,2 @@
+﻿mc1 noise 2 clock 0, 100 cells, filter 0, dt factor 1.5: lost 0 of 12 (bit 0: 0, bit 1: 0); lowest density of the rows that lived 0.108; largest speed 0.415; 23 s
+  places of the lowest density one step before the loss (nm):  | lowest density then:  | by the program: 0

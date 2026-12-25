@@ -1,0 +1,17 @@
+﻿
+**C0, A85-G-85 at 0.185** theta 326.0, thresholds -0.1750, 0.4421, margins 0.30830, 0.30784 (rule of 1.1: theta 326.0, 0.30831, 0.30785); spread 0.00922, F 33.44, 33.39; levels ['0: -0.4835 to -0.4833 (4)', '1: 0.1333 to 0.1343 (8)', '2: 0.7500 to 0.7519 (4)']; inside the bounds: True; no noise: wrong {'SUM': 0, 'CARRY': 0, 'OR': 0, 'level': 0}; tuning: wrong {'SUM': 0, 'CARRY': 0, 'OR': 0, 'level': 0} of 128
+   bounds: ['0: -0.4835 to -0.4833', '1: 0.1333 to 0.1343', '2: 0.7500 to 0.7519'] single arm {'a0_min': -0.24173, 'a0_max': -0.24167, 'a1_min': 0.37499, 'a1_max': 0.37597}
+   other read ends: [(38.864, 325.5, '0.30794, 0.30717', 'spread 0.00880 F_min 34.89'), (46.864, 327.0, '0.28522, 0.28521', 'spread 0.00804 F_min 35.47')]
+   Part VI's read, tuning: stored (read end 38.864) margins 0.30720 / 0.30718 / 0.30796, F 35.25 / 34.89 / 34.98;  at 42.864 margins 0.30786 / 0.30785 / 0.30831, F 35.86 / 33.39 / 33.44
+   scale 1: 1024 slots, rows lost 0; ladder: wrong level 0, SUM / CARRY / OR 0 / 0 / 0, F 35.74, 35.69, spread 0.00863, lowest right 0.905 | Part VI, stored (38.864): F 36.27 / 34.79 / 34.88, wrong 0 / 0 / 0 | Part VI at 42.864: F 34.99 / 35.69 / 35.74, wrong 0 / 0 / 0, spread 0.00880 / 0.00863 / 0.00863, lowest right 0.903 / 0.921 / 0.905
+   scale 2: 1024 slots, rows lost 0; ladder: wrong level 0, SUM / CARRY / OR 0 / 0 / 0, F 18.41, 18.38, spread 0.01675, lowest right 0.785 | Part VI, stored (38.864): F 17.90 / 17.54 / 17.59, wrong 0 / 0 / 0 | Part VI at 42.864: F 17.49 / 18.38 / 18.41, wrong 0 / 0 / 0, spread 0.01761 / 0.01675 / 0.01675, lowest right 0.807 / 0.863 / 0.785
+   works: True
+
+**C0, A40-G-40 at 0.255** theta 318.5, thresholds -0.1184, 0.3037, margins 0.21073, 0.21045 (rule of 1.1: theta 318.5, 0.21074, 0.21047); spread 0.00869, F 24.25, 24.22; levels ['0: -0.3295 to -0.3292 (4)', '1: 0.0923 to 0.0932 (8)', '2: 0.5141 to 0.5155 (4)']; inside the bounds: True; no noise: wrong {'SUM': 0, 'CARRY': 0, 'OR': 0, 'level': 0}; tuning: wrong {'SUM': 0, 'CARRY': 0, 'OR': 0, 'level': 0} of 128
+   bounds: ['0: -0.3295 to -0.3291', '1: 0.0923 to 0.0932', '2: 0.5141 to 0.5155'] single arm {'a0_min': -0.16474, 'a0_max': -0.16457, 'a1_min': 0.25705, 'a1_max': 0.25777}
+   other read ends: [(38.864, 318.5, '0.21034, 0.20989', 'spread 0.00969 F_min 21.67'), (46.864, 327.5, '0.17417, 0.17636', 'spread 0.00891 F_min 19.54')]
+   Part VI's read, tuning: stored (read end 42.864) margins 0.21049 / 0.21047 / 0.21074, F 26.49 / 24.22 / 24.25;  at 42.864 margins 0.21049 / 0.21047 / 0.21074, F 26.49 / 24.22 / 24.25
+   scale 1: 1024 slots, rows lost 0; ladder: wrong level 0, SUM / CARRY / OR 0 / 0 / 0, F 25.69, 25.66, spread 0.00820, lowest right 0.883 | Part VI, stored (42.864): F 24.84 / 25.66 / 25.69, wrong 0 / 0 / 0 | Part VI at 42.864: F 24.84 / 25.66 / 25.69, wrong 0 / 0 / 0, spread 0.00847 / 0.00820 / 0.00820, lowest right 0.851 / 0.903 / 0.883
+   scale 2: 1024 slots, rows lost 0; ladder: wrong level 0, SUM / CARRY / OR 0 / 0 / 0, F 12.50, 12.49, spread 0.01686, lowest right 0.751 | Part VI, stored (42.864): F 12.24 / 12.49 / 12.50, wrong 0 / 0 / 0 | Part VI at 42.864: F 12.24 / 12.49 / 12.50, wrong 0 / 0 / 0, spread 0.01720 / 0.01686 / 0.01686, lowest right 0.735 / 0.786 / 0.751
+   works: True
+c0_first.json sha256 6b11949dd088b76bed74c1ff56b7c9d42e2f496f243600564b041c4f69dfe175 11:45:18

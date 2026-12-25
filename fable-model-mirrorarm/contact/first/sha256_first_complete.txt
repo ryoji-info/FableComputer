@@ -1,0 +1,3 @@
+﻿held_first.json  sha256 2045d725a11f00a6a8b14df2e484b139a951f66d7bddf541a893a088559364f9  completed 2026-12-23 09:51:06  (310 + 8 rows, before any reading against other numbers)
+rest_first.json  sha256 d355d07a3c3bbbf07beceb95359d77bab887e8e44a213368301a7e715d77b76d  completed 2026-12-23 10:27:29  (160 rows on the processor)
+small_first.json  sha256 16667ff956370f3c7b34ccab7af835e93fa559a7f6829cdcd93730d76a57ef7f  completed 2026-12-23 10:46:40  (81 rows on 99 and on 199 cells, continuous clock and slot window)

@@ -1,0 +1,3 @@
+﻿R   0.0: mean over 40 blocks of 32 seeds 2.5240 +- 0.0080 (linear, all seeds: 2.5014); scatter of one block 2.0 %; my block lies 2.5 of these above the mean
+R  57.2: mean over 40 blocks of 32 seeds 0.8679 +- 0.0026 (linear, all seeds: 0.8622); scatter of one block 1.9 %; my block lies 1.7 of these above the mean
+R 150.0: mean over 40 blocks of 32 seeds 0.4113 +- 0.0012 (linear, all seeds: 0.4089); scatter of one block 1.9 %; my block lies 1.5 of these above the mean

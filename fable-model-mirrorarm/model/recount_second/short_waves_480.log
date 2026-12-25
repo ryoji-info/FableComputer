@@ -1,0 +1,17 @@
+﻿480 cells of 1.49 nm, 1751 steps per half period, 16 rows, 152 snapshots from t = 20 to 58, 78 s
+wave length (nm)      density: measured / thermal     current: measured / thermal     modes
+ 200 to  800            0.926                          0.926                       6
+ 100 to  200            0.879                          0.885                       7
+  60 to  100            0.856                          0.856                       9
+  40 to   60            0.818                          0.825                       12
+  30 to   40            0.832                          0.831                       12
+  24 to   30            0.786                          0.791                       12
+  20 to   24            0.722                          0.724                       12
+  16 to   20            0.614                          0.604                       18
+  13 to   16            0.424                          0.410                       20
+  10 to   13            0.230                          0.198                       33
+   8 to   10            0.109                          0.072                       36
+   6 to    8            0.056                          0.025                       60
+   4 to    6            0.026                          0.011                       119
+   3 to    4            0.008                          0.016                       119
+scatter of the density of one grid cell: 0.0505, thermal value on this grid 0.1118, ratio 0.451

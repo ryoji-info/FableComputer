@@ -1,0 +1,32 @@
+﻿A  answer at the drain / density asked for by the lead: kinetic against the two fluid lines (unshifted cell, no drift)
+  T   0 K, contact  59.6 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 1.176 1.227 1.182 1.064 | line 1 1.206 1.313 1.339 1.247 | line 2 1.179 1.241 1.215 1.109
+        kinetic / line at 1 THz: line 1 0.883, +13.8 deg; line 2 0.973, +4.1 deg.   Largest difference of line 2 over 0.5-1.4 THz: 4.8 % in size, 4.3 deg
+  T   0 K, contact 103.1 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 0.852 0.802 0.769 0.751 | line 1 0.918 0.886 0.863 0.847 | line 2 0.855 0.814 0.792 0.783
+        kinetic / line at 1 THz: line 1 0.890, +10.9 deg; line 2 0.971, +4.2 deg.   Largest difference of line 2 over 0.5-1.4 THz: 4.9 % in size, 4.5 deg
+  T   0 K, contact 153.5 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 0.631 0.569 0.546 0.554 | line 1 0.699 0.637 0.611 0.614 | line 2 0.635 0.579 0.563 0.579
+        kinetic / line at 1 THz: line 1 0.894, +9.3 deg; line 2 0.970, +4.2 deg.   Largest difference of line 2 over 0.5-1.4 THz: 5.0 % in size, 4.7 deg
+  T   0 K, contact 203.8 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 0.498 0.441 0.424 0.438 | line 1 0.559 0.496 0.473 0.481 | line 2 0.502 0.449 0.438 0.458
+        kinetic / line at 1 THz: line 1 0.895, +8.5 deg; line 2 0.969, +4.2 deg.   Largest difference of line 2 over 0.5-1.4 THz: 5.0 % in size, 4.8 deg
+  T 353 K, contact  66.0 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 1.157 1.185 1.123 1.006 | line 1 1.157 1.229 1.239 1.167 | line 2 1.160 1.201 1.158 1.051
+        kinetic / line at 1 THz: line 1 0.906, +18.0 deg; line 2 0.970, +4.4 deg.   Largest difference of line 2 over 0.5-1.4 THz: 5.0 % in size, 4.6 deg
+  T 353 K, contact 114.1 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 0.821 0.768 0.737 0.723 | line 1 0.861 0.817 0.792 0.782 | line 2 0.825 0.781 0.761 0.756
+        kinetic / line at 1 THz: line 1 0.930, +14.0 deg; line 2 0.968, +4.4 deg.   Largest difference of line 2 over 0.5-1.4 THz: 5.1 % in size, 4.8 deg
+  T 353 K, contact 170.0 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 0.602 0.543 0.526 0.540 | line 1 0.646 0.583 0.558 0.563 | line 2 0.607 0.554 0.544 0.565
+        kinetic / line at 1 THz: line 1 0.942, +11.8 deg; line 2 0.967, +4.5 deg.   Largest difference of line 2 over 0.5-1.4 THz: 5.2 % in size, 5.0 deg
+  T 353 K, contact 225.6 ohm um (zero frequency): |answer| at 0.6/0.8/1.0/1.2 THz: kinetic 0.473 0.420 0.409 0.429 | line 1 0.513 0.453 0.431 0.439 | line 2 0.477 0.430 0.423 0.449
+        kinetic / line at 1 THz: line 1 0.948, +10.7 deg; line 2 0.966, +4.5 deg.   Largest difference of line 2 over 0.5-1.4 THz: 5.2 % in size, 5.2 deg
+
+B  damping of the resonance by the contact, by the rule of Bandurin et al. (2018), supplement Eq. 25: rate = (s/L) ln(1/|r|), added to 1/tau
+   without a contact: friction alone Q = 5.3, friction and viscosity Q = 4.2
+   R (ohm um)   reflected share of the wave's power   part kept in size, sign   contact rate (1/ps)   Q of the cell
+     10.0       0.675                                 -0.82                      0.77                 2.76
+     20.0       0.452                                 -0.67                      1.56                 2.05
+     30.0       0.298                                 -0.55                      2.38                 1.62
+     45.0       0.150                                 -0.39                      3.71                 1.20
+     57.2       0.079                                 -0.28                      4.97                 0.97
+     65.0       0.049                                 -0.22                      5.91                 0.85
+    100.0       0.000                                 -0.01                     18.09                 0.32
+    150.0       0.036                                 +0.19                      6.50                 0.78
+    200.0       0.105                                 +0.32                      4.41                 1.06
+   (Q below about 1 means: no resonance.  The rule is meant for weak damping and is only a guide there.)
+   lifetimes measured at room temperature near 1e12 per cm^2 without metal at the ends: 0.4 to 1 ps (inverse amplitude rate). Q = w t/2 at 1 THz: 1.2 to 3.1

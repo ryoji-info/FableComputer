@@ -1,0 +1,30 @@
+﻿K: (0.5, 2.0, 8.389213855708455e-06)
+MC1: 16 rows on 480 cells of 1.729 nm, 1751 steps per half period (needed 1394), 2 slots
+[20:46:39]      0 %, 0 s
+[20:46:55]     10 %, 17 s
+[20:47:09]     20 %, 30 s
+[20:47:21]     30 %, 42 s
+[20:47:33]     40 %, 55 s
+[20:47:47]     50 %, 68 s
+[20:48:01]     60 %, 82 s
+[20:48:14]     70 %, 95 s
+[20:48:28]     80 %, 109 s
+[20:48:43]     90 %, 124 s
+[20:48:58]    100 %, 139 s
+   row  0: ran to the end; until then smallest density of one cell 0.137, averaged over 50 nm 0.312; largest speed 0.58, 40-fs average 0.37
+   row  1: ran to the end; until then smallest density of one cell 0.161, averaged over 50 nm 0.330; largest speed 0.56, 40-fs average 0.39
+   row  2: ran to the end; until then smallest density of one cell 0.102, averaged over 50 nm 0.328; largest speed 0.58, 40-fs average 0.36
+   row  3: ran to the end; until then smallest density of one cell 0.149, averaged over 50 nm 0.322; largest speed 0.65, 40-fs average 0.37
+   row  4: ran to the end; until then smallest density of one cell 0.144, averaged over 50 nm 0.314; largest speed 0.65, 40-fs average 0.38
+   row  5: ran to the end; until then smallest density of one cell 0.164, averaged over 50 nm 0.327; largest speed 0.58, 40-fs average 0.37
+   row  6: ran to the end; until then smallest density of one cell 0.161, averaged over 50 nm 0.332; largest speed 0.67, 40-fs average 0.37
+   row  7: ran to the end; until then smallest density of one cell 0.149, averaged over 50 nm 0.334; largest speed 0.57, 40-fs average 0.36
+   row  8: ran to the end; until then smallest density of one cell 0.176, averaged over 50 nm 0.332; largest speed 0.61, 40-fs average 0.38
+   row  9: ran to the end; until then smallest density of one cell 0.122, averaged over 50 nm 0.319; largest speed 0.61, 40-fs average 0.37
+   row 10: ran to the end; until then smallest density of one cell 0.155, averaged over 50 nm 0.316; largest speed 0.59, 40-fs average 0.39
+   row 11: ran to the end; until then smallest density of one cell 0.137, averaged over 50 nm 0.330; largest speed 0.59, 40-fs average 0.37
+   row 12: ran to the end; until then smallest density of one cell 0.145, averaged over 50 nm 0.335; largest speed 0.59, 40-fs average 0.38
+   row 13: ran to the end; until then smallest density of one cell 0.149, averaged over 50 nm 0.321; largest speed 0.61, 40-fs average 0.36
+   row 14: ran to the end; until then smallest density of one cell 0.172, averaged over 50 nm 0.327; largest speed 0.57, 40-fs average 0.41
+   row 15: ran to the end; until then smallest density of one cell 0.159, averaged over 50 nm 0.315; largest speed 0.58, 40-fs average 0.38
+MC1 on 480 cells: 0 of 16 rows failed in 2 slots; smallest density averaged over 50 nm 0.312; 139 s

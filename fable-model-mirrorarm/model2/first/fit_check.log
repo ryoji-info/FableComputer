@@ -1,0 +1,79 @@
+﻿198 cells, t > 4, every 10 records,  2 powers: -0.7618  -0.8268  -0.9186  -1.0310
+198 cells, t > 4, every 10 records,  4 powers: -0.7677  -0.8265  -0.9179  -1.0297
+198 cells, t > 4, every 10 records,  6 powers: -0.7652  -0.8279  -0.9196  -1.0318
+198 cells, t > 4, every 10 records,  8 powers: -0.7631  -0.8261  -0.9174  -1.0291
+198 cells, t > 4, every 10 records, 12 powers: -0.7623  -0.8261  -0.9175  -1.0293
+198 cells, t > 4, every 10 records, 16 powers: -0.7632  -0.8273  -0.9190  -1.0313
+198 cells, t > 4, every 25 records,  2 powers: -0.7456  -0.8147  -0.9047  -1.0151
+198 cells, t > 4, every 25 records,  4 powers: -0.7469  -0.8152  -0.9049  -1.0148
+198 cells, t > 4, every 25 records,  6 powers: -0.7541  -0.8239  -0.9106  -1.0155
+198 cells, t > 4, every 25 records,  8 powers: -0.7542  -0.8271  -0.9154  -1.0203
+198 cells, t > 4, every 25 records, 12 powers: -0.7615  -0.8255  -0.9167  -1.0281
+198 cells, t > 4, every 25 records, 16 powers: -0.7635  -0.8265  -0.9180  -1.0300
+198 cells, t > 14, every 10 records,  2 powers: -0.7649  -0.8271  -0.9188  -1.0311
+198 cells, t > 14, every 10 records,  4 powers: -0.7629  -0.8261  -0.9174  -1.0290
+198 cells, t > 14, every 10 records,  6 powers: -0.7620  -0.8256  -0.9167  -1.0281
+198 cells, t > 14, every 10 records,  8 powers: -0.7622  -0.8260  -0.9173  -1.0290
+198 cells, t > 14, every 10 records, 12 powers: -0.7634  -0.8264  -0.9179  -1.0298
+198 cells, t > 14, every 10 records, 16 powers: -0.7632  -0.8264  -0.9178  -1.0298
+198 cells, t > 14, every 25 records,  2 powers: -0.7662  -0.8279  -0.9201  -1.0331
+198 cells, t > 14, every 25 records,  4 powers: -0.7627  -0.8260  -0.9173  -1.0290
+198 cells, t > 14, every 25 records,  6 powers: -0.7627  -0.8263  -0.9178  -1.0296
+198 cells, t > 14, every 25 records,  8 powers: -0.7600  -0.8253  -0.9167  -1.0288
+198 cells, t > 14, every 25 records, 12 powers: -0.7637  -0.8264  -0.9179  -1.0299
+198 cells, t > 14, every 25 records, 16 powers: -0.7631  -0.8263  -0.9177  -1.0296
+198 cells, t > 24, every 10 records,  2 powers: -0.7634  -0.8262  -0.9176  -1.0294
+198 cells, t > 24, every 10 records,  4 powers: -0.7628  -0.8262  -0.9177  -1.0295
+198 cells, t > 24, every 10 records,  6 powers: -0.7631  -0.8264  -0.9179  -1.0299
+198 cells, t > 24, every 10 records,  8 powers: -0.7630  -0.8263  -0.9178  -1.0296
+198 cells, t > 24, every 10 records, 12 powers: -0.7629  -0.8263  -0.9177  -1.0296
+198 cells, t > 24, every 10 records, 16 powers: -0.7630  -0.8263  -0.9177  -1.0296
+198 cells, t > 24, every 25 records,  2 powers: -0.7630  -0.8261  -0.9175  -1.0291
+198 cells, t > 24, every 25 records,  4 powers: -0.7623  -0.8262  -0.9176  -1.0295
+198 cells, t > 24, every 25 records,  6 powers: -0.7635  -0.8264  -0.9179  -1.0298
+198 cells, t > 24, every 25 records,  8 powers: -0.7639  -0.8264  -0.9179  -1.0299
+198 cells, t > 24, every 25 records, 12 powers: -0.7631  -0.8263  -0.9177  -1.0296
+198 cells, t > 24, every 25 records, 16 powers: -0.7630  -0.8263  -0.9177  -1.0296
+198 cells, slope of the log of the phasor, t > 4: -0.7684  -0.8332  -0.9246  -1.0358
+198 cells, slope of the log of the phasor, t > 14: -0.7682  -0.8328  -0.9243  -1.0356
+198 cells, slope of the log of the phasor, t > 24: -0.7679  -0.8326  -0.9242  -1.0356
+396 cells, t > 4, every 10 records,  2 powers: -0.7623  -0.8275  -0.9196  -1.0325
+396 cells, t > 4, every 10 records,  4 powers: -0.7656  -0.8262  -0.9176  -1.0295
+396 cells, t > 4, every 10 records,  6 powers: -0.7664  -0.8268  -0.9184  -1.0306
+396 cells, t > 4, every 10 records,  8 powers: -0.7612  -0.8248  -0.9158  -1.0270
+396 cells, t > 4, every 10 records, 12 powers: -0.7612  -0.8247  -0.9159  -1.0273
+396 cells, t > 4, every 10 records, 16 powers: -0.7607  -0.8254  -0.9167  -1.0284
+396 cells, t > 4, every 25 records,  2 powers: -0.7475  -0.8161  -0.9062  -1.0167
+396 cells, t > 4, every 25 records,  4 powers: -0.7538  -0.8212  -0.9120  -1.0233
+396 cells, t > 4, every 25 records,  6 powers: -0.7540  -0.8179  -0.9077  -1.0176
+396 cells, t > 4, every 25 records,  8 powers: -0.7604  -0.8205  -0.9088  -1.0183
+396 cells, t > 4, every 25 records, 12 powers: -0.7626  -0.8260  -0.9173  -1.0291
+396 cells, t > 4, every 25 records, 16 powers: -0.7630  -0.8264  -0.9179  -1.0298
+396 cells, t > 14, every 10 records,  2 powers: -0.7642  -0.8269  -0.9185  -1.0307
+396 cells, t > 14, every 10 records,  4 powers: -0.7619  -0.8257  -0.9169  -1.0284
+396 cells, t > 14, every 10 records,  6 powers: -0.7602  -0.8253  -0.9163  -1.0275
+396 cells, t > 14, every 10 records,  8 powers: -0.7613  -0.8256  -0.9168  -1.0283
+396 cells, t > 14, every 10 records, 12 powers: -0.7627  -0.8262  -0.9176  -1.0294
+396 cells, t > 14, every 10 records, 16 powers: -0.7628  -0.8263  -0.9177  -1.0295
+396 cells, t > 14, every 25 records,  2 powers: -0.7658  -0.8277  -0.9198  -1.0326
+396 cells, t > 14, every 25 records,  4 powers: -0.7631  -0.8262  -0.9177  -1.0296
+396 cells, t > 14, every 25 records,  6 powers: -0.7643  -0.8263  -0.9183  -1.0305
+396 cells, t > 14, every 25 records,  8 powers: -0.7677  -0.8268  -0.9183  -1.0302
+396 cells, t > 14, every 25 records, 12 powers: -0.7631  -0.8263  -0.9177  -1.0296
+396 cells, t > 14, every 25 records, 16 powers: -0.7630  -0.8263  -0.9177  -1.0296
+396 cells, t > 24, every 10 records,  2 powers: -0.7635  -0.8262  -0.9176  -1.0294
+396 cells, t > 24, every 10 records,  4 powers: -0.7628  -0.8262  -0.9177  -1.0295
+396 cells, t > 24, every 10 records,  6 powers: -0.7632  -0.8264  -0.9179  -1.0299
+396 cells, t > 24, every 10 records,  8 powers: -0.7630  -0.8263  -0.9177  -1.0296
+396 cells, t > 24, every 10 records, 12 powers: -0.7631  -0.8263  -0.9177  -1.0296
+396 cells, t > 24, every 10 records, 16 powers: -0.7630  -0.8263  -0.9177  -1.0296
+396 cells, t > 24, every 25 records,  2 powers: -0.7636  -0.8262  -0.9176  -1.0293
+396 cells, t > 24, every 25 records,  4 powers: -0.7628  -0.8263  -0.9177  -1.0295
+396 cells, t > 24, every 25 records,  6 powers: -0.7641  -0.8265  -0.9180  -1.0299
+396 cells, t > 24, every 25 records,  8 powers: -0.7642  -0.8264  -0.9179  -1.0299
+396 cells, t > 24, every 25 records, 12 powers: -0.7630  -0.8263  -0.9177  -1.0296
+396 cells, t > 24, every 25 records, 16 powers: -0.7630  -0.8263  -0.9177  -1.0296
+396 cells, slope of the log of the phasor, t > 4: -0.7684  -0.8332  -0.9246  -1.0358
+396 cells, slope of the log of the phasor, t > 14: -0.7682  -0.8328  -0.9243  -1.0356
+396 cells, slope of the log of the phasor, t > 24: -0.7679  -0.8326  -0.9242  -1.0356
+matrix of the scheme: {}

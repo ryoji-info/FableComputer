@@ -1,0 +1,13 @@
+﻿tuning rows of the plan built, stored and read back: 664 rows in 1 batch(es)                                           yes
+a table of clocks and a choice for every design, contact and noise rule: 9                                             yes
+every clock of the plan is in its table                                                                                yes
+128 slots counted per tuning clock                                                                                     yes
+rule 9 written out a second time chooses the same clocks                                                               yes
+test rows at the chosen clocks built, stored and read back: 2048 rows in 3 batches                                     yes
+slots counted in the test rows: 1,024 and 1,024 with a contact, 1,024, 1,024, 512, 512 without                         yes
+the test rows are read at the read end chosen on the tuning rows                                                       yes
+a second call runs nothing again                                                                                       yes
+a changed noise size is refused in the same folder                                                                     yes
+a noisy tuning row that blew up at the clock 0.400: this clock is not admissible, another one is chosen, the read goes through yes
+a noise-free row that blew up at the clock 0.400: this clock is not admissible, another one is chosen, the read goes through yes
+made-up rows removed; passed

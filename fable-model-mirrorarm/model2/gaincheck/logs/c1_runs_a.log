@@ -1,0 +1,20 @@
+﻿2026-12-24 12:30:57 runs degree 5 elements (7, 6, 3), settling 24 periods, Arnoldi 6
+python.exe : model2\gaincheck\model2.py:116: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:802
++ ... est_a.log"; & $py -B -X utf8 "$d\c1_cells.py" runs 5 7 6 3 *> "$d\log ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  r = np.sqrt(h)
+model2\gaincheck\tdg2.py:369: RuntimeWarning: invalid value encountered in sqrt
+  s = um / (2 - b2) + np.sqrt(0.5 * VF_ ** 2 + np.sqrt(hm) * (mL * KL - VF_ ** 2 / (2 * mL)) + nu_ * mL / np.sqrt(hm))
+   run B x 0.00                                         rate  -0.6684 per ps, turn    12.1, speed 0.0000 (run 0.0000), density 1.224, drift 5e-01, residual 1e-05 
+   run B x 0.70                                         rate  -0.6674 per ps, turn    10.8, speed 0.1710 (run 0.1944), density 0.976, drift 3e-08, residual 2e-04 
+   run B x 1.00                                         rate  -0.6695 per ps, turn    11.6, speed 0.2348 (run 0.2683), density 0.880, drift 3e-08, residual 4e-04 
+   run B x 1.20                                         rate  -0.6764 per ps, turn    13.4, speed 0.2710 (run 0.3106), density 0.819, drift 3e-08, residual 4e-04 
+   cell W x 1.00                                        rate  -0.3883 per ps, turn     0.0, speed 0.2491 (run 0.2944), density 0.794, drift 6e-10, residual 2e-11 
+   cell W x 1.20                                        rate  -0.3448 per ps, turn     0.0, speed 0.2962 (run 0.3628), density 0.684, drift 5e-10, residual 9e-12 
+   cell W x 1.40                                        rate      nan per ps, turn     nan, speed nan (run 0.0000), density 1.273, drift nan, residual nan DEAD
+   steps per period 4912, points 192, 188 s

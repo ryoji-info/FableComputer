@@ -1,0 +1,5 @@
+runs_a85s_068_40_p1: A85S, lengths x 0.680, friction 0.40 ps, lattice 353 K, own heat, collision time 0.083 ps x (353 K/T)^1.0, W 686 nm, dx 5.03 nm, dt 0.0050 ps, dp 0.250 ; strip 40.8 nm, slit 6.8 nm ; 32 s, written 2026-12-24 18:39:26
+   cool 2.50 clock 0.3750 lam 0.000: wall 0.4858 at  135.1 deg, strip mean 0.4825 at  135.0 deg ; T 651 (hottest 755) K ; 25.16 uW ; gate 150.6 mV 0.538 mA ; speed 0.73, density 0.44 to 2.50, even 2 THz 0.069 ; wall by period 0.328 0.459 0.476 0.483 0.485 0.486 0.486 0.486 0.486 0.486
+   cool 2.50 clock 0.3750 lam 1.000: wall 0.4055 at   82.2 deg, strip mean 0.4053 at   81.7 deg ; T 686 (hottest 769) K ; 30.79 uW ; gate 150.6 mV 0.761 mA ; speed 0.44, density 0.49 to 2.64, even 2 THz 0.071 ; wall by period 0.318 0.377 0.376 0.388 0.395 0.400 0.402 0.404 0.405 0.406
+   cool 2.50 clock 0.3750, wall read: wave for unequal bits 0.4034 at 8.4 deg ; by period 0.2154 0.3825 0.4021 0.4095 0.4108 0.4094 0.4074 0.4057 0.4044 0.4034
+   cool 2.50 clock 0.3750, strip read: wave for unequal bits 0.4042 at 8.5 deg ; by period 0.2159 0.3825 0.4023 0.4099 0.4114 0.4100 0.4081 0.4065 0.4052 0.4042

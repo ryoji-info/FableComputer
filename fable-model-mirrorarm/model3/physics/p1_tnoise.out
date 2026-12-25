@@ -1,0 +1,6 @@
+test: heat capacity at 60 K against the formula for low temperatures: 0.9903 (expected 1 within a few percent)
+0.85 ps, bit 0: 4400 net electrons at 568 K, heat capacity 13216 k, temperature fluctuates by 4.9 K rms ; read moves by -0.00184 margins per K ; so at most 0.0091 margins rms per arm, against 0.0285 of the arm's thermal noise ; together 1.050 times the thermal noise alone
+0.85 ps, bit 1: 6694 net electrons at 619 K, heat capacity 15560 k, temperature fluctuates by 5.0 K rms ; read moves by -0.00202 margins per K ; so at most 0.0100 margins rms per arm, against 0.0297 of the arm's thermal noise ; together 1.055 times the thermal noise alone
+0.40 ps, bit 0: 4400 net electrons at 624 K, heat capacity 16037 k, temperature fluctuates by 4.9 K rms ; read moves by -0.00258 margins per K ; so at most 0.0127 margins rms per arm, against 0.0434 of the arm's thermal noise ; together 1.042 times the thermal noise alone
+0.40 ps, bit 1: 6694 net electrons at 726 K, heat capacity 21232 k, temperature fluctuates by 5.0 K rms ; read moves by -0.00543 margins per K ; so at most 0.0271 margins rms per arm, against 0.0469 of the arm's thermal noise ; together 1.155 times the thermal noise alone
+written 2026-12-24 18:20:23

@@ -1,0 +1,17 @@
+﻿law M, 80 cells, 800 steps per period, filter 0.002, 60 s
+   R  20.0 both    0.85 ps p 0.10: -1.1985 (speed 0.081, density 0.834, largest step from cell to cell 0.035, repeats within 3e-15) | this lane's matrix -1.1980
+   R  20.0 both    0.85 ps p 0.20: -0.4698 (speed 0.171, density 0.684, largest step from cell to cell 0.075, repeats within 5e-10) | this lane's matrix -0.4714
+   R  20.0 both    0.85 ps p 0.24: -0.2307 (speed 0.211, density 0.620, largest step from cell to cell 0.094, repeats within 2e-05) | this lane's matrix -0.2361
+   R  20.0 both    0.85 ps p 0.26: -0.1259 (speed 0.239, density 0.580, largest step from cell to cell 0.113, repeats within 2e-03) | this lane's matrix -
+   R  20.0 both    0.85 ps p 0.28: -0.0867 (speed 0.275, density 0.541, largest step from cell to cell 0.156, repeats within 9e-02) | this lane's matrix -0.0139
+   R  20.0 both    0.85 ps p 0.30: LOST (speed -, density -, largest step from cell to cell -, repeats within -) | this lane's matrix -
+   R  20.0 both    0.85 ps p 0.32: LOST (speed -, density -, largest step from cell to cell -, repeats within -) | this lane's matrix +0.2466
+   R  20.0 both    0.85 ps p 0.36: LOST (speed -, density -, largest step from cell to cell -, repeats within -) | this lane's matrix +0.3544
+   R  20.0 density 0.85 ps p 0.10: -1.2075 (speed 0.082, density 0.825, largest step from cell to cell 0.035, repeats within 3e-15) | this lane's matrix -1.1872
+   R  20.0 density 0.85 ps p 0.20: -0.4688 (speed 0.175, density 0.664, largest step from cell to cell 0.075, repeats within 4e-10) | this lane's matrix -0.4645
+   R  20.0 density 0.85 ps p 0.24: -0.2142 (speed 0.216, density 0.596, largest step from cell to cell 0.094, repeats within 3e-05) | this lane's matrix -0.2278
+   R  20.0 density 0.85 ps p 0.26: -0.1302 (speed 0.239, density 0.559, largest step from cell to cell 0.113, repeats within 2e-03) | this lane's matrix -
+   R  20.0 density 0.85 ps p 0.28: -0.5582 (speed 0.283, density 0.517, largest step from cell to cell 0.147, repeats within 5e-02) | this lane's matrix -0.0140
+   R  20.0 density 0.85 ps p 0.30: LOST (speed -, density -, largest step from cell to cell -, repeats within -) | this lane's matrix -
+   R  20.0 density 0.85 ps p 0.32: LOST (speed -, density -, largest step from cell to cell -, repeats within -) | this lane's matrix +0.2586
+   R  20.0 density 0.85 ps p 0.36: LOST (speed -, density -, largest step from cell to cell -, repeats within -) | this lane's matrix +0.3603

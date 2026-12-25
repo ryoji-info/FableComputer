@@ -1,0 +1,13 @@
+﻿0.85 ps bit 0 read end 38.864: 320 reads, rms per quadrature 0.006301, linear on this grid 0.006606 (400 cells 0.006504), ratio 0.9538 (chance of one ratio 0.028)
+0.85 ps bit 0 read end 42.864: 320 reads, rms per quadrature 0.006528, linear on this grid 0.006606 (400 cells 0.006504), ratio 0.9882 (chance of one ratio 0.028)
+0.85 ps bit 0 read end 46.864: 320 reads, rms per quadrature 0.006637, linear on this grid 0.006606 (400 cells 0.006504), ratio 1.0047 (chance of one ratio 0.028)
+0.85 ps bit 1 read end 38.864: 320 reads, rms per quadrature 0.006139, linear on this grid 0.006133 (400 cells 0.005958), ratio 1.0010 (chance of one ratio 0.028)
+0.85 ps bit 1 read end 42.864: 320 reads, rms per quadrature 0.006063, linear on this grid 0.006133 (400 cells 0.005958), ratio 0.9886 (chance of one ratio 0.028)
+0.85 ps bit 1 read end 46.864: 320 reads, rms per quadrature 0.006314, linear on this grid 0.006133 (400 cells 0.005958), ratio 1.0295 (chance of one ratio 0.028)
+0.40 ps bit 0 read end 38.864: 320 reads, rms per quadrature 0.006587, linear on this grid 0.006438 (400 cells 0.006364), ratio 1.0231 (chance of one ratio 0.028)
+0.40 ps bit 0 read end 42.864: 320 reads, rms per quadrature 0.006473, linear on this grid 0.006438 (400 cells 0.006364), ratio 1.0055 (chance of one ratio 0.028)
+0.40 ps bit 0 read end 46.864: 320 reads, rms per quadrature 0.006150, linear on this grid 0.006438 (400 cells 0.006364), ratio 0.9553 (chance of one ratio 0.028)
+0.40 ps bit 1 read end 38.864: 320 reads, rms per quadrature 0.006047, linear on this grid 0.006154 (400 cells 0.006033), ratio 0.9827 (chance of one ratio 0.028)
+0.40 ps bit 1 read end 42.864: 320 reads, rms per quadrature 0.006150, linear on this grid 0.006154 (400 cells 0.006033), ratio 0.9994 (chance of one ratio 0.028)
+0.40 ps bit 1 read end 46.864: 320 reads, rms per quadrature 0.006058, linear on this grid 0.006154 (400 cells 0.006033), ratio 0.9844 (chance of one ratio 0.028)
+mean ratio 0.9930; 207 s, done 10:26:41

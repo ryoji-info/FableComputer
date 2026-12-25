@@ -1,0 +1,31 @@
+﻿2026-12-24 19:59:10 B80 file:s2_search_D5_stop.json:0 {'dmin': 5.0, 'hmin': 0.3, 'umax': 0.36, 'N': 84, 'pop': 48, 'gens': 200, 'sigma': 0.12, 'seed': 9, 'three': 0, 'ft': 1.0, 'minutes': 12.0, 'lmin': 20.0, 'dSfix': 0.0, 'filt': 0.004, 'nset': 18, 'ramp': 12.0, 'cfl': 1.15, 'dTmax': 80.0, 'dBmax': 120.0, 'lmax': 450.0, 'load': 0.0, 'R': 57.2}
+python.exe : model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:1047
++ ... HREADS='1'; & $py -B -X utf8 "$d\s2_search.py" B80 "file:s2_search_D5 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value encountered in sqrt
+  rh = np.sqrt(h)
+   gen   0    10 s: best -1.6242 (rate 0.0547, speed 0.4065, density 0.474) | 80 5 120 304.3 450 20.81 0.004646 0.2034 0 0.6893 224 0 0 | this one -1.6242, median -5.529, step 0.141, dead 43
+   gen   5    65 s: best -0.2069 (rate -0.0061, speed 0.3574, density 0.480) | 80 5 91.72 269.7 450 20.39 -0.124 0.1578 0 0.6583 219.8 0 0 | this one -0.2296, median -1.216, step 0.559, dead 10
+   gen  10   126 s: best -0.0948 (rate -0.0815, speed 0.3490, density 0.526) | 80 6.598 116.8 341.3 418.8 21.26 -0.007283 0.02731 0 0.6712 226.6 0 0 | this one -0.1857, median -1.008, step 0.720, dead 8
+   gen  15   182 s: best -0.0948 (rate -0.0815, speed 0.3490, density 0.526) | 80 6.598 116.8 341.3 418.8 21.26 -0.007283 0.02731 0 0.6712 226.6 0 0 | this one -0.2674, median -0.733, step 0.607, dead 1
+   gen  20   234 s: best -0.0328 (rate -0.0315, speed 0.3485, density 0.449) | 67.35 6.371 120 283.4 414.8 28.23 -0.222 0.02626 0 0.7063 236.9 0 0 | this one -0.0620, median -0.527, step 0.544, dead 5
+model2\gaincheck\s2_half.py:74: RuntimeWarning: invalid value encountered in sqrt
+  rH = np.sqrt(H)
+model2\gaincheck\s2_half.py:102: RuntimeWarning: divide by zero encountered in divide
+  iGs = ty(1) / (G2 * s)
+model2\gaincheck\s2_half.py:106: RuntimeWarning: divide by zero encountered in divide
+  ko = qH * bi + half * v2 / rH * (ty(2) / (G * s) - ty(1)) * Ho
+   gen  25   289 s: best -0.0314 (rate -0.0244, speed 0.3535, density 0.508) | 80 5.387 120 292.8 445.7 26.31 -0.08312 0.1385 0 0.5781 203.9 0 0 | this one -0.0314, median -0.351, step 0.506, dead 6
+   gen  30   347 s: best -0.0225 (rate -0.0063, speed 0.3518, density 0.492) | 70.02 5 104.6 271.5 418.9 27.08 -0.09673 0.1374 0 0.597 203.3 0 0 | this one -0.0579, median -0.227, step 0.516, dead 3
+   gen  35   407 s: best -0.0028 (rate 0.0131, speed 0.3559, density 0.414) | 71.53 5 108 252.9 413.1 27.12 -0.2481 0.1174 0 0.6779 240.4 0 0 | this one -0.0033, median -0.114, step 0.409, dead 1
+   gen  40   479 s: best 0.0077 (rate 0.0077, speed 0.3509, density 0.393) | 76.71 5.021 115.5 259 429 22.22 -0.2848 0.04942 0 0.7628 230.2 0 0 | this one 0.0077, median -0.120, step 0.349, dead 0
+   gen  45   556 s: best 0.0238 (rate 0.0238, speed 0.3571, density 0.416) | 65.05 5.444 114.3 259 401 26.78 -0.2502 0.07673 0 0.6722 241.4 0 0 | this one 0.0238, median -0.037, step 0.253, dead 0
+   gen  50   641 s: best 0.0247 (rate 0.0249, speed 0.3573, density 0.389) | 64.02 5 110.4 258.5 402 24.41 -0.2726 0.07694 0 0.6952 219.8 0 0 | this one 0.0246, median -0.013, step 0.186, dead 0
+   gen  55   733 s: best 0.0363 (rate 0.0363, speed 0.3578, density 0.418) | 77.77 5.153 106.3 264.7 429.8 24.27 -0.2249 0.1166 0 0.6702 229.8 0 0 | this one 0.0351, median 0.006, step 0.221, dead 0
+end 20:11:23 after 56 generations, 733 s

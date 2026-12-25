@@ -1,0 +1,2 @@
+﻿Fourier, run B law M x 0.30, 512 points on 4 L (4.68 nm), 1600 steps per period: rate -0.5653 per ps (slope over the periods 20 to 39; per period at 10, 20, 30, 38: -0.5554 -0.5734 -0.5712 0.2568), speed 0.0801, last kept waves / largest 2.7e-03; 184 s
+Fourier, run B law M x 0.50, 512 points on 4 L (4.68 nm), 1600 steps per period: rate -0.2503 per ps (slope over the periods 20 to 39; per period at 10, 20, 30, 38: -0.2295 -0.2504 -0.2503 -0.2503), speed 0.1449, last kept waves / largest 2.9e-02; 184 s

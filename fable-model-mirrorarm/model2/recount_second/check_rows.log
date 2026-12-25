@@ -1,0 +1,105 @@
+﻿rows: stage A 3122, part B1 584, together 3706; batches 103
+
+ok     every batch the plan asks for is there with its number of rows, and no other batch   103 batches
+ok     pairs numbered from 0, both arms of every pair, no row twice
+       tuning rows with noise per clock 16 = 8 pairs; test rows 128 = 64 pairs = 1,024 counted slots
+ok     90 rows without noise have no seed, no width, no smoothing
+ok     3616 rows with noise, 3616 different seeds   from 5000000000 to 5221000631
+ok     every seed is that of the formula in ROWS.md and ROWS_B.md
+ok     no seed of round 1's rows of this code is used again   3488 old seeds
+ok     width by noise scale 0.686 um / scale^2   Counter({(1, 0.686): 2592, (2, 0.1715): 1024})
+ok     scale 2 only in test rows
+ok     law and friction time of every row as the plan's set   Counter({('MC2-M-85', 'M', 0.85): 686, ('A85-G-85', 'G', 0.85): 622, ('M220-M-85', 'M', 0.85): 430, ('A40-G-40', 'G', 0.4): 346, ('M220-G-85', 'G', 0.85): 346, ('MC2-G-40', 'G', 0.4): 346, ('MC2-G-85', 'G', 0.85): 346, ('P6D-G', 'G', 0.85): 146, ('P6D-M', 'M', 0.85): 146, ('P6N-G', 'G', 0.85): 146, ('P6N-M', 'M', 0.85): 146})
+ok     kappa 0.45, but 1 in kappa1 and bridge3 and 0 in bridge0 and bridge1   Counter({0.45: 3564, 1.0: 134, 0.0: 8})
+       (kappa has no effect in the quarter cells of B1: g_c is 0 there)
+ok     smoothing 15 nm, 0 only in the rows with round 1's noise   Counter({(False, 15.0): 3360, (True, 0.0): 256})
+ok     edge of K 10 nm, sharp only in bridge0
+ok     number of cells: 480, 558, 518 (arms), 240 (quarter cell), 1036 in T9   Counter({558: 1378, 518: 822, 480: 776, 240: 584, 1036: 146})
+       cell size: M220 1.4892 nm, MC2 1.4875 nm, A85 1.4865 nm, quarter 1.4892 nm
+ok     rows/bridge_M220-M-85_01.json: read ends, slot, 17 slots; 8 rows, finished 2026-12-24 05:33:35
+ok     rows/bridge_MC2-M-85_01.json: read ends, slot, 17 slots; 8 rows, finished 2026-12-24 05:34:01
+ok     rows/fine_A85-G-85_01.json: read ends, slot, 17 slots; 146 rows, finished 2026-12-24 05:33:12
+ok     rows/kappa1_A85-G-85_01.json: read ends, slot, 17 slots; 130 rows, finished 2026-12-24 05:22:33
+ok     rows/r1noise_M220-M-85_01.json: read ends, slot, 17 slots; 130 rows, finished 2026-12-24 05:34:55
+ok     rows/r1noise_MC2-M-85_01.json: read ends, slot, 17 slots; 130 rows, finished 2026-12-24 05:35:55
+ok     rows/test_A40-G-40_01.json: read ends, slot, 17 slots; 256 rows, finished 2026-12-24 05:05:27
+ok     rows/test_A85-G-85_01.json: read ends, slot, 17 slots; 256 rows, finished 2026-12-24 05:02:28
+ok     rows/test_M220-G-85_01.json: read ends, slot, 17 slots; 256 rows, finished 2026-12-24 05:21:01
+ok     rows/test_M220-M-85_01.json: read ends, slot, 17 slots; 256 rows, finished 2026-12-24 04:53:01
+ok     rows/test_MC2-G-40_01.json: read ends, slot, 17 slots; 256 rows, finished 2026-12-24 05:18:13
+ok     rows/test_MC2-G-85_01.json: read ends, slot, 17 slots; 256 rows, finished 2026-12-24 04:59:29
+ok     rows/test_MC2-M-85_01.json: read ends, slot, 17 slots; 272 rows, finished 2026-12-24 05:08:11
+ok     rows/test_MC2-M-85_02.json: read ends, slot, 17 slots; 240 rows, finished 2026-12-24 05:13:52
+ok     rows/tune_A40-G-40_01.json: read ends, slot, 17 slots; 90 rows, finished 2026-12-24 04:56:20
+ok     rows/tune_A85-G-85_01.json: read ends, slot, 17 slots; 90 rows, finished 2026-12-24 04:55:12
+ok     rows/tune_M220-G-85_01.json: read ends, slot, 17 slots; 90 rows, finished 2026-12-24 04:50:42
+ok     rows/tune_M220-M-85_01.json: read ends, slot, 17 slots; 36 rows, finished 2026-12-24 04:49:05
+ok     rows/tune_MC2-G-40_01.json: read ends, slot, 17 slots; 90 rows, finished 2026-12-24 05:15:05
+ok     rows/tune_MC2-G-85_01.json: read ends, slot, 17 slots; 90 rows, finished 2026-12-24 04:48:36
+ok     rows/tune_MC2-M-85_01.json: read ends, slot, 17 slots; 36 rows, finished 2026-12-24 04:49:39
+ok     b_rows/test_P6D-G_01.json: read ends, slot, 17 slots; 128 rows, finished 2026-12-24 06:30:20
+ok     b_rows/test_P6D-M_01.json: read ends, slot, 17 slots; 128 rows, finished 2026-12-24 06:29:05
+ok     b_rows/test_P6N-G_01.json: read ends, slot, 17 slots; 128 rows, finished 2026-12-24 06:28:16
+ok     b_rows/test_P6N-M_01.json: read ends, slot, 17 slots; 128 rows, finished 2026-12-24 06:27:04
+ok     b_rows/tune_P6D-G_01.json: read ends, slot, 17 slots; 18 rows, finished 2026-12-24 06:26:15
+ok     b_rows/tune_P6D-M_01.json: read ends, slot, 17 slots; 18 rows, finished 2026-12-24 06:25:46
+ok     b_rows/tune_P6N-G_01.json: read ends, slot, 17 slots; 18 rows, finished 2026-12-24 06:25:29
+ok     b_rows/tune_P6N-M_01.json: read ends, slot, 17 slots; 18 rows, finished 2026-12-24 06:25:01
+ok     every row file has the hash that the first recount saw; those in the driver's hashes.json have that hash too   29 files, 21 of them in hashes.json
+ok     the hashes of the 8 files of B1 stand in ROWS_B.md
+
+sets as defined in the files are the plan's and the design file's (law, tau, friction time, lengths, g_c, l_c, levels of both bits, clock electrodes, form, clocks, stack, drift, series contact): no 'definition' line above says FAILED
+ok     31 runs: time step short enough, last read end inside the run, half a carrier period = m steps   Counter({(1751, 0.0011544): 30, (3502, 0.0005772): 1})
+
+order in time (finished):
+ok     M220-M-85: tuning rows 04:49:05, choice frozen 04:50:43, first test file 04:53:01
+ok     MC2-M-85: tuning rows 04:49:39, choice frozen 04:50:43, first test file 05:08:11
+ok     M220-G-85: tuning rows 04:50:42, choice frozen 05:18:15, first test file 05:21:01
+ok     MC2-G-85: tuning rows 04:48:36, choice frozen 04:56:21, first test file 04:59:29
+ok     A85-G-85: tuning rows 04:55:12, choice frozen 04:59:30, first test file 05:02:28
+ok     A40-G-40: tuning rows 04:56:20, choice frozen 05:02:29, first test file 05:05:27
+ok     MC2-G-40: tuning rows 05:15:05, choice frozen 05:15:06, first test file 05:18:13
+ok     P6N-M: tuning rows 06:25:01, choice frozen 06:26:15, first test file 06:27:04
+ok     P6N-G: tuning rows 06:25:29, choice frozen 06:26:15, first test file 06:28:16
+ok     P6D-M: tuning rows 06:25:46, choice frozen 06:26:15, first test file 06:29:05
+ok     P6D-G: tuning rows 06:26:15, choice frozen 06:26:15, first test file 06:30:20
+
+ok     M220-M-85: frozen clocks {'own choice': (0.14, 42.864), 'nominal': (0.14, 42.864)} and read ends = mine; test rows ran at [0.14]
+ok     MC2-M-85: frozen clocks {'own choice': (0.15, 38.864), 'nominal': (0.13, 42.864)} and read ends = mine; test rows ran at [0.13, 0.15]
+ok     M220-G-85: frozen clocks {'own choice': (0.14, 42.864), 'nominal': (0.14, 42.864)} and read ends = mine; test rows ran at [0.14]
+ok     MC2-G-85: frozen clocks {'own choice': (0.19, 42.864), 'nominal': (0.19, 42.864)} and read ends = mine; test rows ran at [0.19]
+ok     A85-G-85: frozen clocks {'own choice': (0.185, 38.864), 'nominal': (0.185, 38.864)} and read ends = mine; test rows ran at [0.185]
+ok     A40-G-40: frozen clocks {'own choice': (0.255, 38.864), 'nominal': (0.255, 38.864)} and read ends = mine; test rows ran at [0.255]
+ok     MC2-G-40: frozen clocks {'own choice': (0.27, 42.864), 'nominal': (0.27, 42.864)} and read ends = mine; test rows ran at [0.27]
+ok     P6N-M: frozen clocks {'own choice': (0.12, 42.864), 'nominal': (0.12, 42.864)} and read ends = mine; test rows ran at [0.12]
+ok     P6N-G: frozen clocks {'own choice': (0.12, 38.864), 'nominal': (0.12, 38.864)} and read ends = mine; test rows ran at [0.12]
+ok     P6D-M: frozen clocks {'own choice': (0.06, 46.864), 'nominal': (0.06, 46.864)} and read ends = mine; test rows ran at [0.06]
+ok     P6D-G: frozen clocks {'own choice': (0.06, 38.864), 'nominal': (0.06, 38.864)} and read ends = mine; test rows ran at [0.06]
+ok     axes, thresholds and margins in the frozen files = the recount's   largest difference 9.7e-11
+ok     the stored output Z is the odd part (right - left)/2 of the two ends, or the right end of the quarter cell   largest difference 7.1e-13
+ok     largest speed and lowest density of a row = extremes of its slots (last slot's rest included)   largest difference 5.0e-07
+ok     lost and lost_at agree
+
+lost rows: 20 {('M220-G-85', 'tune', 1, 0.22): 2, ('M220-G-85', 'tune', 0, 0.26): 2, ('M220-G-85', 'tune', 1, 0.26): 16}
+   M220-G-85 0.220 scale 1 pair 3 arm A: at 21.57 = 21.57 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0349 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.220 scale 1 pair 7 arm B: at 729.05 = 26.08 of slot 12 (bit 0); largest speed 0.4289, lowest density 0.0484 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 0 pair 0 arm A: at 7.46 = 7.46 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0453 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 0 pair 0 arm B: at 7.46 = 7.46 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0453 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 0 arm A: at 7.35 = 7.35 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0145 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 0 arm B: at 7.20 = 7.20 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0490 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 1 arm A: at 7.20 = 7.20 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0088 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 1 arm B: at 7.09 = 7.09 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0563 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 2 arm A: at 9.09 = 9.09 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0981 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 2 arm B: at 7.31 = 7.31 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0160 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 3 arm A: at 9.38 = 9.38 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0822 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 3 arm B: at 7.39 = 7.39 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0255 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 4 arm A: at 9.35 = 9.35 of slot 0 (bit 0); largest speed 0.4283, lowest density 0.1501 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 4 arm B: at 7.46 = 7.46 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0441 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 5 arm A: at 9.05 = 9.05 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0321 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 5 arm B: at 7.17 = 7.17 of slot 0 (bit 0); largest speed 0.4289, lowest density 0.0782 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 6 arm A: at 7.31 = 7.31 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0188 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 6 arm B: at 11.12 = 11.12 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0120 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 7 arm A: at 9.31 = 9.31 of slot 0 (bit 0); largest speed 0.4288, lowest density 0.1181 up to then; finite phasors that end after the loss: 0
+   M220-G-85 0.260 scale 1 pair 7 arm B: at 7.39 = 7.39 of slot 0 (bit 0); largest speed 0.4290, lowest density 0.0106 up to then; finite phasors that end after the loss: 0
+
+71 tests, 0 failed   2026-12-24 09:06:35

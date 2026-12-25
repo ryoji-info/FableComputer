@@ -1,0 +1,15 @@
+﻿noise_rest.py 2026-12-24 10:07:41  theta (1 um) 8.320734e-06
+quarter cell, level 0, R = 0, W = 1 um, not smoothed  rms per quadrature 0.008240 (plan, not smoothed: 0.008232)
+quarter cell, level 0, R = 0, W = 1 um, smoothed      rms per quadrature 0.008005 (plan, not smoothed: 0.008232)
+   the same on twice the cells, smoothed: 0.008004
+M220  85 ps/100, bit0 levels {'Si': -0.2, 'SoL': 0.0, 'SoR': 0.0}: rms per quadrature 0.005398 for W = 1 um, 0.006518 for 0.686 um; <ZZ>/<|Z|^2> = +0.020 -0.002i
+M220  85 ps/100, bit1 levels {'Si': 0.4, 'SoL': 0.0, 'SoR': 0.0}: rms per quadrature 0.005389 for W = 1 um, 0.006506 for 0.686 um; <ZZ>/<|Z|^2> = -0.038 +0.003i
+MC2   85 ps/100, bit0 levels {'Si': -0.3, 'SoL': 0.5, 'SoR': 0.5}: rms per quadrature 0.004943 for W = 1 um, 0.005968 for 0.686 um; <ZZ>/<|Z|^2> = +0.136 -0.010i
+MC2   85 ps/100, bit1 levels {'Si': 0.5, 'SoL': 0.05, 'SoR': 0.05}: rms per quadrature 0.005133 for W = 1 um, 0.006197 for 0.686 um; <ZZ>/<|Z|^2> = +0.040 -0.003i
+MC2   40 ps/100, bit0 levels {'Si': -0.3, 'SoL': 0.5, 'SoR': 0.5}: rms per quadrature 0.004844 for W = 1 um, 0.005848 for 0.686 um; <ZZ>/<|Z|^2> = +0.143 -0.011i
+MC2   40 ps/100, bit1 levels {'Si': 0.5, 'SoL': 0.05, 'SoR': 0.05}: rms per quadrature 0.005020 for W = 1 um, 0.006061 for 0.686 um; <ZZ>/<|Z|^2> = +0.066 -0.006i
+A85   85 ps/100, bit0 levels {'Si': -0.2, 'SoL': 1.0, 'SoR': 1.0}: rms per quadrature 0.005368 for W = 1 um, 0.006481 for 0.686 um; <ZZ>/<|Z|^2> = +0.105 -0.007i
+A85   85 ps/100, bit1 levels {'Si': 1.0, 'SoL': 0.2, 'SoR': 0.2}: rms per quadrature 0.004937 for W = 1 um, 0.005961 for 0.686 um; <ZZ>/<|Z|^2> = -0.035 +0.003i
+A85   40 ps/100, bit0 levels {'Si': -0.2, 'SoL': 1.0, 'SoR': 1.0}: rms per quadrature 0.005252 for W = 1 um, 0.006341 for 0.686 um; <ZZ>/<|Z|^2> = +0.124 -0.008i
+A85   40 ps/100, bit1 levels {'Si': 1.0, 'SoL': 0.2, 'SoR': 0.2}: rms per quadrature 0.004994 for W = 1 um, 0.006030 for 0.686 um; <ZZ>/<|Z|^2> = +0.011 -0.001i
+done 10:08:51

@@ -1,0 +1,11 @@
+﻿elements (4, 3, 4) degree 4, steps per period 1312, 22 s
+  closed (2, 2, 2) p 0.00 rate -0.8574 turn 5.0 (next [(-0.857, -5), (-1.36, 74)]) speed 0.0000 lowest density 1.000 drift 1.5e-01 residual 2e-10
+  closed (2, 2, 2) p 0.10 rate -0.7755 turn 0.0 (next [(-3.42, 0), (-4.411, 180)]) speed 0.2582 lowest density 0.435 drift 5.9e-15 residual 4e-18
+  closed (2, 2, 2) p 0.16 rate -0.7909 turn 0.0 (next [(-4.387, 46), (-4.387, -46)]) speed 0.3675 lowest density 0.160 drift 3.7e-15 residual 1e-19
+  closed (2, 2, 2) p 0.22 rate nan turn nan (next []) speed nan lowest density 1.000 drift nan residual nan DEAD at 7.4
+  closed (2, 2, 2) p 0.30 rate nan turn nan (next []) speed nan lowest density 1.000 drift nan residual nan DEAD at 15.5
+  closed (5, 5, 5) p 0.00 rate -0.7631 turn 2.4 (next [(-0.763, -2), (-1.117, 48)]) speed 0.0000 lowest density 1.000 drift 9.3e-02 residual 3e-06
+  closed (5, 5, 5) p 0.10 rate -0.7106 turn 0.0 (next [(-3.014, 0), (-3.875, 180)]) speed 0.3464 lowest density 0.363 drift 4.2e-15 residual 2e-17
+  closed (5, 5, 5) p 0.16 rate nan turn nan (next []) speed nan lowest density 1.000 drift nan residual nan DEAD at 9.5
+  closed (5, 5, 5) p 0.22 rate nan turn nan (next []) speed nan lowest density 1.000 drift nan residual nan DEAD at 11.5
+  closed (5, 5, 5) p 0.30 rate nan turn nan (next []) speed nan lowest density 1.000 drift nan residual nan DEAD at 7.5

@@ -1,0 +1,9 @@
+﻿46 stored rows; contacts [0, 57.2, 150], variants ['density', 'pressure'], clocks [0.06, 0.1, 0.14, 0.2, 0.26, 0.32, 0.4]
+cpu: 46 rows compared (0 stored rows had failed, the same ones fail here), 230 s
+largest distance of a phasor 7.85e-16 (largest phasor 0.983), of the largest fluid speed 1.44e-15
+R = 0     density  wave for unequal bits at 42.864, stored / new: 0.060: 0.17470 / 0.17470, 0.100: 0.25565 / 0.25565, 0.140: 0.29342 / 0.29342, 0.200: 0.30730 / 0.30730, 0.260: 0.30976 / 0.30976, 0.320: 0.31411 / 0.31411, 0.400: 0.32174 / 0.32174
+R = 0     pressure wave for unequal bits at 42.864, stored / new: 0.140: 0.28760 / 0.28760
+R = 57.2  density  wave for unequal bits at 42.864, stored / new: 0.060: 0.01619 / 0.01619, 0.100: 0.02697 / 0.02697, 0.140: 0.03771 / 0.03771, 0.200: 0.05350 / 0.05350, 0.260: 0.06850 / 0.06850, 0.320: 0.08212 / 0.08212, 0.400: 0.09555 / 0.09555
+R = 57.2  pressure wave for unequal bits at 42.864, stored / new: 0.140: 0.03818 / 0.03818
+R = 150   density  wave for unequal bits at 42.864, stored / new: 0.060: 0.00640 / 0.00640, 0.100: 0.01066 / 0.01066, 0.140: 0.01490 / 0.01490, 0.200: 0.02120 / 0.02120, 0.260: 0.02739 / 0.02739, 0.320: 0.03343 / 0.03343, 0.400: 0.04116 / 0.04116
+test 1 (cpu): passed

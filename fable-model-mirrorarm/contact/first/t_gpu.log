@@ -1,0 +1,7 @@
+﻿processor, 6 rows, 3 slots: 167 s; sizes at 42.864: [0.5168 0.6778 0.1015 0.3827 0.2308 0.0646]; speeds [0.3866 0.4119 0.1013 0.1988 0.09   0.0797]; dead [False False False False False False]
+with_gpu: first_tgpu waits for the graphics processor, held by second_t2
+with_gpu: first_tgpu waits for the graphics processor, held by second_t2
+with_gpu: first_tgpu waits for the graphics processor, held by second_t1_held
+with_gpu: first_tgpu waits for the graphics processor, held by first_b2
+with_gpu: first_tgpu waits for the graphics processor, held by second_rest_t6
+with_gpu: first_tgpu waits for the graphics processor, held by second_rest_t6

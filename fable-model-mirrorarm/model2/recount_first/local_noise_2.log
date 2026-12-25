@@ -1,0 +1,11 @@
+﻿arm A40, law G, 0.40 ps, bit 0, 32 rows; formula at rest: h_s 0.8 0.01863, gap 0.01747, outer S 0.02038
+== clock off  (63 s, 29 s) 11:35:37
+   inner S (|x| < 190 nm)       rms of the density: own 0.01828, first code 0.01806, formula at rest 0.01863 | own/formula 0.982, first/formula 0.970, first/own 0.988
+   gap (|x| 262 to 278 nm)      rms of the density: own 0.01642, first code 0.01621, formula at rest 0.01747 | own/formula 0.940, first/formula 0.928, first/own 0.987
+   outer S (|x| 330 to 370 nm)  rms of the density: own 0.01994, first code 0.01941, formula at rest 0.02038 | own/formula 0.979, first/formula 0.952, first/own 0.973
+   lowest density of a row, median: own 0.7293, first code 0.7275
+== clock 0.255 on, 8 periods of the full window  (56 s, 27 s) 11:37:00
+   inner S (|x| < 190 nm)       rms of the density: own 0.01860, first code 0.01812, formula at rest 0.01863 | own/formula 0.998, first/formula 0.973, first/own 0.974
+   gap (|x| 262 to 278 nm)      rms of the density: own 0.01617, first code 0.01588, formula at rest 0.01747 | own/formula 0.925, first/formula 0.909, first/own 0.982
+   outer S (|x| 330 to 370 nm)  rms of the density: own 0.01944, first code 0.01877, formula at rest 0.02038 | own/formula 0.954, first/formula 0.921, first/own 0.965
+   lowest density of a row, median: own 0.4625, first code 0.4660

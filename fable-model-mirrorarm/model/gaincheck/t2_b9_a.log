@@ -1,0 +1,19 @@
+﻿steps per period 892 elements (4, 3, 4) degree 4
+python.exe : model\gaincheck\tdg.py:231: RuntimeWarning: invalid value encountered in 
+sqrt
+At line:1 char:678
++ ... gaincheck'; & "python" -B ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  s = self.sd * (np.maximum(np.abs(uL), np.abs(uR)) + np.sqrt(np.maximum(KL, KR) * hm + self.nup[0]))
+control bit 0  density   wave 0.5153 (third program 0.515)  speed 0.3950 (0.386)
+control bit 1  density   wave 0.5596 (third program 0.561)  speed 0.3222 (0.304)
+final bit 0    density   wave 0.0000 (third program 0.423)  speed 0.5515 (0.356)  DEAD
+final bit 1    density   wave 0.3503 (third program 0.352)  speed 0.2511 (0.252)
+control bit 0  pressure  wave 0.5064 (third program 0.506)  speed 0.3598 (0.360)
+control bit 1  pressure  wave 0.5505 (third program 0.551)  speed 0.3132 (0.296)
+final bit 0    pressure  wave 0.0000 (third program 0.423)  speed nan (0.351)  DEAD
+final bit 1    pressure  wave 0.3435 (third program 0.345)  speed 0.2463 (0.247)
+44 s

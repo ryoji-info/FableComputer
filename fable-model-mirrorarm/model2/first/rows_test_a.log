@@ -1,0 +1,7 @@
+﻿with_gpu: first_test_a leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+test_M220-M-85_c0.140.json: 256 rows on 198 cells, 17.0 s on the card, rows lost 0, 04:28:29
+test_MC2-M-85_c0.130.json: 256 rows on 230 cells, 19.2 s on the card, rows lost 0, 04:28:50
+test_MC2-M-85_c0.150.json: 256 rows on 230 cells, 19.2 s on the card, rows lost 0, 04:29:11
+test_MC2-G-85_c0.190.json: 256 rows on 230 cells, 34.8 s on the card, rows lost 0, 04:29:49
+test_M220-G-85_c0.140.json: 256 rows on 198 cells, 31.1 s on the card, rows lost 0, 04:30:24
+with_gpu: first_test_a held the graphics processor for 138 s, exit code 0

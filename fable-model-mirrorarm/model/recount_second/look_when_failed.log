@@ -1,0 +1,21 @@
+﻿failed rows 321   slot length 58.581193853837874   clock window: 0 to 46.8649550830703 of each slot, edges 4.0
+M220     93 failed; clock on in  93; phase in the slot 6.44 to 44.51; bit 0 / 1: 79 / 14; warm-up slot 6
+M50      11 failed; clock on in  11; phase in the slot 8.92 to 33.27; bit 0 / 1: 0 / 11; warm-up slot 0
+QB150     1 failed; clock on in   1; phase in the slot 11.69 to 11.69; bit 0 / 1: 1 / 0; warm-up slot 0
+QV150     2 failed; clock on in   2; phase in the slot 40.42 to 40.83; bit 0 / 1: 2 / 0; warm-up slot 0
+QB0      44 failed; clock on in  44; phase in the slot 7.55 to 45.14; bit 0 / 1: 12 / 32; warm-up slot 1
+MC2      22 failed; clock on in  22; phase in the slot 8.36 to 43.68; bit 0 / 1: 22 / 0; warm-up slot 6
+QB0p     20 failed; clock on in  20; phase in the slot 11.76 to 40.71; bit 0 / 1: 9 / 11; warm-up slot 1
+MC1     128 failed; clock on in 128; phase in the slot 1.07 to 12.38; bit 0 / 1: 128 / 0; warm-up slot 128
+M0: length 714.8040000000001 nm;  source of its stretches:
+def mirror(ncell=480, st=MAIN):
+    """two cells of the stretches st (source side first) joined at x = 0"""
+    b0, b1, L = st[0], st[0] + st[1], sum(st)
+    return Geo("mirror", list(zip(st[::-1] + st, ("S", "gap", "S", "S", "gap", "S"))), -L,
+               dict(TL=("top", None, 0.0), TR=("top", 0.0, None), Si=("S", -b0, b0), SoL=("S", None, -b1), SoR=("S", b1, None)), ncell, "two main cells")
+
+def quarter(ncell=240, st=MAIN):
+    b0, b1 = st[0], st[0] + st[1]
+    return Geo("quarter", list(zip(st, ("S", "gap", "S"))), 0.0, dict(T=("top", None, None), Ss=("S", None, b0), Sd=("S", b1, None)), ncell, "main cell")
+
+MAIN (136.056, 85.29, 136.056)

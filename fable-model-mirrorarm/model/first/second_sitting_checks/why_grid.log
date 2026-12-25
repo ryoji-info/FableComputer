@@ -1,0 +1,40 @@
+﻿QB0 0.120 base read end 38.864 axes S -22.1 C 338.0 O 338.0 deg
+     A bit 0: mean shift +0.00359+0.00333i (+-0.00097), scatter re 0.01165 im 0.01017
+     A bit 1: mean shift -0.00111+0.00269i (+-0.00102), scatter re 0.01132 im 0.01184
+     B bit 0: mean shift +0.00321+0.00446i (+-0.00098), scatter re 0.01196 im 0.01017
+     B bit 1: mean shift -0.00212+0.00327i (+-0.00101), scatter re 0.01143 im 0.01135
+QB0 0.120 fine read end 38.864 axes S -22.1 C 338.0 O 338.0 deg
+     A bit 0: mean shift +0.01472+0.01275i (+-0.00097), scatter re 0.01207 im 0.00972
+     A bit 1: mean shift -0.00414+0.01263i (+-0.00115), scatter re 0.01326 im 0.01280
+     B bit 0: mean shift +0.01454+0.01260i (+-0.00103), scatter re 0.01292 im 0.01019
+     B bit 1: mean shift -0.00450+0.01382i (+-0.00120), scatter re 0.01316 im 0.01404
+QB150 0.400 base read end 38.864 axes S 11.0 C 11.0 O 11.0 deg
+     A bit 0: mean shift -0.00005+0.00108i (+-0.00063), scatter re 0.00736 im 0.00689
+     A bit 1: mean shift -0.00019+0.00044i (+-0.00062), scatter re 0.00705 im 0.00687
+     B bit 0: mean shift +0.00050+0.00135i (+-0.00063), scatter re 0.00715 im 0.00700
+     B bit 1: mean shift -0.00069+0.00067i (+-0.00062), scatter re 0.00687 im 0.00722
+QB150 0.400 fine read end 38.864 axes S 11.0 C 11.0 O 11.0 deg
+     A bit 0: mean shift -0.00054+0.00372i (+-0.00066), scatter re 0.00738 im 0.00752
+     A bit 1: mean shift -0.00106+0.00128i (+-0.00065), scatter re 0.00716 im 0.00752
+     B bit 0: mean shift +0.00006+0.00405i (+-0.00066), scatter re 0.00763 im 0.00738
+     B bit 1: mean shift -0.00117+0.00122i (+-0.00062), scatter re 0.00697 im 0.00699
+M50 0.100 base read end 46.864 axes S -169.0 C 351.5 O 353.0 deg
+     A bit 0: mean shift -0.00040+0.00191i (+-0.00059), scatter re 0.00764 im 0.00554
+     A bit 1: mean shift -0.00128+0.00131i (+-0.00058), scatter re 0.00712 im 0.00606
+     B bit 0: mean shift -0.00023+0.00217i (+-0.00061), scatter re 0.00790 im 0.00577
+     B bit 1: mean shift -0.00089+0.00109i (+-0.00058), scatter re 0.00709 im 0.00601
+M50 0.100 fine read end 46.864 axes S -169.0 C 351.5 O 353.0 deg
+     A bit 0: mean shift -0.00013+0.00991i (+-0.00060), scatter re 0.00768 im 0.00571
+     A bit 1: mean shift -0.00403+0.00550i (+-0.00060), scatter re 0.00731 im 0.00615
+     B bit 0: mean shift +0.00021+0.00994i (+-0.00056), scatter re 0.00704 im 0.00543
+     B bit 1: mean shift -0.00398+0.00505i (+-0.00058), scatter re 0.00697 im 0.00624
+M220 0.100 base read end 42.864 axes S -290.9 C 355.0 O 355.0 deg
+     A bit 0: mean shift -0.00064+0.00158i (+-0.00056), scatter re 0.00696 im 0.00560
+     A bit 1: mean shift -0.00110+0.00058i (+-0.00056), scatter re 0.00694 im 0.00579
+     B bit 0: mean shift -0.00037+0.00132i (+-0.00056), scatter re 0.00712 im 0.00532
+     B bit 1: mean shift -0.00150+0.00085i (+-0.00057), scatter re 0.00687 im 0.00605
+M220 0.100 fine read end 42.864 axes S -290.9 C 355.0 O 355.0 deg
+     A bit 0: mean shift -0.00133+0.01012i (+-0.00057), scatter re 0.00692 im 0.00590
+     A bit 1: mean shift -0.00425+0.00541i (+-0.00057), scatter re 0.00671 im 0.00611
+     B bit 0: mean shift -0.00097+0.01028i (+-0.00058), scatter re 0.00698 im 0.00613
+     B bit 1: mean shift -0.00463+0.00534i (+-0.00058), scatter re 0.00691 im 0.00630

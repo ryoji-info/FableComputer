@@ -1,0 +1,10 @@
+﻿theta 8.320734e-06 (reference 8.320734e-06)
+quarter level +0.00 R   0.0: 0.008232  reference 0.008232  ratio 1.000000   0 s
+quarter level +0.00 R  57.2: 0.006870  reference 0.006870  ratio 1.000000   1 s
+quarter level +0.00 R 150.0: 0.005795  reference 0.005795  ratio 1.000000   1 s
+quarter level -0.20 R   0.0: 0.008028  reference 0.008028  ratio 1.000000   2 s
+quarter level -0.20 R  57.2: 0.006791  reference 0.006791  ratio 1.000000   2 s
+quarter level -0.20 R 150.0: 0.005778  reference 0.005778  ratio 1.000000   2 s
+quarter level +0.40 R   0.0: 0.008116  reference 0.008116  ratio 1.000000   3 s
+quarter level +0.40 R  57.2: 0.006719  reference 0.006719  ratio 1.000000   3 s
+quarter level +0.40 R 150.0: 0.005677  reference 0.005677  ratio 1.000000   4 s

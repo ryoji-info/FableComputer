@@ -1,0 +1,15 @@
+﻿| rows | failed | while bit 0 was held | bit 1 | before slot 0 (bit of slot 0 is held) |
+|---|---|---|---|---|
+| test QB0, clock 0.120, scale 2 | 1 | 0 | 1 | 0 |
+| test M50, clock 0.100, scale 2 | 1 | 0 | 1 | 0 |
+| test M220, clock 0.140, scale 2 | 3 | 0 | 3 | 0 |
+| test QB0p, clock 0.120, scale 2 | 1 | 0 | 1 | 0 |
+| test MC1, clock 0.155, scale 2 | 128 | 118 | 0 | 10 |
+| test MC2, clock 0.150, scale 2 | 3 | 3 | 0 | 0 |
+| more M50, clock 0.140, scale 2 | 8 | 0 | 8 | 0 |
+| more MC1, clock 0.100, scale 2 | 111 | 97 | 0 | 14 |
+| more MC1, clock 0.120, scale 2 | 124 | 111 | 0 | 13 |
+| more MC1, clock 0.140, scale 2 | 127 | 114 | 0 | 13 |
+| more MC2, clock 0.130, scale 2 | 2 | 2 | 0 | 0 |
+| more MC2, clock 0.165, scale 2 | 4 | 2 | 2 | 0 |
+| fine MC1, clock 0.155, scale 1 | 10 | 10 | 0 | 0 |

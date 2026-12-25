@@ -1,0 +1,102 @@
+﻿Table 5, the control without drift, first code
+  C1 read end index 0 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  size bit 0                                     got 0.27903 printed 0.279 ok
+  size bit 1                                     got 0.26154 printed 0.262 ok
+  phase                                          got 37.08653 printed 37 ok
+  wave unequal                                   got 0.17271 printed 0.173 ok
+  margin SUM                                     got 0.08635 printed 0.086 ok
+  F SUM                                          got 6.77060 printed 6.8 ok
+  F CARRY                                        got 6.46586 printed 6.5 ok
+  speed                                          got 0.21526 printed 0.215 ok
+  C2 read end index 0 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  size bit 0                                     got 0.35169 printed 0.352 ok
+  size bit 1                                     got 0.34622 printed 0.346 ok
+  phase                                          got 36.52564 printed 37 ok
+  wave unequal                                   got 0.21877 printed 0.219 ok
+  margin SUM                                     got 0.10938 printed 0.109 ok
+  F SUM                                          got 9.13548 printed 9.1 ok
+  F CARRY                                        got 9.86804 printed 9.9 ok
+  speed                                          got 0.26568 printed 0.266 ok
+  C3 read end index 1 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  size bit 0                                     got 0.41399 printed 0.414 ok
+  size bit 1                                     got 0.42550 printed 0.426 ok
+  phase                                          got 35.17282 printed 35 ok
+  wave unequal                                   got 0.25389 printed 0.254 ok
+  margin SUM                                     got 0.12694 printed 0.127 ok
+  F SUM                                          got 10.94236 printed 10.9 ok
+  F CARRY                                        got 12.47988 printed 12.5 ok
+  speed                                          got 0.30495 printed 0.305 ok
+  C4 read end index 0 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  size bit 0                                     got 0.46767 printed 0.468 ok
+  size bit 1                                     got 0.49695 printed 0.497 ok
+  phase                                          got 33.30366 printed 33 ok
+  wave unequal                                   got 0.27784 printed 0.278 ok
+  margin SUM                                     got 0.13891 printed 0.139 ok
+  F SUM                                          got 13.97190 printed 14.0 ok
+  F CARRY                                        got 13.91583 printed 13.9 ok
+  speed                                          got 0.34645 printed 0.346 ok
+  C5 read end index 0 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  size bit 0                                     got 0.51449 printed 0.514 ok
+  size bit 1                                     got 0.55938 printed 0.559 ok
+  phase                                          got 31.26723 printed 31 ok
+  wave unequal                                   got 0.29260 printed 0.293 ok
+  margin SUM                                     got 0.14629 printed 0.146 ok
+  F SUM                                          got 16.72936 printed 16.7 ok
+  F CARRY                                        got 14.63171 printed 14.6 ok
+  speed                                          got 0.38508 printed 0.385 ok
+Table B8, the test rows of the control at 0.140, first code
+  noise 1 slots 320 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} (printed: none)
+  lowest right SUM                               got 0.80841 printed 0.81 ok
+  F SUM                                          got 15.33381 printed 15.33 ok
+  lowest right CARRY                             got 0.81896 printed 0.82 ok
+  F CARRY                                        got 15.68070 printed 15.68 ok
+  lowest right OR                                got 0.82710 printed 0.83 ok
+  F OR                                           got 15.68098 printed 15.68 ok
+  speed                                          got 0.38951 printed 0.390 ok
+  noise 2 slots 160 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} (printed: none)
+  lowest right SUM                               got 0.63947 printed 0.64 ok
+  F SUM                                          got 7.30648 printed 7.31 ok
+  lowest right CARRY                             got 0.66127 printed 0.66 ok
+  F CARRY                                        got 7.31532 printed 7.32 ok
+  lowest right OR                                got 0.59908 printed 0.60 ok
+  F OR                                           got 7.31545 printed 7.32 ok
+  speed                                          got 0.40394 printed 0.404 ok
+  noise 3 slots 512 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} (printed: none)
+  lowest right SUM                               got 0.39943 printed 0.40 ok
+  F SUM                                          got 5.27176 printed 5.27 ok
+  lowest right CARRY                             got 0.48609 printed 0.49 ok
+  F CARRY                                        got 5.22181 printed 5.22 ok
+  lowest right OR                                got 0.39897 printed 0.40 ok
+  F OR                                           got 5.22191 printed 5.22 ok
+  speed                                          got 0.41836 printed 0.418 ok
+  noise 4 slots 512 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} (printed: none)
+  lowest right SUM                               got 0.00935 printed 0.01 ok
+  F SUM                                          got 3.75315 printed 3.75 ok
+  lowest right CARRY                             got 0.34330 printed 0.34 ok
+  F CARRY                                        got 3.83142 printed 3.83 ok
+  lowest right OR                                got 0.14019 printed 0.14 ok
+  F OR                                           got 3.83149 printed 3.83 ok
+  speed                                          got 0.43858 printed 0.439 ok
+Section 6.4 and Table 2, the final design (grid point 9), first code: rows of round 2 and round 3
+  tuning rows 8 read end index 1 wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  SUM axis                                       got -2.62640 printed -2.63 ok
+  SUM threshold                                  got 0.19812 printed 0.1981 ok
+  SUM margin                                     got 0.19801 printed 0.1980 ok
+  CARRY axis                                     got 357.50000 printed 357.5 ok
+  OR axis (own scan)                             got 357.50000 printed 357.5 ok
+  CARRY threshold                                got 0.05228 printed 0.0523 ok
+  OR threshold                                   got -0.34392 printed -0.3439 ok
+  CARRY margin                                   got 0.19805 printed 0.1980 ok
+  OR margin                                      got 0.19793 printed 0.1979 ok
+  F SUM                                          got 11.96441 printed 11.96 ok
+  F CARRY                                        got 11.52760 printed 11.53 ok
+  F OR                                           got 11.52063 printed 11.52 ok
+  F SUM if the spread were taken of |v|          got 11.97251 printed 11.96 DIFFERS
+Table B4, B5: the final design in round 3 (gain/r3/runs/p1, p2, p3)
+   gain\r3\runs\p1\p1.json {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top', 'track': True, 'traces': {'rows': [0, 62, 21, 63], 'slots': [3, 9], 'every': 8}, 'rows': 'list 79'}
+      {('R2D1_A_nf', 0.0): 1, ('R2D1_A_n0.0038_#', 0.0038): 20, ('R2D1_B_nf', 0.0): 1, ('R2D1_B_n0.0038_#', 0.0038): 20, ('R2D1_A_n0.0076_#', 0.0076): 10, ('R2D1_B_n0.0076_#', 0.0076): 10, ('A3_A_n0.0038_#', 0.0038): 1, ('A3_B_n0.0038_#', 0.0038): 1, ('R4c-0.040_B_nf', 0.0): 1, ('R4c-0.030_B_nf', 0.0): 1, ('R4c-0.020_B_nf', 0.0): 1, ('R4c-0.010_B_nf', 0.0): 1, ('R4c+0.000_B_nf', 0.0): 1, ('R4c+0.010_B_nf', 0.0): 1, ('R4c+0.020_B_nf', 0.0): 1, ('R4c+0.030_B_nf', 0.0): 1, ('R4c+0.040_B_nf', 0.0): 1, ('R4c+0.050_B_nf', 0.0): 1, ('R4c+0.060_B_nf', 0.0): 1, ('R4c+0.070_B_nf', 0.0): 1, ('R4c+0.080_B_nf', 0.0): 1, ('R4c+0.090_B_nf', 0.0): 1, ('R4c+0.100_B_nf', 0.0): 1}
+   gain\r3\runs\p2\p2.json {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top', 'track': True, 'rows': 'list 128'}
+      {('R2D1_A_n0.0114_#', 0.0114): 32, ('R2D1_B_n0.0114_#', 0.0114): 32, ('R2D1_A_n0.0152_#', 0.0152): 32, ('R2D1_B_n0.0152_#', 0.0152): 32}
+   gain\r3\runs\p3\p3.json {'cell': 'G1', 'N': 99, 'npp': 400, 'Tset': 150.0, 'nslots': 17, 'feed': 'top', 'track': True, 'rows': 'list 130'}
+      {('R2D2_A_nf', 0.0): 1, ('R2D2_A_n0.0114_#', 0.0114): 32, ('R2D2_B_nf', 0.0): 1, ('R2D2_B_n0.0114_#', 0.0114): 32, ('R2D2_A_n0.0152_#', 0.0152): 32, ('R2D2_B_n0.0152_#', 0.0152): 32}
+values that differ from the printed ones: 1

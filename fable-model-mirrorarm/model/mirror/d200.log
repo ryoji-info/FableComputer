@@ -1,0 +1,12 @@
+﻿loss_100_30.json MC1 0.120 100 D 0.3685 (sizes 0.3160 0.4630) memory 0.0002, speed 0.2673
+loss_100_30.json MC1 0.140 100 D 0.4057 (sizes 0.3623 0.5150) memory 0.0002, speed 0.3116
+loss_100_30.json MC2 0.165 100 D 0.2811 (sizes 0.4821 0.5870) memory 0.0003, speed 0.3448
+loss_100_30.json M220 0.140 100 D 0.1326 (sizes 0.3956 0.4131) memory 0.0002, speed 0.3050
+loss_100_30.json M50 0.140 100 D 0.1115 (sizes 0.3995 0.4227) memory 0.1601, speed 0.3134
+loss_100_0.json MC1 0.120 100 D 0.3685 (sizes 0.3160 0.4630) memory 0.0002, speed 0.2673
+loss_100_0.json MC1 0.140 100 D 0.4057 (sizes 0.3623 0.5150) memory 0.0002, speed 0.3116
+loss_100_0.json MC2 0.165 100 D 0.2811 (sizes 0.4821 0.5870) memory 0.0003, speed 0.3448
+loss_100_0.json M220 0.140 100 D 0.1326 (sizes 0.3956 0.4131) memory 0.0002, speed 0.3050
+loss_100_0.json M50 0.140 100 D 0.1115 (sizes 0.3995 0.4227) memory 0.1601, speed 0.3134
+loss_200_30.json MC1 0.120 200 D 0.3572 (sizes 0.3111 0.4520) memory 0.0002, speed 0.2652
+loss_200_30.json MC2 0.165 200 D 0.2771 (sizes 0.4789 0.5822) memory 0.0003, speed 0.3386

@@ -1,0 +1,7 @@
+﻿2026-12-24 18:43:07 edge 200 0.004
+N 200 per half, filter 0.004
+   no pump, edge 5 nm                             gain 0.826 / 0.826   largest speed 0.0014, lowest density 1.305 
+   x 1.0, edge 5 nm                               gain 2.672 / 0.509   largest speed 0.3573, lowest density 0.658 
+   no pump, edge 20 nm                            gain 0.763 / 0.763   largest speed 0.0013, lowest density 1.305 
+   x 1.0, edge 20 nm                              gain 3.831 / 0.541   largest speed 0.3562, lowest density 0.668 
+   2912 steps per period, 78 s

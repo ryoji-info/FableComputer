@@ -1,0 +1,72 @@
+﻿with_gpu: first_test_234 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+---------------- test 2 on the graphics processor, 16:51:04
+read end 42.864, third slot; reference: third program, 100 cells
+| R | clock | form | source end | sizes bit 0, 1 | angle | wave for unequal bits | reference | ratio | speed (reference) |
+|---|---|---|---|---|---|---|---|---|---|
+| 57.2 | 0.140 | P | density | 0.2577, 0.2317 | 6.39 | 0.03771 | 0.03762 | 1.0022 | 0.1455 (0.1453) |
+| 57.2 | 0.140 | P | pressure | 0.2570, 0.2308 | 6.54 | 0.03818 | 0.03762 | 1.0149 | 0.1432 (0.1453) |
+| 57.2 | 0.140 | V | density | 0.2629, 0.2424 | 5.48 | 0.03168 | 0.03166 | 1.0006 | 0.1469 (0.1468) |
+| 57.2 | 0.140 | V | pressure | 0.2623, 0.2415 | 5.53 | 0.03194 | 0.03166 | 1.0089 | 0.1448 (0.1468) |
+| 57.2 | 0.320 | P | density | 0.5618, 0.5245 | 7.73 | 0.08212 | 0.08263 | 0.9938 | 0.3290 (0.3267) |
+| 57.2 | 0.320 | P | pressure | 0.5585, 0.5217 | 7.81 | 0.08223 | 0.08263 | 0.9953 | 0.3147 (0.3267) |
+| 57.2 | 0.320 | V | density | 0.5758, 0.5467 | 6.54 | 0.07031 | 0.07103 | 0.9899 | 0.3277 (0.3256) |
+| 57.2 | 0.320 | V | pressure | 0.5727, 0.5437 | 6.54 | 0.06991 | 0.07103 | 0.9842 | 0.3151 (0.3256) |
+| 57.2 | 0.400 | P | density | 0.6778, 0.6490 | 7.87 | 0.09555 | 0.09532 | 1.0024 | 0.4119 (0.4075) |
+| 57.2 | 0.400 | P | pressure | 0.6736, 0.6452 | 7.93 | 0.09542 | 0.09532 | 1.0010 | 0.3843 (0.4075) |
+| 57.2 | 0.400 | V | density | 0.6963, 0.6742 | 6.50 | 0.08074 | 0.08091 | 0.9979 | 0.4078 (0.4036) |
+| 57.2 | 0.400 | V | pressure | 0.6923, 0.6703 | 6.49 | 0.08017 | 0.08091 | 0.9909 | 0.3839 (0.4036) |
+| 100 | 0.140 | P | density | 0.2074, 0.1886 | 2.52 | 0.02072 | 0.02063 | 1.0042 | 0.0945 (0.0944) |
+| 100 | 0.140 | P | pressure | 0.2073, 0.1883 | 2.60 | 0.02101 | 0.02063 | 1.0184 | 0.0937 (0.0944) |
+| 100 | 0.140 | V | density | 0.2107, 0.1984 | 1.41 | 0.01334 | 0.01328 | 1.0048 | 0.0953 (0.0952) |
+| 100 | 0.140 | V | pressure | 0.2106, 0.1981 | 1.43 | 0.01353 | 0.01328 | 1.0193 | 0.0946 (0.0952) |
+| 100 | 0.320 | P | density | 0.4695, 0.4306 | 3.09 | 0.04583 | 0.04583 | 0.9999 | 0.2193 (0.2184) |
+| 100 | 0.320 | P | pressure | 0.4684, 0.4295 | 3.18 | 0.04618 | 0.04583 | 1.0075 | 0.2145 (0.2184) |
+| 100 | 0.320 | V | density | 0.4784, 0.4529 | 1.85 | 0.02963 | 0.02968 | 0.9985 | 0.2178 (0.2171) |
+| 100 | 0.320 | V | pressure | 0.4774, 0.4517 | 1.88 | 0.02980 | 0.02968 | 1.0042 | 0.2138 (0.2171) |
+| 100 | 0.400 | P | density | 0.5820, 0.5376 | 3.43 | 0.05562 | 0.05578 | 0.9972 | 0.2758 (0.2745) |
+| 100 | 0.400 | P | pressure | 0.5802, 0.5361 | 3.52 | 0.05582 | 0.05578 | 1.0009 | 0.2675 (0.2745) |
+| 100 | 0.400 | V | density | 0.5940, 0.5652 | 2.11 | 0.03583 | 0.03607 | 0.9935 | 0.2721 (0.2709) |
+| 100 | 0.400 | V | pressure | 0.5923, 0.5635 | 2.12 | 0.03582 | 0.03607 | 0.9932 | 0.2652 (0.2709) |
+| 150 | 0.140 | P | density | 0.1838, 0.1693 | 1.06 | 0.01490 | 0.01484 | 1.0037 | 0.0670 (0.0669) |
+| 150 | 0.140 | P | pressure | 0.1838, 0.1692 | 1.11 | 0.01508 | 0.01484 | 1.0158 | 0.0667 (0.0669) |
+| 150 | 0.140 | V | density | 0.1863, 0.1788 | -0.08 | 0.00747 | 0.00742 | 1.0068 | 0.0676 (0.0674) |
+| 150 | 0.140 | V | pressure | 0.1863, 0.1787 | -0.08 | 0.00759 | 0.00742 | 1.0228 | 0.0673 (0.0674) |
+| 150 | 0.320 | P | density | 0.4193, 0.3871 | 1.26 | 0.03343 | 0.03337 | 1.0019 | 0.1555 (0.1550) |
+| 150 | 0.320 | P | pressure | 0.4190, 0.3866 | 1.33 | 0.03369 | 0.03337 | 1.0097 | 0.1536 (0.1550) |
+| 150 | 0.320 | V | density | 0.4257, 0.4092 | 0.08 | 0.01660 | 0.01651 | 1.0050 | 0.1542 (0.1538) |
+| 150 | 0.320 | V | pressure | 0.4254, 0.4086 | 0.09 | 0.01675 | 0.01651 | 1.0141 | 0.1527 (0.1538) |
+| 150 | 0.400 | P | density | 0.5232, 0.4839 | 1.41 | 0.04116 | 0.04113 | 1.0008 | 0.1959 (0.1951) |
+| 150 | 0.400 | P | pressure | 0.5225, 0.4832 | 1.48 | 0.04138 | 0.04113 | 1.0061 | 0.1925 (0.1951) |
+| 150 | 0.400 | V | density | 0.5318, 0.5117 | 0.18 | 0.02023 | 0.02016 | 1.0032 | 0.1929 (0.1923) |
+| 150 | 0.400 | V | pressure | 0.5312, 0.5109 | 0.20 | 0.02034 | 0.02016 | 1.0086 | 0.1903 (0.1923) |
+test 2 (card): passed
+2 s
+---------------- test 3 on the graphics processor, 16:51:06
+form P, level -0.20: per unit clock, quarter 5.10768 at -111.087 deg, mirror 5.07428 at -112.266 deg; ratio of the sizes 0.99346, distance 0.02153 of the size; even part of the two ends 7.2e-05
+form P, level +0.40: per unit clock, quarter 4.39112 at -75.255 deg, mirror 4.35466 at -76.497 deg; ratio of the sizes 0.99170, distance 0.02313 of the size; even part of the two ends 5.9e-05
+form P, level +0.00: per unit clock, quarter 5.58835 at -97.050 deg, mirror 5.54197 at -98.213 deg; ratio of the sizes 0.99170, distance 0.02186 of the size; even part of the two ends 9.8e-05
+form V, level -0.20: per unit clock, quarter 5.22159 at -111.198 deg, mirror 5.18957 at -112.300 deg; ratio of the sizes 0.99387, distance 0.02014 of the size; even part of the two ends 7.4e-05
+form V, level +0.40: per unit clock, quarter 4.57344 at -75.234 deg, mirror 4.53415 at -76.510 deg; ratio of the sizes 0.99141, distance 0.02377 of the size; even part of the two ends 6.3e-05
+form V, level +0.00: per unit clock, quarter 5.75951 at -97.101 deg, mirror 5.71282 at -98.234 deg; ratio of the sizes 0.99189, distance 0.02131 of the size; even part of the two ends 1.0e-04
+wave for unequal bits per unit clock, form P: quarter 3.00054, mirror 2.97551, ratio 0.9917
+the two ways to close an end (flux / ghost): largest distance 9.5e-04 per unit clock
+test 3 (card): FAILED
+3 s
+---------------- test 4 on the graphics processor, 16:51:09
+end nodes by flux; clock 0.180, form V, bits [0, 1, 0, 1, 1, 0], 6 slots
+   none, noise 0   charge 1.145263157, largest change 2.665e-15; largest charge that came in through the contact (sum over the steps) 0.000e+00; largest difference of the two 2.7e-15
+   none, noise 1   charge 1.145263157, largest change 1.554e-15; largest charge that came in through the contact (sum over the steps) 0.000e+00; largest difference of the two 1.6e-15
+   c50, noise 0    charge 1.145263157, largest change 3.150e-01; largest charge that came in through the contact (sum over the steps) 3.150e-01; largest difference of the two 4.6e-15
+   c50, noise 1    charge 1.145263157, largest change 3.164e-01; largest charge that came in through the contact (sum over the steps) 3.164e-01; largest difference of the two 4.1e-15
+   c220, noise 0   charge 1.145263157, largest change 3.092e-01; largest charge that came in through the contact (sum over the steps) 3.092e-01; largest difference of the two 1.4e-14
+   c220, noise 1   charge 1.145263157, largest change 3.108e-01; largest charge that came in through the contact (sum over the steps) 3.108e-01; largest difference of the two 1.3e-14
+end nodes by ghost; clock 0.180, form V, bits [0, 1, 0, 1, 1, 0], 6 slots
+   none, noise 0   charge 1.145263157, largest change 9.033e-03; largest charge that came in through the contact (sum over the steps) 0.000e+00; largest difference of the two 9.0e-03
+   none, noise 1   charge 1.145263157, largest change 5.683e-02; largest charge that came in through the contact (sum over the steps) 0.000e+00; largest difference of the two 5.7e-02
+   c50, noise 0    charge 1.145263157, largest change 3.145e-01; largest charge that came in through the contact (sum over the steps) 3.208e-01; largest difference of the two 8.6e-03
+   c50, noise 1    charge 1.145263157, largest change 3.144e-01; largest charge that came in through the contact (sum over the steps) 3.508e-01; largest difference of the two 4.6e-02
+   c220, noise 0   charge 1.145263157, largest change 3.090e-01; largest charge that came in through the contact (sum over the steps) 3.132e-01; largest difference of the two 6.6e-03
+   c220, noise 1   charge 1.145263157, largest change 3.102e-01; largest charge that came in through the contact (sum over the steps) 3.504e-01; largest difference of the two 5.0e-02
+test 4 (card): passed
+15 s
+with_gpu: first_test_234 held the graphics processor for 23 s, exit code 0

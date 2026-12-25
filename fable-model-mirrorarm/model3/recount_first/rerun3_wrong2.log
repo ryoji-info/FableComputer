@@ -1,0 +1,25 @@
+A85S  as the plan says                                   largest difference from the stored output, slots 1 to 4: 4.6e-13  5.9e-13
+A85S  noise 1 % larger                                   largest difference from the stored output, slots 1 to 4: 1.1e-04  6.0e-05
+A85S  noise of another width (W 21 % larger, g_c kept)   largest difference from the stored output, slots 1 to 4: 9.8e-04  5.4e-04
+A85S  g_c 1 % larger                                     largest difference from the stored output, slots 1 to 4: 1.6e-04  3.2e-04
+A85S  friction time 1 % longer                           largest difference from the stored output, slots 1 to 4: 3.4e-03  2.5e-03
+A85S  clock 0.5 % larger                                 largest difference from the stored output, slots 1 to 4: 2.4e-03  2.6e-03
+A85S  exchange kappa 0.50                                largest difference from the stored output, slots 1 to 4: 1.4e-03  2.2e-03
+A85S  next seed                                          largest difference from the stored output, slots 1 to 4: 1.9e-02  1.6e-02
+A85S  level of slot 2 off by 0.01                        largest difference from the stored output, slots 1 to 4: 4.3e-03  7.2e-03
+      rows: ['HS-40_c0.375_tune_n1_g2_a', 'Q3S_85_w0.7_cor_n1_g3_A'] 19:37:23
+A85S  smoothing 14.5 nm                                  largest difference from the stored output, slots 1 to 2: 7.3e-05  8.8e-05
+A85S  strip 59 nm, slit 10 nm                            largest difference from the stored output, slots 1 to 2: 3.8e-03  4.1e-03
+A85S  strip 60 nm, slit 11 nm                            largest difference from the stored output, slots 1 to 2: 3.7e-03  3.9e-03
+A85   as the plan says                                   largest difference from the stored output, slots 1 to 4: 3.4e-13  3.6e-13  5.1e-13  5.5e-13
+A85   noise 1 % larger                                   largest difference from the stored output, slots 1 to 4: 1.6e-04  1.3e-04  1.2e-04  1.6e-04
+A85   noise of another width (W 21 % larger, g_c kept)   largest difference from the stored output, slots 1 to 4: 1.5e-03  1.2e-03  1.1e-03  1.5e-03
+A85   g_c 1 % larger                                     largest difference from the stored output, slots 1 to 4: 3.3e-04  4.4e-04  3.6e-04  2.2e-04
+A85   friction time 1 % longer                           largest difference from the stored output, slots 1 to 4: 2.8e-03  2.7e-03  2.8e-03  4.0e-03
+A85   clock 0.5 % larger                                 largest difference from the stored output, slots 1 to 4: 3.1e-03  3.0e-03  3.1e-03  2.9e-03
+A85   exchange kappa 0.50                                largest difference from the stored output, slots 1 to 4: 2.4e-03  3.6e-03  2.5e-03  1.6e-03
+A85   next seed                                          largest difference from the stored output, slots 1 to 4: 2.0e-02  1.6e-02  2.3e-02  4.6e-02
+A85   level of slot 2 off by 0.01                        largest difference from the stored output, slots 1 to 4: 7.6e-03  6.3e-03  7.9e-03  5.3e-03
+      rows: ['Q3_85_w0.7_cor_n1_g5_A', 'Q3_85_w0.7_cor_n1_g5_B', 'G3-85_c0.185_random_n1_g9_p', 'SER-40_words_n2_s1_g0_c'] 19:41:42
+A85   smoothing 14.5 nm                                  largest difference from the stored output, slots 1 to 2: 9.6e-05  8.9e-05  2.7e-05  1.2e-04
+done 19:42:08

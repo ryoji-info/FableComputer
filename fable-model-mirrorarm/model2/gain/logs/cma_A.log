@@ -1,0 +1,4 @@
+Si+So    gen   1,    14 s: best -0.1030 (speed 0.357, density 0.43), this generation -0.1030, step 0.0280
+Si+T     gen   1,    14 s: best -0.0950 (speed 0.357, density 0.31), this generation -0.0950, step 0.0306
+Si+So    gen  10,   131 s: best +1.3592 (speed 0.428, density 0.24), this generation -0.0839, step 0.0192
+Si+T     gen  10,   146 s: best -0.0950 (speed 0.357, density 0.31), this generation -0.1184, step 0.0316

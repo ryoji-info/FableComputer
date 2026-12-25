@@ -1,0 +1,32 @@
+﻿with_gpu: second_g340_g785 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+[11:36:39] test:G3-40: 0 s gone, part 1 of 1, 224 rows, about 160 s
+[11:37:43]     40 %, 60 s
+[11:38:43]     79 %, 120 s
+[11:39:15]    A85: 224 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 152 s, 0 rows lost; largest speed 0.4290, lowest density 0.0044
+[11:39:16]    stored test_G3-40_03.json, 224 rows, SHA-256 d92c500f2f3457b39469a758f9a6ae075906563609a1fca31ce10c634ce0dd15
+[11:39:16] tune:G7-85: 157 s gone, part 1 of 1, 112 rows, about 95 s
+[11:40:16]     83 %, 60 s
+[11:40:29]    A85: 112 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 73 s, 0 rows lost; largest speed 0.3924, lowest density 0.4103
+[11:40:30]    stored tune_G7-85_01.json, 112 rows, SHA-256 5e851912e6591d38e18f08a8d26a3953f4f647548ae85f927848c84cfe7486de
+[11:40:30] G7-85 frozen at the clock 0.185: axis 326.0 deg, thresholds ['-1.3845', '-0.7720', '-0.1596', '0.4528', '1.0653', '1.6777', '2.2901'], margins ['0.3044', '0.3038', '0.3031', '0.3025', '0.3018', '0.3012', '0.3005'], spread 0.01628, F ['18.70', '18.66', '18.62', '18.58', '18.54', '18.50', '18.46']; SHA-256 c7cb07323764c47a6d962a3a649684a0751ff078b0a5e1ff3e35eaf7f914fe05
+[11:40:30] test:G7-85: 231 s gone, part 1 of 4, 272 rows, about 182 s
+[11:41:30]     35 %, 60 s
+[11:42:30]     69 %, 120 s
+[11:43:26]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4000, lowest density 0.4032
+[11:43:26]    stored test_G7-85_01.json, 272 rows, SHA-256 8e2f3e3ce1867df603a4c8237d411217011d694953edf0dd0cc05cbbcc02c19d
+[11:43:26] test:G7-85: 408 s gone, part 2 of 4, 272 rows, about 182 s
+[11:44:27]     35 %, 60 s
+[11:45:27]     69 %, 120 s
+[11:46:22]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4210, lowest density 0.3395
+[11:46:23]    stored test_G7-85_02.json, 272 rows, SHA-256 e55ff8032b19544c0c76c47f7345ad64cac81af8ed0077061fedcbf7f238d1de
+[11:46:23] test:G7-85: 584 s gone, part 3 of 4, 272 rows, about 182 s
+[11:47:23]     34 %, 60 s
+[11:48:23]     69 %, 120 s
+[11:49:19]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4230, lowest density 0.3349
+[11:49:20]    stored test_G7-85_03.json, 272 rows, SHA-256 8d103e658dcb4299ebda3e8cf70308e65833355c22b3db3de81ecc4491ad6384
+[11:49:20] test:G7-85: 761 s gone, part 4 of 4, 80 rows, about 74 s
+[11:50:20]     92 %, 60 s
+[11:50:26]    A85: 80 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 65 s, 0 rows lost; largest speed 0.4188, lowest density 0.3167
+[11:50:26]    stored test_G7-85_04.json, 80 rows, SHA-256 67f065bcd6b9e761bb74ff5327b1712d0b7c5a0d2a077ac7e3d4d24d7c048671
+[11:50:26] all steps done, 827 s
+with_gpu: second_g340_g785 held the graphics processor for 828 s, exit code 0

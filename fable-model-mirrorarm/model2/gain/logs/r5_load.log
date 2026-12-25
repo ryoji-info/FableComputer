@@ -1,0 +1,4 @@
+after 1 periods: fields differ by 0.0e+00; steps per period 1648
+after 10 periods: fields differ by 0.0e+00; steps per period 1648
+round 1's chain.py ['0.801/0.800 (speed 0.001)', '2.639/0.328 (speed 0.435)', '0.755/0.755 (speed 0.001)', '2.864/0.323 (speed 0.373)']
+gtools.LoadRun ['0.801/0.800 (speed 0.001)', '2.639/0.328 (speed 0.435)', '0.755/0.755 (speed 0.001)', '2.864/0.323 (speed 0.373)']

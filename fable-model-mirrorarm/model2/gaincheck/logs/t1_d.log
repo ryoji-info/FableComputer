@@ -1,0 +1,12 @@
+﻿elements per half (4, 3, 4), degree 5; 2026-12-24 12:24:50
+d  law M clock 0.002: odd 1-THz wave 0.01142 (design 0.01142), even 2-THz part 0.000279 (0.000279), R2 2.1394 (2.1396): -0.01 %; speed 0.0067 (0.0067)
+d  law M clock 0.020: odd 1-THz wave 0.10693 (design 0.10694), even 2-THz part 0.020323 (0.020326), R2 1.7773 (1.7773): -0.00 %; speed 0.0624 (0.0624)
+d  law M clock 0.060: odd 1-THz wave 0.25715 (design 0.25742), even 2-THz part 0.075009 (0.074968), R2 1.1344 (1.1314): +0.26 %; speed 0.1787 (0.1544)
+d  law M clock 0.100: odd 1-THz wave 0.35907 (design 0.35955), even 2-THz part 0.116372 (0.117226), R2 0.9026 (0.9068): -0.47 %; speed 0.3205 (0.2357)
+d  law M clock 0.140: odd 1-THz wave 0.43470 (design 0.43478), even 2-THz part 0.146276 (0.149598), R2 0.7741 (0.7914): -2.18 %; speed 0.4416 (0.3062)
+d  law G clock 0.002: odd 1-THz wave 0.01143 (design 0.01143), even 2-THz part 0.000124 (0.000124), R2 0.9471 (0.9472): -0.01 %; speed 0.0068 (0.0068)
+d  law G clock 0.020: odd 1-THz wave 0.11241 (design 0.11242), even 2-THz part 0.011547 (0.011550), R2 0.9138 (0.9139): -0.01 %; speed 0.0655 (0.0655)
+d  law G clock 0.060: odd 1-THz wave 0.30605 (design 0.30639), even 2-THz part 0.066206 (0.066325), R2 0.7068 (0.7065): +0.04 %; speed 0.1704 (0.1706)
+d  law G clock 0.100: odd 1-THz wave 0.45822 (design 0.45927), even 2-THz part 0.119834 (0.120405), R2 0.5707 (0.5708): -0.02 %; speed 0.2748 (0.2495)
+d  law G clock 0.140: odd 1-THz wave 0.58304 (design 0.58471), even 2-THz part 0.166452 (0.167556), R2 0.4896 (0.4901): -0.09 %; speed 0.3528 (0.3188)
+100 s

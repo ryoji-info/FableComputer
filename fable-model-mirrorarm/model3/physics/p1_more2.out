@@ -1,0 +1,29 @@
+=== friction 0.85 ps
+  lambda                                    0.000  0.125  0.250  0.375  0.500  0.625  0.750  0.875  1.000
+  fluid, A85                          u    -1.000 -0.881 -0.689 -0.430 -0.119 +0.214 +0.535 +0.807 +1.000
+  hot arm A85 x 0.76, measured law    u    -1.000 -0.879 -0.682 -0.416 -0.101 +0.235 +0.558 +0.824 +1.000
+  hot arm A85 x 0.76, held law        u    -1.000 -0.831 -0.601 -0.321 -0.009 +0.308 +0.601 +0.838 +1.000   M 0.2566, axis 8.6 deg, mean T 578 to 649 K, 17.4 to 27.1 uW, rises everywhere: True
+      - fluid +0.000 +0.050 +0.088 +0.109 +0.110 +0.094 +0.066 +0.031 +0.000   largest 0.055, rms 0.037 of the step ; best map from the fluid: scale 0.820, turn -27.1 deg, left over 0.034 ; against the hot A85: largest 0.048 of the step, best map scale 0.864, turn -5.2 deg, left over 0.032
+      held levels chosen with the table of A85 (measured law), but axis, zero and size from the case's own two bits: largest error of a level in margins one arm, 3 levels 0.17 ; one arm, 4 levels 0.28 ; one arm, 8 levels 0.66
+  hot arm A85S x 0.76, strip read     u    -1.000 -0.879 -0.680 -0.412 -0.098 +0.234 +0.553 +0.818 +1.000   M 0.2778, axis 13.7 deg, mean T 568 to 654 K, 16.7 to 30.4 uW, rises everywhere: True
+      - fluid +0.000 +0.002 +0.010 +0.017 +0.021 +0.020 +0.017 +0.011 +0.000   largest 0.010, rms 0.007 of the step ; best map from the fluid: scale 0.906, turn -20.7 deg, left over 0.009 ; against the hot A85: largest 0.003 of the step, best map scale 0.954, turn 1.2 deg, left over 0.006
+      held levels chosen with the table of A85 (measured law), but axis, zero and size from the case's own two bits: largest error of a level in margins one arm, 3 levels 0.00 ; one arm, 4 levels 0.01 ; one arm, 8 levels 0.04
+  A85, set at 2.5 ps, cooling 2.25 ps: shift of u +0.016 +0.028 +0.041 +0.054 +0.064 +0.068 +0.063 +0.050 +0.032 ; with the new own two bits the curve differs by at most 0.0097 of the step
+      largest shift of a level in margins (smallest margin left): 1 arms 0.03 (0.98) ; 2 arms 0.06 (0.95) ; 3 arms 0.10 (0.92) ; 7 arms 0.23 (0.79) ; one arm, 3 levels 0.13 (0.87) ; one arm, 4 levels 0.20 (0.80) ; one arm, 8 levels 0.47 (0.53)
+  A85, set at 2.5 ps, cooling 2.75 ps: shift of u -0.013 -0.023 -0.034 -0.045 -0.054 -0.059 -0.057 -0.047 -0.032 ; with the new own two bits the curve differs by at most 0.0076 of the step
+      largest shift of a level in margins (smallest margin left): 1 arms 0.03 (0.97) ; 2 arms 0.06 (0.94) ; 3 arms 0.10 (0.90) ; 7 arms 0.22 (0.78) ; one arm, 3 levels 0.11 (0.89) ; one arm, 4 levels 0.17 (0.83) ; one arm, 8 levels 0.40 (0.60)
+=== friction 0.40 ps
+  lambda                                    0.000  0.125  0.250  0.375  0.500  0.625  0.750  0.875  1.000
+  fluid, A85                          u    -1.000 -0.786 -0.531 -0.249 +0.044 +0.331 +0.594 +0.820 +1.000
+  hot arm A85 x 0.76, measured law    u    -1.000 -0.787 -0.543 -0.277 +0.001 +0.278 +0.544 +0.788 +1.000
+  hot arm A85 x 0.76, held law        u    -1.000 -0.762 -0.504 -0.234 +0.039 +0.308 +0.563 +0.797 +1.000   M 0.1853, axis 30.5 deg, mean T 622 to 713 K, 22.9 to 37.1 uW, rises everywhere: True
+      - fluid -0.000 +0.024 +0.027 +0.015 -0.005 -0.023 -0.031 -0.024 +0.000   largest 0.015, rms 0.010 of the step ; best map from the fluid: scale 0.851, turn -10.6 deg, left over 0.037 ; against the hot A85: largest 0.021 of the step, best map scale 0.936, turn -4.9 deg, left over 0.019
+      held levels chosen with the table of A85 (measured law), but axis, zero and size from the case's own two bits: largest error of a level in margins one arm, 3 levels 0.08 ; one arm, 4 levels 0.12 ; one arm, 8 levels 0.29
+  hot arm A85S x 0.76, strip read     u    -1.000 -0.785 -0.540 -0.274 +0.001 +0.275 +0.539 +0.784 +1.000   M 0.1874, axis 38.4 deg, mean T 624 to 726 K, 23.9 to 44.8 uW, rises everywhere: True
+      - fluid -0.000 +0.001 -0.009 -0.026 -0.044 -0.056 -0.055 -0.037 +0.000   largest 0.028, rms 0.017 of the step ; best map from the fluid: scale 0.869, turn -2.3 deg, left over 0.028 ; against the hot A85: largest 0.002 of the step, best map scale 0.955, turn 3.3 deg, left over 0.003
+      held levels chosen with the table of A85 (measured law), but axis, zero and size from the case's own two bits: largest error of a level in margins one arm, 3 levels 0.00 ; one arm, 4 levels 0.01 ; one arm, 8 levels 0.03
+  A85, set at 2.5 ps, cooling 2.25 ps: shift of u +0.026 +0.036 +0.045 +0.054 +0.061 +0.066 +0.068 +0.068 +0.065 ; with the new own two bits the curve differs by at most 0.0018 of the step
+      largest shift of a level in margins (smallest margin left): 1 arms 0.06 (0.97) ; 2 arms 0.13 (0.91) ; 3 arms 0.19 (0.84) ; 7 arms 0.45 (0.59) ; one arm, 3 levels 0.13 (0.88) ; one arm, 4 levels 0.20 (0.80) ; one arm, 8 levels 0.48 (0.52)
+  A85, set at 2.5 ps, cooling 2.75 ps: shift of u -0.022 -0.030 -0.038 -0.046 -0.052 -0.056 -0.059 -0.059 -0.057 ; with the new own two bits the curve differs by at most 0.0013 of the step
+      largest shift of a level in margins (smallest margin left): 1 arms 0.06 (0.94) ; 2 arms 0.11 (0.89) ; 3 arms 0.17 (0.83) ; 7 arms 0.40 (0.60) ; one arm, 3 levels 0.11 (0.89) ; one arm, 4 levels 0.17 (0.83) ; one arm, 8 levels 0.41 (0.59)
+written 2026-12-24 19:19:45

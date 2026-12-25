@@ -1,0 +1,20 @@
+﻿G3-85   keys ['arm', 'arms', 'clocks', 'frozen_at', 'layout', 'nominal_clock', 'read_end', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 12:06:37']
+G3-40   keys ['arm', 'arms', 'clocks', 'frozen_at', 'layout', 'nominal_clock', 'read_end', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 12:09:49']
+G7-85   keys ['arm', 'arms', 'clocks', 'frozen_at', 'layout', 'nominal_clock', 'read_end', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 12:13:08']
+G7-40   keys ['arm', 'arms', 'clocks', 'frozen_at', 'layout', 'nominal_clock', 'read_end', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 12:25:36']
+HS-85   keys ['arm', 'arms', 'clocks', 'frozen_at', 'layout', 'nominal_clock', 'read_end', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 12:24:04']
+HS-40   keys ['arm', 'arms', 'clocks', 'frozen_at', 'layout', 'nominal_clock', 'read_end', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 12:29:20']
+ACC-85  keys ['arms', 'clock', 'ends', 'frozen_at', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 18:02:47']
+        stage of c2_loop_ACC-85.json    axis True thresholds True spread True read end 42.864
+        stage of c2_loop96_ACC-85.json  axis True thresholds True spread True read end 42.864
+ACC-40  keys ['arms', 'clock', 'ends', 'frozen_at', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 18:30:07']
+        stage of c2_loop_ACC-40.json    axis True thresholds True spread True read end 42.864
+        stage of c2_loop96_ACC-40.json  axis True thresholds True spread True read end 42.864
+SER-85  keys ['arms', 'clock', 'ends', 'frozen_at', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 18:05:08']
+        stage of c2_loop_SER-85.json    axis True thresholds True spread True read end 42.864
+SER-40  keys ['arms', 'clock', 'ends', 'frozen_at', 'set', 'tuning_rows_sha256'] | axis equal True, thresholds equal True, spread equal True, names the hash of its tuning file True | written ['2026-12-24 18:46:57']
+        stage of c2_loop_SER-40.json    axis True thresholds True spread True read end 42.864
+round 2's tune_A85-G-85.json           20695bb31be66a29... stands in round 2's report: True
+round 2's test_A85-G-85_c0.185.json    bd9465acf6fb27b5... stands in round 2's report: True
+round 2's tune_A40-G-40.json           a2443014020ac99d... stands in round 2's report: True
+round 2's test_A40-G-40_c0.255.json    1c5380b3fd8ba36a... stands in round 2's report: True

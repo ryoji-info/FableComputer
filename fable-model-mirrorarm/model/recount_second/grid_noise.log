@@ -1,0 +1,25 @@
+﻿read Z        mirrored arm, 480 cells over 240: 1.039 +- 0.014   single ones 0.984 1.040 1.011 1.091 1.047 0.995 1.119 1.057
+read Z        quarter cell, 480 cells over 240: 1.011 +- 0.016   single ones 1.011 1.020 0.972 1.014 1.008 1.048
+read Z_part6  mirrored arm, 480 cells over 240: 1.254 +- 0.017   single ones 1.210 1.235 1.263 1.217 1.255 1.287 1.285 1.294
+read Z_part6  quarter cell, 480 cells over 240: 1.170 +- 0.018   single ones 1.134 1.162 1.196 1.234 1.157 1.148
+noise of one arm, this code over lane C's program (100 cells per half), by clock (bit 0, bit 1):
+   M50   0.060  1.03 0.97
+   M50   0.100  0.99 0.90
+   M50   0.140  0.85 0.92
+   M50   0.180  0.78 0.95
+   M220  0.060  0.94 1.06
+   M220  0.100  0.94 0.93
+   M220  0.140  0.97 0.93
+   M220  0.180  0.85 0.88
+   MC1   0.100  1.00 0.87
+   MC1   0.120  0.94 0.87
+   MC1   0.140  0.95 0.85
+   MC1   0.155  0.87 0.87
+   MC2   0.110  1.00 0.97
+   MC2   0.130  1.00 0.95
+   MC2   0.150  0.94 0.89
+   MC2   0.165  1.03 0.86
+   MC2   0.185  0.93 0.84
+at the chosen clocks: mean 0.944 +- 0.017, 0.99 0.90 0.97 0.93 0.95 0.85 1.00 0.95
+at the weakest clock of each set {'M50': 0.06, 'M220': 0.06, 'MC1': 0.1, 'MC2': 0.11}: mean 0.980 +- 0.020
+at the strongest compared clock of each set {'M50': 0.18, 'M220': 0.18, 'MC1': 0.155, 'MC2': 0.185}: mean 0.872 +- 0.018

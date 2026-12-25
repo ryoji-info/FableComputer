@@ -1,0 +1,15 @@
+﻿tests: t = 0: X = -0j ; tee 0.002 ps, t = 1, 1 THz, W 686: kinetic (0.1249-0.0831j), viscous fluid that sticks (0.1316-0.1042j)
+mesh and angles, W 686, t 0.55: (16, 7): (0.31628-0.03086j) | (32, 9): (0.31628-0.03086j) | (48, 11): (0.31628-0.03086j)
+friction without edges 1/0.85 ps = 1.176 per ps.  Additional complex rate X (1/ps) at 1 THz: real part = friction, imaginary part negative = inertia
+   W    350 nm  t 0.25: 0.296-0.006i  t 0.45: 0.516-0.019i  t 0.55: 0.630-0.028i  t 0.73: 0.822-0.046i  t 1.00: 1.095-0.081i   fluid that sticks 2.118-0.365i
+   W    500 nm  t 0.25: 0.206-0.008i  t 0.45: 0.358-0.023i  t 0.55: 0.436-0.035i  t 0.73: 0.566-0.058i  t 1.00: 0.747-0.102i   fluid that sticks 1.423-0.428i
+   W    686 nm  t 0.25: 0.150-0.007i  t 0.45: 0.260-0.021i  t 0.55: 0.316-0.031i  t 0.73: 0.409-0.052i  t 1.00: 0.538-0.090i   fluid that sticks 0.992-0.351i
+   W   1000 nm  t 0.25: 0.103-0.005i  t 0.45: 0.177-0.016i  t 0.55: 0.216-0.024i  t 0.73: 0.278-0.041i  t 1.00: 0.364-0.070i   fluid that sticks 0.651-0.263i
+   W   1372 nm  t 0.25: 0.075-0.004i  t 0.45: 0.129-0.013i  t 0.55: 0.157-0.019i  t 0.73: 0.201-0.032i  t 1.00: 0.263-0.055i   fluid that sticks 0.462-0.200i
+   W   2744 nm  t 0.25: 0.037-0.002i  t 0.45: 0.064-0.007i  t 0.55: 0.078-0.010i  t 0.73: 0.100-0.017i  t 1.00: 0.130-0.030i   fluid that sticks 0.223-0.105i
+friction time of the whole sheet if its edges are rough everywhere (t = share of random reflections), 1 THz: W 686 t 0.25: 0.75 ps, W 686 t 0.50: 0.68 ps, W 686 t 1.00: 0.58 ps, W 2744 t 0.25: 0.82 ps, W 2744 t 0.50: 0.80 ps, W 2744 t 1.00: 0.77 ps
+rate that the one-dimensional exchange model of kin_arm.py uses for R_c 150, W 686, density 1 / 0.5 / 2: 0.783, 1.153, 0.529
+   frequency 0.1 THz, W 686, t 0.55: X = 0.272-0.010i
+   frequency 0.5 THz, W 686, t 0.55: X = 0.295-0.032i
+   frequency 1.0 THz, W 686, t 0.55: X = 0.316-0.031i
+   frequency 2.0 THz, W 686, t 0.55: X = 0.331-0.022i

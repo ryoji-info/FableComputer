@@ -1,0 +1,13 @@
+﻿{"0.85": {"clock": [0.194, 0.275], "step": 0.3312, "power_uW": [16.7, 23.7]}, "0.40": {"clock": [0.254, 0.453], "step": 0.3312, "power_uW": [21.9, 39.0]}}
+half adder                               logic right for all inputs: True; {"arms": 2, "reads": 1, "stages": 1, "waiting_bits": 0}; slots 1; energy per operation 0.85 ps {"clock_fJ": 0.469, "S_gate_steps_fJ": 0.331, "sum_fJ": 0.8}, 0.40 ps {"clock_fJ": 0.707, "S_gate_steps_fJ": 0.331, "sum_fJ": 1.038}
+     one half adder of two arms
+full adder                               logic right for all inputs: True; {"arms": 6, "reads": 3, "stages": 3, "waiting_bits": 2}; slots 3; energy per operation 0.85 ps {"clock_fJ": 1.366, "S_gate_steps_fJ": 0.911, "sum_fJ": 2.277}, 0.40 ps {"clock_fJ": 2.022, "S_gate_steps_fJ": 0.911, "sum_fJ": 2.932}
+     two half adders and an OR: HA(a, b), HA(first sum, c), OR(the two carries); the OR is a pair of arms read at level 1 or more. SUM after 2 slots, CARRY after 3
+count of 7                               logic right for all inputs: True; {"arms": 24, "reads": 12, "stages": 12, "waiting_bits": 11}; slots 7; energy per operation 0.85 ps {"clock_fJ": 5.466, "S_gate_steps_fJ": 3.643, "sum_fJ": 9.109}, 0.40 ps {"clock_fJ": 8.086, "S_gate_steps_fJ": 3.643, "sum_fJ": 11.729}
+     four full adders, each of two half adders and an OR: FA(x1 x2 x3), FA(x4 x5 x6), FA(the two sums, x7), FA(the three carries). Bits after 4, 6 and 7 slots
+Part II's ladder, 25 points, w = 0.7     logic right for all inputs: True; {"arms": 38, "reads": 19, "stages": 19, "waiting_bits": 24}; slots 9; energy per operation 0.85 ps {"clock_fJ": 8.26, "S_gate_steps_fJ": 4.383, "sum_fJ": 12.643}, 0.40 ps {"clock_fJ": 11.833, "S_gate_steps_fJ": 4.383, "sum_fJ": 16.217}
+     the two inputs as whole numbers kA, kB = 0 to 4 in 3 bits each, the weights as 3 : 2 (the ratio of w = 0.7 is 1.53): N = 3 kA + 2 kB = kA + 2 (kA + kB) from half adders, full adders and ORs, then N >= 14 and N <= 6 from AND and OR; gives the ideal symbol at all 25 points (checked)
+one read of 1 arms: {"clock_fJ": 0.235, "S_gate_steps_fJ": 0.166, "sum_fJ": 0.4} {"clock_fJ": 0.354, "S_gate_steps_fJ": 0.166, "sum_fJ": 0.519}
+one read of 2 arms: {"clock_fJ": 0.469, "S_gate_steps_fJ": 0.331, "sum_fJ": 0.8} {"clock_fJ": 0.707, "S_gate_steps_fJ": 0.331, "sum_fJ": 1.038}
+one read of 3 arms: {"clock_fJ": 0.704, "S_gate_steps_fJ": 0.497, "sum_fJ": 1.2} {"clock_fJ": 1.061, "S_gate_steps_fJ": 0.497, "sum_fJ": 1.557}
+one read of 7 arms: {"clock_fJ": 1.642, "S_gate_steps_fJ": 1.159, "sum_fJ": 2.801} {"clock_fJ": 2.475, "S_gate_steps_fJ": 1.159, "sum_fJ": 3.634}

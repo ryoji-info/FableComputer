@@ -1,0 +1,65 @@
+﻿[12:06:51] regress_reference rows 24 m 1751 needed 1704 Newton 1.0200174038743626e-15
+[12:07:08]    run  10 %, 17 s
+[12:07:23]    run  20 %, 32 s
+[12:07:38]    run  30 %, 47 s
+[12:07:53]    run  40 %, 62 s
+[12:08:08]    run  50 %, 78 s
+[12:08:23]    run  60 %, 93 s
+[12:08:38]    run  70 %, 107 s
+[12:08:53]    run  80 %, 123 s
+[12:09:08]    run  90 %, 138 s
+[12:09:23]    run 100 %, 153 s
+[12:09:24] regress_reference stored; 0.998 ms per step, 154 s in all; failed: 0 rows
+[12:09:24] regress_fast rows 24 m 1751 needed 1704 Newton 1.0200174038743626e-15
+[12:09:31]    run  10 %, 7 s
+[12:09:37]    run  20 %, 13 s
+[12:09:44]    run  30 %, 19 s
+[12:09:50]    run  40 %, 26 s
+[12:09:57]    run  50 %, 33 s
+[12:10:03]    run  60 %, 39 s
+[12:10:10]    run  70 %, 45 s
+[12:10:16]    run  80 %, 52 s
+[12:10:23]    run  90 %, 58 s
+[12:10:29]    run 100 %, 65 s
+[12:10:29] regress_fast stored; 0.423 ms per step, 66 s in all; failed: 0 rows
+
+regression: 24 held rows of this morning's raw/held_240.json (graphics processor both times), three slots, five read ends
+  N     0 ohm um, law 0.0, clock 0.140, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 3.8e-11, fluid speed 6.8e-13 | smallest density 0.565
+  N     0 ohm um, law 0.0, clock 0.140, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 4.7e-11, fluid speed 2.4e-14 | smallest density 0.468
+  N     0 ohm um, law 0.0, clock 0.400, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 8.1e-11, fluid speed 1.0e-14 | smallest density 0.395
+  N     0 ohm um, law 0.0, clock 0.400, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 1.9e-10, fluid speed 2.4e-12 | smallest density 0.200
+  N  57.2 ohm um, law 0.0, clock 0.140, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 1.8e-11, fluid speed 7.6e-14 | smallest density 0.708
+  N  57.2 ohm um, law 0.0, clock 0.140, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 1.6e-11, fluid speed 5.2e-13 | smallest density 0.819
+  N  57.2 ohm um, law 0.0, clock 0.320, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 4.1e-11, fluid speed 9.5e-14 | smallest density 0.589
+  N  57.2 ohm um, law 0.0, clock 0.320, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 3.6e-11, fluid speed 3.5e-14 | smallest density 0.604
+  N  57.2 ohm um, law 0.5, clock 0.140, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 1.8e-11, fluid speed 3.9e-16 | smallest density 0.714
+  N  57.2 ohm um, law 0.5, clock 0.140, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 1.6e-11, fluid speed 6.2e-13 | smallest density 0.797
+  N  57.2 ohm um, law 0.5, clock 0.320, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 4.0e-11, fluid speed 8.4e-14 | smallest density 0.602
+  N  57.2 ohm um, law 0.5, clock 0.320, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 3.7e-11, fluid speed 9.2e-14 | smallest density 0.562
+  D     0 ohm um, law 0.0, clock 0.060, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 4.7e-11, fluid speed 8.1e-14 | smallest density 0.603
+  D     0 ohm um, law 0.0, clock 0.060, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 3.8e-11, fluid speed 9.7e-13 | smallest density 0.615
+  D     0 ohm um, law 0.0, clock 0.140, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 5.2e-11, fluid speed 9.8e-15 | smallest density 0.471
+  D     0 ohm um, law 0.0, clock 0.140, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 5.4e-11, fluid speed 3.4e-12 | smallest density 0.321
+  D  57.2 ohm um, law 0.0, clock 0.060, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 8.1e-12, fluid speed 6.9e-15 | smallest density 0.754
+  D  57.2 ohm um, law 0.0, clock 0.060, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 6.9e-12, fluid speed 2.6e-13 | smallest density 0.905
+  D  57.2 ohm um, law 0.0, clock 0.260, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 3.5e-11, fluid speed 3.1e-15 | smallest density 0.620
+  D  57.2 ohm um, law 0.0, clock 0.260, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 2.9e-11, fluid speed 5.0e-14 | smallest density 0.624
+  D  57.2 ohm um, law 0.5, clock 0.060, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 7.8e-12, fluid speed 3.6e-14 | smallest density 0.758
+  D  57.2 ohm um, law 0.5, clock 0.060, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 6.9e-12, fluid speed 4.1e-14 | smallest density 0.892
+  D  57.2 ohm um, law 0.5, clock 0.260, bit 0: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 3.4e-11, fluid speed 2.3e-13 | smallest density 0.638
+  D  57.2 ohm um, law 0.5, clock 0.260, bit 1: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00 | faster step: drain wave 2.9e-11, fluid speed 1.9e-15 | smallest density 0.578
+largest differences: reference step: drain wave 0.0e+00, fluid speed 0.0e+00, at x = 0 0.0e+00; faster step: drain wave 1.9e-10, fluid speed 3.4e-12
+regression passed (limit 1e-12 for the reference step)
+[12:10:52] held2 rows 286 m 1751 needed 1704 Newton 1.0200174038743626e-15
+[12:11:17]    run  10 %, 25 s
+[12:11:39]    run  20 %, 47 s
+[12:12:01]    run  30 %, 69 s
+[12:12:24]    run  40 %, 92 s
+[12:12:46]    run  50 %, 114 s
+[12:13:08]    run  60 %, 137 s
+[12:13:31]    run  70 %, 159 s
+[12:13:53]    run  80 %, 181 s
+[12:14:16]    run  90 %, 204 s
+[12:14:38]    run 100 %, 226 s
+[12:14:39] held2 stored; 1.477 ms per step, 229 s in all; failed: 0 rows
+with_gpu: second2_held held the graphics processor for 473 s, exit code 0

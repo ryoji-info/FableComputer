@@ -1,0 +1,26 @@
+﻿passed  hashes of the row files: 11 files, SHA-256 as in ROWS.md
+passed  rows as asked for: 5742 rows; every stored row carries the values of the job file, 0 differ; all batches 240 cells, 1751 steps per half period, step short enough
+passed  order in time: last tuning file finished 2026-12-23 12:52:15, choice.json written 2026-12-23 12:52:35, first test file finished 2026-12-23 13:24:40, last one 2026-12-23 14:57:46, first file of step 4b 2026-12-23 15:13:55
+passed  no row twice: 5742 rows, 5742 different names
+passed  rows of the plan: 5742 rows expected (tuning 1134, test 3328, step 4b 1280), 5742 stored; missing 0, not in the plan 0; the test rows stand at the clock that my own reading chooses, step 4b at exactly the 5 sets with a wrong output at the plain noise size
+passed  seed of every row: 5616 noisy rows against the formulas of the plan or the package's stored seeds, 0 differ
+passed  noise size of every row: 5742 rows against scale x A_n of plan_values.json, 0 differ
+passed  drift of every row: J = 0 or 0.059611, 0 differ
+passed  rows per set, clock and noise scale: less 0.25 x: 128 rows in each of 5 groups; less 0.5 x: 128 rows in each of 5 groups; test 1 x: 128 rows in each of 12 groups; test 2 x: 128 rows in each of 12 groups; test 3 x: 64 rows in each of 2 groups; test 4 x: 64 rows in each of 2 groups; tune 0 x: 2 rows in each of 63 groups; tune 1 x: 16 rows in each of 63 groups
+passed  every seed once: 5616 noisy rows, 5616 different seeds; the 126 rows without noise have none
+passed  tuning and test seeds apart: 1008 tuning seeds, 4608 seeds of test rows and step 4b, common: 0
+passed  new seeds are new: 4800 seeds of rows with a contact against every whole number of 100,000 or more in the 345 .json files of the package (5727 numbers): 0 common; against the 144 seeds of step 2: 0 common
+passed  failed rows: 0 rows marked as failed; all numbers finite: True; smallest density of any row 0.2606 (N_20, clock 0.400, noise 1 x)
+passed  largest fluid speed of a row: equals the largest of its 17 slots in all rows (largest difference 0.0e+00); the short piece after slot 16 raises it in 0 rows
+passed  bits of the noise-free rows: 126 rows: the wave of every counted slot lies at the mean wave of its own bit; largest distance 0.023 of the distance between the two bit states (read ends 38.864 and 42.864)
+passed  arms of the noisy rows: 0 of 5616 noisy rows lie nearer to the noise-free wave of the other arm; mean of (distance to the other arm - to the own arm) over the distance between the arms 1.000 (expected 1), smallest 0.14
+passed  contact of the noise-free rows: 124 rows compared with the held states of the same code (2 without a held state at the clock): the held state with the nearest waves among 20 contacts and laws is the row's own in 124; largest distance to it 0.0039 of the wave (('N', 20, 0, 'B', 0.4, 'B')); the second nearest is at least 25.8 times as far
+passed  contact of the noisy rows: 5616 noisy rows: largest mean deviation of a bit state from the noise-free pair of the same set and clock is 3.38 times its chance (about 3.05 expected as the largest of so many)
+passed  noise of the single rows: size of the noise in the wave, row by row, over that of its group: 0.60 to 1.46
+passed  noise in the wave against the noise size: wave noise per unit of source noise at the chosen clock, over all noise scales of a set: largest over smallest at most 1.074 (('N', 65, 0.5, 'B'))
+passed  noise rule A against rule B: wave noise per unit of source noise on the tuning rows, rule A over rule B: 57.2 ohm um 1.027, 100 ohm um 0.958
+passed  noise-free pairs of rule A and rule B: the same contact and clock run twice: largest difference of a phasor 0.0e+00
+passed  no noise used twice: 5616 noisy rows, every two compared (15766920 pairs): largest overlap of their noise in the wave 0.548 (1 = the same noise); arm A against arm B of one pair: mean 0.130, largest 0.402 in 2808 pairs
+passed  rows without a contact: 816 noisy rows against the package's rows with the same seed (source_rows, density kept): overlap of the noise in the wave 0.9972 to 1.0000; same noise size, bits, levels and drift; largest fluid speed +0.13 to +0.81 %; largest difference of a phasor 0.0098
+passed  test rows read with the frozen axes: 38 batches of test rows: the driver's wrong outputs, F and lowest right levels come out with the axes, thresholds and read end of the tuning rows in 38, with those of another read end in 0 of 152 tries
+tests: 25, failed: 0

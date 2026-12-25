@@ -1,0 +1,12 @@
+﻿edge 10.0 nm M0 none  lane C's program: 5.141 at 112.2 deg, 4.441 at 76.9, D 2.981 | my line, abrupt: 5.676 at 115.2, 4.963 at 75.3, D 3.690
+edge 10.0 nm MC1      lane C's program: 2.699 at 159.5 deg, 4.575 at 107.6, D 3.600 | my line, abrupt: 2.897 at 165.9, 5.665 at 109.1, D 4.743
+edge 10.0 nm MC2      lane C's program: 3.189 at 156.3 deg, 4.871 at 129.1, D 2.503 | my line, abrupt: 3.305 at 160.1, 5.068 at 129.8, D 2.772
+edge  5.0 nm M0 none  lane C's program: 4.833 at 110.8 deg, 3.840 at 79.1, D 2.556 | my line, abrupt: 5.676 at 115.2, 4.963 at 75.3, D 3.690
+edge  5.0 nm MC1      lane C's program: 2.522 at 157.4 deg, 3.619 at 107.0, D 2.798 | my line, abrupt: 2.897 at 165.9, 5.665 at 109.1, D 4.743
+edge  5.0 nm MC2      lane C's program: 3.100 at 154.9 deg, 4.548 at 126.9, D 2.325 | my line, abrupt: 3.305 at 160.1, 5.068 at 129.8, D 2.772
+edge  2.0 nm M0 none  lane C's program: 4.067 at 108.1 deg, 2.728 at 85.8, D 1.860 | my line, abrupt: 5.676 at 115.2, 4.963 at 75.3, D 3.690
+edge  2.0 nm MC1      lane C's program: 2.091 at 155.3 deg, 2.252 at 111.9, D 1.612 | my line, abrupt: 2.897 at 165.9, 5.665 at 109.1, D 4.743
+edge  2.0 nm MC2      lane C's program: 2.840 at 151.8 deg, 3.748 at 122.6, D 1.876 | my line, abrupt: 3.305 at 160.1, 5.068 at 129.8, D 2.772
+edge  1.0 nm M0 none  lane C's program: 3.182 at 106.6 deg, 1.870 at 96.9, D 1.376 | my line, abrupt: 5.676 at 115.2, 4.963 at 75.3, D 3.690
+edge  1.0 nm MC1      lane C's program: 1.691 at 158.2 deg, 1.511 at 124.9, D 0.933 | my line, abrupt: 2.897 at 165.9, 5.665 at 109.1, D 4.743
+edge  1.0 nm MC2      lane C's program: 2.460 at 149.0 deg, 2.863 at 120.4, D 1.371 | my line, abrupt: 3.305 at 160.1, 5.068 at 129.8, D 2.772

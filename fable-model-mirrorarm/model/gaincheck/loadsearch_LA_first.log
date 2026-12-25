@@ -1,0 +1,14 @@
+﻿check of the load: lane D's fixed stack X = 0.16488 (0.16488)
+gen 1 (20 s) best now -0.791 (gain 2.206 speed 0.290)  median cost -0.182  best so far 2.206  sigma 0.049
+gen 2 (40 s) best now -0.957 (gain 2.605 speed 0.322)  median cost -0.095  best so far 2.605  sigma 0.050
+gen 3 (59 s) best now -0.991 (gain 2.694 speed 0.323)  median cost -0.309  best so far 2.694  sigma 0.049
+gen 4 (78 s) best now -0.818 (gain 2.265 speed 0.294)  median cost -0.155  best so far 2.694  sigma 0.047
+gen 5 (96 s) best now -0.939 (gain 2.557 speed 0.336)  median cost 0.132  best so far 2.694  sigma 0.044
+gen 6 (116 s) best now -0.924 (gain 2.520 speed 0.336)  median cost -0.386  best so far 2.694  sigma 0.046
+gen 7 (135 s) best now -0.819 (gain 2.869 speed 0.366)  median cost -0.250  best so far 2.694  sigma 0.046
+gen 8 (154 s) best now -1.038 (gain 2.823 speed 0.343)  median cost -0.169  best so far 2.823  sigma 0.046
+gen 9 (173 s) best now -0.861 (gain 2.365 speed 0.300)  median cost -0.068  best so far 2.823  sigma 0.045
+gen 10 (192 s) best now -0.975 (gain 2.650 speed 0.340)  median cost 0.033  best so far 2.823  sigma 0.045
+gen 11 (211 s) best now -0.876 (gain 2.401 speed 0.326)  median cost -0.124  best so far 2.823  sigma 0.044
+generation 11 failed: SVD did not converge
+best row {"stack": [47.53177866571496, 6.572381879531661, 60.73007816098105], "len": [361.77519195697874, 211.39940464203738, 42.347228722857515], "lev": {"T": 0.35115460846483415, "Si": 0.06445963472640948, "So": -0.03220115365572801}, "form": "V", "dr": [["Si", 2, 0.2678137505020693, -1.5610813158628385, "win"], ["T", 2, 0.02463595813610456, -62.687674409432645, "win"], ["So", 2, 0.08102090395986913, -153.74403137208765, "win"]], "tau": 3.4359, "kw": 20.0, "load": {"X": 0.1299830989490729, "R": 57.2}} {'name': '', 'speed': 0.3431793561328968, 'place': -336.77714100707743, 'time': 9.661232594917895, 'hmin': 0.8137341346126101, 'dead': False, 'sheet_38.864': [3.2948013842639705, 0.37977039203607255], 'gain_38.864': [2.823259186463399, 0.2985495441310991]}

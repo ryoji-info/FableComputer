@@ -1,0 +1,17 @@
+﻿driver's file as it is: 80 lines confirmed, 60 entries that differ, 52 lines of the first table confirmed
+seen    G3-85, program mode 1, x 2: one wrong OR more                        lines confirmed 79, entries that differ 61, first table 51
+seen    G7-40, random, x 2: one wrong bit0 more                              lines confirmed 79, entries that differ 61, first table 51
+seen    HS-85, x 1: one wrong level more                                     lines confirmed 79, entries that differ 61, first table 51
+seen    C0 0.40 ps, x 1: one lost row more                                   lines confirmed 79, entries that differ 61, first table 51
+seen    ACC-40, 96-slot hold, x 2: one wrong update more                     lines confirmed 79, entries that differ 61, first table 51
+seen    ACC-85, toggle, x 1, s 0: one wrong read more                        lines confirmed 79, entries that differ 61, first table 51
+seen    SER-85, x 2, s 1: one wrong word more                                lines confirmed 79, entries that differ 61, first table 51
+seen    SER-40, x 1, s 1: one wrong carry more                               lines confirmed 79, entries that differ 61, first table 51
+seen    Q3 0.85 ps, w 0.7, corrected, x 1: one wrong less                    lines confirmed 79, entries that differ 61, first table 51
+seen    Q3 A85S 0.40 ps, x 2: one wrong more                                 lines confirmed 79, entries that differ 61, first table 51
+seen    Q3 0.40 ps, w 0.7, uncorrected, x 1: one more in the first 8         lines confirmed 79, entries that differ 61, first table 51
+seen    Q2 0.40 ps, w 0.7, sign -1, corrected, x 2: one right less           lines confirmed 79, entries that differ 61, first table 51
+seen    Q2 0.85 ps, w 0.7, corrected, x 1: one right more near zero          lines confirmed 79, entries that differ 61, first table 51
+seen    Q1 0.85 ps, x 2: width 1e-5 larger                                   lines confirmed 79, entries that differ 61, first table 51
+seen    table W 0.7912, 0.40 ps: u[17] 1e-5 larger                           lines confirmed 79, entries that differ 61, first table 52
+2026-12-24 20:46:39 planted errors 15 missed 0

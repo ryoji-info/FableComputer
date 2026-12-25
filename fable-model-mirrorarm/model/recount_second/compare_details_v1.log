@@ -1,0 +1,101 @@
+﻿a, b) batches read with whole pairs only
+  QB0     x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  QB0     x 2   pairs kept 27, slots  432: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 44
+  QB150   x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 78, driver 78, same list: True; failed rows 0
+  QB150   x 2   pairs kept 63, slots 1008: counts equal; wrong decisions in the list: recount 474, driver 474, same list: True; failed rows 1
+  QB150   x 0.5 pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  QV150   x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 495, driver 495, same list: True; failed rows 0
+  QV150   x 2   pairs kept 62, slots  992: counts equal; wrong decisions in the list: recount 960, driver 960, same list: True; failed rows 2
+  QV150   x 0.5 pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 89, driver 89, same list: True; failed rows 0
+  M50     x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  M50     x 2   pairs kept 53, slots  848: counts equal; wrong decisions in the list: recount 31, driver 31, same list: True; failed rows 11
+  M220    x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  M220    x 2   pairs kept  5, slots   80: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 93
+  MC1     x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  MC1     x 2   no pair without a failed arm; driver: slots 0, wrong None
+  MC2     x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  MC2     x 2   pairs kept 45, slots  720: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 22
+  QB0p    x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  QB0p    x 2   pairs kept 45, slots  720: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 20
+  QB150p  x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 59, driver 59, same list: True; failed rows 0
+  QB150p  x 2   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 500, driver 500, same list: True; failed rows 0
+  QB150p  x 0.5 pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 0, driver 0, same list: True; failed rows 0
+  QV150p  x 1   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 490, driver 490, same list: True; failed rows 0
+  QV150p  x 2   pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 939, driver 939, same list: True; failed rows 0
+  QV150p  x 0.5 pairs kept 64, slots 1024: counts equal; wrong decisions in the list: recount 73, driver 73, same list: True; failed rows 0
+c) choice files against the tuning rows
+  QB0     clock 0.120 end 42.864: same; written 2026-12-23 18:59:53; tuning file ended 2026-12-23 18:59:51; test files ended 19:07:48
+  QB150   clock 0.400 end 42.864: same; written 2026-12-23 18:59:53; tuning file ended 2026-12-23 18:59:51; test files ended 19:09:19, 19:05:30
+  QV150   clock 0.400 end 38.864: same; written 2026-12-23 18:59:53; tuning file ended 2026-12-23 18:59:51; test files ended 19:09:19, 19:05:30, 19:07:48
+  M50     clock 0.100 end 46.864: same; written 2026-12-23 18:59:53; tuning file ended 2026-12-23 18:59:51; test files ended 19:03:15
+  M220    clock 0.140 end 38.864: same; written 2026-12-23 18:59:53; tuning file ended 2026-12-23 18:59:51; test files ended 19:03:15
+  MC1     clock 0.140 end 38.864: same; written 2026-12-23 19:42:38; tuning file ended 2026-12-23 19:42:37; test files ended 19:44:26
+  MC2     clock 0.130 end 42.864: same; written 2026-12-23 19:20:35; tuning file ended 2026-12-23 19:20:32; test files ended 19:24:01
+  QB0p    clock 0.120 end 38.864: same; written 2026-12-23 19:24:04; tuning file ended 2026-12-23 18:59:51; test files ended 19:29:37
+  QB150p  clock 0.400 end 38.864: same; written 2026-12-23 19:24:04; tuning file ended 2026-12-23 18:59:51; test files ended 19:31:27, 19:26:37
+  QV150p  clock 0.400 end 42.864: same; written 2026-12-23 19:24:04; tuning file ended 2026-12-23 18:59:51; test files ended 19:31:27, 19:26:37, 19:29:37
+d) the same rows with the driver's other reads
+  part6  QB0     clock 0.120 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 0/1/0 of 432
+  part6  QB150   clock 0.400 end 38.864 same  wrong: x1 207/96/115 of 1024; x2 430/208/253 of 1008; x0.5 26/16/7 of 1024
+  part6  QV150   clock 0.400 end 42.864 same  wrong: x1 431/236/230 of 1024; x2 482/364/354 of 992; x0.5 204/127/106 of 1024
+  part6  M50     clock 0.100 end 46.864 same  wrong: x1 3/1/4 of 1024; x2 56/32/43 of 848
+  part6  M220    clock 0.140 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 4/0/3 of 80
+  part6  QB0p    clock 0.120 end 42.864 same  wrong: x1 0/0/0 of 1024; x2 0/1/0 of 720
+  part6  QB150p  clock 0.400 end 38.864 same  wrong: x1 192/85/107 of 1024; x2 423/233/247 of 1024; x0.5 17/10/7 of 1024
+  part6  QV150p  clock 0.400 end 42.864 same  wrong: x1 429/242/252 of 1024; x2 505/338/362 of 1024; x0.5 186/92/110 of 1024
+  part6  MC1     clock 0.155 end 38.864 DIFFERS  wrong: x1 none; x2 none
+  part6  MC2     clock 0.150 end 38.864 DIFFERS  wrong: x1 none; x2 none
+  plan_y QB0     clock 0.120 end 42.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 432
+  plan_y QB150   clock 0.400 end 42.864 same  wrong: x1 41/14/23 of 1024; x2 234/114/126 of 1008; x0.5 0/0/0 of 1024
+  plan_y QV150   clock 0.400 end 38.864 same  wrong: x1 230/137/128 of 1024; x2 453/266/241 of 992; x0.5 49/24/16 of 1024
+  plan_y M50     clock 0.100 end 46.864 same  wrong: x1 0/0/0 of 1024; x2 12/6/15 of 848
+  plan_y M220    clock 0.140 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 80
+  plan_y QB0p    clock 0.120 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 720
+  plan_y QB150p  clock 0.400 end 38.864 same  wrong: x1 27/9/23 of 1024; x2 242/121/137 of 1024; x0.5 0/0/0 of 1024
+  plan_y QV150p  clock 0.400 end 42.864 same  wrong: x1 254/109/127 of 1024; x2 440/240/259 of 1024; x0.5 34/24/15 of 1024
+  plan_y MC1     clock 0.140 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 none
+  plan_y MC2     clock 0.130 end 42.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 720
+  wave   QB0     clock 0.120 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 432
+  wave   QB150   clock 0.400 end 42.864 same  wrong: x1 34/13/21 of 1024; x2 237/113/119 of 1008; x0.5 0/0/0 of 1024
+  wave   QV150   clock 0.400 end 38.864 same  wrong: x1 212/113/115 of 1024; x2 446/270/216 of 992; x0.5 38/20/11 of 1024
+  wave   M50     clock 0.100 end 46.864 same  wrong: x1 0/0/0 of 1024; x2 10/5/17 of 848
+  wave   M220    clock 0.140 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 80
+  wave   QB0p    clock 0.120 end 38.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 720
+  wave   QB150p  clock 0.400 end 38.864 same  wrong: x1 25/7/20 of 1024; x2 233/124/131 of 1024; x0.5 0/0/0 of 1024
+  wave   QV150p  clock 0.400 end 42.864 same  wrong: x1 241/99/118 of 1024; x2 452/257/252 of 1024; x0.5 27/19/13 of 1024
+  wave   MC1     clock 0.155 end 38.864 DIFFERS  wrong: x1 none; x2 none
+  wave   MC2     clock 0.130 end 42.864 same  wrong: x1 0/0/0 of 1024; x2 0/0/0 of 720
+largest differences: {'F': '2.8e-10', 'choice: axis': '1.3e-10', 'choice: margin': '7.2e-13', 'choice: margin list': '7.2e-13', 'choice: threshold': '5.5e-13', 'lowest right': '1.3e-11', 'part6: F test': '0.0e+00', 'part6: F tuning': '2.8e+00', 'part6: sizes': '7.9e-01', 'plan_y: F test': '0.0e+00', 'plan_y: F tuning': '0.0e+00', 'plan_y: sizes': '0.0e+00', 'smallest density': '0.0e+00', 'speed': '0.0e+00', 'speed 40 fs': '0.0e+00', 'spread': '1.1e-13', 'wave: F test': '0.0e+00', 'wave: F tuning': '1.5e+00', 'wave: sizes': '6.7e-01'}
+32 differences
+    ('QB0 x2 list of failed rows', 44, [['QB0', 'test', 0.12, 2, 0, 'A'], ['QB0', 'test', 0.12, 2, 0, 'B'], ['QB0', 'test', 0.12, 2, 3, 'A']])
+    ('QB150 x2 list of failed rows', 1, [['QB150', 'test', 0.4, 2, 32, 'A']])
+    ('QV150 x2 list of failed rows', 2, [['QV150', 'test', 0.4, 2, 27, 'B'], ['QV150', 'test', 0.4, 2, 46, 'A']])
+    ('M50 x2 list of failed rows', 11, [['M50', 'test', 0.1, 2, 13, 'B'], ['M50', 'test', 0.1, 2, 15, 'A'], ['M50', 'test', 0.1, 2, 25, 'A']])
+    ('M220 x2 list of failed rows', 93, [['M220', 'test', 0.14, 2, 0, 'B'], ['M220', 'test', 0.14, 2, 1, 'A'], ['M220', 'test', 0.14, 2, 1, 'B']])
+    ('MC1 x2 list of failed rows', 128, [['MC1', 'test', 0.14, 2, 0, 'A'], ['MC1', 'test', 0.14, 2, 0, 'B'], ['MC1', 'test', 0.14, 2, 1, 'A']])
+    ('MC2 x2 list of failed rows', 22, [['MC2', 'test', 0.13, 2, 4, 'A'], ['MC2', 'test', 0.13, 2, 4, 'B'], ['MC2', 'test', 0.13, 2, 5, 'B']])
+    ('QB0p x2 list of failed rows', 20, [['QB0p', 'test', 0.12, 2, 1, 'B'], ['QB0p', 'test', 0.12, 2, 2, 'B'], ['QB0p', 'test', 0.12, 2, 4, 'B']])
+    ('part6: sizes|MC1 size0', 0.39654474154412206, 0.3635201331576872)
+    ('part6: sizes|MC1 size1', 0.550385549975528, 0.5135737962208418)
+    ('part6: sizes|MC1 angle_deg', 49.41609628006735, 50.192604132352756)
+    ('part6: sizes|MC1 wave_unequal', 0.41976054038011135, 0.3960531432122178)
+    ('part6: F tuning|MC1 SUM', np.float64(15.589523408225173), 14.770306704913365)
+    ('part6: F tuning|MC1 CARRY', np.float64(17.479570348332008), 14.648449585449017)
+    ('part6: F tuning|MC1 OR', np.float64(17.346457881907373), 14.670323168601282)
+    ('other read part6 MC1', (0.155, 38.864), (0.14, 38.864))
+    ('part6: sizes|MC2 size0', 0.4523823546815284, 0.40158405994166757)
+    ('part6: sizes|MC2 size1', 0.5581818366910547, 0.5074600725265418)
+    ('part6: sizes|MC2 angle_deg', 28.306304802316458, 29.095488011296567)
+    ('part6: sizes|MC2 wave_unequal', 0.26754736408356766, 0.25028284557697494)
+    ('part6: F tuning|MC2 SUM', np.float64(9.584739659124176), 9.999391262415779)
+    ('part6: F tuning|MC2 CARRY', np.float64(9.780965077129267), 8.747064136929664)
+    ('part6: F tuning|MC2 OR', np.float64(9.606313024847795), 8.617853342728663)
+    ('other read part6 MC2', (0.15, 38.864), (0.13, 38.864))
+    ('wave: sizes|MC1 size0', 0.3964937551300645, 0.36352958898419013)
+    ('wave: sizes|MC1 size1', 0.5504998929587221, 0.5139479305681196)
+    ('wave: sizes|MC1 angle_deg', 49.541002254766724, 50.213883179433395)
+    ('wave: sizes|MC1 wave_unequal', 0.4206962088851887, 0.3964538527401362)
+    ('wave: F tuning|MC1 SUM', np.float64(22.99070411525434), 22.29328356959885)
+    ('wave: F tuning|MC1 CARRY', np.float64(24.608072234737243), 23.134598091274107)
+    ('wave: F tuning|MC1 OR', np.float64(24.598375416754706), 23.130743815056398)
+    ('other read wave MC1', (0.155, 38.864), (0.14, 38.864))

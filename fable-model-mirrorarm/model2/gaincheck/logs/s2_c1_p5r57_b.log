@@ -1,0 +1,19 @@
+﻿2026-12-24 17:53:41 p5r57 degree 5 elements (8, 6, 8), settling 24 periods, Arnoldi 6
+python.exe : model2\gaincheck\model2.py:116: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:806
++ ... est_b.log"; & $py -B -X utf8 "$d\c1_cells.py" p5r57 5 8 6 8 *> "$d\lo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  r = np.sqrt(h)
+model2\gaincheck\model2.py:133: RuntimeWarning: invalid value encountered in sqrt
+  r = np.sqrt(h)
+model2\gaincheck\tdg2.py:295: RuntimeWarning: invalid value encountered in sqrt
+  f = VF_ ** 2 * (np.sqrt(h) * (1 - (u / VF_) ** 2) ** -0.25 - np.sqrt(hs_) * (1 - (us / VF_) ** 2) ** -0.25) + (m * K 
+- VF_ ** 2 / (2 * m)) * (h - hs_) - m / hm * (P - Ps)
+model2\gaincheck\tdg2.py:193: RuntimeWarning: invalid value encountered in sqrt
+  r = np.sqrt(h)
+model2\gaincheck\tdg2.py:224: RuntimeWarning: invalid value encountered in sqrt
+  r, E_ = np.sqrt(h0), m * K - VF_ ** 2 / (2 * m)

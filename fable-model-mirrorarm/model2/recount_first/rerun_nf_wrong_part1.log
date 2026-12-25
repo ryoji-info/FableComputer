@@ -1,0 +1,37 @@
+﻿M220-M-85  as the plan says                               largest difference of a phasor 1.21e-12 of its size | speed 0.2855, stored 0.2855 (all 17 slots)  14 s
+M220-M-85  law G                                          largest difference of a phasor 2.95e-01 of its size | speed 0.3124, stored 0.2855 (all 17 slots)  18 s
+M220-M-85  friction time 1.6169                           largest difference of a phasor 2.97e-01 of its size | speed 0.2207, stored 0.2855 (all 17 slots)  13 s
+M220-M-85  kappa 0                                        largest difference of a phasor 4.71e-02 of its size | speed 0.3011, stored 0.2855 (all 17 slots)  13 s
+M220-M-85  kappa 1                                        largest difference of a phasor 5.34e-02 of its size | speed 0.2681, stored 0.2855 (all 17 slots)  13 s
+M220-M-85  no contact                                     largest difference of a phasor 4.87e-01 of its size | speed 0.3393, stored 0.2855 (all 17 slots)  14 s
+M220-M-85  contact 50 nm (g_c 0.1650)                     largest difference of a phasor 5.74e-02 of its size | speed 0.3003, stored 0.2855 (all 17 slots)  14 s
+M220-M-85  clock in form P                                largest difference of a phasor 2.21e-02 of its size | speed 0.2812, stored 0.2855 (all 17 slots)  14 s
+M220-M-85  sharp edge of K                                largest difference of a phasor 3.65e-03 of its size | speed 0.2860, stored 0.2855 (all 17 slots)  14 s
+M220-M-85  leaving fluid leaves its momentum (round 1)    largest difference of a phasor 3.11e-02 of its size | speed 0.2898, stored 0.2855 (all 17 slots)  13 s
+MC2-M-85   as the plan says                               largest difference of a phasor 1.41e-12 of its size | speed 0.2574, stored 0.2575 (all 17 slots)  14 s
+MC2-M-85   law G                                          largest difference of a phasor 2.05e-01 of its size | speed 0.2187, stored 0.2575 (all 17 slots)  19 s
+MC2-M-85   friction time 1.6169                           largest difference of a phasor 2.80e-01 of its size | speed 0.1704, stored 0.2575 (all 17 slots)  14 s
+MC2-M-85   kappa 0                                        largest difference of a phasor 4.16e-02 of its size | speed 0.2737, stored 0.2575 (all 17 slots)  14 s
+MC2-M-85   kappa 1                                        largest difference of a phasor 4.65e-02 of its size | speed 0.2367, stored 0.2575 (all 17 slots)  13 s
+MC2-M-85   no contact                                     largest difference of a phasor 5.91e-01 of its size | speed 0.2617, stored 0.2575 (all 17 slots)  13 s
+MC2-M-85   contact 50 nm (g_c 0.1650)                     largest difference of a phasor 1.14e-01 of its size | speed 0.2967, stored 0.2575 (all 17 slots)  17 s
+MC2-M-85   clock in form P                                largest difference of a phasor 3.91e-02 of its size | speed 0.2428, stored 0.2575 (all 17 slots)  14 s
+MC2-M-85   sharp edge of K                                largest difference of a phasor 4.28e-03 of its size | speed 0.2624, stored 0.2575 (all 17 slots)  14 s
+MC2-M-85   leaving fluid leaves its momentum (round 1)    largest difference of a phasor 1.95e-02 of its size | speed 0.2629, stored 0.2575 (all 17 slots)  14 s
+M220-G-85  as the plan says                               largest difference of a phasor 1.39e-12 of its size | speed 0.3124, stored 0.3131 (all 17 slots)  18 s
+M220-G-85  law M                                          largest difference of a phasor 2.47e-01 of its size | speed 0.2855, stored 0.3131 (all 17 slots)  14 s
+M220-G-85  friction time 1.6169                           largest difference of a phasor 3.45e-01 of its size | speed 0.2323, stored 0.3131 (all 17 slots)  20 s
+M220-G-85  kappa 0                                        largest difference of a phasor 5.67e-02 of its size | speed 0.3307, stored 0.3131 (all 17 slots)  21 s
+M220-G-85  kappa 1                                        largest difference of a phasor 6.21e-02 of its size | speed 0.2919, stored 0.3131 (all 17 slots)  20 s
+M220-G-85  no contact                                     largest difference of a phasor 2.49e-01 of its size | speed 0.3406, stored 0.3131 (all 17 slots)  20 s
+M220-G-85  contact 50 nm (g_c 0.1650)                     largest difference of a phasor 1.08e-01 of its size | speed 0.3345, stored 0.3131 (all 17 slots)  21 s
+M220-G-85  clock in form P                                largest difference of a phasor 3.03e-02 of its size | speed 0.3079, stored 0.3131 (all 17 slots)  20 s
+M220-G-85  sharp edge of K                                largest difference of a phasor 3.30e-03 of its size | speed 0.3127, stored 0.3131 (all 17 slots)  20 s
+M220-G-85  leaving fluid leaves its momentum (round 1)    largest difference of a phasor 3.35e-02 of its size | speed 0.3147, stored 0.3131 (all 17 slots)  19 s
+MC2-G-85   as the plan says                               largest difference of a phasor 1.07e-12 of its size | speed 0.3014, stored 0.3061 (all 17 slots)  21 s
+MC2-G-85   law M                                          largest difference of a phasor 2.55e-01 of its size | speed 0.3508, stored 0.3061 (all 17 slots)  17 s
+MC2-G-85   friction time 1.6169                           largest difference of a phasor 2.85e-01 of its size | speed 0.2381, stored 0.3061 (all 17 slots)  21 s
+MC2-G-85   kappa 0                                        largest difference of a phasor 4.90e-02 of its size | speed 0.3161, stored 0.3061 (all 17 slots)  20 s
+MC2-G-85   kappa 1                                        largest difference of a phasor 5.41e-02 of its size | speed 0.2848, stored 0.3061 (all 17 slots)  21 s
+MC2-G-85   no contact                                     largest difference of a phasor 2.89e-01 of its size | speed 0.3437, stored 0.3061 (all 17 slots)  20 s
+MC2-G-85   contact 50 nm (g_c 0.1650)                     largest difference of a phasor 1.17e-01 of its size | speed 0.3377, stored 0.3061 (all 17 slots)  21 s

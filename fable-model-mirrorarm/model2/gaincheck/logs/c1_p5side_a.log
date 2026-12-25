@@ -1,0 +1,6 @@
+﻿2026-12-24 12:47:58 p5side degree 5 elements (4, 3, 4), settling 24 periods, Arnoldi 6
+   Part V, side contact 57.2, 50 nm, kappa 0.00, p 0.00 rate  -0.8726 per ps, turn     5.1, speed 0.0000 (run 0.0000), density 1.000, drift 1e-01, residual 1e-09 
+   Part V, side contact 57.2, 50 nm, kappa 0.45, p 0.00 rate  -1.3787 per ps, turn     2.9, speed 0.0000 (run 0.0000), density 1.000, drift 8e-02, residual 9e-10 
+   Part V, side contact 57.2, 50 nm, kappa 0.00, p 0.27 rate  -1.0998 per ps, turn     0.0, speed 0.3113 (run 0.3113), density 0.419, drift 7e-15, residual 2e-15 
+   Part V, side contact 57.2, 50 nm, kappa 0.45, p 0.27 rate  -1.5684 per ps, turn     0.0, speed 0.3140 (run 0.3211), density 0.404, drift 9e-15, residual 4e-15 
+   steps per period 1776, points 132, 47 s

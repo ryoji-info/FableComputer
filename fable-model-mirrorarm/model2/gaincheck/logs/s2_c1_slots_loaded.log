@@ -1,0 +1,8 @@
+﻿2026-12-24 20:06:24 e loaded [5.0, 7.0, 6.0, 3.0]
+   run B x 0.0, loaded                            gain 0.508 / 0.507   largest speed 0.0008 at 0 nm, t 11.7, lowest density 1.222 
+   run B x 1.0, loaded                            gain 0.539 / 0.466   largest speed 0.0979 at -234 nm, t 6.0, lowest density 0.993 
+   run B x 1.3, loaded                            gain 0.546 / 0.453   largest speed 0.1258 at -220 nm, t 6.0, lowest density 0.925 
+   cell W x 0.0, loaded                           gain 0.488 / 0.488   largest speed 0.0004 at 0 nm, t 9.7, lowest density 1.272 
+   cell W x 1.0, loaded                           gain 0.502 / 0.468   largest speed 0.0826 at 546 nm, t 4.2, lowest density 1.143 
+   cell W x 1.2, loaded                           gain 0.503 / 0.464   largest speed 0.1013 at 546 nm, t 4.2, lowest density 1.117 
+   points 192, steps per period 4912, 353 s

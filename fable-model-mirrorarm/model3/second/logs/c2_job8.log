@@ -1,0 +1,35 @@
+with_gpu: second_c2_8 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+[19:20:10] SER-40 1:0, 64 groups: 1 s gone, about 139 s
+[19:22:25]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.4055, lowest density 0.4181
+[19:22:26]    stored c2_SER-40_01.json, 192 rows, SHA-256 a10b510847a69746479a18279df1f6608052a10fd6141a287ecfa1dba7ec533d
+[19:22:26] SER-40 1:0, 64 groups done in 136 s
+[19:22:26] SER-40 1:1, 64 groups: 136 s gone, about 139 s
+[19:24:38]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.4088, lowest density 0.4241
+[19:24:38]    stored c2_SER-40_02.json, 192 rows, SHA-256 86165b1c4aa865369e2da02b046be22ad9b4ee0578a251049c80fc5927827bfd
+[19:24:38] SER-40 1:1, 64 groups done in 132 s
+[19:24:38] SER-40 2:0, 64 groups: 269 s gone, about 139 s
+[19:26:51]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.4269, lowest density 0.2453
+[19:26:51]    stored c2_SER-40_03.json, 192 rows, SHA-256 40fc088ccb31349a5858c786feee9c144a93bc9333c9fbde388e12177259d5f4
+[19:26:51] SER-40 2:0, 64 groups done in 132 s
+[19:26:51] SER-40 2:1, 64 groups: 401 s gone, about 139 s
+[19:29:03]    loop: 64 groups, 192 arm rows of 17 slots, 132 s, 0 rows lost; largest speed 0.4264, lowest density 0.2343
+[19:29:03]    stored c2_SER-40_04.json, 192 rows, SHA-256 b71c189488082e7adb7dd4ceda52f78098a8e7cbe90863192aca3d9c527f3cf9
+[19:29:03] SER-40 2:1, 64 groups done in 132 s
+[19:29:05] Q1-85 part 1, 200 rows: 536 s gone, about 138 s
+[19:30:06]     46 %, 60 s
+[19:31:06]     92 %, 120 s
+[19:31:18]    A85: 200 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 131 s, 0 rows lost; largest speed 0.4117, lowest density 0.3555
+[19:31:18]    stored c2_Q1-85_01.json, 200 rows, SHA-256 64ae5c597b6b63ac4f337be2f4596f6a1fa7ae89d1a6bd931ff8eb90e8d4c7b4
+[19:31:18] Q1-85 part 1, 200 rows done in 133 s
+[19:31:18] Q1-40 part 1, 200 rows: 668 s gone, about 138 s
+[19:32:18]     46 %, 60 s
+[19:33:18]     92 %, 120 s
+[19:33:30]    A85: 200 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 131 s, 0 rows lost; largest speed 0.4265, lowest density 0.2530
+[19:33:30]    stored c2_Q1-40_01.json, 200 rows, SHA-256 b564196f0ca2ab53795ee09e3c942c0d5d01ac07c42592794c35a5e973257152
+[19:33:30] Q1-40 part 1, 200 rows done in 132 s
+[19:33:31] Q3G-85 part 1, 54 rows: 801 s gone, about 51 s
+[19:34:15]    A85: 54 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 43 s, 0 rows lost; largest speed 0.3835, lowest density 0.4183
+[19:34:15]    stored c2_Q3G-85_01.json, 54 rows, SHA-256 629631bfcd6304d16f296bd39e9013752bb7515db3597e62837b529c7f1ada65
+[19:34:15] Q3G-85 part 1, 54 rows done in 44 s
+[19:34:15] Q3G-40 part 1, 54 rows: 845 s gone, the part needs about 51 s: left for the next job
+with_gpu: second_c2_8 held the graphics processor for 846 s, exit code 0

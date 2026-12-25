@@ -1,0 +1,9 @@
+﻿P6D-M:clocks=0.06:coarse=4: 60 cells, 360 steps per period, read end 46.864, 150 s
+   clock 0.060 bit 0: |y| 0.3816, -135.7 deg; speed 0.3670, density 0.6045; noise at 1 um per quadrature 0.014393 (smallest and largest direction 0.009806, 0.017838)
+   clock 0.060 bit 1: |y| 0.3345, -66.2 deg; speed 0.2601, density 0.6033; noise at 1 um per quadrature 0.009215 (smallest and largest direction 0.008058, 0.010243)
+P6D-M:clocks=0.06:coarse=4:soft=0.01: 60 cells, 360 steps per period, read end 46.864, 148 s
+   clock 0.060 bit 0: |y| 0.3816, -135.7 deg; speed 0.3670, density 0.6047; noise at 1 um per quadrature 0.012354 (smallest and largest direction 0.009437, 0.014704)
+   clock 0.060 bit 1: |y| 0.3345, -66.2 deg; speed 0.2601, density 0.6033; noise at 1 um per quadrature 0.009186 (smallest and largest direction 0.008057, 0.010191)
+P6D-M:clocks=0.06:coarse=4:soft=0.03: 60 cells, 360 steps per period, read end 46.864, 157 s
+   clock 0.060 bit 0: |y| 0.3817, -135.6 deg; speed 0.3672, density 0.6046; noise at 1 um per quadrature 0.012250 (smallest and largest direction 0.009422, 0.014538)
+   clock 0.060 bit 1: |y| 0.3344, -66.2 deg; speed 0.2600, density 0.6034; noise at 1 um per quadrature 0.009189 (smallest and largest direction 0.008065, 0.010189)

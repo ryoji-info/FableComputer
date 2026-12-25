@@ -1,0 +1,66 @@
+﻿plate 5 nm hBN: 5.88 fF/um^2; 1e12 per cm^2 by plates: 0.2725 V
+with the sheet's own capacitance (353 K): factor 1.474 ; T = 0: 1.428
+
+clock on the top gate, both halves driven against each other; I = w C0 A V per half (upper value: sheet at rest); P = power into the sheet (linear, kinetic, unequal bits, 0.85 ps)
+  MC1      clock 0.155, half length 378 nm: gate 42 mV by plates, 62 mV with the sheet's capacitance
+      W 0.69 um: current per half 0.60 mA, power into the sheet 21.7 uW (4.2 kW/cm^2 while the burst lasts), lost in the two gate metals 0.17 uW, charge per half 0.09 fC, reactive |V I|/2 both halves 37 uW
+      W 1.00 um: current per half 0.87 mA, power into the sheet 31.6 uW (4.2 kW/cm^2 while the burst lasts), lost in the two gate metals 0.53 uW, charge per half 0.14 fC, reactive |V I|/2 both halves 54 uW
+      W 3.00 um: current per half 2.61 mA, power into the sheet 94.8 uW (4.2 kW/cm^2 while the burst lasts), lost in the two gate metals 14.38 uW, charge per half 0.41 fC, reactive |V I|/2 both halves 162 uW
+  MC2      clock 0.165, half length 378 nm: gate 45 mV by plates, 66 mV with the sheet's capacitance
+      W 0.69 um: current per half 0.63 mA, power into the sheet 20.9 uW (4.0 kW/cm^2 while the burst lasts), lost in the two gate metals 0.19 uW, charge per half 0.10 fC, reactive |V I|/2 both halves 42 uW
+      W 1.00 um: current per half 0.92 mA, power into the sheet 30.5 uW (4.0 kW/cm^2 while the burst lasts), lost in the two gate metals 0.60 uW, charge per half 0.15 fC, reactive |V I|/2 both halves 61 uW
+      W 3.00 um: current per half 2.77 mA, power into the sheet 91.6 uW (4.0 kW/cm^2 while the burst lasts), lost in the two gate metals 16.30 uW, charge per half 0.44 fC, reactive |V I|/2 both halves 184 uW
+  M0 c220  clock 0.140, half length 329 nm: gate 38 mV by plates, 56 mV with the sheet's capacitance
+      W 0.69 um: current per half 0.47 mA, power into the sheet 23.0 uW (5.1 kW/cm^2 while the burst lasts), lost in the two gate metals 0.12 uW, charge per half 0.07 fC, reactive |V I|/2 both halves 26 uW
+      W 1.00 um: current per half 0.68 mA, power into the sheet 33.5 uW (5.1 kW/cm^2 while the burst lasts), lost in the two gate metals 0.38 uW, charge per half 0.11 fC, reactive |V I|/2 both halves 38 uW
+      W 3.00 um: current per half 2.05 mA, power into the sheet 100.6 uW (5.1 kW/cm^2 while the burst lasts), lost in the two gate metals 10.22 uW, charge per half 0.33 fC, reactive |V I|/2 both halves 115 uW
+  MC1      clock 0.400, half length 378 nm: gate 109 mV by plates, 161 mV with the sheet's capacitance
+      W 0.69 um: current per half 1.54 mA, power into the sheet 144.3 uW (27.9 kW/cm^2 while the burst lasts), lost in the two gate metals 1.15 uW, charge per half 0.24 fC, reactive |V I|/2 both halves 247 uW
+      W 1.00 um: current per half 2.24 mA, power into the sheet 210.4 uW (27.9 kW/cm^2 while the burst lasts), lost in the two gate metals 3.55 uW, charge per half 0.36 fC, reactive |V I|/2 both halves 360 uW
+      W 3.00 um: current per half 6.72 mA, power into the sheet 631.2 uW (27.9 kW/cm^2 while the burst lasts), lost in the two gate metals 95.78 uW, charge per half 1.07 fC, reactive |V I|/2 both halves 1080 uW
+
+drivers of the S gates (one half): inner gate 255 x 0.91, outer 110 x 0.91 nm; the gate sees the sheet and the bottom gate at 5 nm each
+   W 0.69 um inner: C 1.87 fF, step 238 mV: charge 0.45 fC, mean current over 1.48 ps 0.30 mA, C V^2 x 69 GHz 7.3 uW
+   W 0.69 um inner: C 1.87 fF, step 602 mV: charge 1.13 fC, mean current over 1.48 ps 0.76 mA, C V^2 x 69 GHz 46.9 uW
+   W 0.69 um outer: C 0.81 fF, step 361 mV: charge 0.29 fC, mean current over 1.48 ps 0.20 mA, C V^2 x 69 GHz 7.3 uW
+   W 1.00 um inner: C 2.73 fF, step 238 mV: charge 0.65 fC, mean current over 1.48 ps 0.44 mA, C V^2 x 69 GHz 10.7 uW
+   W 1.00 um inner: C 2.73 fF, step 602 mV: charge 1.64 fC, mean current over 1.48 ps 1.11 mA, C V^2 x 69 GHz 68.3 uW
+   W 1.00 um outer: C 1.18 fF, step 361 mV: charge 0.43 fC, mean current over 1.48 ps 0.29 mA, C V^2 x 69 GHz 10.6 uW
+   W 3.00 um inner: C 8.19 fF, step 238 mV: charge 1.95 fC, mean current over 1.48 ps 1.32 mA, C V^2 x 69 GHz 32.1 uW
+   W 3.00 um inner: C 8.19 fF, step 602 mV: charge 4.93 fC, mean current over 1.48 ps 3.33 mA, C V^2 x 69 GHz 205.0 uW
+   W 3.00 um outer: C 3.53 fF, step 361 mV: charge 1.28 fC, mean current over 1.48 ps 0.86 mA, C V^2 x 69 GHz 31.8 uW
+
+settling of the mean density through the side contacts (W 0.686, two sides, R_c 150 ohm um, 353 K), half length 415 nm:
+   contact  50 nm long: R 1500 ohm, C 4.54 fF, R C 6.81 ps ; current noise sqrt(4kT/R) 3.6 pA/sqrt(Hz)
+   contact 100 nm long: R 750 ohm, C 4.54 fF, R C 3.41 ps ; current noise sqrt(4kT/R) 5.1 pA/sqrt(Hz)
+   contact 250 nm long: R 300 ohm, C 4.54 fF, R C 1.36 ps ; current noise sqrt(4kT/R) 8.1 pA/sqrt(Hz)
+   contact 400 nm long: R 188 ohm, C 4.54 fF, R C 0.85 ps ; current noise sqrt(4kT/R) 10.2 pA/sqrt(Hz)
+charge that one half needs from bit 0 to bit 1 of MC1 (+1.5 under 255 nm, -0.9 under 110 nm, full lengths): 0.31 fC, 1.48 ps -> 0.21 mA through the side contacts, or 63 mV over 300 ohm
+the same for MC2 (+0.8, -0.45): 0.17 fC, 0.11 mA, 34 mV
+
+thermal noise of the wave from equipartition: odd wave of the whole arm, energy kT/2 in the density
+   W 0.69 um: rms size 0.0073 of the rest density over the whole band (both quadratures: one amplitude at one time)
+   W 1.00 um: rms size 0.0060 of the rest density over the whole band (both quadratures: one amplitude at one time)
+   W 3.00 um: rms size 0.0035 of the rest density over the whole band (both quadratures: one amplitude at one time)
+
+reading: wave of size 0.155 x 3.9 = 0.60 (kinetic D) and 0.2, as voltage of the sheet's electric potential at the crest (gates held): dphi = e n0 a/(2 C0)
+   size 0.60: 82 mV; as a source behind the capacitance of a 110-nm strip over a 0.686-um sheet (one plate): |Z| = 359 ohm
+   size 0.20: 27 mV; as a source behind the capacitance of a 110-nm strip over a 0.686-um sheet (one plate): |Z| = 359 ohm
+noise of an ideal matched read at 353 K in a window T_w: kT B with B = 1/(2 T_w): 0.5 ps: 4.9 nW, 1.0 ps: 2.4 nW, 3.0 ps: 0.8 nW, 5.0 ps: 0.5 nW
+   receiver noise temperature 353 K, window 1 ps and 3 ps: noise power 2.4 and 0.8 nW
+   receiver noise temperature 3000 K, window 1 ps and 3 ps: noise power 20.7 and 6.9 nW
+   receiver noise temperature 5000 K, window 1 ps and 3 ps: noise power 34.5 and 11.5 nW
+
+phase: 10 degrees at 1 THz = 27.8 fs = 4.2 um of line at c/2 (eps_eff 4), 4.9 um at c/1.7
+
+heat: flux through 5 nm of hBN (2 to 5 W/mK), interface 1e-8 to 2e-8 m^2 K/W, spreading into silicon (150 W/mK) or 300 nm of SiO2 (1.4 W/mK)
+   20 uW in 0.57 um^2 = 3.51 kW/cm^2: hBN 0.04 to 0.09 K, one interface 0.35 to 0.70 K, spreading in Si 0.09 K, through 300 nm SiO2 7.5 K
+   100 uW in 2.49 um^2 = 4.02 kW/cm^2: hBN 0.04 to 0.10 K, one interface 0.40 to 0.80 K, spreading in Si 0.21 K, through 300 nm SiO2 8.6 K
+
+electron temperature in the burst (all friction heat first in the electrons, cooling to the lattice with one time t_c, steady state): energy(T_e) = energy(353) + P t_c
+   heat capacity at 353 K 2.02e-07 J/(m^2 K), at 600 K 4.96e-07
+   1.0 kW/cm^2: t_c 1.0 ps: 399 K, t_c 2.5 ps: 456 K, t_c 5.0 ps: 531 K
+   2.0 kW/cm^2: t_c 1.0 ps: 438 K, t_c 2.5 ps: 531 K, t_c 5.0 ps: 637 K
+   3.4 kW/cm^2: t_c 1.0 ps: 486 K, t_c 2.5 ps: 610 K, t_c 5.0 ps: 741 K
+   5.0 kW/cm^2: t_c 1.0 ps: 531 K, t_c 2.5 ps: 678 K, t_c 5.0 ps: 829 K
+   10.0 kW/cm^2: t_c 1.0 ps: 637 K, t_c 2.5 ps: 829 K, t_c 5.0 ps: 1019 K

@@ -1,0 +1,9 @@
+﻿lengths x 0.76, W  343 nm, 1 THz: wave for unequal bits per clock 4.670 (1-D), 4.674 (2-D), ratio 1.001 ; largest over the width / mean 1.000 1.000
+   bit 0 (one wavelength across the width at 3.48 THz): at 2.0 THz 2.34 (1-D) 2.58 (2-D), largest over the width / mean 1.00 ; largest even wave 2.34 at 2.00 THz (1-D), 2.68 at 2.10 THz (2-D) ; most uneven across the width 1.04 at 2.60 THz
+   bit 1 (one wavelength across the width at 4.19 THz): at 2.0 THz 2.05 (1-D) 2.05 (2-D), largest over the width / mean 1.00 ; largest even wave 3.53 at 2.35 THz (1-D), 3.82 at 2.40 THz (2-D) ; most uneven across the width 1.01 at 2.60 THz
+lengths x 0.76, W  686 nm, 1 THz: wave for unequal bits per clock 4.794 (1-D), 4.796 (2-D), ratio 1.001 ; largest over the width / mean 1.001 1.000
+   bit 0 (one wavelength across the width at 1.74 THz): at 2.0 THz 3.00 (1-D) 3.31 (2-D), largest over the width / mean 1.06 ; largest even wave 3.03 at 2.05 THz (1-D), 3.31 at 2.05 THz (2-D) ; most uneven across the width 2.11 at 2.60 THz
+   bit 1 (one wavelength across the width at 2.09 THz): at 2.0 THz 2.13 (1-D) 2.16 (2-D), largest over the width / mean 1.05 ; largest even wave 4.42 at 2.40 THz (1-D), 4.67 at 2.40 THz (2-D) ; most uneven across the width 1.26 at 2.60 THz
+lengths x 0.76, W 1029 nm, 1 THz: wave for unequal bits per clock 4.836 (1-D), 4.838 (2-D), ratio 1.000 ; largest over the width / mean 1.002 1.001
+   bit 0 (one wavelength across the width at 1.16 THz): at 2.0 THz 3.35 (1-D) 3.65 (2-D), largest over the width / mean 1.20 ; largest even wave 3.40 at 2.05 THz (1-D), 3.87 at 2.05 THz (2-D) ; most uneven across the width 1.96 at 2.55 THz
+   bit 1 (one wavelength across the width at 1.40 THz): at 2.0 THz 2.17 (1-D) 2.17 (2-D), largest over the width / mean 1.04 ; largest even wave 4.85 at 2.40 THz (1-D), 5.29 at 2.40 THz (2-D) ; most uneven across the width 1.51 at 2.60 THz

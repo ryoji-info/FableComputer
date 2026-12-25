@@ -1,0 +1,89 @@
+﻿critical density at the drain end for J = 0.05975, K = 0.3610: h_c = 0.2146, speed there 0.2784
+
+wave, contact 0, clock 0.20: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 160.926: h 0.6930 0.6973 0.7097 0.7411   u +0.0862 +0.0807 +0.0577 -0.0462   smallest density of the cell 0.693 at node 100
+  t = 161.047: h 0.6205 0.6261 0.6338 0.6485   u +0.0963 +0.0879 +0.0612 -0.0291   smallest density of the cell 0.620 at node 100
+  t = 161.168: h 0.5405 0.5477 0.5593 0.5733   u +0.1106 +0.1025 +0.0740 -0.0208   smallest density of the cell 0.540 at node 100
+  t = 161.290: h 0.4631 0.4743 0.4894 0.5128   u +0.1290 +0.1174 +0.0834 -0.0193   smallest density of the cell 0.463 at node 100
+  t = 161.411: h 0.3872 0.4043 0.4211 0.4524   u +0.1543 +0.1381 +0.0999 -0.0084   smallest density of the cell 0.387 at node 100
+  t = 161.532: h 0.3089 0.3387 0.3587 0.4023   u +0.1934 +0.1647 +0.1195 +0.0025   smallest density of the cell 0.309 at node 100
+  t = 161.654: h 0.2256 0.2846 0.3006 0.3620   u +0.2649 +0.1941 +0.1453 +0.0258   smallest density of the cell 0.226 at node 100
+  t = 161.775: h 0.1120 0.2707 0.2506 0.3376   u +0.5336 +0.1911 +0.1788 +0.0611   smallest density of the cell 0.112 at node 100
+  t = 161.795: h 0.0781 0.2856 0.2435 0.3333   u +0.7648 +0.1609 +0.1858 +0.0664   smallest density of the cell 0.078 at node 100
+
+wave, contact 0, clock 0.26: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 156.843: h 0.7413 0.7448 0.7502 0.7681   u +0.0806 +0.0741 +0.0495 -0.0483   smallest density of the cell 0.693 at node 40
+  t = 156.964: h 0.6466 0.6519 0.6640 0.6751   u +0.0924 +0.0847 +0.0562 -0.0363   smallest density of the cell 0.639 at node 40
+  t = 157.085: h 0.5655 0.5723 0.5828 0.6004   u +0.1057 +0.0971 +0.0680 -0.0325   smallest density of the cell 0.565 at node 63
+  t = 157.206: h 0.4841 0.4941 0.5084 0.5285   u +0.1234 +0.1127 +0.0792 -0.0249   smallest density of the cell 0.484 at node 100
+  t = 157.328: h 0.4049 0.4204 0.4374 0.4652   u +0.1476 +0.1324 +0.0941 -0.0181   smallest density of the cell 0.405 at node 100
+  t = 157.449: h 0.3245 0.3512 0.3709 0.4076   u +0.1841 +0.1582 +0.1130 -0.0089   smallest density of the cell 0.324 at node 100
+  t = 157.570: h 0.2363 0.2902 0.3088 0.3569   u +0.2529 +0.1893 +0.1369 +0.0040   smallest density of the cell 0.236 at node 100
+  t = 157.692: h 0.1131 0.2668 0.2516 0.3149   u +0.5283 +0.1893 +0.1682 +0.0229   smallest density of the cell 0.113 at node 100
+  t = 157.712: h 0.0739 0.2813 0.2428 0.3089   u +0.8087 +0.1521 +0.1743 +0.0268   smallest density of the cell 0.074 at node 100
+
+wave, contact 0, clock 0.32: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 156.802: h 0.7748 0.7791 0.7902 0.8219   u +0.0771 +0.0686 +0.0359 -0.0725   smallest density of the cell 0.673 at node 40
+  t = 156.923: h 0.6686 0.6737 0.6861 0.7134   u +0.0894 +0.0818 +0.0535 -0.0533   smallest density of the cell 0.620 at node 40
+  t = 157.045: h 0.5883 0.5945 0.6035 0.6204   u +0.1016 +0.0936 +0.0656 -0.0392   smallest density of the cell 0.560 at node 42
+  t = 157.166: h 0.5019 0.5115 0.5262 0.5406   u +0.1190 +0.1081 +0.0735 -0.0312   smallest density of the cell 0.495 at node 63
+  t = 157.287: h 0.4193 0.4337 0.4502 0.4735   u +0.1425 +0.1281 +0.0895 -0.0277   smallest density of the cell 0.419 at node 63
+  t = 157.409: h 0.3337 0.3592 0.3794 0.4111   u +0.1790 +0.1537 +0.1066 -0.0219   smallest density of the cell 0.334 at node 100
+  t = 157.530: h 0.2387 0.2918 0.3121 0.3530   u +0.2504 +0.1869 +0.1307 -0.0127   smallest density of the cell 0.239 at node 100
+  t = 157.651: h 0.0979 0.2682 0.2491 0.3019   u +0.6101 +0.1765 +0.1621 -0.0025   smallest density of the cell 0.098 at node 100
+  t = 157.671: h 0.0388 0.2934 0.2393 0.2939   u +1.5392 +0.0573 +0.1682 -0.0004   smallest density of the cell 0.039 at node 100
+
+wave, contact 10, clock 0.26: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 161.027: h 0.6790 0.6833 0.6871 0.7046   u +0.0880 +0.0805 +0.0569 -0.0308   smallest density of the cell 0.679 at node 100
+  t = 161.148: h 0.5967 0.6022 0.6128 0.6235   u +0.1001 +0.0934 +0.0675 -0.0206   smallest density of the cell 0.597 at node 100
+  t = 161.269: h 0.5215 0.5297 0.5424 0.5613   u +0.1146 +0.1053 +0.0753 -0.0208   smallest density of the cell 0.521 at node 100
+  t = 161.391: h 0.4466 0.4585 0.4729 0.4975   u +0.1338 +0.1218 +0.0883 -0.0114   smallest density of the cell 0.447 at node 100
+  t = 161.512: h 0.3717 0.3905 0.4084 0.4436   u +0.1607 +0.1434 +0.1047 -0.0036   smallest density of the cell 0.372 at node 100
+  t = 161.633: h 0.2971 0.3295 0.3483 0.3956   u +0.2011 +0.1696 +0.1254 +0.0117   smallest density of the cell 0.297 at node 100
+  t = 161.755: h 0.2147 0.2794 0.2939 0.3635   u +0.2784 +0.1981 +0.1512 +0.0403   smallest density of the cell 0.215 at node 100
+  t = 161.876: h 0.1055 0.2758 0.2483 0.3419   u +0.5664 +0.1885 +0.1874 +0.0772   smallest density of the cell 0.105 at node 100
+  t = 161.896: h 0.0716 0.2939 0.2425 0.3410   u +0.8340 +0.1537 +0.1952 +0.0859   smallest density of the cell 0.072 at node 100
+
+wave, contact 20, clock 0.32: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 161.128: h 0.6439 0.6484 0.6579 0.6670   u +0.0928 +0.0867 +0.0625 -0.0203   smallest density of the cell 0.644 at node 100
+  t = 161.249: h 0.5687 0.5752 0.5870 0.6031   u +0.1051 +0.0972 +0.0699 -0.0214   smallest density of the cell 0.569 at node 100
+  t = 161.371: h 0.4954 0.5044 0.5169 0.5369   u +0.1206 +0.1107 +0.0805 -0.0133   smallest density of the cell 0.495 at node 100
+  t = 161.492: h 0.4218 0.4353 0.4510 0.4801   u +0.1417 +0.1288 +0.0944 -0.0069   smallest density of the cell 0.422 at node 100
+  t = 161.613: h 0.3501 0.3716 0.3894 0.4285   u +0.1707 +0.1509 +0.1118 +0.0044   smallest density of the cell 0.350 at node 100
+  t = 161.734: h 0.2759 0.3141 0.3327 0.3876   u +0.2166 +0.1780 +0.1333 +0.0248   smallest density of the cell 0.276 at node 100
+  t = 161.856: h 0.1946 0.2719 0.2819 0.3609   u +0.3070 +0.2041 +0.1617 +0.0569   smallest density of the cell 0.195 at node 100
+  t = 161.977: h 0.0863 0.2929 0.2451 0.3594   u +0.6920 +0.1751 +0.2036 +0.1123   smallest density of the cell 0.086 at node 100
+  t = 161.997: h 0.0439 0.3240 0.2410 0.3640   u +1.3602 +0.0973 +0.2118 +0.1262   smallest density of the cell 0.044 at node 100
+
+published, contact 0, clock 0.20: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 160.966: h 0.6793 0.6829 0.6888 0.7174   u +0.0880 +0.0835 +0.0632 -0.0372   smallest density of the cell 0.679 at node 100
+  t = 161.088: h 0.5968 0.6034 0.6182 0.6275   u +0.1001 +0.0917 +0.0625 -0.0232   smallest density of the cell 0.597 at node 100
+  t = 161.209: h 0.5263 0.5339 0.5424 0.5600   u +0.1135 +0.1045 +0.0766 -0.0193   smallest density of the cell 0.526 at node 100
+  t = 161.330: h 0.4474 0.4593 0.4755 0.5002   u +0.1335 +0.1221 +0.0874 -0.0140   smallest density of the cell 0.447 at node 100
+  t = 161.451: h 0.3726 0.3916 0.4093 0.4437   u +0.1603 +0.1425 +0.1037 -0.0042   smallest density of the cell 0.373 at node 100
+  t = 161.573: h 0.2972 0.3296 0.3486 0.3968   u +0.2010 +0.1696 +0.1250 +0.0107   smallest density of the cell 0.297 at node 100
+  t = 161.694: h 0.2140 0.2792 0.2937 0.3632   u +0.2792 +0.1981 +0.1509 +0.0390   smallest density of the cell 0.214 at node 100
+  t = 161.815: h 0.1035 0.2770 0.2482 0.3384   u +0.5771 +0.1874 +0.1876 +0.0719   smallest density of the cell 0.104 at node 100
+  t = 161.835: h 0.0690 0.2963 0.2422 0.3356   u +0.8662 +0.1499 +0.1953 +0.0787   smallest density of the cell 0.069 at node 100
+
+published, contact 0, clock 0.26: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 156.863: h 0.7333 0.7370 0.7410 0.7575   u +0.0815 +0.0744 +0.0494 -0.0438   smallest density of the cell 0.696 at node 40
+  t = 156.984: h 0.6389 0.6441 0.6564 0.6680   u +0.0935 +0.0864 +0.0590 -0.0331   smallest density of the cell 0.639 at node 100
+  t = 157.105: h 0.5601 0.5671 0.5779 0.5961   u +0.1067 +0.0978 +0.0686 -0.0306   smallest density of the cell 0.560 at node 100
+  t = 157.227: h 0.4804 0.4904 0.5043 0.5247   u +0.1244 +0.1138 +0.0809 -0.0217   smallest density of the cell 0.480 at node 100
+  t = 157.348: h 0.4020 0.4177 0.4350 0.4638   u +0.1486 +0.1334 +0.0952 -0.0157   smallest density of the cell 0.402 at node 100
+  t = 157.469: h 0.3233 0.3501 0.3694 0.4072   u +0.1848 +0.1589 +0.1144 -0.0053   smallest density of the cell 0.323 at node 100
+  t = 157.590: h 0.2368 0.2904 0.3087 0.3588   u +0.2523 +0.1896 +0.1382 +0.0086   smallest density of the cell 0.237 at node 100
+  t = 157.712: h 0.1193 0.2661 0.2530 0.3192   u +0.5009 +0.1932 +0.1695 +0.0296   smallest density of the cell 0.119 at node 100
+  t = 157.732: h 0.0849 0.2776 0.2445 0.3136   u +0.7035 +0.1668 +0.1757 +0.0339   smallest density of the cell 0.085 at node 100
+
+published, contact 0, clock 0.32: density and speed at the last node, node before, and 5 and 20 nodes before the drain end
+  t = 156.822: h 0.7585 0.7629 0.7745 0.8104   u +0.0788 +0.0703 +0.0380 -0.0675   smallest density of the cell 0.675 at node 40
+  t = 156.944: h 0.6578 0.6630 0.6757 0.7021   u +0.0908 +0.0838 +0.0571 -0.0502   smallest density of the cell 0.621 at node 40
+  t = 157.065: h 0.5824 0.5887 0.5963 0.6124   u +0.1026 +0.0941 +0.0660 -0.0352   smallest density of the cell 0.563 at node 42
+  t = 157.186: h 0.4942 0.5041 0.5201 0.5341   u +0.1209 +0.1102 +0.0755 -0.0285   smallest density of the cell 0.490 at node 63
+  t = 157.307: h 0.4151 0.4298 0.4453 0.4703   u +0.1439 +0.1292 +0.0912 -0.0262   smallest density of the cell 0.415 at node 100
+  t = 157.429: h 0.3286 0.3550 0.3760 0.4076   u +0.1818 +0.1556 +0.1079 -0.0191   smallest density of the cell 0.329 at node 100
+  t = 157.550: h 0.2350 0.2897 0.3090 0.3511   u +0.2543 +0.1883 +0.1329 -0.0100   smallest density of the cell 0.235 at node 100
+  t = 157.671: h 0.0903 0.2707 0.2473 0.3014   u +0.6613 +0.1698 +0.1639 +0.0004   smallest density of the cell 0.090 at node 100
+  t = 157.692: h 0.0189 0.3037 0.2376 0.2936   u +3.1590 -0.1705 +0.1701 +0.0027   smallest density of the cell 0.019 at node 100

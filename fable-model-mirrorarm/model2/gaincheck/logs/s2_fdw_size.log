@@ -1,0 +1,4 @@
+﻿2026-12-24 19:57:55 size 150
+   x 1.0: input 0.002: 0.0065, x3.23 (speed 0.358); input 0.01: 0.0311, x3.11 (speed 0.365); input 0.03: 0.0781, x2.60 (speed 0.380); input 0.06: 0.1271, x2.12 (speed 0.401); input 0.1: 0.1733, x1.73 (speed 0.421); input 0.15: 0.2100, x1.40 (speed 0.429); input 0.2: 0.2033, x1.02 (speed 0.429)
+   x 0.8: input 0.002: 0.0037, x1.87 (speed 0.286); input 0.01: 0.0186, x1.86 (speed 0.297); input 0.03: 0.0550, x1.83 (speed 0.322); input 0.06: 0.1030, x1.72 (speed 0.351); input 0.1: 0.1516, x1.52 (speed 0.370); input 0.15: 0.2001, x1.33 (speed 0.393); input 0.2: 0.2402, x1.20 (speed 0.414)
+   x 0.7: input 0.002: 0.0029, x1.43 (speed 0.237); input 0.01: 0.0143, x1.43 (speed 0.245); input 0.03: 0.0428, x1.43 (speed 0.267); input 0.06: 0.0850, x1.42 (speed 0.300); input 0.1: 0.1365, x1.36 (speed 0.337); input 0.15: 0.1870, x1.25 (speed 0.361); input 0.2: 0.2293, x1.15 (speed 0.381)

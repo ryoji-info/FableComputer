@@ -1,0 +1,20 @@
+﻿2026-12-24 20:01:46 elements (4, 3, 4), degree 5
+   A 5/5/5, side contact 50 nm, kappa 0.00, voltages x 0.0        rate  -0.8497 per ps, turn   91.8, speed 0.0000, density 1.000 
+   A 5/5/5, side contact 50 nm, kappa 0.00, voltages x 0.5        rate  -1.2594 per ps, turn   74.3, speed 0.1547, density 0.714 
+   A 5/5/5, side contact 50 nm, kappa 0.00, voltages x 1.0        rate  -1.2848 per ps, turn    0.0, speed 0.4046, density 0.344 
+   A 5/5/5, side contact 50 nm, kappa 0.45, voltages x 0.0        rate  -1.3474 per ps, turn   90.8, speed 0.0000, density 1.000 
+   A 5/5/5, side contact 50 nm, kappa 0.45, voltages x 0.5        rate  -1.7491 per ps, turn   71.9, speed 0.1540, density 0.713 
+   A 5/5/5, side contact 50 nm, kappa 0.45, voltages x 1.0        rate  -1.6189 per ps, turn    0.0, speed 0.4026, density 0.315 
+   B 6.5/6.8/5.3, side contact 50 nm, kappa 0.00, voltages x 0.0  rate  -0.7738 per ps, turn   69.0, speed 0.0000, density 1.320 
+   B 6.5/6.8/5.3, side contact 50 nm, kappa 0.00, voltages x 0.5  rate  -1.2958 per ps, turn   50.4, speed 0.1603, density 0.918 
+   B 6.5/6.8/5.3, side contact 50 nm, kappa 0.00, voltages x 1.0  rate  -1.5807 per ps, turn    0.0, speed 0.4092, density 0.503 
+   B 6.5/6.8/5.3, side contact 50 nm, kappa 0.45, voltages x 0.0  rate  -1.1316 per ps, turn   68.2, speed 0.0000, density 1.320 
+   B 6.5/6.8/5.3, side contact 50 nm, kappa 0.45, voltages x 0.5  rate  -1.6496 per ps, turn   47.8, speed 0.1612, density 0.916 
+   B 6.5/6.8/5.3, side contact 50 nm, kappa 0.45, voltages x 1.0  rate  -1.7994 per ps, turn    0.0, speed 0.4084, density 0.495 
+   B 6.5/6.8/5.3, side contact 150 nm, kappa 0.00, voltages x 0.0 rate  -0.9012 per ps, turn   70.0, speed 0.0000, density 1.320 
+   B 6.5/6.8/5.3, side contact 150 nm, kappa 0.00, voltages x 0.5 rate  -1.3914 per ps, turn   55.9, speed 0.1565, density 0.922 
+   B 6.5/6.8/5.3, side contact 150 nm, kappa 0.00, voltages x 1.0 rate  -1.6351 per ps, turn    0.0, speed 0.4023, density 0.529 
+   B 6.5/6.8/5.3, side contact 150 nm, kappa 0.45, voltages x 0.0 rate  -1.2432 per ps, turn   70.7, speed 0.0000, density 1.320 
+   B 6.5/6.8/5.3, side contact 150 nm, kappa 0.45, voltages x 0.5 rate  -1.7253 per ps, turn   55.0, speed 0.1551, density 0.922 
+   B 6.5/6.8/5.3, side contact 150 nm, kappa 0.45, voltages x 1.0 rate  -1.8696 per ps, turn    0.0, speed 0.3994, density 0.530 
+2208 steps per period, 63 s

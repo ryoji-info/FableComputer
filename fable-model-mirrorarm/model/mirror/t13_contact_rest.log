@@ -1,0 +1,41 @@
+﻿steps per period 577 dt 0.00701
+R 0 noise 1: lost at [nan nan nan nan] | std over time of h in the first cell 0.013, of q at x = 0 0.025, of P in the first cell 0.0006, of h over the cells 0.0352 | cell of the lowest density just before the end: (h 0.921, cell 89) (h 0.930, cell 41) (h 0.862, cell 99) (h 0.939, cell 22) 
+     t 2.7466 h0 1.013 q0 +0.015 P0 -0.0007 lowest 0.943 in cell 85
+     t 2.7536 h0 1.002 q0 +0.005 P0 -0.0002 lowest 0.918 in cell 15
+     t 2.7606 h0 0.995 q0 +0.006 P0 +0.0001 lowest 0.901 in cell 15
+     t 2.7676 h0 0.998 q0 +0.006 P0 -0.0000 lowest 0.900 in cell 15
+     t 2.7746 h0 1.008 q0 +0.004 P0 -0.0005 lowest 0.911 in cell 15
+     t 2.7817 h0 1.015 q0 -0.004 P0 -0.0008 lowest 0.930 in cell 15
+     t 2.7887 h0 1.012 q0 -0.017 P0 -0.0006 lowest 0.943 in cell 13
+     t 2.7957 h0 1.000 q0 -0.024 P0 -0.0000 lowest 0.951 in cell 13
+     t 2.8027 h0 0.986 q0 -0.023 P0 +0.0006 lowest 0.939 in cell 80
+R 0 noise 2: lost at [nan nan nan nan] | std over time of h in the first cell 0.026, of q at x = 0 0.049, of P in the first cell 0.0013, of h over the cells 0.0676 | cell of the lowest density just before the end: (h 0.907, cell 23) (h 0.799, cell 64) (h 0.858, cell 93) (h 0.749, cell 22) 
+     t 2.7466 h0 0.999 q0 +0.061 P0 +0.0001 lowest 0.794 in cell 78
+     t 2.7536 h0 1.017 q0 +0.060 P0 -0.0007 lowest 0.787 in cell 78
+     t 2.7606 h0 0.991 q0 +0.040 P0 +0.0005 lowest 0.798 in cell 78
+     t 2.7676 h0 0.960 q0 +0.059 P0 +0.0020 lowest 0.820 in cell 78
+     t 2.7746 h0 0.975 q0 +0.101 P0 +0.0014 lowest 0.847 in cell 78
+     t 2.7817 h0 1.003 q0 +0.106 P0 +0.0002 lowest 0.857 in cell 69
+     t 2.7887 h0 1.006 q0 +0.107 P0 +0.0001 lowest 0.837 in cell 69
+     t 2.7957 h0 0.999 q0 +0.102 P0 +0.0003 lowest 0.841 in cell 69
+     t 2.8027 h0 1.001 q0 +0.098 P0 +0.0001 lowest 0.856 in cell 90
+R 150 noise 1: lost at [nan nan nan nan] | std over time of h in the first cell 0.055, of q at x = 0 0.043, of P in the first cell 0.0025, of h over the cells 0.0389 | cell of the lowest density just before the end: (h 0.885, cell 1) (h 0.919, cell 9) (h 0.886, cell 48) (h 0.908, cell 3) 
+     t 2.7466 h0 1.037 q0 +0.062 P0 -0.0009 lowest 0.951 in cell 40
+     t 2.7536 h0 1.109 q0 +0.040 P0 -0.0042 lowest 0.945 in cell 18
+     t 2.7606 h0 1.043 q0 -0.013 P0 -0.0011 lowest 0.927 in cell 18
+     t 2.7676 h0 1.043 q0 +0.052 P0 -0.0011 lowest 0.923 in cell 18
+     t 2.7746 h0 1.041 q0 +0.000 P0 -0.0009 lowest 0.936 in cell 18
+     t 2.7817 h0 1.041 q0 -0.011 P0 -0.0009 lowest 0.936 in cell 37
+     t 2.7887 h0 0.972 q0 -0.076 P0 +0.0023 lowest 0.938 in cell 37
+     t 2.7957 h0 1.010 q0 +0.014 P0 +0.0006 lowest 0.945 in cell 98
+     t 2.8027 h0 1.055 q0 -0.013 P0 -0.0015 lowest 0.943 in cell 99
+R 150 noise 2: lost at [nan nan nan nan] | std over time of h in the first cell 0.105, of q at x = 0 0.081, of P in the first cell 0.0048, of h over the cells 0.0747 | cell of the lowest density just before the end: (h 0.828, cell 2) (h 0.820, cell 4) (h 0.870, cell 11) (h 0.873, cell 34) 
+     t 2.7466 h0 1.046 q0 +0.001 P0 -0.0028 lowest 0.836 in cell 66
+     t 2.7536 h0 1.029 q0 +0.046 P0 -0.0020 lowest 0.864 in cell 64
+     t 2.7606 h0 1.040 q0 +0.034 P0 -0.0024 lowest 0.876 in cell 64
+     t 2.7676 h0 0.923 q0 -0.053 P0 +0.0029 lowest 0.881 in cell 81
+     t 2.7746 h0 0.953 q0 +0.088 P0 +0.0015 lowest 0.883 in cell 69
+     t 2.7817 h0 1.068 q0 +0.109 P0 -0.0038 lowest 0.866 in cell 70
+     t 2.7887 h0 1.071 q0 +0.022 P0 -0.0038 lowest 0.856 in cell 59
+     t 2.7957 h0 1.028 q0 +0.023 P0 -0.0018 lowest 0.885 in cell 59
+     t 2.8027 h0 0.997 q0 +0.018 P0 -0.0003 lowest 0.872 in cell 92

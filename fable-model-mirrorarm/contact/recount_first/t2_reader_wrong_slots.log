@@ -1,0 +1,57 @@
+﻿Tables B4 and B5: the final design in round 3, first code; axes from the noise-free pair and 8 thermal pairs of round 2
+  noise 0.0038 wrong                             got (0, 0, 0) printed (0, 0, 0) ok
+  lowest right SUM                               got 0.73805 printed 0.74 ok
+  F SUM                                          got 11.72452 printed 11.72 ok
+  lowest right CARRY                             got 0.75503 printed 0.76 ok
+  F CARRY                                        got 11.82776 printed 11.83 ok
+  lowest right OR                                got 0.76152 printed 0.76 ok
+  F OR                                           got 11.82062 printed 11.82 ok
+  speed                                          got 0.37654 printed 0.377 ok
+  noise 0.0076 wrong                             got (0, 0, 0) printed (0, 0, 0) ok
+  lowest right SUM                               got 0.60546 printed 0.61 ok
+  F SUM                                          got 6.46518 printed 6.47 ok
+  lowest right CARRY                             got 0.69821 printed 0.70 ok
+  F CARRY                                        got 6.27722 printed 6.28 ok
+  lowest right OR                                got 0.41653 printed 0.42 ok
+  F OR                                           got 6.27343 printed 6.27 ok
+  speed                                          got 0.38781 printed 0.388 ok
+  noise 0.0114 wrong                             got (0, 0, 0) printed (0, 0, 0) ok
+  lowest right SUM                               got 0.10039 printed 0.10 ok
+  F SUM                                          got 4.05095 printed 4.05 ok
+  lowest right CARRY                             got 0.12340 printed 0.12 ok
+  F CARRY                                        got 3.94523 printed 3.95 ok
+  lowest right OR                                got 0.18668 printed 0.19 ok
+  F OR                                           got 3.94285 printed 3.94 ok
+  speed                                          got 0.41104 printed 0.411 ok
+  noise 0.0152 wrong                             got (1, 3, 0) printed (1, 3, 0) ok
+  lowest right SUM                               got 0.00340 printed 0.003 ok
+  F SUM                                          got 3.07449 printed 3.07 ok
+  lowest right CARRY                             got 0.11910 printed 0.12 ok
+  F CARRY                                        got 3.05384 printed 3.05 ok
+  lowest right OR                                got 0.11110 printed 0.11 ok
+  F OR                                           got 3.05200 printed 3.05 ok
+  speed                                          got 0.43361 printed 0.434 ok
+  list of wrong slots                            got [(23, 12, (1, 0), 'CARRY', -0.108), (25, 8, (0, 1), 'SUM', -0.064), (28, 7, (0, 1), 'CARRY', -0.013), (31, 10, (0, 1), 'CARRY', -0.035)] printed [(23, 12, (1, 0), 'CARRY', -0.108), (25, 8, (0, 1), 'SUM', -0.064), (28, 7, (0, 1), 'CARRY', -0.013), (31, 10, (0, 1), 'CARRY', -0.035)] ok
+Table B10, first code, source end "density"
+  D read end index 1 tuning wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  margin of SUM                                  got 0.19941 printed 0.199 ok
+  smaller F                                      got 11.43005 printed 11.4 ok
+  speed, tuning rows                             got 0.37233 printed 0.372 ok
+  speed, thermal test rows                       got 0.38124 printed 0.381 ok
+  wrong at 1, 2, 3, 4 times thermal              got (0, 0, 0, 5) printed (0, 0, 0, 5) ok
+  over the ceiling from                          got 4 printed 4 ok
+  C read end index 0 tuning wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  margin of SUM                                  got 0.14722 printed 0.147 ok
+  smaller F                                      got 14.55003 printed 14.6 ok
+  speed, tuning rows                             got 0.40385 printed 0.404 ok
+  speed, thermal test rows                       got 0.40883 printed 0.409 ok
+  wrong at 1, 2, 3, 4 times thermal              got (0, 0, 0, 1) printed (0, 0, 0, 1) ok
+  over the ceiling from                          got 3 printed 3 ok
+  N read end index 0 tuning wrong {'SUM': 0, 'CARRY': 0, 'OR': 0}
+  margin of SUM                                  got 0.13988 printed 0.140 ok
+  smaller F                                      got 13.82079 printed 13.8 ok
+  speed, tuning rows                             got 0.36169 printed 0.362 ok
+  speed, thermal test rows                       got 0.36457 printed 0.365 ok
+  wrong at 1, 2, 3, 4 times thermal              got (0, 0, 0, 1) printed (0, 0, 0, 1) ok
+  over the ceiling from                          got None printed None ok
+compared 51 differ 0

@@ -1,0 +1,24 @@
+﻿yes  reader against control/source_rows/read.json: 192 numbers, largest difference 3.6e-15
+yes  rule 9 on the package's rows with the density kept chooses the clock 0.120 without drift (Part VI, Section 7.9: 0.120)
+yes  slowest wave of the final design 1.184 and 1.262 times the Fermi velocity (Part VI: 1.184 and 1.262)
+yes  rows without a contact against the package's stored jobs (seeds, noise sizes, levels, clocks, bias): 1206 rows, 1206 stored, the same
+yes  rows of the sets that this morning's driver knew: 2712 here, 2712 there, the same seeds and noise sizes
+[12:09:59] seeds, whole plan with step 4b for every set: 7408 noisy rows, 7408 different seeds; 6592 rows with new seeds, 0 of these seeds are in the package (4571 seeds in 345 files); 816 rows repeat rows of the package, 0 of them without a stored seed: good
+     rows of the whole plan: 1134 tuning, 3328 test, 3072 of step 4b if every set needs it
+     first seeds: N_0 tune x1 6104010; N_0 test x1 6200010; N_0 less x0.5 16002010; D_0 tune x1 109010; D_0 test x1 3100010; D_0 less x0.5 16102010; N_20 tune x1 9022010; N_20 test x1 10022010; N_20 less x0.5 16022010; N_57.2 tune x1 9052010; N_57.2 test x1 10052010; N_57.2 less x0.5 16052010; N_100 tune x1 9062010; N_100 test x1 10062010; N_100 less x0.5 16062010; N_150 tune x1 9072010; N_150 test x1 10072010; N_150 less x0.5 16072010; N_200 tune x1 9082010; N_200 test x1 10082010; N_200 less x0.5 16082010; N_65_law0.5 tune x1 49092010; N_65_law0.5 test x1 50092010; N_65_law0.5 less x0.5 56092010; N_150_law0.26 tune x1 89072010; N_150_law0.26 test x1 90072010; N_150_law0.26 less x0.5 96072010; D_57.2 tune x1 9250010; D_57.2 test x1 10152010; D_57.2 less x0.5 16152010; D_150 tune x1 9271010; D_150 test x1 10172010; D_150 less x0.5 16172010; D_65_law0.5 tune x1 49290010; D_65_law0.5 test x1 50192010; D_65_law0.5 less x0.5 56192010; N_57.2_ruleA tune x1 9152010; N_100_ruleA tune x1 9162010
+yes  seeds of all rows with a contact and of step 4b against the formulas written out a second time: 0 differ
+     set N_0                R bit 0 0.00, bit 1 0.00, noise size 0.003840, J 0.000000, clocks [0.12, 0.14], test multiples [1, 2, 3, 4]
+     set D_0                R bit 0 0.00, bit 1 0.00, noise size 0.003840, J 0.059611, clocks [0.06], test multiples [1, 2, 3, 4]
+     set N_20               R bit 0 20.00, bit 1 20.00, noise size 0.005929, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set N_57.2             R bit 0 57.20, bit 1 57.20, noise size 0.009403, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set N_100              R bit 0 100.00, bit 1 100.00, noise size 0.013009, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set N_150              R bit 0 150.00, bit 1 150.00, noise size 0.016865, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set N_200              R bit 0 200.00, bit 1 200.00, noise size 0.020468, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set N_65_law0.5        R bit 0 72.67, bit 1 54.94, noise size 0.009966, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set N_150_law0.26      R bit 0 158.96, bit 1 137.44, noise size 0.016795, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples [1, 2]
+     set D_57.2             R bit 0 57.20, bit 1 57.20, noise size 0.009403, J 0.059611, clocks [0.06, 0.1, 0.14, 0.2, 0.26], test multiples [1, 2]
+     set D_150              R bit 0 150.00, bit 1 150.00, noise size 0.016865, J 0.059611, clocks [0.1, 0.14, 0.2, 0.26, 0.32], test multiples [1, 2]
+     set D_65_law0.5        R bit 0 72.67, bit 1 54.94, noise size 0.009966, J 0.059611, clocks [0.06, 0.1, 0.14, 0.2, 0.26], test multiples [1, 2]
+     set N_57.2_ruleA       R bit 0 57.20, bit 1 57.20, noise size 0.003840, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples []
+     set N_100_ruleA        R bit 0 100.00, bit 1 100.00, noise size 0.003840, J 0.000000, clocks [0.14, 0.2, 0.26, 0.32, 0.4], test multiples []
+checks passed

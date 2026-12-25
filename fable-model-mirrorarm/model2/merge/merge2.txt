@@ -1,0 +1,178 @@
+Round 2, stage A: the two codes side by side (merge2.py)
+  first           found, made 2026-12-24 05:41:45  model2\first\result_first.json
+  second          found, made None  model2\second\result_second.json
+  recount_first   found, made 2026-12-24 09:54:27  model2\recount_first\recount_first.json
+  recount_second  found, made None  model2\recount_second\recount_second.json
+
+1. At the nominal clock, no noise and tuning rows (first ; second)
+set          clock | wave unequal      | size bit 0        | angle         | speed         | density       | F tuning min  | adm
+M220-M-85    0.140 | 0.1397 ; 0.1361 | 0.3926 ; 0.3893 |  19.8 ;  19.5 | 0.285 ; 0.283 | 0.546 ; 0.546 |   8.17 ;   7.52 | True ; True
+MC2-M-85     0.130 | 0.2313 ; 0.2312 | 0.3804 ; 0.3796 |  27.7 ;  27.8 | 0.257 ; 0.276 | 0.532 ; 0.532 |  12.32 ;  13.40 | True ; True
+M220-G-85    0.140 | 0.2523 ; 0.2508 | 0.4691 ; 0.4683 |  29.4 ;  29.3 | 0.313 ; 0.312 | 0.494 ; 0.496 |  13.25 ;  13.38 | True ; True
+MC2-G-85     0.190 | 0.3230 ; 0.3220 | 0.5174 ; 0.5160 |  22.3 ;  22.3 | 0.306 ; 0.305 | 0.452 ; 0.454 |  20.89 ;  20.74 | True ; True
+A85-G-85     0.185 | 0.6169 ; 0.6123 | 0.6182 ; 0.6166 |  56.4 ;  56.2 | 0.349 ; 0.348 | 0.466 ; 0.467 |  34.89 ;  37.23 | True ; True
+A40-G-40     0.255 | 0.4221 ; 0.4186 | 0.6303 ; 0.6291 |  38.1 ;  37.9 | 0.351 ; 0.348 | 0.486 ; 0.487 |  24.22 ;  24.64 | True ; True
+MC2-G-40     0.270 | 0.2555 ; 0.2548 | 0.5774 ; 0.5760 |  19.6 ;  19.6 | 0.330 ; 0.326 | 0.452 ; 0.452 |  16.60 ;  15.84 | True ; True
+A85-G-40     0.255 | 0.4221 ;   -    | 0.6303 ;   -    |  38.1 ;     - | 0.351 ;   -   | 0.486 ;   -   |  24.22 ;    -   | True ; None
+
+   wave of the first code against the second, percent: M220-M-85 +2.6, MC2-M-85 +0.0, M220-G-85 +0.6, MC2-G-85 +0.3, A85-G-85 +0.8, A40-G-40 +0.8, MC2-G-40 +0.3
+   chosen clocks (first ; second): M220-M-85 0.14 ; 0.14, MC2-M-85 0.15 ; 0.15, M220-G-85 0.14 ; 0.14, MC2-G-85 0.19 ; 0.19, A85-G-85 0.185 ; 0.185, A40-G-40 0.255 ; 0.255, MC2-G-40 0.27 ; 0.27, A85-G-40 0.255 ; None
+
+2. Test rows at the nominal clock (first ; second): slots read, rows lost, wrong SUM/CARRY/OR, F SUM/CARRY/OR
+   noise scale 1
+   M220-M-85   1024 read, 0 lost, wrong 0/0/0, F 7.6/7.8/7.8, dens 0.453  ;  1024 read, 0 lost, wrong 0/0/0, F 7.6/7.6/7.6, dens 0.431
+   MC2-M-85    1024 read, 0 lost, wrong 0/0/0, F 13.1/12.7/12.7, dens 0.469  ;  1024 read, 0 lost, wrong 0/0/0, F 13.5/12.9/13.0, dens 0.468
+   M220-G-85   1024 read, 0 lost, wrong 0/0/0, F 14.9/14.4/14.4, dens 0.402  ;  1024 read, 0 lost, wrong 0/0/0, F 14.1/13.4/13.4, dens 0.395
+   MC2-G-85    1024 read, 0 lost, wrong 0/0/0, F 21.7/20.9/20.9, dens 0.389  ;  1024 read, 0 lost, wrong 0/0/0, F 22.3/21.9/21.9, dens 0.377
+   A85-G-85    1024 read, 0 lost, wrong 0/0/0, F 36.3/34.8/34.9, dens 0.411  ;  1024 read, 0 lost, wrong 0/0/0, F 36.5/34.1/34.2, dens 0.406
+   A40-G-40    1024 read, 0 lost, wrong 0/0/0, F 24.8/25.7/25.7, dens 0.425  ;  1024 read, 0 lost, wrong 0/0/0, F 24.4/23.5/23.6, dens 0.422
+   MC2-G-40    1024 read, 0 lost, wrong 0/0/0, F 16.6/16.6/16.6, dens 0.391  ;  1024 read, 0 lost, wrong 0/0/0, F 17.4/17.1/17.1, dens 0.388
+   A85-G-40    1024 read, 0 lost, wrong 0/0/0, F 24.8/25.7/25.7, dens 0.425  ;  not run
+   noise scale 2
+   M220-M-85   1024 read, 0 lost, wrong 0/0/0, F 4.1/4.0/4.0, dens 0.358  ;  1024 read, 0 lost, wrong 0/0/0, F 3.7/3.8/3.8, dens 0.331
+   MC2-M-85    1024 read, 0 lost, wrong 0/0/0, F 6.7/6.5/6.5, dens 0.384  ;  1024 read, 0 lost, wrong 0/0/0, F 6.5/6.6/6.6, dens 0.382
+   M220-G-85   1024 read, 0 lost, wrong 0/0/0, F 7.2/7.0/7.0, dens 0.303  ;  1024 read, 0 lost, wrong 0/0/0, F 7.1/6.9/6.9, dens 0.284
+   MC2-G-85    1024 read, 0 lost, wrong 0/0/0, F 10.7/10.1/10.1, dens 0.272  ;  1024 read, 0 lost, wrong 0/0/0, F 10.7/10.7/10.7, dens 0.269
+   A85-G-85    1024 read, 0 lost, wrong 0/0/0, F 17.9/17.5/17.6, dens 0.349  ;  1024 read, 0 lost, wrong 0/0/0, F 17.5/17.4/17.4, dens 0.337
+   A40-G-40    1024 read, 0 lost, wrong 0/0/0, F 12.2/12.5/12.5, dens 0.343  ;  1024 read, 0 lost, wrong 0/0/0, F 12.5/11.5/11.5, dens 0.096
+   MC2-G-40    1024 read, 0 lost, wrong 0/0/0, F 8.0/8.2/8.2, dens 0.318  ;  1024 read, 0 lost, wrong 0/0/0, F 9.0/8.3/8.3, dens 0.305
+   A85-G-40    1024 read, 0 lost, wrong 0/0/0, F 12.2/12.5/12.5, dens 0.343  ;  not run
+
+3. Verdicts (works at the nominal clock, noise scale 1): first ; second
+   M220-M-85   True ; True
+   MC2-M-85    True ; True
+   M220-G-85   True ; True
+   MC2-G-85    True ; True
+   A85-G-85    True ; True
+   A40-G-40    True ; True
+   MC2-G-40    True ; True
+   A85-G-40    True ; None
+
+4. Other test entries (variants, other clocks)
+   first  M220-M-85   clock 0.140 scale 1 variant 'noise of round 1' why 'nominal and own choice': 1024 read, 0 lost, wrong 0/0/0, F 7.3/7.0/7.0
+   first  MC2-M-85    clock 0.130 scale 1 variant 'noise of round 1' why 'nominal': 1024 read, 0 lost, wrong 0/0/0, F 12.5/11.9/11.9
+   first  MC2-M-85    clock 0.150 scale 1 variant '' why 'own choice': 1024 read, 0 lost, wrong 0/0/0, F 14.2/14.5/14.5
+   first  MC2-M-85    clock 0.150 scale 2 variant '' why 'own choice': 1024 read, 0 lost, wrong 0/0/0, F 7.1/7.0/7.0
+   first  A85-G-85    clock 0.185 scale 1 variant 'kappa 1' why 'nominal and own choice': 1024 read, 0 lost, wrong 0/0/0, F 34.7/33.4/33.5
+   first  A85-G-85    clock 0.185 scale 1 variant 'twice the cells' why 'nominal and own choice': 1024 read, 0 lost, wrong 0/0/0, F 35.7/36.1/36.2
+   first  A40-G-40    clock 0.255 scale 1 variant 'kappa 1' why 'nominal and own choice': 1024 read, 0 lost, wrong 0/0/0, F 23.4/23.2/23.2
+   first  A85-G-40    clock 0.255 scale 1 variant 'kappa 1' why 'nominal and own choice': 1024 read, 0 lost, wrong 0/0/0, F 23.4/23.2/23.2
+   second M220-M-85   clock 0.140 scale 1 variant 'noise of round 1' why 'nominal': 1024 read, 0 lost, wrong 0/0/0, F 7.0/6.9/6.9
+   second MC2-M-85    clock 0.150 scale 1 variant '' why 'own choice': 1024 read, 0 lost, wrong 0/0/0, F 13.5/13.6/13.6
+   second MC2-M-85    clock 0.150 scale 2 variant '' why 'own choice': 1024 read, 0 lost, wrong 0/0/0, F 7.2/7.1/7.1
+   second MC2-M-85    clock 0.130 scale 1 variant 'noise of round 1' why 'nominal': 1024 read, 0 lost, wrong 0/0/0, F 12.4/11.7/11.8
+   second A85-G-85    clock 0.185 scale 1 variant 'kappa 1' why 'nominal': 1024 read, 0 lost, wrong 0/0/0, F 32.3/33.1/33.2
+   second A85-G-85    clock 0.185 scale 1 variant 'twice the cells' why 'nominal': 1024 read, 0 lost, wrong 0/0/0, F 35.5/35.6/35.7
+
+5. Each driver against its recount (counts, lost rows, F at the nominal clock)
+   first: 24 test entries compared, 0 different
+   second: 20 test entries compared, 0 different
+
+6. The design lane's predictions (stored before the codes' results were seen) against the codes
+   M220-M-85   predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [136.056, 85.29, 136.056], "lc": 220.0, "gc": 0.7258, "Si": [-0.2, 0.4]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.140": 0.994, "0.100": 0.006}
+        expected_choice = 0.14
+        expected_read_end = 38.864
+        expected_works = "yes"
+        friction_ps = 0.85
+        kappa = 0.45
+        law = "M"
+        name = "M220-M-85"
+        nominal_clock = 0.14
+        codes: clock chosen 0.14 ; 0.14   wave 0.1397 ; 0.1361   F test scale 1 7.6/7.8/7.8 ; 7.6/7.6/7.6
+   MC2-M-85    predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [255.0, 50.0, 110.0], "lc": 250.0, "gc": 0.8248, "Si": [-0.3, 0.5], "So": [0.5, 0.05]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.150": 0.96775, "0.130": 0.03225}
+        expected_choice = 0.15
+        expected_read_end = 42.864
+        expected_works = "yes"
+        friction_ps = 0.85
+        kappa = 0.45
+        law = "M"
+        name = "MC2-M-85"
+        nominal_clock = 0.13
+        codes: clock chosen 0.15 ; 0.15   wave 0.2313 ; 0.2312   F test scale 1 13.1/12.7/12.7 ; 13.5/12.9/13.0
+   M220-G-85   predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [136.056, 85.29, 136.056], "lc": 220.0, "gc": 0.7258, "Si": [-0.2, 0.4]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.140": 1.0}
+        expected_choice = 0.14
+        expected_read_end = 38.864
+        expected_works = "yes"
+        friction_ps = 0.85
+        kappa = 0.45
+        law = "G"
+        name = "M220-G-85"
+        nominal_clock = 0.14
+        codes: clock chosen 0.14 ; 0.14   wave 0.2523 ; 0.2508   F test scale 1 14.9/14.4/14.4 ; 14.1/13.4/13.4
+   MC2-G-85    predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [255.0, 50.0, 110.0], "lc": 250.0, "gc": 0.8248, "Si": [-0.3, 0.5], "So": [0.5, 0.05]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.190": 0.6865, "0.170": 0.2575, "0.150": 0.056}
+        expected_choice = 0.19
+        expected_read_end = 42.864
+        expected_works = "yes"
+        friction_ps = 0.85
+        kappa = 0.45
+        law = "G"
+        name = "MC2-G-85"
+        nominal_clock = 0.19
+        codes: clock chosen 0.19 ; 0.19   wave 0.3230 ; 0.3220   F test scale 1 21.7/20.9/20.9 ; 22.3/21.9/21.9
+   A85-G-85    predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [240.0, 60.0, 85.0], "lc": 160.0, "gc": 0.5279, "Si": [-0.2, 1.0], "So": [1.0, 0.2]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.185": 0.8885, "0.165": 0.09825, "0.145": 0.01325}
+        expected_choice = 0.185
+        expected_read_end = 38.864
+        expected_works = "yes"
+        friction_ps = 0.85
+        kappa = 0.45
+        law = "G"
+        name = "A85-G-85"
+        nominal_clock = 0.185
+        codes: clock chosen 0.185 ; 0.185   wave 0.6169 ; 0.6123   F test scale 1 36.3/34.8/34.9 ; 36.5/34.1/34.2
+   A40-G-40    predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [240.0, 60.0, 85.0], "lc": 160.0, "gc": 0.5279, "Si": [-0.2, 1.0], "So": [1.0, 0.2]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.255": 0.986, "0.225": 0.014}
+        expected_choice = 0.255
+        expected_read_end = 38.864
+        expected_works = "yes"
+        friction_ps = 0.4
+        kappa = 0.45
+        law = "G"
+        name = "A40-G-40"
+        nominal_clock = 0.255
+        codes: clock chosen 0.255 ; 0.255   wave 0.4221 ; 0.4186   F test scale 1 24.8/25.7/25.7 ; 24.4/23.5/23.6
+   MC2-G-40    predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock
+        arm = {"len_": [255.0, 50.0, 110.0], "lc": 250.0, "gc": 0.8248, "Si": [-0.3, 0.5], "So": [0.5, 0.05]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.270": 0.991, "0.230": 0.009}
+        expected_choice = 0.27
+        expected_read_end = 42.864
+        expected_works = "yes"
+        friction_ps = 0.4
+        kappa = 0.45
+        law = "G"
+        name = "MC2-G-40"
+        nominal_clock = 0.27
+        codes: clock chosen 0.27 ; 0.27   wave 0.2555 ; 0.2548   F test scale 1 16.6/16.6/16.6 ; 17.4/17.1/17.1
+   A85-G-40    predicted keys: arm, at_the_expected_choice, at_the_nominal_clock, cells_per_half, chance_of_each_clock, clocks, expected_choice, expected_read_end, expected_works, friction_ps, grid_at_the_nominal_clock, kappa, law, name, nominal_clock, the_same_rows_as
+        arm = {"len_": [240.0, 60.0, 85.0], "lc": 160.0, "gc": 0.5279, "Si": [-0.2, 1.0], "So": [1.0, 0.2]}
+        cells_per_half = 100
+        chance_of_each_clock = {"0.255": 0.986, "0.225": 0.014}
+        expected_choice = 0.255
+        expected_read_end = 38.864
+        expected_works = "yes"
+        friction_ps = 0.4
+        kappa = 0.45
+        law = "G"
+        name = "A85-G-40"
+        nominal_clock = 0.255
+        the_same_rows_as = "A40-G-40"
+        codes: clock chosen 0.255 ; None   wave 0.4221 ;   -      F test scale 1 24.8/25.7/25.7 ; -
+
+7. Problems found by this script: 0

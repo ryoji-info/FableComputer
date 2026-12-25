@@ -1,0 +1,20 @@
+﻿s81_fix_085.json 28/6/50:T: stack 28.00/6.00/50.00 nm, lengths 137.7/128.4/91.5 nm, density 1.381, voltage 0.3160; cells (24, 22, 16), smoothing 0.20
+   as found           voltage gain with load 1.97; worst phase 0.35 (speed 0.38)
+   no pump            voltage gain with load 0.80; worst phase 0.80 (speed 0.01)
+   voltage x 0.8      voltage gain with load 1.83; worst phase 0.44 (speed 0.29)
+   voltage x 0.9      voltage gain with load 2.14; worst phase 0.40 (speed 0.33)
+   input 0.03         voltage gain with load 1.91; worst phase 0.34 (speed 0.39)
+   input 0.06         voltage gain with load 1.75; worst phase 0.35 (speed 0.45)
+   Rc 0               voltage gain with load 0.00; worst phase 0.00 (speed nan) DEAD
+   Rc 100             voltage gain with load 1.15; worst phase 0.39 (speed 0.27)
+   Rc 200             voltage gain with load 0.61; worst phase 0.35 (speed 0.18)
+   load 0             voltage gain with load 0.45; worst phase 0.44 (speed 0.11)
+   load 0.5           voltage gain with load 0.78; worst phase 0.45 (speed 0.20)
+   load 2             voltage gain with load 0.00; worst phase 0.00 (speed nan) DEAD
+   0.40 ps            voltage gain with load 0.92; worst phase 0.37 (speed 0.28)
+   0.40 ps, no pump   voltage gain with load 0.61; worst phase 0.61 (speed 0.00)
+   0.60 ps            voltage gain with load 1.48; worst phase 0.37 (speed 0.33)
+   1.2 ps             voltage gain with load 2.02; worst phase 0.33 (speed 0.43)
+   lengths x 0.97     voltage gain with load 1.75; worst phase 0.35 (speed 0.34)
+   lengths x 1.03     voltage gain with load 1.43; worst phase 0.36 (speed 0.45)
+19 s

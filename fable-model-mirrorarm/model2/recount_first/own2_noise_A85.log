@@ -1,0 +1,9 @@
+﻿== A85-G-85 clock 0.185, sigma 15.0 nm, 32 own rows, 128 stored rows, 785 s, 11:50:25
+   read end 38.864: rms per quadrature x 1000, bit 0 / 1: own 5.633 / 6.035, first code 5.905 / 5.976; own over first 0.954 / 1.010
+   read end 42.864: rms per quadrature x 1000, bit 0 / 1: own 5.775 / 5.715, first code 6.024 / 5.848; own over first 0.959 / 0.977
+   read end 46.864: rms per quadrature x 1000, bit 0 / 1: own 5.813 / 5.740, first code 6.120 / 5.750; own over first 0.950 / 0.998
+   read end 50.864: rms per quadrature x 1000, bit 0 / 1: own 6.103 / 6.091, first code 6.428 / 5.806; own over first 0.949 / 1.049
+   read end 54.864: rms per quadrature x 1000, bit 0 / 1: own 6.639 / 6.308, first code 6.365 / 6.058; own over first 1.043 / 1.041
+   lowest density of a row with noise, min median max: own 0.4045 0.4312 0.4414 | first code 0.4112 0.4345 0.4456
+   largest speed of a row with noise, min median max: own 0.3721 0.3811 0.3980 | first code 0.3684 0.3766 0.3943
+   F SUM/CARRY/OR at read end 38.864, own 16 pairs: 36.04 / 37.44 / 37.53, wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} of 256 (chance of F about 4.4 %)

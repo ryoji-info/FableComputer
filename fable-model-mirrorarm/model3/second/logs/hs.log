@@ -1,0 +1,18 @@
+﻿with_gpu: second_hs waits for the graphics processor, held by first_sets1
+[12:16:32] test:HS-85: 1 s gone, part 1 of 1, 256 rows, about 182 s
+[12:17:35]     34 %, 60 s
+[12:18:35]     68 %, 120 s
+[12:19:33]    A85S: 256 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 176 s, 0 rows lost; largest speed 0.4166, lowest density 0.2911
+[12:19:33]    stored test_HS-85_01.json, 256 rows, SHA-256 f029ccdc6947fc43bb1544887c1e620951bc6e0bdb6058a8053c19f1a90ae05b
+[12:19:34] tune:HS-40: 182 s gone, part 1 of 1, 96 rows, about 74 s
+[12:20:34]     91 %, 60 s
+[12:20:41]    A85S: 96 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 66 s, 0 rows lost; largest speed 0.4108, lowest density 0.3711
+[12:20:41]    stored tune_HS-40_01.json, 96 rows, SHA-256 09da59480aca76cf8371b37fc47d8480fcd86f5ca7255bfb6c647329fdceff08
+[12:20:42] HS-40 frozen at the clock 0.375: axis 314.5 deg, thresholds ['-0.1254', '0.2721'], margins ['0.1981', '0.1977'], spread 0.00867, F ['22.85', '22.81']; SHA-256 d8b600b60194762565eaf452cc7c7739a74847714db399ad45d59a05412dbf9e
+[12:20:42] test:HS-40: 251 s gone, part 1 of 1, 256 rows, about 182 s
+[12:21:42]     34 %, 60 s
+[12:22:42]     68 %, 120 s
+[12:23:40]    A85S: 256 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 176 s, 0 rows lost; largest speed 0.4278, lowest density 0.1393
+[12:23:41]    stored test_HS-40_01.json, 256 rows, SHA-256 fe2d221d23a169994a7cee39d200bae56f4d2e0d5c10bde50e52000c8bc1c386
+[12:23:41] all steps done, 430 s
+with_gpu: second_hs held the graphics processor for 431 s, exit code 0

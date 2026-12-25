@@ -1,0 +1,7 @@
+MC1 0.120  200 cells filter  0 nm noise 1: lost 6 of 16 rows in 5 slots (0.095 per row and slot) | lowest density quiet 0.368, with noise: median 0.147 | speed quiet 0.265 noisy 0.644 40 fs 0.364 | noise of the read 0.01852
+MC1 0.140  200 cells filter  0 nm noise 1: lost 16 of 16 rows in 5 slots (0.915 per row and slot) | lowest density quiet 0.350, with noise: median 0.062 | speed quiet 0.309 noisy - 40 fs - | noise of the read -
+MC2 0.165  200 cells filter  0 nm noise 1: lost 0 of 16 rows in 5 slots (0.000 per row and slot) | lowest density quiet 0.481, with noise: median 0.296 | speed quiet 0.339 noisy 0.599 40 fs 0.394 | noise of the read 0.01730
+   54 rows, 361 s
+M220 0.140 200 cells filter  0 nm noise 1: lost 0 of 16 rows in 5 slots (0.000 per row and slot) | lowest density quiet 0.530, with noise: median 0.327 | speed quiet 0.304 noisy 0.602 40 fs 0.387 | noise of the read 0.02044
+M50 0.140  200 cells filter  0 nm noise 1: lost 0 of 16 rows in 5 slots (0.000 per row and slot) | lowest density quiet 0.454, with noise: median 0.266 | speed quiet 0.310 noisy 0.653 40 fs 0.397 | noise of the read 0.01895
+   36 rows, 297 s

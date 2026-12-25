@@ -1,0 +1,125 @@
+﻿1  Part VI's own conditions, held states: largest difference from the stored result: wave 4.7e-16, fluid speed 1.1e-15
+2  form density  as control/source_forms.py has it, 240 cells: largest difference from the stored result: wave 4.0e-15, fluid speed 1.1e-13
+2  form pressure as control/source_forms.py has it, 240 cells: largest difference from the stored result: wave 4.5e-16, fluid speed 1.1e-15
+2  form density  as control/source_forms.py has it, 480 cells: largest difference from the stored result: wave 7.8e-16, fluid speed 3.8e-14
+
+3  form density, 240 cells: change against control/source_forms.py's way (wave: size in % and phase in degrees; largest fluid speed in %; wave for unequal bits in %)
+   drain at x = L alone    N 0.140, bit 0: +0.09 %, +0.59 deg, speed +0.28 % | N 0.140, bit 1: -0.13 %, +0.79 deg, speed +0.14 % | D, bit 0: +0.80 %, +1.02 deg, speed +0.73 % | D, bit 1: -0.71 %, +1.50 deg, speed -0.46 %
+                           unequal bits, no drift, 0.140: +0.54 % | unequal bits, final design: +1.02 %
+   state at mid-step alone N 0.140, bit 0: -0.01 %, -0.04 deg, speed +0.01 % | N 0.140, bit 1: +0.11 %, -0.19 deg, speed +0.02 % | D, bit 0: -0.22 %, -0.14 deg, speed -0.14 % | D, bit 1: +0.14 %, -0.35 deg, speed +0.12 %
+                           unequal bits, no drift, 0.140: -0.39 % | unequal bits, final design: -0.40 %
+   both corrections        N 0.140, bit 0: +0.09 %, +0.54 deg, speed +0.27 % | N 0.140, bit 1: -0.06 %, +0.64 deg, speed +0.16 % | D, bit 0: +0.59 %, +0.87 deg, speed +0.59 % | D, bit 1: -0.57 %, +1.16 deg, speed -0.32 %
+                           unequal bits, no drift, 0.140: +0.26 % | unequal bits, final design: +0.63 %
+
+3  form density, 480 cells: change against control/source_forms.py's way (wave: size in % and phase in degrees; largest fluid speed in %; wave for unequal bits in %)
+   drain at x = L alone    N 0.140, bit 0: +0.03 %, +0.29 deg, speed +0.11 % | N 0.140, bit 1: -0.08 %, +0.42 deg, speed +0.05 % | D, bit 0: +0.41 %, +0.49 deg, speed +0.36 % | D, bit 1: -0.36 %, +0.75 deg, speed -0.27 %
+                           unequal bits, no drift, 0.140: +0.32 % | unequal bits, final design: +0.54 %
+   state at mid-step alone N 0.140, bit 0: -0.00 %, -0.04 deg, speed +0.01 % | N 0.140, bit 1: +0.12 %, -0.15 deg, speed +0.02 % | D, bit 0: -0.14 %, -0.12 deg, speed -0.11 % | D, bit 1: +0.13 %, -0.30 deg, speed +0.10 %
+                           unequal bits, no drift, 0.140: -0.25 % | unequal bits, final design: -0.31 %
+   both corrections        N 0.140, bit 0: +0.03 %, +0.26 deg, speed +0.12 % | N 0.140, bit 1: -0.05 %, +0.31 deg, speed +0.07 % | D, bit 0: +0.27 %, +0.35 deg, speed +0.24 % | D, bit 1: -0.23 %, +0.45 deg, speed -0.16 %
+                           unequal bits, no drift, 0.140: +0.11 % | unequal bits, final design: +0.26 %
+
+3  form pressure, 240 cells: change against control/source_forms.py's way (wave: size in % and phase in degrees; largest fluid speed in %; wave for unequal bits in %)
+   both corrections        N 0.140, bit 0: +0.06 %, +0.64 deg, speed +0.26 % | N 0.140, bit 1: -0.44 %, +1.03 deg, speed +0.12 % | D, bit 0: +0.79 %, +1.15 deg, speed +0.69 % | D, bit 1: -0.75 %, +1.53 deg, speed -0.53 %
+                           unequal bits, no drift, 0.140: +0.86 % | unequal bits, final design: +0.88 %
+
+3  form pressure, 480 cells: change against control/source_forms.py's way (wave: size in % and phase in degrees; largest fluid speed in %; wave for unequal bits in %)
+   both corrections        N 0.140, bit 0: +0.06 %, +0.31 deg, speed +0.11 % | N 0.140, bit 1: -0.12 %, +0.44 deg, speed +0.04 % | D, bit 0: +0.39 %, +0.56 deg, speed +0.35 % | D, bit 1: -0.38 %, +0.76 deg, speed -0.28 %
+                           unequal bits, no drift, 0.140: +0.31 % | unequal bits, final design: +0.45 %
+
+3  form both_end, 240 cells: change against control/source_forms.py's way (wave: size in % and phase in degrees; largest fluid speed in %; wave for unequal bits in %)
+   both corrections        N 0.140, bit 0: +0.04 %, +0.65 deg, speed +0.19 % | N 0.140, bit 1: -0.44 %, +1.04 deg, speed +0.10 % | D, bit 0: +0.79 %, +1.16 deg, speed +0.69 % | D, bit 1: -0.75 %, +1.54 deg, speed -0.53 %
+                           unequal bits, no drift, 0.140: +0.83 % | unequal bits, final design: +0.87 %
+
+4  corrected ends against the third program (control/source_third.json): difference in % of the wave, degrees, % of the largest fluid speed; and the wave for unequal bits
+   density  as source_forms.py  120 cells: +0.06 %, -1.36 deg, -0.78 % | +0.78 %, -1.65 deg, -1.85 % | -0.78 %, -2.33 deg, -1.14 % | +3.72 %, -3.51 deg, +1.94 % | unequal no drift, 0.140 0.2907 (third 0.2915, -0.27 %), unequal final design 0.3921 (third 0.3960, -0.98 %)
+   density  corrected ends      120 cells: +0.28 %, -0.26 deg, -0.25 % | +0.59 %, -0.26 deg, -1.67 % | +0.64 %, -0.52 deg, +0.15 % | +2.52 %, -0.89 deg, +1.39 % | unequal no drift, 0.140 0.2930 (third 0.2915, +0.53 %), unequal final design 0.3988 (third 0.3960, +0.71 %)
+   density  as source_forms.py  240 cells: +0.07 %, -0.49 deg, -0.34 % | +0.44 %, -0.62 deg, -2.22 % | -0.24 %, -0.71 deg, -0.73 % | +1.44 %, -1.53 deg, +0.72 % | unequal no drift, 0.140 0.2915 (third 0.2915, -0.01 %), unequal final design 0.3926 (third 0.3960, -0.87 %)
+   density  corrected ends      240 cells: +0.16 %, +0.05 deg, -0.07 % | +0.39 %, +0.02 deg, -2.06 % | +0.36 %, +0.16 deg, -0.14 % | +0.87 %, -0.37 deg, +0.40 % | unequal no drift, 0.140 0.2922 (third 0.2915, +0.25 %), unequal final design 0.3950 (third 0.3960, -0.25 %)
+   density  as source_forms.py  480 cells: -0.14 %, -0.27 deg, -0.33 % | -0.09 %, -0.26 deg, -2.51 % | -0.32 %, -0.22 deg, -0.84 % | +0.41 %, -0.85 deg, +0.15 % | unequal no drift, 0.140 0.2913 (third 0.2915, -0.05 %), unequal final design 0.3921 (third 0.3960, -0.99 %)
+   density  corrected ends      480 cells: -0.10 %, -0.01 deg, -0.21 % | -0.13 %, +0.05 deg, -2.44 % | -0.05 %, +0.13 deg, -0.60 % | +0.17 %, -0.39 deg, -0.01 % | unequal no drift, 0.140 0.2917 (third 0.2915, +0.05 %), unequal final design 0.3931 (third 0.3960, -0.73 %)
+   pressure corrected ends      120 cells: +0.23 %, -0.42 deg, -0.18 % | +0.48 %, -0.24 deg, -1.32 % | +0.29 %, -0.74 deg, +0.23 % | +2.43 %, -0.68 deg, +1.44 % | unequal no drift, 0.140 0.2881 (third 0.2853, +1.00 %), unequal final design 0.3906 (third 0.3866, +1.04 %)
+   pressure as source_forms.py  240 cells: +0.03 %, -0.68 deg, -0.24 % | +0.76 %, -1.05 deg, -1.80 % | -0.71 %, -1.19 deg, -0.75 % | +1.56 %, -1.75 deg, +0.91 % | unequal no drift, 0.140 0.2838 (third 0.2853, -0.53 %), unequal final design 0.3833 (third 0.3866, -0.83 %)
+   pressure corrected ends      240 cells: +0.09 %, -0.03 deg, +0.02 % | +0.32 %, -0.02 deg, -1.68 % | +0.07 %, -0.04 deg, -0.06 % | +0.80 %, -0.21 deg, +0.38 % | unequal no drift, 0.140 0.2862 (third 0.2853, +0.32 %), unequal final design 0.3867 (third 0.3866, +0.04 %)
+   pressure as source_forms.py  480 cells: -0.15 %, -0.40 deg, -0.28 % | +0.11 %, -0.54 deg, -2.08 % | -0.68 %, -0.61 deg, -0.81 % | +0.50 %, -1.02 deg, +0.23 % | unequal no drift, 0.140 0.2842 (third 0.2853, -0.37 %), unequal final design 0.3830 (third 0.3866, -0.92 %)
+   pressure corrected ends      480 cells: -0.09 %, -0.09 deg, -0.17 % | -0.00 %, -0.10 deg, -2.04 % | -0.29 %, -0.05 deg, -0.47 % | +0.12 %, -0.25 deg, -0.05 % | unequal no drift, 0.140 0.2851 (third 0.2853, -0.06 %), unequal final design 0.3848 (third 0.3866, -0.47 %)
+
+   the waves themselves (size, phase in degrees, largest fluid speed in the grid cells, at x = 0)
+   final design, bit 0      both_end  end       mid   240 cells  0.4230  -130.82  0.3500  0.3129
+   final design, bit 0      both_end  published start 240 cells  0.4197  -131.97  0.3476  0.3109
+   final design, bit 0      density   end       mid   120 cells  0.4253  -131.89  0.3563  0.3173
+   final design, bit 0      density   end       mid   240 cells  0.4241  -131.21  0.3553  0.3171
+   final design, bit 0      density   end       mid   480 cells  0.4224  -131.24  0.3537  0.3161
+   final design, bit 0      density   end       start 240 cells  0.4249  -131.07  0.3558  0.3175
+   final design, bit 0      density   end       start 480 cells  0.4230  -131.09  0.3541  0.3164
+   final design, bit 0      density   published mid   240 cells  0.4206  -132.22  0.3527  0.3151
+   final design, bit 0      density   published mid   480 cells  0.4206  -131.70  0.3524  0.3151
+   final design, bit 0      density   published start 120 cells  0.4193  -133.70  0.3517  0.3137
+   final design, bit 0      density   published start 240 cells  0.4216  -132.08  0.3532  0.3154
+   final design, bit 0      density   published start 480 cells  0.4212  -131.59  0.3528  0.3153
+   final design, bit 0      pressure  end       mid   120 cells  0.4241  -131.56  0.3516  0.3136
+   final design, bit 0      pressure  end       mid   240 cells  0.4232  -130.86  0.3506  0.3134
+   final design, bit 0      pressure  end       mid   480 cells  0.4217  -130.87  0.3491  0.3124
+   final design, bit 0      pressure  published start 240 cells  0.4199  -132.01  0.3482  0.3113
+   final design, bit 0      pressure  published start 480 cells  0.4200  -131.43  0.3479  0.3114
+   final design, bit 0      published                 240 cells  0.4161  -132.46  0.3400  nan
+   final design, bit 1      both_end  end       mid   240 cells  0.3475   -71.62  0.2475  0.1832
+   final design, bit 1      both_end  published start 240 cells  0.3501   -73.16  0.2488  0.1829
+   final design, bit 1      density   end       mid   120 cells  0.3605   -71.55  0.2550  0.1873
+   final design, bit 1      density   end       mid   240 cells  0.3547   -71.03  0.2525  0.1858
+   final design, bit 1      density   end       mid   480 cells  0.3522   -71.05  0.2515  0.1850
+   final design, bit 1      density   end       start 240 cells  0.3542   -70.68  0.2522  0.1858
+   final design, bit 1      density   end       start 480 cells  0.3518   -70.75  0.2512  0.1850
+   final design, bit 1      density   published mid   240 cells  0.3572   -72.54  0.2536  0.1855
+   final design, bit 1      density   published mid   480 cells  0.3535   -71.80  0.2521  0.1849
+   final design, bit 1      density   published start 120 cells  0.3647   -74.16  0.2564  0.1869
+   final design, bit 1      density   published start 240 cells  0.3567   -72.19  0.2533  0.1855
+   final design, bit 1      density   published start 480 cells  0.3531   -71.50  0.2519  0.1848
+   final design, bit 1      pressure  end       mid   120 cells  0.3534   -72.08  0.2502  0.1847
+   final design, bit 1      pressure  end       mid   240 cells  0.3477   -71.61  0.2476  0.1833
+   final design, bit 1      pressure  end       mid   480 cells  0.3454   -71.65  0.2466  0.1825
+   final design, bit 1      pressure  published start 240 cells  0.3504   -73.15  0.2489  0.1830
+   final design, bit 1      pressure  published start 480 cells  0.3467   -72.42  0.2473  0.1824
+   final design, bit 1      published                 240 cells  0.3473   -74.86  0.2460  nan
+   no drift, 0.140, bit 0   both_end  end       mid   240 cells  0.5009  -124.35  0.3468  0.3669
+   no drift, 0.140, bit 0   both_end  published start 240 cells  0.5007  -125.00  0.3462  0.3661
+   no drift, 0.140, bit 0   density   end       mid   120 cells  0.5169  -124.26  0.3852  0.3867
+   no drift, 0.140, bit 0   density   end       mid   240 cells  0.5163  -123.96  0.3859  0.3867
+   no drift, 0.140, bit 0   density   end       mid   480 cells  0.5149  -124.02  0.3854  0.3857
+   no drift, 0.140, bit 0   density   end       start 240 cells  0.5163  -123.91  0.3860  0.3867
+   no drift, 0.140, bit 0   density   end       start 480 cells  0.5149  -123.98  0.3853  0.3857
+   no drift, 0.140, bit 0   density   published mid   240 cells  0.5157  -124.54  0.3849  0.3857
+   no drift, 0.140, bit 0   density   published mid   480 cells  0.5148  -124.31  0.3849  0.3853
+   no drift, 0.140, bit 0   density   published start 120 cells  0.5158  -125.36  0.3832  0.3846
+   no drift, 0.140, bit 0   density   published start 240 cells  0.5158  -124.50  0.3849  0.3856
+   no drift, 0.140, bit 0   density   published start 480 cells  0.5148  -124.28  0.3849  0.3853
+   no drift, 0.140, bit 0   pressure  end       mid   120 cells  0.5075  -124.92  0.3593  0.3604
+   no drift, 0.140, bit 0   pressure  end       mid   240 cells  0.5068  -124.53  0.3600  0.3606
+   no drift, 0.140, bit 0   pressure  end       mid   480 cells  0.5059  -124.58  0.3593  0.3596
+   no drift, 0.140, bit 0   pressure  published start 240 cells  0.5065  -125.17  0.3591  0.3597
+   no drift, 0.140, bit 0   pressure  published start 480 cells  0.5056  -124.90  0.3589  0.3592
+   no drift, 0.140, bit 0   published                 240 cells  0.4790  -125.80  0.3078  nan
+   no drift, 0.140, bit 1   both_end  end       mid   240 cells  0.5506   -93.60  0.2899  0.2657
+   no drift, 0.140, bit 1   both_end  published start 240 cells  0.5530   -94.64  0.2896  0.2660
+   no drift, 0.140, bit 1   density   end       mid   120 cells  0.5640   -93.19  0.2992  0.2742
+   no drift, 0.140, bit 1   density   end       mid   240 cells  0.5629   -92.92  0.2980  0.2737
+   no drift, 0.140, bit 1   density   end       mid   480 cells  0.5600   -92.89  0.2968  0.2730
+   no drift, 0.140, bit 1   density   end       start 240 cells  0.5624   -92.76  0.2979  0.2734
+   no drift, 0.140, bit 1   density   end       start 480 cells  0.5598   -92.78  0.2968  0.2727
+   no drift, 0.140, bit 1   density   published mid   240 cells  0.5638   -93.75  0.2976  0.2739
+   no drift, 0.140, bit 1   density   published mid   480 cells  0.5609   -93.34  0.2967  0.2731
+   no drift, 0.140, bit 1   density   published start 120 cells  0.5651   -94.59  0.2986  0.2749
+   no drift, 0.140, bit 1   density   published start 240 cells  0.5632   -93.55  0.2975  0.2737
+   no drift, 0.140, bit 1   density   published start 480 cells  0.5602   -93.19  0.2966  0.2729
+   no drift, 0.140, bit 1   pressure  end       mid   120 cells  0.5537   -93.80  0.2923  0.2646
+   no drift, 0.140, bit 1   pressure  end       mid   240 cells  0.5528   -93.58  0.2912  0.2639
+   no drift, 0.140, bit 1   pressure  end       mid   480 cells  0.5510   -93.66  0.2901  0.2634
+   no drift, 0.140, bit 1   pressure  published start 240 cells  0.5553   -94.61  0.2909  0.2642
+   no drift, 0.140, bit 1   pressure  published start 480 cells  0.5517   -94.10  0.2900  0.2638
+   no drift, 0.140, bit 1   published                 240 cells  0.5383   -96.15  0.2785  nan
+
+   straight-line limit of a grid pair (error falling with the square of the grid spacing), form density, corrected ends
+   no drift, 0.140, bit 0   this code 120/240/480: 0.5169 0.5163 0.5149, limit 0.5145 at -124.04 deg | third program 100/200/400: 0.5172 0.5159 0.5155, limit 0.5153 at -123.98 deg
+   no drift, 0.140, bit 1   this code 120/240/480: 0.5640 0.5629 0.5600, limit 0.5590 at -92.88 deg | third program 100/200/400: 0.5654 0.5619 0.5607, limit 0.5603 at -92.92 deg
+   final design, bit 0      this code 120/240/480: 0.4253 0.4241 0.4224, limit 0.4218 at -131.25 deg | third program 100/200/400: 0.4232 0.4226 0.4226, limit 0.4226 at -131.29 deg
+   final design, bit 1      this code 120/240/480: 0.3605 0.3547 0.3522, limit 0.3514 at -71.06 deg | third program 100/200/400: 0.3599 0.3536 0.3516, limit 0.3510 at -70.63 deg

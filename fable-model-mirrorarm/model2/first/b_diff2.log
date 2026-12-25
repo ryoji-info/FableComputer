@@ -1,0 +1,5 @@
+﻿this lane, law M: ln|Z(k+1)/Z(k)| per ps for k = 0, 4, 8 ...: -0.7820 -0.3268 -0.3501 -0.3510 -0.3511 -0.3512 -0.3512 -0.3512 -0.3512 -0.3512 -0.3517
+law M x 0.50: this lane's rate -0.3512 (40 s) | pumped states: largest difference of the density 0.0525 at x = -45 nm, rms 0.0080 (swing 0.451); mean density at the middle 1.2326 / 1.2323, at the walls 1.2306 / 1.2312
+      middle     2 THz: this lane 0.2069 at -61.6 degrees, second 0.2039 at -62.0 | 4 THz: 0.0314, 0.0269
+      in the gap 2 THz: this lane 0.0724 at 115.8 degrees, second 0.0737 at 113.6 | 4 THz: 0.0026, 0.0005
+      wall       2 THz: this lane 0.1751 at 149.6 degrees, second 0.1760 at 150.4 | 4 THz: 0.0351, 0.0349

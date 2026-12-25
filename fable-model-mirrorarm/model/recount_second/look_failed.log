@@ -1,0 +1,18 @@
+﻿3540 rows, 321 failed
+not failed but with a missing phasor: 0
+not failed but failed_at given: 0   failed without a time: 0
+   93 ('M220', 'test', 2, 0.14)
+   11 ('M50', 'test', 2, 0.1)
+   128 ('MC1', 'test', 2, 0.14)
+   22 ('MC2', 'test', 2, 0.13)
+   44 ('QB0', 'test', 2, 0.12)
+   20 ('QB0p', 'test', 2, 0.12)
+   1 ('QB150', 'test', 2, 0.4)
+   2 ('QV150', 'test', 2, 0.4)
+phasors that exist although their read period ends after the failure: 1035;  phasors missing although their read period ends before it: 0
+slot of the failure: {0: 142, 1: 20, 2: 20, 3: 19, 4: 12, 5: 9, 6: 12, 7: 8, 8: 9, 9: 9, 10: 16, 11: 9, 12: 7, 13: 4, 14: 8, 15: 5, 16: 12}
+time of the failure inside its slot, in bins of 4 units: {0: 60, 4: 62, 8: 26, 12: 21, 16: 21, 20: 25, 24: 19, 28: 22, 32: 21, 36: 19, 40: 18, 44: 7}
+umax of failed rows: smallest 0.435, largest 56.648
+keys of a failed row that are None: {'density_min'}
+{'set': 'M220', 'what': 'test', 'clock': 0.14, 'scale': 2, 'pair': 0, 'arm': 'B', 'seed': 742020001, 'W_um': 0.1715, 'failed': True, 'failed_at': 201.9256777466502, 'umax': 1.9114715387046648, 'umax_40fs': 0.4447206874979892, 'density_min': None, 'file': 'test_01.json'}
+[1.019705, 0.954382, 0.537334, 2.738669, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

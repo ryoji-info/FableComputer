@@ -1,0 +1,17 @@
+﻿collision time 0.083 ps x (353 K / T_e)^1.0, local
+p1.0 A85:0.80:0.85:2.5:n: A85, lengths x 0.800, friction 0.85 ps, collisions 0.0830 ps, 353 K ; dp 0.25 to 6, dt 0.0050 ps, dx 4.97 nm ; 30 s
+   cooling 2.5 ps, clock 0.1850: sizes 0.5385 0.6094 (per clock 2.911 3.294), apart  -56.1, D 0.5434, D/clock 2.937 ; D of the periods 0.1804 0.4651 0.5790 0.5971 0.5874 0.5727 0.5606 0.5523 0.5469 0.5434
+        bit 0: phase 146.2 deg ; temperature by period 369 441 503 532 541 544 544 544 543 543 K (highest place 635) ; speed 0.62, drift of the gas 0.54 v_F, density 0.53 to 2.49 ; even 2 THz 0.0520 ; power 14.9 uW ; gate 74.3 mV, 0.276 mA per half
+        bit 1: phase 90.1 deg ; temperature by period 370 457 537 583 610 626 636 643 647 649 K (highest place 782) ; speed 0.50, drift of the gas 0.43 v_F, density 0.55 to 2.60 ; even 2 THz 0.1174 ; power 32.1 uW ; gate 74.3 mV, 0.679 mA per half
+p1.0 A85:0.80:0.40:2.5:n: A85, lengths x 0.800, friction 0.40 ps, collisions 0.0830 ps, 353 K ; dp 0.25 to 6, dt 0.0050 ps, dx 4.97 nm ; 58 s
+   cooling 2.5 ps, clock 0.2550: sizes 0.5608 0.6178 (per clock 2.199 2.423), apart  -35.1, D 0.3598, D/clock 1.411 ; D of the periods 0.2025 0.4052 0.4233 0.4019 0.3833 0.3719 0.3658 0.3625 0.3607 0.3598
+        bit 0: phase 148.6 deg ; temperature by period 383 485 548 573 583 587 589 590 590 591 K (highest place 670) ; speed 0.62, drift of the gas 0.49 v_F, density 0.55 to 2.44 ; even 2 THz 0.0422 ; power 20.5 uW ; gate 102.4 mV, 0.402 mA per half
+        bit 1: phase 113.5 deg ; temperature by period 392 532 627 671 692 702 706 708 709 709 K (highest place 819) ; speed 0.44, drift of the gas 0.40 v_F, density 0.59 to 2.56 ; even 2 THz 0.0858 ; power 42.4 uW ; gate 102.4 mV, 0.680 mA per half
+p1.0 A85:0.72:0.85:2.5:n: A85, lengths x 0.720, friction 0.85 ps, collisions 0.0830 ps, 353 K ; dp 0.25 to 6, dt 0.0050 ps, dx 5.04 nm ; 84 s
+   cooling 2.5 ps, clock 0.1850: sizes 0.5374 0.3908 (per clock 2.905 2.112), apart  -72.9, D 0.5638, D/clock 3.047 ; D of the periods 0.1749 0.4272 0.5058 0.5317 0.5518 0.5611 0.5639 0.5643 0.5641 0.5638
+        bit 0: phase 129.6 deg ; temperature by period 372 455 525 561 578 585 587 588 588 588 K (highest place 700) ; speed 0.63, drift of the gas 0.54 v_F, density 0.49 to 2.50 ; even 2 THz 0.0725 ; power 18.3 uW ; gate 74.3 mV, 0.335 mA per half
+        bit 1: phase 56.7 deg ; temperature by period 371 443 489 509 523 534 541 546 550 552 K (highest place 635) ; speed 0.37, drift of the gas 0.36 v_F, density 0.58 to 2.49 ; even 2 THz 0.0596 ; power 14.9 uW ; gate 74.3 mV, 0.630 mA per half
+p1.0 A85:0.72:0.40:2.5:n: A85, lengths x 0.720, friction 0.40 ps, collisions 0.0830 ps, 353 K ; dp 0.25 to 6, dt 0.0050 ps, dx 5.04 nm ; 110 s
+   cooling 2.5 ps, clock 0.2550: sizes 0.5485 0.5057 (per clock 2.151 1.983), apart  -46.2, D 0.4156, D/clock 1.630 ; D of the periods 0.2067 0.4037 0.4354 0.4374 0.4329 0.4272 0.4226 0.4193 0.4171 0.4156
+        bit 0: phase 137.6 deg ; temperature by period 389 503 573 604 617 622 625 626 626 626 K (highest place 722) ; speed 0.65, drift of the gas 0.52 v_F, density 0.51 to 2.47 ; even 2 THz 0.0552 ; power 23.0 uW ; gate 102.4 mV, 0.418 mA per half
+        bit 1: phase 91.4 deg ; temperature by period 393 521 598 637 660 673 681 685 687 689 K (highest place 789) ; speed 0.40, drift of the gas 0.37 v_F, density 0.55 to 2.53 ; even 2 THz 0.0745 ; power 33.3 uW ; gate 102.4 mV, 0.708 mA per half

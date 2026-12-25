@@ -1,0 +1,5 @@
+- Part VI's package against part6_package_before.sha256: 601 files in the list, changed 0, missing 0, new 0
+- Part V's package against part5_package_before.sha256: 665 files in the list, changed 0, missing 0, new 0
+- The first sitting's files of this folder against first_sitting.sha256 (notes.md is continued, so it must differ): 28 files in the list, changed 1, missing 0, new 0; changed: notes.md
+- Folders named __pycache__ in both packages, in part7\contact and in this folder: 0
+- Time of these checks: 20:09:34 JST

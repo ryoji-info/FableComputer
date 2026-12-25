@@ -1,0 +1,16 @@
+﻿
+m 1751, one slot of 50744 steps, 288 s; cells count from the source end, 240 cells
+  contact  0.0 ohm um, clock 0.140: smallest density 0.3220 in cell 240 at t 28.44; largest fluid speed over local wave speed 0.838 in cell 191 at t 21.02; runs to the end of the slot
+  contact  0.0 ohm um, clock 0.200: smallest density 0.0356 in cell 240 at t 12.39; largest fluid speed over local wave speed 44.246 in cell 240 at t 12.39 (above 1 from t 8.26); density not positive or not a number from t 12.39
+  contact  0.0 ohm um, clock 0.260: smallest density 0.0431 in cell 240 at t 8.18; largest fluid speed over local wave speed 19.585 in cell 240 at t 8.18 (above 1 from t 8.05); density not positive or not a number from t 8.18
+  contact 10.0 ohm um, clock 0.200: smallest density 0.3227 in cell 240 at t 20.42; largest fluid speed over local wave speed 0.829 in cell 189 at t 25.09; runs to the end of the slot
+  contact 10.0 ohm um, clock 0.260: smallest density 0.0393 in cell 240 at t 12.52; largest fluid speed over local wave speed 71.859 in cell 240 at t 12.52 (above 1 from t 8.27); density not positive or not a number from t 12.53
+  contact 57.2 ohm um, clock 0.260: smallest density 0.6241 in cell 240 at t 16.29; largest fluid speed over local wave speed 0.405 in cell 157 at t 21.01; runs to the end of the slot
+
+m 3502, one slot of 101488 steps, 510 s; cells count from the source end, 240 cells
+  contact  0.0 ohm um, clock 0.140: smallest density 0.3224 in cell 240 at t 20.36; largest fluid speed over local wave speed 0.837 in cell 191 at t 21.02; runs to the end of the slot
+  contact  0.0 ohm um, clock 0.200: smallest density 0.0141 in cell 240 at t 12.37; largest fluid speed over local wave speed 234.768 in cell 240 at t 12.38 (above 1 from t 8.26); density not positive or not a number from t 12.38
+  contact  0.0 ohm um, clock 0.260: smallest density 0.0236 in cell 240 at t 8.19; largest fluid speed over local wave speed 71.346 in cell 240 at t 8.19 (above 1 from t 8.05); density not positive or not a number from t 8.19
+  contact 10.0 ohm um, clock 0.200: smallest density 0.3233 in cell 240 at t 20.42; largest fluid speed over local wave speed 0.829 in cell 189 at t 25.09; runs to the end of the slot
+  contact 10.0 ohm um, clock 0.260: smallest density 0.0617 in cell 239 at t 12.59; largest fluid speed over local wave speed 8.188 in cell 239 at t 12.59 (above 1 from t 8.27); runs to the end of the slot
+  contact 57.2 ohm um, clock 0.260: smallest density 0.6245 in cell 240 at t 16.29; largest fluid speed over local wave speed 0.405 in cell 157 at t 21.01; runs to the end of the slot

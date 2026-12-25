@@ -1,0 +1,16 @@
+﻿cell of T4 (no contact, level 0), fluid of the plan: odd 1.0069 THz, -0.763 per ps ; even 2.0273 THz, -0.998 per ps
+   kinetic   0 K, collisions 0.0830 ps, same lengths: odd 0.9279 THz (0.9215 of the fluid), -0.756 per ps ; even 1.8621 THz (0.9185), -1.055 per ps   1 s
+   kinetic   0 K, collisions 0.0083 ps, same lengths: odd 0.9194 THz (0.9131 of the fluid), -0.608 per ps ; even 1.8085 THz (0.8920), -0.668 per ps   2 s
+   kinetic 353 K, collisions 0.0830 ps, same lengths: odd 0.8950 THz (0.8888 of the fluid), -0.758 per ps ; even 1.7988 THz (0.8873), -1.069 per ps   4 s
+A85 bit 0, friction 0.85 ps, fluid: odd 0.8787 THz, -1.015 per ps ; even 1.8671 THz, -1.812 per ps
+   kinetic   0 K, same lengths: odd 0.8060 THz (0.9173 of the fluid), -0.945 per ps ; even 1.6910 THz (0.9057), -1.764 per ps   8 s
+   kinetic 353 K, same lengths: odd 0.7687 THz (0.8748 of the fluid), -0.971 per ps ; even 1.6249 THz (0.8703), -1.848 per ps   13 s
+A85 bit 1, friction 0.85 ps, fluid: odd 1.0787 THz, -0.991 per ps ; even 2.1250 THz, -1.655 per ps
+   kinetic   0 K, same lengths: odd 0.9825 THz (0.9108 of the fluid), -0.881 per ps ; even 1.9165 THz (0.9019), -1.682 per ps   18 s
+   kinetic 353 K, same lengths: odd 0.9625 THz (0.8923 of the fluid), -0.914 per ps ; even 1.8704 THz (0.8802), -1.783 per ps   23 s
+A85 bit 0, friction 0.40 ps, fluid: odd 0.8551 THz, -1.720 per ps ; even 1.8654 THz, -2.516 per ps
+   kinetic   0 K, same lengths: odd 0.7787 THz (0.9106 of the fluid), -1.610 per ps ; even 1.6749 THz (0.8979), -2.453 per ps   28 s
+   kinetic 353 K, same lengths: odd 0.7394 THz (0.8647 of the fluid), -1.636 per ps ; even 1.6076 THz (0.8618), -2.539 per ps   31 s
+A85 bit 1, friction 0.40 ps, fluid: odd 1.0616 THz, -1.691 per ps ; even 2.1230 THz, -2.352 per ps
+   kinetic   0 K, same lengths: odd 0.9616 THz (0.9058 of the fluid), -1.546 per ps ; even 1.9017 THz (0.8957), -2.369 per ps   36 s
+   kinetic 353 K, same lengths: odd 0.9406 THz (0.8860 of the fluid), -1.579 per ps ; even 1.8542 THz (0.8734), -2.474 per ps   42 s

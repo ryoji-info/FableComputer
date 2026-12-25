@@ -1,0 +1,2 @@
+﻿x 0.76, friction 0.85 ps, cooling 1.0 ps, bit 0, last period of 8.1 ps: power from the clock 20.25 uW ; to the lattice 16.58 uW ; through the side contact 4.08 uW ; rest -0.40 uW (-2.0 %) ; temperature in the last two periods 490 490 K
+x 0.76, friction 0.85 ps, cooling 1.0 ps, bit 1, last period of 8.1 ps: power from the clock 18.15 uW ; to the lattice 15.93 uW ; through the side contact 2.68 uW ; rest -0.46 uW (-2.5 %) ; temperature in the last two periods 463 463 K

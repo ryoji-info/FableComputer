@@ -1,0 +1,61 @@
+﻿MC2-G-85   clock in form P                                largest difference of a phasor 4.19e-02 of its size | speed 0.2944, stored 0.3061 (all 17 slots)  17 s, 10:16:27
+MC2-G-85   sharp edge of K                                largest difference of a phasor 2.96e-03 of its size | speed 0.3015, stored 0.3061 (all 17 slots)  17 s, 10:16:43
+MC2-G-85   leaving fluid leaves its momentum (round 1)    largest difference of a phasor 1.25e-02 of its size | speed 0.3048, stored 0.3061 (all 17 slots)  17 s, 10:17:00
+A85-G-85   as the plan says                               largest difference of a phasor 6.53e-13 of its size | speed 0.3471, stored 0.3499 (all 17 slots)  17 s, 10:17:17
+A85-G-85   law M                                          largest difference of a phasor 2.70e-01 of its size | speed 0.3649, stored 0.3499 (all 17 slots)  13 s, 10:17:30
+A85-G-85   friction time 1.6169                           largest difference of a phasor 3.55e-01 of its size | speed 0.2653, stored 0.3499 (all 17 slots)  18 s, 10:17:47
+A85-G-85   kappa 0                                        largest difference of a phasor 3.34e-02 of its size | speed 0.3611, stored 0.3499 (all 17 slots)  17 s, 10:18:05
+A85-G-85   kappa 1                                        largest difference of a phasor 3.89e-02 of its size | speed 0.3311, stored 0.3499 (all 17 slots)  17 s, 10:18:21
+A85-G-85   no contact                                     largest difference of a phasor 4.04e-01 of its size | speed 0.3897, stored 0.3499 (all 17 slots)  17 s, 10:18:39
+A85-G-85   contact 50 nm (g_c 0.1650)                     largest difference of a phasor 5.28e-02 of its size | speed 0.3661, stored 0.3499 (all 17 slots)  17 s, 10:18:56
+A85-G-85   clock in form P                                largest difference of a phasor 7.67e-02 of its size | speed 0.3331, stored 0.3499 (all 17 slots)  17 s, 10:19:13
+A85-G-85   sharp edge of K                                largest difference of a phasor 7.99e-03 of its size | speed 0.3475, stored 0.3499 (all 17 slots)  17 s, 10:19:30
+A85-G-85   leaving fluid leaves its momentum (round 1)    largest difference of a phasor 1.25e-02 of its size | speed 0.3486, stored 0.3499 (all 17 slots)  15 s, 10:19:44
+A40-G-40   as the plan says                               largest difference of a phasor 9.35e-13 of its size | speed 0.3518, stored 0.3518 (all 17 slots)  16 s, 10:20:00
+A40-G-40   law M                                          largest difference of a phasor 1.57e-01 of its size | speed 0.3609, stored 0.3518 (all 17 slots)  12 s, 10:20:13
+A40-G-40   friction time 3.4359                           largest difference of a phasor 3.75e-01 of its size | speed 0.4192, stored 0.3518 (all 17 slots)  16 s, 10:20:28
+A40-G-40   kappa 0                                        largest difference of a phasor 2.15e-02 of its size | speed 0.3626, stored 0.3518 (all 17 slots)  18 s, 10:20:47
+A40-G-40   kappa 1                                        largest difference of a phasor 2.52e-02 of its size | speed 0.3388, stored 0.3518 (all 17 slots)  18 s, 10:21:04
+A40-G-40   no contact                                     largest difference of a phasor 3.42e-01 of its size | speed 0.3804, stored 0.3518 (all 17 slots)  18 s, 10:21:23
+A40-G-40   contact 50 nm (g_c 0.1650)                     largest difference of a phasor 3.40e-02 of its size | speed 0.3710, stored 0.3518 (all 17 slots)  18 s, 10:21:41
+A40-G-40   clock in form P                                largest difference of a phasor 7.46e-02 of its size | speed 0.3375, stored 0.3518 (all 17 slots)  16 s, 10:21:57
+A40-G-40   sharp edge of K                                largest difference of a phasor 4.14e-03 of its size | speed 0.3520, stored 0.3518 (all 17 slots)  16 s, 10:22:12
+A40-G-40   leaving fluid leaves its momentum (round 1)    largest difference of a phasor 4.70e-03 of its size | speed 0.3552, stored 0.3518 (all 17 slots)  15 s, 10:22:28
+MC2-G-40   as the plan says                               largest difference of a phasor 1.03e-12 of its size | speed 0.3283, stored 0.3305 (all 17 slots)  16 s, 10:22:44
+MC2-G-40   law M                                          largest difference of a phasor 1.34e-01 of its size | speed 0.3520, stored 0.3305 (all 17 slots)  13 s, 10:22:57
+MC2-G-40   friction time 3.4359                           largest difference of a phasor 3.16e-01 of its size | speed 0.4002, stored 0.3305 (all 17 slots)  19 s, 10:23:16
+MC2-G-40   kappa 0                                        largest difference of a phasor 2.76e-02 of its size | speed 0.3420, stored 0.3305 (all 17 slots)  19 s, 10:23:34
+MC2-G-40   kappa 1                                        largest difference of a phasor 3.15e-02 of its size | speed 0.3139, stored 0.3305 (all 17 slots)  18 s, 10:23:52
+MC2-G-40   no contact                                     largest difference of a phasor 2.23e-01 of its size | speed 0.3812, stored 0.3305 (all 17 slots)  18 s, 10:24:10
+MC2-G-40   contact 50 nm (g_c 0.1650)                     largest difference of a phasor 6.65e-02 of its size | speed 0.3700, stored 0.3305 (all 17 slots)  18 s, 10:24:28
+MC2-G-40   clock in form P                                largest difference of a phasor 4.40e-02 of its size | speed 0.3229, stored 0.3305 (all 17 slots)  18 s, 10:24:46
+MC2-G-40   sharp edge of K                                largest difference of a phasor 2.48e-03 of its size | speed 0.3281, stored 0.3305 (all 17 slots)  18 s, 10:25:04
+MC2-G-40   leaving fluid leaves its momentum (round 1)    largest difference of a phasor 5.94e-03 of its size | speed 0.3352, stored 0.3305 (all 17 slots)  17 s, 10:25:21
+P6N-M      as the plan says                               largest difference of a phasor 1.14e-12 of its size | speed 0.3452, stored 0.3459 (all 17 slots)  33 s, 10:25:54
+P6N-M      law G                                          largest difference of a phasor 1.18e-01 of its size | speed 0.3363, stored 0.3459 (all 17 slots)  49 s, 10:26:42
+P6N-M      friction time 1.6169                           largest difference of a phasor 3.78e-01 of its size | speed 0.2444, stored 0.3459 (all 17 slots)  33 s, 10:27:15
+P6N-M      clock in form V                                largest difference of a phasor 3.20e-02 of its size | speed 0.3508, stored 0.3459 (all 17 slots)  33 s, 10:27:48
+P6N-M      sharp edge of K                                largest difference of a phasor 2.78e-03 of its size | speed 0.3453, stored 0.3459 (all 17 slots)  33 s, 10:28:21
+P6N-M      drift 0.05975                                  largest difference of a phasor 3.11e-01 of its size | speed 0.4669, stored 0.3459 (all 17 slots)  60 s, 10:29:21
+P6N-M      20 ohm um in the path                          largest difference of a phasor 4.41e-01 of its size | speed 0.2247, stored 0.3459 (all 17 slots)  33 s, 10:29:54
+P6N-G      as the plan says                               largest difference of a phasor 1.32e-12 of its size | speed 0.3363, stored 0.3382 (all 17 slots)  49 s, 10:30:43
+P6N-G      law M                                          largest difference of a phasor 1.13e-01 of its size | speed 0.3452, stored 0.3382 (all 17 slots)  31 s, 10:31:15
+P6N-G      friction time 1.6169                           largest difference of a phasor 3.99e-01 of its size | speed 0.2493, stored 0.3382 (all 17 slots)  47 s, 10:32:02
+P6N-G      clock in form V                                largest difference of a phasor 4.32e-02 of its size | speed 0.3391, stored 0.3382 (all 17 slots)  49 s, 10:32:51
+P6N-G      sharp edge of K                                largest difference of a phasor 3.20e-03 of its size | speed 0.3364, stored 0.3382 (all 17 slots)  48 s, 10:33:39
+P6N-G      drift 0.05975                                  largest difference of a phasor 2.38e-01 of its size | speed 0.3967, stored 0.3382 (all 17 slots)  90 s, 10:35:09
+P6N-G      20 ohm um in the path                          largest difference of a phasor 4.61e-01 of its size | speed 0.2307, stored 0.3382 (all 17 slots)  49 s, 10:35:58
+P6D-M      as the plan says                               largest difference of a phasor 1.26e-12 of its size | speed 0.3588, stored 0.3616 (all 17 slots)  57 s, 10:36:56
+P6D-M      law G                                          largest difference of a phasor 1.46e-01 of its size | speed 0.2847, stored 0.3616 (all 17 slots)  75 s, 10:38:10
+P6D-M      friction time 1.6169                           largest difference of a phasor 5.05e-01 of its size | speed 0.2209, stored 0.3616 (all 17 slots)  50 s, 10:39:01
+P6D-M      clock in form V                                largest difference of a phasor 3.95e-02 of its size | speed 0.3633, stored 0.3616 (all 17 slots)  51 s, 10:39:52
+P6D-M      sharp edge of K                                largest difference of a phasor 3.21e-03 of its size | speed 0.3581, stored 0.3616 (all 17 slots)  50 s, 10:40:42
+P6D-M      no drift                                       largest difference of a phasor 4.00e-01 of its size | speed 0.2040, stored 0.3616 (all 17 slots)  51 s, 10:41:33
+P6D-M      20 ohm um in the path                          largest difference of a phasor 5.80e-01 of its size | speed 0.2240, stored 0.3616 (all 17 slots)  49 s, 10:42:21
+P6D-G      as the plan says                               largest difference of a phasor 1.32e-12 of its size | speed 0.2847, stored 0.2865 (all 17 slots)  76 s, 10:43:38
+P6D-G      law M                                          largest difference of a phasor 1.71e-01 of its size | speed 0.3588, stored 0.2865 (all 17 slots)  47 s, 10:44:25
+P6D-G      friction time 1.6169                           largest difference of a phasor 5.04e-01 of its size | speed 0.1923, stored 0.2865 (all 17 slots)  76 s, 10:45:41
+P6D-G      clock in form V                                largest difference of a phasor 4.67e-02 of its size | speed 0.2887, stored 0.2865 (all 17 slots)  84 s, 10:47:05
+P6D-G      sharp edge of K                                largest difference of a phasor 3.29e-03 of its size | speed 0.2838, stored 0.2865 (all 17 slots)  85 s, 10:48:30
+P6D-G      no drift                                       largest difference of a phasor 2.75e-01 of its size | speed 0.2096, stored 0.2865 (all 17 slots)  84 s, 10:49:54
+P6D-G      20 ohm um in the path                          largest difference of a phasor 5.72e-01 of its size | speed 0.1947, stored 0.2865 (all 17 slots)  76 s, 10:51:10

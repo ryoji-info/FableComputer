@@ -1,0 +1,9 @@
+﻿[11:13:23]    A85: 34 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 22 s, 0 rows lost; largest speed 0.3978, lowest density 0.4101
+[11:13:23]    stored tc2_01.json, 34 rows, SHA-256 4268a91ae88765055dfbd9a70161f288ca5931e329558a575e037741d5e51c9e
+[11:13:27]    A85: 18 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 153120 steps, 3 s, 0 rows lost; largest speed 0.3552, lowest density 0.4644
+[11:13:30]    A85S: 8 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 153120 steps, 3 s, 0 rows lost; largest speed 0.3535, lowest density 0.4800
+[11:13:30]    stored tc345_01.json, 26 rows, SHA-256 e067e219cbc0193d194e362efd566e114c7977e41d2f9f75d5bb2b8f1b8cf75b
+[11:13:38]    A85S: 8 rows on 1036 cells (2 blocks per row), m 3502 (needed 3165), 306208 steps, 6 s, 0 rows lost; largest speed 0.3538, lowest density 0.4802
+[11:13:38]    stored tc5_fine_01.json, 8 rows, SHA-256 88635863a4c2e3a0a40141afba3d36f187611c5484250935dab13b02dc1db3f1
+[11:13:40] card's side stored, 53728 steps, 1 s
+with_gpu: second_tc_1 held the graphics processor for 46 s, exit code 0

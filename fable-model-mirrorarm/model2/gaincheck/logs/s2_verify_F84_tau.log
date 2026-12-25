@@ -1,0 +1,14 @@
+﻿2026-12-24 18:26:42 tau N=84 scales=1,1.1,1.2 name=F84 | cell 99.6 4.3 101.7 263.2 482.2 20.2 -0.178 0.225 0 0.637 223 0 0
+x 1, 84 cells                      0.40 ps -0.8180 (u 0.3104, h 0.452, on 0.318)  0.50 ps -0.4833 (u 0.3330, h 0.455, on 0.341)  0.60 ps -0.2635 (u 0.3437, h 0.449, on 0.363)  0.70 ps -0.1058 (u 0.3501, h 0.437, on 0.384)  0.75 ps -0.0413 (u 0.3527, h 0.433, on 0.392)  0.80 ps +0.0149 (u 0.3548, h 0.429, on 0.398)  0.85 ps +0.0632 (u 0.3568, h 0.427, on 0.402)  0.90 ps +0.1043 (u 0.3604, h 0.425, on 0.405)  1.00 ps +0.1699 (u 0.3660, h 0.422, on 0.408)  1.20 ps +0.2615 (u 0.3727, h 0.415, on 0.417)
+python.exe : model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:931
++ ... catch {} }; & $py -B -X utf8 "$d\s2_verify.py" tau file:s2_search_F84 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+x 1.1, 84 cells                    0.40 ps -0.7023 (u 0.3393, h 0.441, on 0.345)  0.50 ps -0.3695 (u 0.3582, h 0.436, on 0.375)  0.60 ps -0.1482 (u 0.3686, h 0.422, on 0.399)  0.70 ps -0.0114 (u 0.3818, h 0.411, on 0.413)  0.75 ps +0.0413 (u 0.3855, h 0.405, on 0.416)  0.80 ps +0.0870 (u 0.3880, h 0.399, on 0.419)  0.85 ps +0.1269 (u 0.3903, h 0.394, on 0.427)  0.90 ps +0.1619 (u 0.3917, h 0.391, on 0.429)  1.00 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  1.20 ps +0.3047 (u 0.3974, h 0.383, on 0.429)
+x 1.2, 84 cells                    0.40 ps -0.5992 (u 0.3670, h 0.434, on 0.378)  0.50 ps -0.2755 (u 0.3840, h 0.416, on 0.411)  0.60 ps -0.0903 (u 0.3966, h 0.400, on 0.426)  0.70 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  0.75 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  0.80 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  0.85 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  0.90 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  1.00 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)  1.20 ps +nan (u 0.0000, h 0.822, on 0.429, turn nan, LOST)
+57 s

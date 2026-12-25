@@ -1,0 +1,8 @@
+﻿ok      Part VI's package is unchanged: 601 files in the list, 0 changed, 0 missing, 0 new
+ok      Part V's package is unchanged: 665 files in the list, 0 changed, 0 missing, 0 new
+ok      no folder __pycache__: 0 found in both packages, the contact test, the folders second and common and in mine
+ok      the row files are unchanged since step 4: 12 files
+ok      the driver's result file is the one that was compared: 05833ab714f6adc05c6fdfc34d9054ae9c78e642b7f0bacc902cb7c1bb34c4f1
+ok      my result file is the one whose hash was written before the comparison: 5bf20d998af89904b50399c6c312e90d05054243d6a1bfb191677e241ee3b3e7
+time of these checks: 21:07:02 JST
+6 tests, 0 failed

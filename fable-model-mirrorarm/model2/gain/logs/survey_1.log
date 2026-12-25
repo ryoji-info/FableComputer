@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "model2\gain\e1c_survey.py", line 62, in <module>
+    c["len"] = tuple(v * float(odd_frequency(c)[mode - 1]) for v in c["len"])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "model2\gain\e1c_survey.py", line 62, in <genexpr>
+    c["len"] = tuple(v * float(odd_frequency(c)[mode - 1]) for v in c["len"])
+                               ^^^^^^^^^^^^^^^^
+  File "model2\gain\e1c_survey.py", line 36, in odd_frequency
+    s = np.sort(np.sqrt(np.maximum(np.linalg.eigvals(A).real, 0)))
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "site-packages\numpy\linalg\_linalg.py", line 1241, in eigvals
+    _assert_finite(a)
+  File "site-packages\numpy\linalg\_linalg.py", line 250, in _assert_finite
+    raise LinAlgError("Array must not contain infs or NaNs")
+numpy.linalg.LinAlgError: Array must not contain infs or NaNs

@@ -1,0 +1,1197 @@
+﻿{
+ "what": "Numbers of the outer components of the final arm A85 of round 2; a half adder is two such arms, one for each input bit.  One arm unless something else is said.",
+ "written_by": "model2/physics/q5_components.py",
+ "time": "2026-12-24 06:33:08",
+ "assumptions": {
+  "sheet_temperature_K": 353.0,
+  "density_1": "1e12 electrons per cm^2",
+  "hBN_eps": 3.32,
+  "C0_one_plate_fF_per_um2": 5.879,
+  "volts_per_density_1_one_plate_mV": 272.5,
+  "Fermi_energy_at_density_1_meV": 116.7,
+  "fringes": "left out",
+  "waves": "nonlinear kinetic runs at 353 K with the electrons' own heat, lengths as to be built, cooling times 1.0, 2.5, 5.0 ps (2.5 is the central case); two laws for the collisions among the electrons: the plan's 0.083 ps at every temperature, and 0.083 ps x 353 K / T (the measured dependence on temperature)",
+  "convention": "phases for exp(-i w t); impedances are written for engineers: series resistance and capacitive reactance"
+ },
+ "sizes_nm": {
+  "as_modelled": {
+   "inner_S_gate": 480.0,
+   "gap_between_S_gates": 60.0,
+   "outer_S_gate_each": 85.0,
+   "top_gate_half_each": 385.0,
+   "sheet": 770.0,
+   "side_contact_along_the_arm": 160.0
+  },
+  "as_to_be_built": {
+   "inner_S_gate": 365,
+   "gap_between_S_gates": 46,
+   "outer_S_gate_each": 65,
+   "top_gate_half_each": 293,
+   "sheet": 585,
+   "side_contact_along_the_arm": 122,
+   "factor": 0.76
+  },
+  "width_of_the_sheet": 686,
+  "note": "the two halves of the top gate meet over the middle of the inner S gate; the gap between them was modelled as a smooth step about 10 nm wide; side contacts at both long edges, centred on the middle of the arm"
+ },
+ "stack_from_top_to_bottom": [
+  "top gate in two halves (clock)",
+  "hBN 5 nm",
+  "graphene sheet with side contacts at its two long edges",
+  "hBN 5 nm",
+  "three S gates (inner, two outer) side by side",
+  "hBN 5 nm",
+  "back gate over the whole arm, held at a fixed voltage"
+ ],
+ "S_gates": {
+  "inner": {
+   "density_under_the_gate": [
+    0.8,
+    2.0
+   ],
+   "volts_above_the_side_contact_mV": [
+    158.0,
+    617.0
+   ],
+   "step_bit0_to_bit1_mV": 459.0,
+   "step_at_zero_temperature_mV": 448.0,
+   "as_modelled": {
+    "charge_fC": 1.65,
+    "capacitance_fF": 3.59,
+    "mean_current_in_the_edge_mA": 1.11,
+    "energy_per_edge_fJ": 0.378
+   },
+   "as_to_be_built": {
+    "charge_fC": 1.25,
+    "capacitance_fF": 2.73,
+    "mean_current_in_the_edge_mA": 0.847,
+    "energy_per_edge_fJ": 0.288
+   }
+  },
+  "outer_each": {
+   "density_under_the_gate": [
+    2.0,
+    1.2
+   ],
+   "volts_above_the_side_contact_mV": [
+    617.0,
+    319.0
+   ],
+   "step_bit0_to_bit1_mV": -298.0,
+   "step_at_zero_temperature_mV": -292.0,
+   "as_modelled": {
+    "charge_fC": -0.191,
+    "capacitance_fF": 0.64,
+    "mean_current_in_the_edge_mA": -0.129,
+    "energy_per_edge_fJ": 0.0284
+   },
+   "as_to_be_built": {
+    "charge_fC": -0.145,
+    "capacitance_fF": 0.486,
+    "mean_current_in_the_edge_mA": -0.0978,
+    "energy_per_edge_fJ": 0.0216
+   }
+  },
+  "edge_ps": 1.48,
+  "note": "top gate at 240 mV above the side contact at rest (density 1 with the S gate at the same voltage); work functions not included; charge on both faces of the S gate (sheet above, back gate below)",
+  "largest_field_in_the_hBN_MV_per_cm": 0.922
+ },
+ "side_contacts": {
+  "resistance_ohm_um": 150,
+  "number": 2,
+  "share_of_arriving_electrons_that_enter": [
+   0.648,
+   0.444
+  ],
+  "as_modelled": {
+   "both_together_ohm": 469.0,
+   "charge_into_the_sheet_bit0_to_bit1_fC": 0.484,
+   "mean_current_in_the_edge_mA": 0.327,
+   "sheet_capacitance_fF": 4.45,
+   "resistance_times_capacitance_ps": 2.08
+  },
+  "as_to_be_built": {
+   "both_together_ohm": 617.0,
+   "charge_into_the_sheet_bit0_to_bit1_fC": 0.368,
+   "mean_current_in_the_edge_mA": 0.248,
+   "sheet_capacitance_fF": 3.38,
+   "resistance_times_capacitance_ps": 2.08
+  }
+ },
+ "clock_and_wave": {
+  "frequency_THz": 1.0,
+  "clock_of_size_1_mV": 401.6,
+  "on_for_ps": 11.6,
+  "slot_ps": 14.49,
+  "read_ends_ps_after_slot_start": 10.6,
+  "friction_0.85_ps": {
+   "collision_time_held_at_0.083_ps": {
+    "run": "A85:0.76:0.85:1,2.5,5:n",
+    "clock": 0.185,
+    "peak_voltage_on_each_half_mV": 74.3,
+    "peak_voltage_between_the_halves_mV": 149.0,
+    "cooling_1.0_ps": {
+     "bit_0": {
+      "power_uW": 20.3,
+      "clock_energy_per_slot_fJ": 0.235,
+      "current_per_half_peak_mA": 0.372,
+      "load_per_half_ohm": {
+       "series_resistance": 147.0,
+       "capacitive_reactance": 136.0
+      },
+      "size_of_the_wave_at_an_end": 0.537,
+      "phase_deg": 127.4,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 73.1,
+       "electrochemical_peak_gates_held": 96.5
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 78.3,
+       "load_0p2_fF": 40.1,
+       "load_0p5_fF": 23.2,
+       "load_1p0_fF": 13.6
+      },
+      "electrons_K": {
+       "mean": 490.0,
+       "hottest_place": 590.0
+      },
+      "heat_kW_per_cm2": 5.05
+     },
+     "bit_1": {
+      "power_uW": 18.1,
+      "clock_energy_per_slot_fJ": 0.211,
+      "current_per_half_peak_mA": 0.672,
+      "load_per_half_ohm": {
+       "series_resistance": 40.2,
+       "capacitive_reactance": 103.0
+      },
+      "size_of_the_wave_at_an_end": 0.428,
+      "phase_deg": 61.11,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 58.4,
+       "electrochemical_peak_gates_held": 83.3
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 62.5,
+       "load_0p2_fF": 32.0,
+       "load_0p5_fF": 18.5,
+       "load_1p0_fF": 10.9
+      },
+      "electrons_K": {
+       "mean": 463.0,
+       "hottest_place": 534.0
+      },
+      "heat_kW_per_cm2": 4.52
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 1.0,
+       "phase_bit1_minus_bit0_deg": 2.79,
+       "available_power_per_arm_uW": 148.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.993,
+       "phase_bit1_minus_bit0_deg": 6.57,
+       "available_power_per_arm_uW": 66.7
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.966,
+       "phase_bit1_minus_bit0_deg": 11.7,
+       "available_power_per_arm_uW": 40.9
+      }
+     },
+     "wave_for_unequal_bits": 0.535,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 72.9,
+      "strip_60nm_no_load": 78.1,
+      "strip_60nm_0p2_fF": 40.0,
+      "strip_60nm_0p5_fF": 23.1,
+      "strip_60nm_1_fF": 13.6
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      40.5,
+      38.4,
+      36.3
+     ]
+    },
+    "cooling_2.5_ps": {
+     "bit_0": {
+      "power_uW": 17.4,
+      "clock_energy_per_slot_fJ": 0.201,
+      "current_per_half_peak_mA": 0.332,
+      "load_per_half_ohm": {
+       "series_resistance": 157.0,
+       "capacitive_reactance": 159.0
+      },
+      "size_of_the_wave_at_an_end": 0.508,
+      "phase_deg": 134.4,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 69.2,
+       "electrochemical_peak_gates_held": 91.3
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 74.1,
+       "load_0p2_fF": 37.9,
+       "load_0p5_fF": 21.9,
+       "load_1p0_fF": 12.9
+      },
+      "electrons_K": {
+       "mean": 578.0,
+       "hottest_place": 672.0
+      },
+      "heat_kW_per_cm2": 4.33
+     },
+     "bit_1": {
+      "power_uW": 21.5,
+      "clock_energy_per_slot_fJ": 0.249,
+      "current_per_half_peak_mA": 0.66,
+      "load_per_half_ohm": {
+       "series_resistance": 49.2,
+       "capacitive_reactance": 101.0
+      },
+      "size_of_the_wave_at_an_end": 0.465,
+      "phase_deg": 70.89,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 63.3,
+       "electrochemical_peak_gates_held": 90.3
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 67.8,
+       "load_0p2_fF": 34.7,
+       "load_0p5_fF": 20.1,
+       "load_1p0_fF": 11.8
+      },
+      "electrons_K": {
+       "mean": 602.0,
+       "hottest_place": 689.0
+      },
+      "heat_kW_per_cm2": 5.34
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.991,
+       "phase_bit1_minus_bit0_deg": 2.63,
+       "available_power_per_arm_uW": 148.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.97,
+       "phase_bit1_minus_bit0_deg": 6.1,
+       "available_power_per_arm_uW": 66.6
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.928,
+       "phase_bit1_minus_bit0_deg": 10.7,
+       "available_power_per_arm_uW": 40.6
+      }
+     },
+     "wave_for_unequal_bits": 0.513,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 69.9,
+      "strip_60nm_no_load": 74.9,
+      "strip_60nm_0p2_fF": 38.4,
+      "strip_60nm_0p5_fF": 22.2,
+      "strip_60nm_1_fF": 13.0
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      34.7,
+      38.8,
+      42.9
+     ]
+    },
+    "cooling_5.0_ps": {
+     "bit_0": {
+      "power_uW": 15.6,
+      "clock_energy_per_slot_fJ": 0.181,
+      "current_per_half_peak_mA": 0.316,
+      "load_per_half_ohm": {
+       "series_resistance": 157.0,
+       "capacitive_reactance": 175.0
+      },
+      "size_of_the_wave_at_an_end": 0.482,
+      "phase_deg": 138.0,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 65.7,
+       "electrochemical_peak_gates_held": 86.8
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 70.4,
+       "load_0p2_fF": 36.1,
+       "load_0p5_fF": 20.8,
+       "load_1p0_fF": 12.2
+      },
+      "electrons_K": {
+       "mean": 632.0,
+       "hottest_place": 720.0
+      },
+      "heat_kW_per_cm2": 3.89
+     },
+     "bit_1": {
+      "power_uW": 23.3,
+      "clock_energy_per_slot_fJ": 0.271,
+      "current_per_half_peak_mA": 0.638,
+      "load_per_half_ohm": {
+       "series_resistance": 57.2,
+       "capacitive_reactance": 102.0
+      },
+      "size_of_the_wave_at_an_end": 0.482,
+      "phase_deg": 79.17,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 65.7,
+       "electrochemical_peak_gates_held": 93.8
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 70.4,
+       "load_0p2_fF": 36.1,
+       "load_0p5_fF": 20.8,
+       "load_1p0_fF": 12.2
+      },
+      "electrons_K": {
+       "mean": 695.0,
+       "hottest_place": 792.0
+      },
+      "heat_kW_per_cm2": 5.81
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.985,
+       "phase_bit1_minus_bit0_deg": 2.34,
+       "available_power_per_arm_uW": 148.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.958,
+       "phase_bit1_minus_bit0_deg": 5.37,
+       "available_power_per_arm_uW": 66.4
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.91,
+       "phase_bit1_minus_bit0_deg": 9.26,
+       "available_power_per_arm_uW": 40.3
+      }
+     },
+     "wave_for_unequal_bits": 0.474,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 64.6,
+      "strip_60nm_no_load": 69.2,
+      "strip_60nm_0p2_fF": 35.4,
+      "strip_60nm_0p5_fF": 20.5,
+      "strip_60nm_1_fF": 12.0
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      31.2,
+      38.9,
+      46.7
+     ]
+    }
+   },
+   "collision_rate_in_proportion_to_the_electron_temperature": {
+    "run": "p1.0 A85:0.76:0.85:1,2.5,5:n",
+    "clock": 0.185,
+    "peak_voltage_on_each_half_mV": 74.3,
+    "peak_voltage_between_the_halves_mV": 149.0,
+    "cooling_1.0_ps": {
+     "bit_0": {
+      "power_uW": 20.3,
+      "clock_energy_per_slot_fJ": 0.235,
+      "current_per_half_peak_mA": 0.354,
+      "load_per_half_ohm": {
+       "series_resistance": 162.0,
+       "capacitive_reactance": 133.0
+      },
+      "size_of_the_wave_at_an_end": 0.568,
+      "phase_deg": 130.1,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 77.5,
+       "electrochemical_peak_gates_held": 102.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 83.0,
+       "load_0p2_fF": 42.5,
+       "load_0p5_fF": 24.5,
+       "load_1p0_fF": 14.4
+      },
+      "electrons_K": {
+       "mean": 488.0,
+       "hottest_place": 593.0
+      },
+      "heat_kW_per_cm2": 5.06
+     },
+     "bit_1": {
+      "power_uW": 18.9,
+      "clock_energy_per_slot_fJ": 0.219,
+      "current_per_half_peak_mA": 0.683,
+      "load_per_half_ohm": {
+       "series_resistance": 40.4,
+       "capacitive_reactance": 101.0
+      },
+      "size_of_the_wave_at_an_end": 0.446,
+      "phase_deg": 60.55,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 60.8,
+       "electrochemical_peak_gates_held": 86.8
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 65.2,
+       "load_0p2_fF": 33.4,
+       "load_0p5_fF": 19.3,
+       "load_1p0_fF": 11.3
+      },
+      "electrons_K": {
+       "mean": 467.0,
+       "hottest_place": 546.0
+      },
+      "heat_kW_per_cm2": 4.7
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 1.0,
+       "phase_bit1_minus_bit0_deg": 3.04,
+       "available_power_per_arm_uW": 149.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.989,
+       "phase_bit1_minus_bit0_deg": 7.15,
+       "available_power_per_arm_uW": 66.9
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.958,
+       "phase_bit1_minus_bit0_deg": 12.7,
+       "available_power_per_arm_uW": 41.1
+      }
+     },
+     "wave_for_unequal_bits": 0.587,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 80.0,
+      "strip_60nm_no_load": 85.7,
+      "strip_60nm_0p2_fF": 43.9,
+      "strip_60nm_0p5_fF": 25.4,
+      "strip_60nm_1_fF": 14.9
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      40.6,
+      39.2,
+      37.8
+     ]
+    },
+    "cooling_2.5_ps": {
+     "bit_0": {
+      "power_uW": 16.7,
+      "clock_energy_per_slot_fJ": 0.194,
+      "current_per_half_peak_mA": 0.302,
+      "load_per_half_ohm": {
+       "series_resistance": 184.0,
+       "capacitive_reactance": 164.0
+      },
+      "size_of_the_wave_at_an_end": 0.545,
+      "phase_deg": 138.8,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 74.2,
+       "electrochemical_peak_gates_held": 98.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 79.5,
+       "load_0p2_fF": 40.7,
+       "load_0p5_fF": 23.5,
+       "load_1p0_fF": 13.8
+      },
+      "electrons_K": {
+       "mean": 567.0,
+       "hottest_place": 670.0
+      },
+      "heat_kW_per_cm2": 4.16
+     },
+     "bit_1": {
+      "power_uW": 23.7,
+      "clock_energy_per_slot_fJ": 0.275,
+      "current_per_half_peak_mA": 0.677,
+      "load_per_half_ohm": {
+       "series_resistance": 51.6,
+       "capacitive_reactance": 96.8
+      },
+      "size_of_the_wave_at_an_end": 0.506,
+      "phase_deg": 72.06,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 69.0,
+       "electrochemical_peak_gates_held": 98.5
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 73.9,
+       "load_0p2_fF": 37.9,
+       "load_0p5_fF": 21.9,
+       "load_1p0_fF": 12.8
+      },
+      "electrons_K": {
+       "mean": 612.0,
+       "hottest_place": 722.0
+      },
+      "heat_kW_per_cm2": 5.91
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.985,
+       "phase_bit1_minus_bit0_deg": 2.91,
+       "available_power_per_arm_uW": 149.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.958,
+       "phase_bit1_minus_bit0_deg": 6.69,
+       "available_power_per_arm_uW": 67.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.906,
+       "phase_bit1_minus_bit0_deg": 11.6,
+       "available_power_per_arm_uW": 40.9
+      }
+     },
+     "wave_for_unequal_bits": 0.579,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 78.9,
+      "strip_60nm_no_load": 84.6,
+      "strip_60nm_0p2_fF": 43.3,
+      "strip_60nm_0p5_fF": 25.0,
+      "strip_60nm_1_fF": 14.7
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      33.4,
+      40.5,
+      47.5
+     ]
+    },
+    "cooling_5.0_ps": {
+     "bit_0": {
+      "power_uW": 14.5,
+      "clock_energy_per_slot_fJ": 0.169,
+      "current_per_half_peak_mA": 0.278,
+      "load_per_half_ohm": {
+       "series_resistance": 188.0,
+       "capacitive_reactance": 190.0
+      },
+      "size_of_the_wave_at_an_end": 0.52,
+      "phase_deg": 143.4,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 70.9,
+       "electrochemical_peak_gates_held": 93.6
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 75.9,
+       "load_0p2_fF": 38.9,
+       "load_0p5_fF": 22.5,
+       "load_1p0_fF": 13.2
+      },
+      "electrons_K": {
+       "mean": 613.0,
+       "hottest_place": 710.0
+      },
+      "heat_kW_per_cm2": 3.62
+     },
+     "bit_1": {
+      "power_uW": 26.3,
+      "clock_energy_per_slot_fJ": 0.305,
+      "current_per_half_peak_mA": 0.65,
+      "load_per_half_ohm": {
+       "series_resistance": 61.9,
+       "capacitive_reactance": 96.1
+      },
+      "size_of_the_wave_at_an_end": 0.531,
+      "phase_deg": 82.33,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 72.4,
+       "electrochemical_peak_gates_held": 103.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 77.6,
+       "load_0p2_fF": 39.7,
+       "load_0p5_fF": 22.9,
+       "load_1p0_fF": 13.5
+      },
+      "electrons_K": {
+       "mean": 694.0,
+       "hottest_place": 823.0
+      },
+      "heat_kW_per_cm2": 6.54
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.978,
+       "phase_bit1_minus_bit0_deg": 2.53,
+       "available_power_per_arm_uW": 149.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.942,
+       "phase_bit1_minus_bit0_deg": 5.77,
+       "available_power_per_arm_uW": 66.8
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.883,
+       "phase_bit1_minus_bit0_deg": 9.86,
+       "available_power_per_arm_uW": 40.6
+      }
+     },
+     "wave_for_unequal_bits": 0.534,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 72.8,
+      "strip_60nm_no_load": 78.0,
+      "strip_60nm_0p2_fF": 40.0,
+      "strip_60nm_0p5_fF": 23.1,
+      "strip_60nm_1_fF": 13.5
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      29.1,
+      40.8,
+      52.5
+     ]
+    }
+   }
+  },
+  "friction_0.40_ps": {
+   "collision_time_held_at_0.083_ps": {
+    "run": "A85:0.76:0.40:1,2.5,5:n",
+    "clock": 0.255,
+    "peak_voltage_on_each_half_mV": 102.0,
+    "peak_voltage_between_the_halves_mV": 205.0,
+    "cooling_1.0_ps": {
+     "bit_0": {
+      "power_uW": 25.8,
+      "clock_energy_per_slot_fJ": 0.3,
+      "current_per_half_peak_mA": 0.454,
+      "load_per_half_ohm": {
+       "series_resistance": 125.0,
+       "capacitive_reactance": 188.0
+      },
+      "size_of_the_wave_at_an_end": 0.556,
+      "phase_deg": 135.8,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 75.8,
+       "electrochemical_peak_gates_held": 100.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 81.1,
+       "load_0p2_fF": 41.6,
+       "load_0p5_fF": 24.0,
+       "load_1p0_fF": 14.1
+      },
+      "electrons_K": {
+       "mean": 521.0,
+       "hottest_place": 606.0
+      },
+      "heat_kW_per_cm2": 6.43
+     },
+     "bit_1": {
+      "power_uW": 35.8,
+      "clock_energy_per_slot_fJ": 0.416,
+      "current_per_half_peak_mA": 0.758,
+      "load_per_half_ohm": {
+       "series_resistance": 62.4,
+       "capacitive_reactance": 120.0
+      },
+      "size_of_the_wave_at_an_end": 0.519,
+      "phase_deg": 89.88,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 70.8,
+       "electrochemical_peak_gates_held": 101.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 75.8,
+       "load_0p2_fF": 38.8,
+       "load_0p5_fF": 22.4,
+       "load_1p0_fF": 13.2
+      },
+      "electrons_K": {
+       "mean": 557.0,
+       "hottest_place": 629.0
+      },
+      "heat_kW_per_cm2": 8.92
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.989,
+       "phase_bit1_minus_bit0_deg": 1.57,
+       "available_power_per_arm_uW": 279.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.971,
+       "phase_bit1_minus_bit0_deg": 3.63,
+       "available_power_per_arm_uW": 123.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.936,
+       "phase_bit1_minus_bit0_deg": 6.33,
+       "available_power_per_arm_uW": 72.6
+      }
+     },
+     "wave_for_unequal_bits": 0.421,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 57.4,
+      "strip_60nm_no_load": 61.5,
+      "strip_60nm_0p2_fF": 31.5,
+      "strip_60nm_0p5_fF": 18.2,
+      "strip_60nm_1_fF": 10.7
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      51.6,
+      61.6,
+      71.7
+     ]
+    },
+    "cooling_2.5_ps": {
+     "bit_0": {
+      "power_uW": 22.9,
+      "clock_energy_per_slot_fJ": 0.266,
+      "current_per_half_peak_mA": 0.434,
+      "load_per_half_ohm": {
+       "series_resistance": 122.0,
+       "capacitive_reactance": 202.0
+      },
+      "size_of_the_wave_at_an_end": 0.534,
+      "phase_deg": 140.7,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 72.7,
+       "electrochemical_peak_gates_held": 96.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 77.9,
+       "load_0p2_fF": 39.9,
+       "load_0p5_fF": 23.1,
+       "load_1p0_fF": 13.5
+      },
+      "electrons_K": {
+       "mean": 622.0,
+       "hottest_place": 702.0
+      },
+      "heat_kW_per_cm2": 5.71
+     },
+     "bit_1": {
+      "power_uW": 36.7,
+      "clock_energy_per_slot_fJ": 0.426,
+      "current_per_half_peak_mA": 0.708,
+      "load_per_half_ohm": {
+       "series_resistance": 73.2,
+       "capacitive_reactance": 125.0
+      },
+      "size_of_the_wave_at_an_end": 0.535,
+      "phase_deg": 100.1,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 72.9,
+       "electrochemical_peak_gates_held": 104.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 78.0,
+       "load_0p2_fF": 40.0,
+       "load_0p5_fF": 23.1,
+       "load_1p0_fF": 13.5
+      },
+      "electrons_K": {
+       "mean": 709.0,
+       "hottest_place": 795.0
+      },
+      "heat_kW_per_cm2": 9.14
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.986,
+       "phase_bit1_minus_bit0_deg": 1.26,
+       "available_power_per_arm_uW": 278.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.964,
+       "phase_bit1_minus_bit0_deg": 2.88,
+       "available_power_per_arm_uW": 122.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.927,
+       "phase_bit1_minus_bit0_deg": 4.94,
+       "available_power_per_arm_uW": 71.5
+      }
+     },
+     "wave_for_unequal_bits": 0.371,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 50.5,
+      "strip_60nm_no_load": 54.1,
+      "strip_60nm_0p2_fF": 27.7,
+      "strip_60nm_0p5_fF": 16.0,
+      "strip_60nm_1_fF": 9.39
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      45.8,
+      59.6,
+      73.4
+     ]
+    },
+    "cooling_5.0_ps": {
+     "bit_0": {
+      "power_uW": 21.2,
+      "clock_energy_per_slot_fJ": 0.246,
+      "current_per_half_peak_mA": 0.428,
+      "load_per_half_ohm": {
+       "series_resistance": 116.0,
+       "capacitive_reactance": 209.0
+      },
+      "size_of_the_wave_at_an_end": 0.516,
+      "phase_deg": 143.2,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 70.3,
+       "electrochemical_peak_gates_held": 92.8
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 75.3,
+       "load_0p2_fF": 38.6,
+       "load_0p5_fF": 22.3,
+       "load_1p0_fF": 13.1
+      },
+      "electrons_K": {
+       "mean": 684.0,
+       "hottest_place": 760.0
+      },
+      "heat_kW_per_cm2": 5.29
+     },
+     "bit_1": {
+      "power_uW": 36.0,
+      "clock_energy_per_slot_fJ": 0.417,
+      "current_per_half_peak_mA": 0.673,
+      "load_per_half_ohm": {
+       "series_resistance": 79.5,
+       "capacitive_reactance": 130.0
+      },
+      "size_of_the_wave_at_an_end": 0.533,
+      "phase_deg": 106.3,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 72.7,
+       "electrochemical_peak_gates_held": 104.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 77.8,
+       "load_0p2_fF": 39.9,
+       "load_0p5_fF": 23.0,
+       "load_1p0_fF": 13.5
+      },
+      "electrons_K": {
+       "mean": 791.0,
+       "hottest_place": 882.0
+      },
+      "heat_kW_per_cm2": 8.96
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.986,
+       "phase_bit1_minus_bit0_deg": 1.05,
+       "available_power_per_arm_uW": 277.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.963,
+       "phase_bit1_minus_bit0_deg": 2.38,
+       "available_power_per_arm_uW": 121.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.927,
+       "phase_bit1_minus_bit0_deg": 4.03,
+       "available_power_per_arm_uW": 70.5
+      }
+     },
+     "wave_for_unequal_bits": 0.332,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 45.3,
+      "strip_60nm_no_load": 48.5,
+      "strip_60nm_0p2_fF": 24.9,
+      "strip_60nm_0p5_fF": 14.4,
+      "strip_60nm_1_fF": 8.42
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      42.5,
+      57.2,
+      71.9
+     ]
+    }
+   },
+   "collision_rate_in_proportion_to_the_electron_temperature": {
+    "run": "p1.0 A85:0.76:0.40:1,2.5,5:n",
+    "clock": 0.255,
+    "peak_voltage_on_each_half_mV": 102.0,
+    "peak_voltage_between_the_halves_mV": 205.0,
+    "cooling_1.0_ps": {
+     "bit_0": {
+      "power_uW": 25.6,
+      "clock_energy_per_slot_fJ": 0.297,
+      "current_per_half_peak_mA": 0.438,
+      "load_per_half_ohm": {
+       "series_resistance": 134.0,
+       "capacitive_reactance": 192.0
+      },
+      "size_of_the_wave_at_an_end": 0.578,
+      "phase_deg": 137.5,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 78.7,
+       "electrochemical_peak_gates_held": 104.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 84.3,
+       "load_0p2_fF": 43.2,
+       "load_0p5_fF": 24.9,
+       "load_1p0_fF": 14.6
+      },
+      "electrons_K": {
+       "mean": 518.0,
+       "hottest_place": 607.0
+      },
+      "heat_kW_per_cm2": 6.38
+     },
+     "bit_1": {
+      "power_uW": 37.8,
+      "clock_energy_per_slot_fJ": 0.438,
+      "current_per_half_peak_mA": 0.764,
+      "load_per_half_ohm": {
+       "series_resistance": 64.8,
+       "capacitive_reactance": 117.0
+      },
+      "size_of_the_wave_at_an_end": 0.546,
+      "phase_deg": 90.34,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 74.4,
+       "electrochemical_peak_gates_held": 106.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 79.7,
+       "load_0p2_fF": 40.8,
+       "load_0p5_fF": 23.6,
+       "load_1p0_fF": 13.8
+      },
+      "electrons_K": {
+       "mean": 565.0,
+       "hottest_place": 648.0
+      },
+      "heat_kW_per_cm2": 9.4
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.987,
+       "phase_bit1_minus_bit0_deg": 1.64,
+       "available_power_per_arm_uW": 279.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.966,
+       "phase_bit1_minus_bit0_deg": 3.79,
+       "available_power_per_arm_uW": 123.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.928,
+       "phase_bit1_minus_bit0_deg": 6.57,
+       "available_power_per_arm_uW": 72.9
+      }
+     },
+     "wave_for_unequal_bits": 0.45,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 61.4,
+      "strip_60nm_no_load": 65.7,
+      "strip_60nm_0p2_fF": 33.7,
+      "strip_60nm_0p5_fF": 19.4,
+      "strip_60nm_1_fF": 11.4
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      51.2,
+      63.4,
+      75.5
+     ]
+    },
+    "cooling_2.5_ps": {
+     "bit_0": {
+      "power_uW": 21.9,
+      "clock_energy_per_slot_fJ": 0.254,
+      "current_per_half_peak_mA": 0.408,
+      "load_per_half_ohm": {
+       "series_resistance": 132.0,
+       "capacitive_reactance": 214.0
+      },
+      "size_of_the_wave_at_an_end": 0.559,
+      "phase_deg": 143.6,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 76.1,
+       "electrochemical_peak_gates_held": 100.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 81.5,
+       "load_0p2_fF": 41.8,
+       "load_0p5_fF": 24.1,
+       "load_1p0_fF": 14.2
+      },
+      "electrons_K": {
+       "mean": 609.0,
+       "hottest_place": 697.0
+      },
+      "heat_kW_per_cm2": 5.45
+     },
+     "bit_1": {
+      "power_uW": 39.0,
+      "clock_energy_per_slot_fJ": 0.453,
+      "current_per_half_peak_mA": 0.702,
+      "load_per_half_ohm": {
+       "series_resistance": 79.4,
+       "capacitive_reactance": 123.0
+      },
+      "size_of_the_wave_at_an_end": 0.57,
+      "phase_deg": 103.1,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 77.7,
+       "electrochemical_peak_gates_held": 111.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 83.2,
+       "load_0p2_fF": 42.6,
+       "load_0p5_fF": 24.6,
+       "load_1p0_fF": 14.4
+      },
+      "electrons_K": {
+       "mean": 705.0,
+       "hottest_place": 812.0
+      },
+      "heat_kW_per_cm2": 9.73
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.983,
+       "phase_bit1_minus_bit0_deg": 1.27,
+       "available_power_per_arm_uW": 278.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.957,
+       "phase_bit1_minus_bit0_deg": 2.89,
+       "available_power_per_arm_uW": 122.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.915,
+       "phase_bit1_minus_bit0_deg": 4.9,
+       "available_power_per_arm_uW": 71.5
+      }
+     },
+     "wave_for_unequal_bits": 0.391,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 53.3,
+      "strip_60nm_no_load": 57.1,
+      "strip_60nm_0p2_fF": 29.2,
+      "strip_60nm_0p5_fF": 16.9,
+      "strip_60nm_1_fF": 9.91
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      43.7,
+      60.9,
+      78.1
+     ]
+    },
+    "cooling_5.0_ps": {
+     "bit_0": {
+      "power_uW": 19.6,
+      "clock_energy_per_slot_fJ": 0.228,
+      "current_per_half_peak_mA": 0.395,
+      "load_per_half_ohm": {
+       "series_resistance": 126.0,
+       "capacitive_reactance": 226.0
+      },
+      "size_of_the_wave_at_an_end": 0.54,
+      "phase_deg": 147.0,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 73.6,
+       "electrochemical_peak_gates_held": 97.2
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 78.9,
+       "load_0p2_fF": 40.4,
+       "load_0p5_fF": 23.3,
+       "load_1p0_fF": 13.7
+      },
+      "electrons_K": {
+       "mean": 661.0,
+       "hottest_place": 746.0
+      },
+      "heat_kW_per_cm2": 4.89
+     },
+     "bit_1": {
+      "power_uW": 38.0,
+      "clock_energy_per_slot_fJ": 0.441,
+      "current_per_half_peak_mA": 0.659,
+      "load_per_half_ohm": {
+       "series_resistance": 87.6,
+       "capacitive_reactance": 128.0
+      },
+      "size_of_the_wave_at_an_end": 0.569,
+      "phase_deg": 110.5,
+      "swing_at_an_end_mV": {
+       "electric_potential_peak_gates_held": 77.5,
+       "electrochemical_peak_gates_held": 111.0
+      },
+      "strip_60nm_over_the_crest_end_peak_mV": {
+       "no_load": 83.0,
+       "load_0p2_fF": 42.5,
+       "load_0p5_fF": 24.6,
+       "load_1p0_fF": 14.4
+      },
+      "electrons_K": {
+       "mean": 766.0,
+       "hottest_place": 884.0
+      },
+      "heat_kW_per_cm2": 9.47
+     },
+     "drive_from_a_line": {
+      "10_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.982,
+       "phase_bit1_minus_bit0_deg": 1.04,
+       "available_power_per_arm_uW": 277.0
+      },
+      "25_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.956,
+       "phase_bit1_minus_bit0_deg": 2.34,
+       "available_power_per_arm_uW": 121.0
+      },
+      "50_ohm_per_half": {
+       "gate_voltage_bit1_over_bit0": 0.914,
+       "phase_bit1_minus_bit0_deg": 3.91,
+       "available_power_per_arm_uW": 70.3
+      }
+     },
+     "wave_for_unequal_bits": 0.348,
+     "difference_of_the_two_bits_at_an_end_mV": {
+      "electric_potential_gates_held": 47.5,
+      "strip_60nm_no_load": 50.9,
+      "strip_60nm_0p2_fF": 26.1,
+      "strip_60nm_0p5_fF": 15.0,
+      "strip_60nm_1_fF": 8.83
+     },
+     "half_adder_clock_power_uW_for_input_bits_00_01_11": [
+      39.3,
+      57.6,
+      76.0
+     ]
+    }
+   }
+  }
+ },
+ "strip_over_the_crest_end": {
+  "length_nm": 60,
+  "slit_to_the_clock_gate_nm": 10,
+  "distance_to_the_sheet_nm": 5,
+  "mV_per_density_1": {
+   "no_load": 146.0,
+   "load_0p2_fF": 74.8,
+   "load_0p5_fF": 43.2,
+   "load_1p0_fF": 25.3
+  },
+  "source_capacitance_fF": 0.21,
+  "source_reactance_at_1_THz_ohm": 758.0,
+  "share_of_the_clock_voltage_that_couples_in": 0.146,
+  "other_lengths_nm": {
+   "20": {
+    "no_load": 72.4,
+    "load_0p5_fF": 14.5
+   },
+   "40": {
+    "no_load": 118.0,
+    "load_0p5_fF": 29.6
+   },
+   "73": {
+    "no_load": 159.0,
+    "load_0p5_fF": 51.2
+   },
+   "85": {
+    "no_load": 169.0,
+    "load_0p5_fF": 58.2
+   }
+  },
+  "note": "field calculation (q5_strip.out); the strip takes the place of the last piece of the top gate and floats; the modelled arm has the clock gate there, so an arm with the strip was not run"
+ }
+}

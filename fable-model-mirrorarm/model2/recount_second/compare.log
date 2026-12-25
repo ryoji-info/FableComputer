@@ -1,0 +1,56 @@
+﻿   M220-M-85 tuning 0.100: why not | recount: - | driver: -
+   M220-M-85 tuning 0.140: why not | recount: - | driver: -
+   MC2-M-85 tuning 0.130: why not | recount: - | driver: -
+   MC2-M-85 tuning 0.150: why not | recount: - | driver: -
+   M220-G-85 tuning 0.100: why not | recount: - | driver: -
+   M220-G-85 tuning 0.140: why not | recount: - | driver: -
+   M220-G-85 tuning 0.180: why not | recount: speed without noise 0.3731 > 0.36; lowest density without noise 0.3940 < 0.45 | driver: fluid speed without noise 0.3731 above 0.36; lowest density without noise 0.3940 below 0.45
+   M220-G-85 tuning 0.220: why not | recount: speed without noise 0.4161 > 0.36; lowest density without noise 0.2845 < 0.45; 2 of 16 tuning rows with noise lost | driver: fluid speed without noise 0.4161 above 0.36; lowest density without noise 0.2845 below 0.45; 2 tuning rows with noise lost
+   M220-G-85 tuning 0.260: why not | recount: a noise-free row was lost (at 7.46, 7.46 of slot 0, 0); speed without noise 0.4289 > 0.36; lowest density without noise 0.0453 < 0.45; 16 of 16 tuning rows with noise lost | driver: noise-free row lost; fluid speed without noise 0.4289 above 0.36; lowest density without noise 0.0453 below 0.45; 16 tuning rows with noise lost
+   MC2-G-85 tuning 0.130: why not | recount: - | driver: -
+   MC2-G-85 tuning 0.150: why not | recount: - | driver: -
+   MC2-G-85 tuning 0.170: why not | recount: - | driver: -
+   MC2-G-85 tuning 0.190: why not | recount: - | driver: -
+   MC2-G-85 tuning 0.210: why not | recount: lowest density without noise 0.4311 < 0.45 | driver: lowest density without noise 0.4311 below 0.45
+   A85-G-85 tuning 0.125: why not | recount: - | driver: -
+   A85-G-85 tuning 0.145: why not | recount: - | driver: -
+   A85-G-85 tuning 0.165: why not | recount: - | driver: -
+   A85-G-85 tuning 0.185: why not | recount: - | driver: -
+   A85-G-85 tuning 0.200: why not | recount: speed without noise 0.3700 > 0.36; lowest density without noise 0.4413 < 0.45 | driver: fluid speed without noise 0.3700 above 0.36; lowest density without noise 0.4413 below 0.45
+   A40-G-40 tuning 0.165: why not | recount: - | driver: -
+   A40-G-40 tuning 0.195: why not | recount: - | driver: -
+   A40-G-40 tuning 0.225: why not | recount: - | driver: -
+   A40-G-40 tuning 0.255: why not | recount: - | driver: -
+   A40-G-40 tuning 0.275: why not | recount: speed without noise 0.3712 > 0.36 | driver: fluid speed without noise 0.3712 above 0.36
+   MC2-G-40 tuning 0.150: why not | recount: - | driver: -
+   MC2-G-40 tuning 0.190: why not | recount: - | driver: -
+   MC2-G-40 tuning 0.230: why not | recount: - | driver: -
+   MC2-G-40 tuning 0.270: why not | recount: - | driver: -
+   MC2-G-40 tuning 0.310: why not | recount: speed without noise 0.3661 > 0.36; lowest density without noise 0.4214 < 0.45 | driver: fluid speed without noise 0.3661 above 0.36; lowest density without noise 0.4214 below 0.45
+stage A: A85-G-40 has no entry in the driver's file (no rows of its own; the design file says)
+   P6N-M tuning 0.120: why not | recount: - | driver: -
+   P6N-G tuning 0.120: why not | recount: - | driver: -
+   P6D-M tuning 0.060: why not | recount: speed without noise 0.3604 > 0.36 | driver: fluid speed without noise 0.3604 above 0.36
+   P6D-G tuning 0.060: why not | recount: - | driver: -
+
+keys that stand in one file only (not compared):
+   only in the recount ['axis_deg', 'clock_with_the_largest_F_of_all', 'lowest_right_tuning', 'mean_shift', 'noise_free_pair', 'noise_free_pair_against_the_tuning_pair', 'noise_free_slots_before_the_loss', 'rows_lost_noise_free', 'sizes_both_arms', 'slots_read_tuning', 'slots_within_one_record_of_the_loss', 'smaller_F', 'threshold', 'tuning', 'with_the_frozen_axes_of_kappa_045', 'with_the_frozen_axes_of_the_plans_grid']
+   only in the driver's file ['F_at_every_read_end', 'F_with_the_axes_of_kappa_045', 'R_ohm_um', 'axes', 'cell', 'chosen_note', 'clock_on', 'form', 'g_c', 'held_150_ohm_um', 'l_c_nm', 'lengths_nm', 'levels', 'lost', 'lowest_right', 'stack_nm', 'tau', 'wrong_slots', 'wrong_with_the_axes_of_kappa_045']
+
+compared: 497 whole numbers, 1711 other numbers, 147 texts and truth values, 15 empty entries
+largest differences of other numbers: ['5.20e-10 A85-G-85 tuning 0.185.F.CARRY', '4.57e-10 MC2-G-40 tuning 0.310.F.OR', '4.28e-10 A85-G-85 tuning 0.185.smaller F at 42.864', '4.25e-10 A85-G-85 tuning 0.185.F.OR', '4.17e-10 A85-G-85 tuning 0.165.smaller F at 42.864']
+
+9 entries differ:
+  M220-G-85 tuning 0.220.slots_tuning                          recount 128 | driver 107
+  M220-G-85 tuning 0.260.slots_tuning                          recount 128 | driver None
+  M220-G-85 tuning 0.260.margin                                recount {'SUM': None, 'CARRY': None, 'OR': None} | driver None
+  M220-G-85 tuning 0.260.F                                     recount {'SUM': None, 'CARRY': None, 'OR': None} | driver None
+  M220-G-85 tuning 0.260.wrong_tuning                          recount {'SUM': None, 'CARRY': None, 'OR': None} | driver None
+  M220-G-85 tuning 0.260.wrong_noise_free                      recount {'SUM': None, 'CARRY': None, 'OR': None} | driver None
+  M220-G-85 tuning 0.260.spread                                recount {'SUM': None, 'CARRY': None, 'OR': None} | driver None
+  P6D-M.chosen_clock                                           recount None | driver 0.06
+  P6D-M test 0.060 x1 .why                                     recount nominal | driver nominal and own choice
+
+other keys of the driver's file:
+  same_rows_with_other_reads: {"Z_plan": [{"name": "M220-M-85", "clocks": [{"clock": 0.1, "read_end": 42.864, "wave_unequal": 0.12393467637702234, "F": {"SUM": 7.332649296883363, "CARRY": 7.712255519998948, "OR": 7.717354509154911}}, {"clock": 0.14, "read_end": 42.864, "wave_unequal": 0.13611833365921633, "F": {"SUM": 7.5167783207917225, "CARRY": 7.613777464993705, "OR": 7.635039075997394}}], "tests": [{"clock": 0.14, "why": "nominal and own choice", "variant": "", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 7.55990119804862, "CARRY": 7.602410018101875, "OR": 7.621478510335195}, "rows_lost": 0}, {"clock": 0.14, "why": "nominal and own choice", "variant": "", "noise_scale": 2, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 3.734023740770941, "CARRY": 3.7620814259734354, "OR": 3.771688000974323}, "rows_lost": 0}, {"clock": 0.14, "why": "nominal", "variant": "noise of round 1", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 7.049779571288814, "CARRY": 6.854858584779408, "OR": 6.858140896887102}, "rows_lost": 0}]}, {"name": "MC2-M-85", "clocks": [{"clock": 0.13, "read_end": 42.864, "wave_unequal": 0.23860058492595274, "F": {"SUM": 14.497930795634991, "CARRY": 13.967489287110991, "OR": 14.020290320797203}}, {"clock": 0.15, "read_end": 38.864, "wave_unequal": 0.25812204738413214, "F": {"SUM": 15.454008916546288, "CARRY": 16.951430605022715, "OR": 16.91204773905517}}], "tests": [{"clock": 0.13, "why": "nominal", "variant": "", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 14.051488729662434, "CARRY": 13.467834942927176, "OR": 13.518747142813956}, "rows_lost": 0}, {"clock": 0.13, "why": "nominal", "variant": "", "noise_scale": 2, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 6.781919518870808, "CARRY": 6.8559970103877115, "OR": 6.88191460528661}, "rows_lost": 0}, {"clock": 0.15, "why": "own choice", "variant": "", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 14.057351969213135, "CARRY": 14.146189292716874, "OR": 14.113323778894015}, "rows_lost": 0}, {"clock": 0.15, "why": "own choice", "variant": "", "noise_scale": 2, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 7.550723717609915, "CARRY": 7.376717583145458, "OR": 7.3595794260998}, "rows_lost": 0}, {"clock": 0.13, "why": "nominal", "variant": "noise of round 1", "noise_scale": 1, "slots_read": 1024, "wrong": {"SUM": 0, "CARRY": 0, "OR": 0}, "F": {"SUM": 12.84954743565501, "CARRY": 12.216638894680166, "OR": 12.262821221979715}, "rows_lost": 0}]}, {"name": "M220-G-85", "clocks": [{"clock": 0.1, "read_end": 38.864, "wave_unequal": 0.19753853640515062, "F": {"SUM": 10.095526413571251, "CARRY": 10.603446325983299, "OR": 10.598526948630669}}, {"clock": 0.14, "read_end": 42.864, "wave_unequal": 0.2507556860460333, "F": {"SUM": 15.292806544334063, "CARRY": 13.3819447878
+  chosen notes: {'M220-M-85': '', 'MC2-M-85': '', 'M220-G-85': '', 'MC2-G-85': '', 'A85-G-85': '', 'A40-G-40': '', 'MC2-G-40': '', 'P6N-M': '', 'P6N-G': '', 'P6D-M': 'none admissible, best one anyway', 'P6D-G': ''}

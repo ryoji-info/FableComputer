@@ -1,0 +1,270 @@
+﻿written model\recount_first\recount_first.json 610930 sha256 97d39cf4e39651abfbeb35511df22035c4e42ac72ce354ab06145ddba996aa4f 2026-12-23 20:18:59 12.4 s
+=== QB0  quarter contact None R 0.0 form P cells 99; chosen clock 0.12 ; works True; first rule: None, 40-fs mean: None
+  clock 0.120 end 42.864 sizes 0.4636 0.4955 angle 33.66 wave 0.2794 margin 0.1397 / 0.1397 / 0.1397 F 10.84 / 10.55 / 10.55 wrong 0/0/0 nf 0/0/0 speed th 0.4888 nf 0.3460 mean th 0.4055 nf 0.3445 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.645 / 0.626 / 0.702 F 9.88 / 10.15 / 10.15 speed 0.4605 mean 0.4104 failed 0 over0.429 78
+    test n=2 pairs 64 decided 1014 no read 10 wrong 0/0/0 lowest 0.268 / 0.400 / 0.311 F 4.73 / 4.93 / 4.93 speed 1.5669 mean 0.5111 failed 1 over0.429 127
+        missing = wrong: 10/10/10 of 1024; missing phasor = 0: 7/3/3 F 4.12 / 4.36 / 4.36 lowest 0.176 / 0.400 / 0.311; without failed pairs: 0/0/0 of 1008, F 4.73 / 4.92 / 4.92
+=== QB150  quarter contact None R 150.0 form P cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 38.864 sizes 0.5038 0.4643 angle 1.35 wave 0.0412 margin 0.0206 / 0.0206 / 0.0206 F 2.21 / 2.09 / 2.09 wrong 2/2/1 nf 0/0/0 speed th 0.3067 nf 0.1959 mean th 0.2465 nf 0.1953 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 32/19/22 lowest 0.023 / 0.015 / 0.011 F 2.07 / 2.03 / 2.03 speed 0.3248 mean 0.2669 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 248/115/127 lowest 0.003 / 0.002 / 0.002 F 1.06 / 1.05 / 1.05 speed 0.6706 mean 0.3382 failed 0 over0.429 67
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.306 / 0.249 / 0.256 F 4.16 / 4.03 / 4.03 speed 0.2639 mean 0.2241 failed 0 over0.429 0
+=== QV150  quarter contact None R 150.0 form V cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 42.864 sizes 0.5124 0.4923 angle 0.14 wave 0.0202 margin 0.0101 / 0.0101 / 0.0101 F 1.09 / 1.12 / 1.12 wrong 25/12/19 nf 0/0/0 speed th 0.2943 nf 0.1943 mean th 0.2502 nf 0.1934 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 241/130/121 lowest 0.001 / 0.007 / 0.019 F 1.03 / 1.02 / 1.02 speed 0.3261 mean 0.2595 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 448/278/245 lowest 0.001 / 0.007 / 0.013 F 0.51 / 0.50 / 0.50 speed 0.5785 mean 0.3760 failed 0 over0.429 42
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 29/16/11 lowest 0.016 / 0.000 / 0.022 F 2.10 / 2.11 / 2.11 speed 0.2510 mean 0.2208 failed 0 over0.429 0
+=== M50  mirror contact c50 R None form V cells 198; chosen clock 0.1 ; works True; first rule: 0.1, 40-fs mean: 0.1
+  clock 0.060 end 46.864 sizes 0.2074 0.2083 angle 27.19 wave 0.1003 margin 0.0354 / 0.0387 / 0.0418 F 3.66 / 3.79 / 4.11 wrong 0/0/0 nf 0/0/0 speed th 0.2579 nf 0.1724 mean th 0.2186 nf 0.1721 failed 0 adm True 
+  clock 0.100 end 46.864 sizes 0.2877 0.3000 angle 22.14 wave 0.1174 margin 0.0413 / 0.0454 / 0.0471 F 4.51 / 4.30 / 4.42 wrong 0/0/0 nf 0/0/0 speed th 0.3447 nf 0.2410 mean th 0.3015 nf 0.2406 failed 0 adm True 
+  clock 0.140 end 46.864 sizes 0.3456 0.3702 angle 18.21 wave 0.1208 margin 0.0426 / 0.0471 / 0.0474 F 4.15 / 5.02 / 4.95 wrong 0/0/0 nf 0/0/0 speed th 0.4292 nf 0.3068 mean th 0.3740 nf 0.3057 failed 0 adm True 
+  clock 0.180 end 42.864 sizes 0.4542 0.4871 angle 13.69 wave 0.1168 margin 0.0392 / 0.0430 / 0.0401 F 4.52 / 4.83 / 4.40 wrong 0/0/0 nf 0/0/0 speed th 0.5043 nf 0.3790 mean th 0.4607 nf 0.3727 failed 0 adm False fluid speed without noise 0.3790 over 0.36
+  clock 0.240 end 42.864 sizes 0.5034 0.5566 angle 11.33 wave 0.1174 margin 0.0436 / 0.0469 / 0.0449 F 5.13 / 6.07 / 5.79 wrong 0/0/0 nf 0/0/0 speed th 0.6106 nf 0.4810 mean th 0.5451 nf 0.4677 failed 0 adm False fluid speed without noise 0.4810 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.351 / 0.390 / 0.397 F 4.08 / 4.34 / 4.47 speed 0.3695 mean 0.3019 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1021 no read 3 wrong 11/10/10 lowest 0.029 / 0.028 / 0.001 F 2.02 / 2.08 / 2.16 speed 0.6148 mean 0.4271 failed 1 over0.429 126
+        missing = wrong: 14/13/13 of 1024; missing phasor = 0: 13/12/10 F 1.98 / 2.02 / 2.11 lowest 0.029 / 0.028 / 0.001; without failed pairs: 11/10/10 of 1008, F 2.02 / 2.08 / 2.15
+=== M220  mirror contact c220 R None form V cells 198; chosen clock 0.14 ; works True; first rule: 0.1, 40-fs mean: 0.14
+  clock 0.060 end 38.864 sizes 0.2344 0.2247 angle 26.76 wave 0.1067 margin 0.0533 / 0.0533 / 0.0533 F 6.43 / 5.61 / 5.61 wrong 0/0/0 nf 0/0/0 speed th 0.2678 nf 0.1628 mean th 0.2147 nf 0.1625 failed 0 adm True 
+  clock 0.100 end 42.864 sizes 0.3308 0.3317 angle 22.18 wave 0.1274 margin 0.0637 / 0.0637 / 0.0637 F 6.47 / 6.23 / 6.23 wrong 0/0/0 nf 0/0/0 speed th 0.3584 nf 0.2370 mean th 0.3006 nf 0.2358 failed 0 adm True 
+  clock 0.140 end 38.864 sizes 0.3995 0.4149 angle 18.99 wave 0.1352 margin 0.0675 / 0.0675 / 0.0675 F 6.59 / 6.74 / 6.74 wrong 0/0/0 nf 0/0/0 speed th 0.4554 nf 0.3062 mean th 0.3838 nf 0.3050 failed 0 adm True 
+  clock 0.180 end 42.864 sizes 0.4498 0.4809 angle 16.83 wave 0.1396 margin 0.0698 / 0.0698 / 0.0698 F 7.13 / 6.93 / 6.93 wrong 0/0/0 nf 0/0/0 speed th 0.5258 nf 0.3724 mean th 0.4851 nf 0.3706 failed 0 adm False fluid speed without noise 0.3724 over 0.36
+  clock 0.240 end 38.864 sizes 0.5028 0.5537 angle 15.09 wave 0.1476 margin 0.0738 / 0.0738 / 0.0738 F 8.39 / 7.50 / 7.50 wrong 0/0/0 nf 0/0/0 speed th 0.6315 nf 0.4657 mean th 0.5633 nf 0.4649 failed 0 adm False fluid speed without noise 0.4657 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.513 / 0.606 / 0.459 F 6.70 / 6.51 / 6.51 speed 0.4745 mean 0.3950 failed 0 over0.429 47
+    test n=2 pairs 64 decided 997 no read 27 wrong 1/0/3 lowest 0.016 / 0.146 / 0.088 F 3.39 / 3.25 / 3.25 speed 0.7513 mean 0.5307 failed 3 over0.429 125
+        missing = wrong: 28/27/30 of 1024; missing phasor = 0: 20/10/12 F 2.76 / 2.53 / 2.53 lowest 0.016 / 0.146 / 0.088; without failed pairs: 1/0/3 of 976, F 3.41 / 3.25 / 3.25
+=== MC1  mirror contact g_c 0.8248 over 250 nm R None form V cells 230; chosen clock 0.155 ; works True; first rule: None, 40-fs mean: 0.12
+  clock 0.100 end 42.864 sizes 0.2580 0.3971 angle 54.68 wave 0.3253 margin 0.1625 / 0.1625 / 0.1626 F 19.59 / 20.76 / 20.76 wrong 0/0/0 nf 0/0/0 speed th 0.3986 nf 0.2241 mean th 0.3207 nf 0.2226 failed 0 adm True 
+  clock 0.120 end 42.864 sizes 0.3057 0.4552 angle 53.93 wave 0.3699 margin 0.1848 / 0.1848 / 0.1849 F 22.62 / 22.75 / 22.76 wrong 0/0/0 nf 0/0/0 speed th 0.4646 nf 0.2693 mean th 0.3619 nf 0.2670 failed 0 adm True 
+  clock 0.140 end 42.864 sizes 0.3507 0.5076 angle 53.05 wave 0.4082 margin 0.2040 / 0.2040 / 0.2040 F 23.81 / 24.60 / 24.61 wrong 0/0/0 nf 0/0/0 speed th 0.5223 nf 0.3139 mean th 0.4135 nf 0.3116 failed 0 adm True 
+  clock 0.155 end 38.864 sizes 0.3822 0.5436 angle 52.33 wave 0.4332 margin 0.2164 / 0.2163 / 0.2165 F 24.59 / 26.22 / 26.23 wrong 0/0/0 nf 0/0/0 speed th 0.6234 nf 0.3479 mean th 0.4446 nf 0.3455 failed 0 adm True 
+  clock 0.175 end 42.864 sizes 0.4213 0.5877 angle 51.40 wave 0.4626 margin 0.2312 / 0.2312 / 0.2312 F 25.17 / 23.97 / 23.98 wrong 0/0/0 nf 0/0/0 speed th 0.6476 nf 0.3922 mean th 0.4945 nf 0.3899 failed 0 adm False fluid speed without noise 0.3922 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.847 / 0.886 / 0.851 F 25.66 / 24.69 / 24.70 speed 0.6244 mean 0.4752 failed 0 over0.429 128
+    test n=2 pairs 64 decided 11 no read 1013 wrong 0/0/0 lowest 0.842 / 0.880 / 0.983 F 13.28 / 17.83 / 17.84 speed 525918838049608394885053706001682052682030741237635457739799342472529156137292278372879939013019749782126592.0000 mean - failed 128 over0.429 0
+        missing = wrong: 1013/1013/1013 of 1024; missing phasor = 0: 495/255/746 F 0.72 / 0.47 / 0.47 lowest 0.657 / 0.710 / 0.591; without failed pairs: -
+=== MC2  mirror contact g_c 0.8248 over 250 nm R None form V cells 230; chosen clock 0.15 ; works True; first rule: 0.13, 40-fs mean: 0.15
+  clock 0.110 end 42.864 sizes 0.3373 0.4452 angle 31.44 wave 0.2361 margin 0.1180 / 0.1180 / 0.1180 F 12.87 / 13.23 / 13.23 wrong 0/0/0 nf 0/0/0 speed th 0.3495 nf 0.2435 mean th 0.2917 nf 0.2305 failed 0 adm True 
+  clock 0.130 end 38.864 sizes 0.3911 0.5012 angle 30.73 wave 0.2591 margin 0.1294 / 0.1294 / 0.1294 F 14.90 / 14.13 / 14.13 wrong 0/0/0 nf 0/0/0 speed th 0.3845 nf 0.2850 mean th 0.3217 nf 0.2661 failed 0 adm True 
+  clock 0.150 end 38.864 sizes 0.4404 0.5516 angle 29.88 wave 0.2774 margin 0.1385 / 0.1385 / 0.1385 F 14.19 / 15.69 / 15.70 wrong 0/0/0 nf 0/0/0 speed th 0.4254 nf 0.3202 mean th 0.3677 nf 0.2981 failed 0 adm True 
+  clock 0.165 end 42.864 sizes 0.4743 0.5862 angle 29.23 wave 0.2887 margin 0.1442 / 0.1442 / 0.1443 F 16.57 / 13.68 / 13.68 wrong 0/0/0 nf 0/0/0 speed th 0.4705 nf 0.3437 mean th 0.3988 nf 0.3220 failed 0 adm True 
+  clock 0.185 end 42.864 sizes 0.5157 0.6287 angle 28.37 wave 0.3011 margin 0.1505 / 0.1505 / 0.1505 F 15.83 / 14.51 / 14.52 wrong 0/0/0 nf 0/0/0 speed th 0.5012 nf 0.3697 mean th 0.4408 nf 0.3524 failed 0 adm False fluid speed without noise 0.3697 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.778 / 0.767 / 0.753 F 14.47 / 14.25 / 14.26 speed 0.4565 mean 0.3846 failed 0 over0.429 10
+    test n=2 pairs 64 decided 994 no read 30 wrong 0/0/0 lowest 0.565 / 0.500 / 0.508 F 7.34 / 6.38 / 6.38 speed 0.8606 mean 0.5277 failed 3 over0.429 125
+        missing = wrong: 30/30/30 of 1024; missing phasor = 0: 18/10/8 F 2.83 / 2.76 / 2.76 lowest 0.340 / 0.500 / 0.313; without failed pairs: 0/0/0 of 976, F 7.31 / 6.39 / 6.40
+=== QB0p  quarter contact None R 0.0 form P cells 99; chosen clock 0.12 ; works True; first rule: None, 40-fs mean: 0.12
+  clock 0.120 end 42.864 sizes 0.4551 0.4869 angle 33.51 wave 0.2732 margin 0.1366 / 0.1366 / 0.1366 F 9.53 / 9.26 / 9.26 wrong 0/0/0 nf 0/0/0 speed th 0.4218 nf 0.3257 mean th 0.3715 nf 0.3241 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.659 / 0.725 / 0.695 F 10.26 / 9.80 / 9.80 speed 0.4265 mean 0.3814 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1011 no read 13 wrong 0/0/0 lowest 0.190 / 0.326 / 0.366 F 4.57 / 4.79 / 4.79 speed 0.6920 mean 0.4614 failed 1 over0.429 127
+        missing = wrong: 13/13/13 of 1024; missing phasor = 0: 8/4/4 F 3.96 / 4.05 / 4.05 lowest 0.190 / 0.326 / 0.191; without failed pairs: 0/0/0 of 1008, F 4.57 / 4.78 / 4.78
+=== QB150p  quarter contact None R 150.0 form P cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 38.864 sizes 0.5032 0.4636 angle 1.42 wave 0.0414 margin 0.0207 / 0.0207 / 0.0207 F 2.24 / 2.20 / 2.20 wrong 2/1/2 nf 0/0/0 speed th 0.2900 nf 0.1925 mean th 0.2377 nf 0.1920 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 27/21/16 lowest 0.005 / 0.004 / 0.020 F 2.08 / 2.04 / 2.04 speed 0.3082 mean 0.2478 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 243/137/125 lowest 0.007 / 0.011 / 0.000 F 1.03 / 1.01 / 1.01 speed 0.4849 mean 0.3463 failed 0 over0.429 17
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.106 / 0.286 / 0.327 F 4.12 / 4.26 / 4.26 speed 0.2499 mean 0.2151 failed 0 over0.429 0
+=== QV150p  quarter contact None R 150.0 form V cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 38.864 sizes 0.5118 0.4915 angle 0.15 wave 0.0203 margin 0.0102 / 0.0102 / 0.0102 F 1.02 / 1.07 / 1.07 wrong 32/15/18 nf 0/0/0 speed th 0.3142 nf 0.1928 mean th 0.2419 nf 0.1919 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 232/127/117 lowest 0.004 / 0.009 / 0.011 F 1.05 / 1.06 / 1.06 speed 0.3124 mean 0.2497 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 445/258/246 lowest 0.000 / 0.003 / 0.000 F 0.51 / 0.51 / 0.51 speed 0.4729 mean 0.3462 failed 0 over0.429 14
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 29/15/18 lowest 0.002 / 0.015 / 0.001 F 2.07 / 2.00 / 2.00 speed 0.2463 mean 0.2169 failed 0 over0.429 0
+--- more M50 0.06
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.161 / 0.252 / 0.416 F 3.43 / 3.81 / 4.11 speed 0.2745 mean 0.2258 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 28/11/17 lowest 0.000 / 0.015 / 0.024 F 1.71 / 1.82 / 1.97 speed 0.4365 mean 0.3101 failed 0 over0.429 1
+--- more M50 0.14
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.267 / 0.454 / 0.464 F 4.10 / 4.65 / 4.62 speed 0.4673 mean 0.4107 failed 0 over0.429 13
+    test n=2 pairs 64 decided 972 no read 52 wrong 9/6/2 lowest 0.007 / 0.004 / 0.027 F 2.20 / 2.17 / 2.18 speed 34367353240647783215561735794613083256490058349685175503290368.0000 mean 0.5021 failed 8 over0.429 120
+        missing = wrong: 61/58/54 of 1024; missing phasor = 0: 43/26/41 F 1.45 / 0.91 / 1.03 lowest 0.007 / 0.004 / 0.027; without failed pairs: 7/5/2 of 912, F 2.21 / 2.19 / 2.20
+--- more M220 0.06
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.448 / 0.417 / 0.347 F 5.33 / 5.20 / 5.20 speed 0.2816 mean 0.2293 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 2/4/3 lowest 0.024 / 0.002 / 0.001 F 2.78 / 2.58 / 2.58 speed 0.4786 mean 0.3086 failed 0 over0.429 9
+--- more M220 0.1
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.487 / 0.481 / 0.517 F 6.48 / 6.33 / 6.33 speed 0.3850 mean 0.3068 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 0/1/1 lowest 0.104 / 0.177 / 0.077 F 3.38 / 3.14 / 3.14 speed 0.7057 mean 0.4681 failed 0 over0.429 128
+--- more MC1 0.1
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.832 / 0.838 / 0.847 F 19.07 / 19.13 / 19.13 speed 0.4330 mean 0.3127 failed 0 over0.429 1
+    test n=2 pairs 64 decided 89 no read 935 wrong 0/0/0 lowest 0.735 / 0.752 / 0.682 F 10.53 / 8.53 / 8.54 speed 201496428599212371437122742881357162788633812560912951907612847013910289098593414669127882498899968.0000 mean 0.4913 failed 111 over0.429 17
+        missing = wrong: 935/935/935 of 1024; missing phasor = 0: 450/244/514 F 0.78 / 0.54 / 0.54 lowest 0.678 / 0.741 / 0.629; without failed pairs: 0/0/0 of 16, F 10.43 / 9.22 / 9.23
+--- more MC1 0.12
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.843 / 0.835 / 0.836 F 21.94 / 21.01 / 21.02 speed 0.4743 mean 0.3772 failed 0 over0.429 55
+    test n=2 pairs 64 decided 29 no read 995 wrong 0/0/0 lowest 0.833 / 0.930 / 0.834 F 12.68 / 11.42 / 11.42 speed 861177936467589762535697058572016946323313321222149160440320955757071872871521799702643778928937496206560168327222657024.0000 mean 0.4869 failed 124 over0.429 4
+        missing = wrong: 995/995/995 of 1024; missing phasor = 0: 474/255/661 F 0.74 / 0.48 / 0.48 lowest 0.691 / 0.770 / 0.666; without failed pairs: -
+--- more MC1 0.14
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.864 / 0.866 / 0.829 F 24.18 / 22.79 / 22.79 speed 0.5330 mean 0.4405 failed 0 over0.429 128
+    test n=2 pairs 64 decided 17 no read 1007 wrong 0/0/0 lowest 0.867 / 0.834 / 0.810 F 15.31 / 9.89 / 9.89 speed 187792295493944661240086769927779490384908579598098614227128001261619600888589515891272720761513228132212540279716052992.0000 mean 0.5010 failed 127 over0.429 1
+        missing = wrong: 1007/1007/1007 of 1024; missing phasor = 0: 488/256/716 F 0.73 / 0.48 / 0.48 lowest 0.667 / 0.707 / 0.620; without failed pairs: -
+--- more MC2 0.11
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.695 / 0.758 / 0.707 F 12.39 / 12.04 / 12.04 speed 0.3590 mean 0.2949 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.402 / 0.481 / 0.491 F 6.24 / 5.74 / 5.74 speed 0.7748 mean 0.4199 failed 0 over0.429 128
+--- more MC2 0.13
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.701 / 0.775 / 0.748 F 13.74 / 13.25 / 13.26 speed 0.3967 mean 0.3287 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1010 no read 14 wrong 0/0/0 lowest 0.495 / 0.505 / 0.467 F 6.86 / 6.18 / 6.19 speed 4.5345 mean 0.4507 failed 2 over0.429 126
+        missing = wrong: 14/14/14 of 1024; missing phasor = 0: 8/4/4 F 3.88 / 3.57 / 3.57 lowest 0.401 / 0.505 / 0.277; without failed pairs: 0/0/0 of 992, F 6.83 / 6.17 / 6.17
+--- more MC2 0.165
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.781 / 0.793 / 0.756 F 15.47 / 15.07 / 15.07 speed 0.4914 mean 0.4075 failed 0 over0.429 116
+    test n=2 pairs 64 decided 978 no read 46 wrong 0/0/0 lowest 0.520 / 0.595 / 0.527 F 7.65 / 6.75 / 6.75 speed 2.8568 mean 0.5391 failed 4 over0.429 124
+        missing = wrong: 46/46/46 of 1024; missing phasor = 0: 26/15/11 F 2.46 / 2.36 / 2.36 lowest 0.466 / 0.595 / 0.395; without failed pairs: 0/0/0 of 960, F 7.65 / 6.75 / 6.75
+=== QB0 step quarter contact None R 0.0 form P cells 99; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 42.864 sizes 0.4636 0.4956 angle 33.65 wave 0.2793 margin 0.1396 / 0.1396 / 0.1397 F 10.96 / 10.52 / 10.52 wrong 0/0/0 nf 0/0/0 speed th 0.4938 nf 0.3461 mean th 0.4141 nf 0.3446 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.662 / 0.626 / 0.694 F 9.83 / 10.04 / 10.04 speed 0.4960 mean 0.4144 failed 0 over0.429 125
+=== QB150 step quarter contact None R 150.0 form P cells 99; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 38.864 sizes 0.5039 0.4643 angle 1.35 wave 0.0412 margin 0.0206 / 0.0206 / 0.0206 F 2.17 / 2.06 / 2.06 wrong 2/2/1 nf 0/0/0 speed th 0.3099 nf 0.1959 mean th 0.2474 nf 0.1953 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 32/21/21 lowest 0.007 / 0.018 / 0.006 F 2.07 / 2.01 / 2.01 speed 0.3237 mean 0.2712 failed 0 over0.429 0
+=== QV150 step quarter contact None R 150.0 form V cells 99; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5124 0.4922 angle 0.14 wave 0.0202 margin 0.0101 / 0.0101 / 0.0101 F 1.08 / 1.11 / 1.11 wrong 22/12/19 nf 0/0/0 speed th 0.3125 nf 0.1944 mean th 0.2516 nf 0.1934 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 248/131/120 lowest 0.002 / 0.001 / 0.005 F 1.02 / 1.01 / 1.01 speed 0.3300 mean 0.2578 failed 0 over0.429 0
+=== M50 step mirror contact c50 R None form V cells 198; chosen clock 0.1 ; works None; first rule: None, 40-fs mean: None
+  clock 0.100 end 46.864 sizes 0.2868 0.2993 angle 21.95 wave 0.1161 margin 0.0408 / 0.0448 / 0.0465 F 4.47 / 4.31 / 4.41 wrong 0/0/0 nf 0/0/0 speed th 0.3549 nf 0.2442 mean th 0.3096 nf 0.2408 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.348 / 0.359 / 0.394 F 4.01 / 4.39 / 4.49 speed 0.3795 mean 0.3042 failed 0 over0.429 0
+=== M220 step mirror contact c220 R None form V cells 198; chosen clock 0.14 ; works None; first rule: None, 40-fs mean: None
+  clock 0.140 end 38.864 sizes 0.3980 0.4139 angle 18.85 wave 0.1339 margin 0.0669 / 0.0669 / 0.0669 F 6.59 / 6.87 / 6.86 wrong 0/0/0 nf 0/0/0 speed th 0.4832 nf 0.3061 mean th 0.3910 nf 0.3052 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.493 / 0.586 / 0.485 F 6.58 / 6.53 / 6.53 speed 0.5065 mean 0.4045 failed 0 over0.429 121
+=== QB0 same quarter contact None R 0.0 form P cells 198; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 42.864 sizes 0.4620 0.4922 angle 33.62 wave 0.2775 margin 0.1387 / 0.1387 / 0.1387 F 10.80 / 10.38 / 10.38 wrong 0/0/0 nf 0/0/0 speed th 0.4992 nf 0.3448 mean th 0.4068 nf 0.3435 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.666 / 0.632 / 0.667 F 9.86 / 10.05 / 10.05 speed 0.4835 mean 0.4139 failed 0 over0.429 128
+=== QB150 same quarter contact None R 150.0 form P cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 38.864 sizes 0.5037 0.4642 angle 1.32 wave 0.0410 margin 0.0205 / 0.0205 / 0.0205 F 2.21 / 2.12 / 2.12 wrong 2/2/1 nf 0/0/0 speed th 0.3189 nf 0.1956 mean th 0.2458 nf 0.1950 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 31/18/21 lowest 0.001 / 0.039 / 0.039 F 2.07 / 2.03 / 2.03 speed 0.3490 mean 0.2566 failed 0 over0.429 0
+=== QV150 same quarter contact None R 150.0 form V cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5125 0.4924 angle 0.14 wave 0.0201 margin 0.0101 / 0.0101 / 0.0101 F 1.08 / 1.13 / 1.13 wrong 27/10/19 nf 0/0/0 speed th 0.3081 nf 0.1923 mean th 0.2453 nf 0.1918 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 239/123/117 lowest 0.001 / 0.004 / 0.015 F 1.03 / 1.03 / 1.03 speed 0.3284 mean 0.2517 failed 0 over0.429 0
+=== M50 same mirror contact c50 R None form V cells 396; chosen clock 0.1 ; works None; first rule: None, 40-fs mean: None
+  clock 0.100 end 46.864 sizes 0.2866 0.2976 angle 22.13 wave 0.1166 margin 0.0411 / 0.0450 / 0.0466 F 4.49 / 4.32 / 4.42 wrong 0/0/0 nf 0/0/0 speed th 0.3638 nf 0.2394 mean th 0.2920 nf 0.2391 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.337 / 0.363 / 0.415 F 4.08 / 4.39 / 4.50 speed 0.3722 mean 0.3020 failed 0 over0.429 0
+=== M220 same mirror contact c220 R None form V cells 396; chosen clock 0.14 ; works None; first rule: None, 40-fs mean: None
+  clock 0.140 end 38.864 sizes 0.3983 0.4126 angle 18.97 wave 0.1344 margin 0.0671 / 0.0671 / 0.0671 F 6.57 / 6.79 / 6.79 wrong 0/0/0 nf 0/0/0 speed th 0.4634 nf 0.3049 mean th 0.3774 nf 0.3034 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.512 / 0.594 / 0.436 F 6.70 / 6.54 / 6.54 speed 0.4790 mean 0.3922 failed 0 over0.429 77
+=== MC1 same mirror contact g_c 0.8248 over 250 nm R None form V cells 460; chosen clock 0.155 ; works None; first rule: None, 40-fs mean: None
+  clock 0.155 end 38.864 sizes 0.3793 0.5370 angle 52.20 wave 0.4273 margin 0.2134 / 0.2134 / 0.2135 F 24.74 / 25.87 / 25.89 wrong 0/0/0 nf 0/0/0 speed th 0.5534 nf 0.3450 mean th 0.4187 nf 0.3431 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.856 / 0.889 / 0.851 F 25.61 / 24.59 / 24.60 speed 0.6305 mean 0.4479 failed 0 over0.429 128
+=== MC2 same mirror contact g_c 0.8248 over 250 nm R None form V cells 460; chosen clock 0.15 ; works None; first rule: None, 40-fs mean: None
+  clock 0.150 end 38.864 sizes 0.4386 0.5484 angle 29.83 wave 0.2753 margin 0.1374 / 0.1374 / 0.1375 F 14.14 / 15.63 / 15.64 wrong 0/0/0 nf 0/0/0 speed th 0.4466 nf 0.3097 mean th 0.3707 nf 0.2956 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.780 / 0.764 / 0.766 F 14.42 / 14.35 / 14.36 speed 0.4622 mean 0.3827 failed 0 over0.429 25
+=== QB0p same quarter contact None R 0.0 form P cells 198; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 42.864 sizes 0.4535 0.4835 angle 33.45 wave 0.2712 margin 0.1356 / 0.1356 / 0.1356 F 9.68 / 9.22 / 9.22 wrong 0/0/0 nf 0/0/0 speed th 0.4389 nf 0.3246 mean th 0.3705 nf 0.3229 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.674 / 0.734 / 0.696 F 10.33 / 9.71 / 9.71 speed 0.4482 mean 0.3866 failed 0 over0.429 33
+=== QB150p same quarter contact None R 150.0 form P cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 38.864 sizes 0.5030 0.4635 angle 1.39 wave 0.0412 margin 0.0206 / 0.0206 / 0.0206 F 2.28 / 2.21 / 2.21 wrong 2/1/1 nf 0/0/0 speed th 0.3192 nf 0.1922 mean th 0.2417 nf 0.1917 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 30/20/16 lowest 0.005 / 0.007 / 0.009 F 2.09 / 2.04 / 2.04 speed 0.3233 mean 0.2511 failed 0 over0.429 0
+=== QV150p same quarter contact None R 150.0 form V cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 38.864 sizes 0.5119 0.4917 angle 0.15 wave 0.0202 margin 0.0101 / 0.0101 / 0.0101 F 1.02 / 1.08 / 1.08 wrong 33/13/17 nf 0/0/0 speed th 0.3211 nf 0.1897 mean th 0.2415 nf 0.1891 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 225/131/116 lowest 0.003 / 0.003 / 0.005 F 1.05 / 1.06 / 1.06 speed 0.3320 mean 0.2484 failed 0 over0.429 0
+=== QB0 own quarter contact None R 0.0 form P cells 198; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 38.864 sizes 0.4621 0.4922 angle 33.62 wave 0.2775 margin 0.1387 / 0.1387 / 0.1387 F 8.37 / 7.81 / 7.81 wrong 0/0/0 nf 0/0/0 speed th 0.4710 nf 0.3448 mean th 0.3888 nf 0.3435 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.579 / 0.600 / 0.581 F 8.05 / 8.48 / 8.48 speed 0.4853 mean 0.3978 failed 0 over0.429 127
+=== QB150 own quarter contact None R 150.0 form P cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5037 0.4642 angle 1.32 wave 0.0410 margin 0.0205 / 0.0205 / 0.0205 F 2.11 / 2.06 / 2.06 wrong 2/5/3 nf 0/0/0 speed th 0.3282 nf 0.1956 mean th 0.2480 nf 0.1950 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 27/9/21 lowest 0.012 / 0.020 / 0.021 F 2.14 / 2.04 / 2.04 speed 0.3421 mean 0.2590 failed 0 over0.429 0
+=== QV150 own quarter contact None R 150.0 form V cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5125 0.4924 angle 0.14 wave 0.0201 margin 0.0101 / 0.0101 / 0.0101 F 1.14 / 1.11 / 1.11 wrong 19/18/18 nf 0/0/0 speed th 0.3230 nf 0.1923 mean th 0.2556 nf 0.1918 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 242/143/142 lowest 0.001 / 0.002 / 0.020 F 1.00 / 0.95 / 0.95 speed 0.3494 mean 0.2668 failed 0 over0.429 0
+=== M50 own mirror contact c50 R None form V cells 396; chosen clock 0.1 ; works None; first rule: None, 40-fs mean: None
+  clock 0.100 end 46.864 sizes 0.2866 0.2976 angle 22.13 wave 0.1166 margin 0.0411 / 0.0450 / 0.0466 F 3.81 / 3.69 / 3.99 wrong 0/0/0 nf 0/0/0 speed th 0.3654 nf 0.2394 mean th 0.2998 nf 0.2391 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.290 / 0.087 / 0.347 F 3.90 / 3.43 / 3.71 speed 0.4073 mean 0.3131 failed 0 over0.429 0
+=== M220 own mirror contact c220 R None form V cells 396; chosen clock 0.14 ; works None; first rule: None, 40-fs mean: None
+  clock 0.140 end 38.864 sizes 0.3983 0.4126 angle 18.97 wave 0.1344 margin 0.0671 / 0.0671 / 0.0671 F 7.41 / 5.31 / 5.31 wrong 0/0/0 nf 0/0/0 speed th 0.4786 nf 0.3049 mean th 0.3819 nf 0.3034 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.500 / 0.362 / 0.309 F 7.15 / 5.13 / 5.13 speed 0.5263 mean 0.3925 failed 0 over0.429 128
+=== MC1 own mirror contact g_c 0.8248 over 250 nm R None form V cells 460; chosen clock 0.155 ; works None; first rule: None, 40-fs mean: None
+  clock 0.155 end 42.864 sizes 0.3793 0.5370 angle 52.22 wave 0.4274 margin 0.2136 / 0.2136 / 0.2136 F 22.41 / 19.55 / 19.55 wrong 0/0/0 nf 0/0/0 speed th 0.6495 nf 0.3450 mean th 0.4327 nf 0.3431 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.848 / 0.796 / 0.866 F 21.73 / 19.93 / 19.94 speed 0.7413 mean 0.4427 failed 0 over0.429 128
+=== MC2 own mirror contact g_c 0.8248 over 250 nm R None form V cells 460; chosen clock 0.15 ; works None; first rule: None, 40-fs mean: None
+  clock 0.150 end 38.864 sizes 0.4386 0.5484 angle 29.83 wave 0.2753 margin 0.1374 / 0.1374 / 0.1375 F 13.22 / 11.95 / 11.96 wrong 0/0/0 nf 0/0/0 speed th 0.4960 nf 0.3097 mean th 0.3590 nf 0.2956 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.772 / 0.740 / 0.763 F 13.65 / 11.59 / 11.60 speed 0.5250 mean 0.3811 failed 0 over0.429 119
+=== QB0p own quarter contact None R 0.0 form P cells 198; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 38.864 sizes 0.4535 0.4835 angle 33.45 wave 0.2712 margin 0.1356 / 0.1356 / 0.1356 F 8.47 / 8.13 / 8.13 wrong 0/0/0 nf 0/0/0 speed th 0.4411 nf 0.3246 mean th 0.3741 nf 0.3229 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.591 / 0.588 / 0.659 F 8.47 / 8.27 / 8.27 speed 0.4551 mean 0.3808 failed 0 over0.429 19
+=== QB150p own quarter contact None R 150.0 form P cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5030 0.4635 angle 1.39 wave 0.0412 margin 0.0206 / 0.0206 / 0.0206 F 2.26 / 2.22 / 2.22 wrong 1/2/0 nf 0/0/0 speed th 0.3199 nf 0.1922 mean th 0.2436 nf 0.1917 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 35/12/16 lowest 0.005 / 0.003 / 0.016 F 2.07 / 2.06 / 2.06 speed 0.3417 mean 0.2684 failed 0 over0.429 0
+=== QV150p own quarter contact None R 150.0 form V cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5119 0.4917 angle 0.15 wave 0.0202 margin 0.0101 / 0.0101 / 0.0101 F 1.15 / 0.98 / 0.98 wrong 24/19/10 nf 0/0/0 speed th 0.3229 nf 0.1897 mean th 0.2420 nf 0.1891 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 257/119/131 lowest 0.004 / 0.004 / 0.004 F 1.04 / 1.03 / 1.03 speed 0.3295 mean 0.2675 failed 0 over0.429 0
+=== QB0 fine quarter contact None R 0.0 form P cells 198; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 38.864 sizes 0.4620 0.4921 angle 33.62 wave 0.2774 margin 0.1387 / 0.1387 / 0.1387 F 10.09 / 9.38 / 9.38 wrong 0/0/0 nf 0/0/0 speed th 0.5073 nf 0.3448 mean th 0.4035 nf 0.3436 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.641 / 0.598 / 0.670 F 9.31 / 9.71 / 9.71 speed 0.5314 mean 0.4137 failed 0 over0.429 128
+=== QB150 fine quarter contact None R 150.0 form P cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5037 0.4642 angle 1.32 wave 0.0410 margin 0.0205 / 0.0205 / 0.0205 F 2.09 / 2.07 / 2.07 wrong 2/4/2 nf 0/0/0 speed th 0.3361 nf 0.1956 mean th 0.2502 nf 0.1950 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 25/13/20 lowest 0.001 / 0.028 / 0.020 F 2.13 / 2.02 / 2.02 speed 0.3534 mean 0.2625 failed 0 over0.429 0
+=== QV150 fine quarter contact None R 150.0 form V cells 198; chosen clock 0.4 ; works None; first rule: None, 40-fs mean: None
+  clock 0.400 end 42.864 sizes 0.5125 0.4924 angle 0.14 wave 0.0201 margin 0.0101 / 0.0101 / 0.0101 F 1.12 / 1.11 / 1.11 wrong 20/16/19 nf 0/0/0 speed th 0.3367 nf 0.1923 mean th 0.2575 nf 0.1918 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 244/142/144 lowest 0.014 / 0.002 / 0.000 F 0.99 / 0.94 / 0.94 speed 0.3563 mean 0.2724 failed 0 over0.429 0
+=== M50 fine mirror contact c50 R None form V cells 396; chosen clock 0.1 ; works None; first rule: None, 40-fs mean: None
+  clock 0.100 end 46.864 sizes 0.2858 0.2971 angle 21.98 wave 0.1157 margin 0.0406 / 0.0445 / 0.0461 F 3.72 / 4.36 / 4.50 wrong 0/0/0 nf 0/0/0 speed th 0.3925 nf 0.2396 mean th 0.3096 nf 0.2392 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.227 / 0.210 / 0.449 F 3.89 / 4.16 / 4.28 speed 0.4333 mean 0.3256 failed 0 over0.429 1
+=== M220 fine mirror contact c220 R None form V cells 396; chosen clock 0.14 ; works None; first rule: None, 40-fs mean: None
+  clock 0.140 end 38.864 sizes 0.3971 0.4118 angle 18.85 wave 0.1333 margin 0.0666 / 0.0666 / 0.0666 F 7.31 / 6.88 / 6.88 wrong 0/0/0 nf 0/0/0 speed th 0.5247 nf 0.3049 mean th 0.3917 nf 0.3034 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.502 / 0.443 / 0.396 F 6.99 / 6.40 / 6.40 speed 0.6077 mean 0.4046 failed 0 over0.429 128
+=== MC1 fine mirror contact g_c 0.8248 over 250 nm R None form V cells 460; chosen clock 0.155 ; works None; first rule: None, 40-fs mean: None
+  clock 0.155 end 42.864 sizes 0.3792 0.5364 angle 52.22 wave 0.4270 margin 0.2134 / 0.2134 / 0.2134 F 27.89 / 25.89 / 25.90 wrong 0/0/0 nf 0/0/0 speed th 1.2202 nf 0.3450 mean th 0.4572 nf 0.3432 failed 0 adm True 
+    test n=1 pairs 64 decided 943 no read 81 wrong 0/0/0 lowest 0.878 / 0.862 / 0.877 F 25.96 / 23.91 / 23.91 speed 10.9331 mean 0.4856 failed 10 over0.429 118
+        missing = wrong: 81/81/81 of 1024; missing phasor = 0: 43/23/20 F 2.71 / 2.67 / 2.67 lowest 0.724 / 0.730 / 0.748; without failed pairs: 0/0/0 of 864, F 26.05 / 24.18 / 24.19
+=== MC2 fine mirror contact g_c 0.8248 over 250 nm R None form V cells 460; chosen clock 0.15 ; works None; first rule: None, 40-fs mean: None
+  clock 0.150 end 38.864 sizes 0.4385 0.5477 angle 29.87 wave 0.2752 margin 0.1374 / 0.1374 / 0.1374 F 14.34 / 13.93 / 13.93 wrong 0/0/0 nf 0/0/0 speed th 0.5370 nf 0.3423 mean th 0.3780 nf 0.2958 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.774 / 0.800 / 0.784 F 14.38 / 13.25 / 13.25 speed 0.5643 mean 0.3910 failed 0 over0.429 128
+=== QB0p fine quarter contact None R 0.0 form P cells 198; chosen clock 0.12 ; works None; first rule: None, 40-fs mean: None
+  clock 0.120 end 38.864 sizes 0.4535 0.4835 angle 33.44 wave 0.2711 margin 0.1355 / 0.1355 / 0.1355 F 10.25 / 9.09 / 9.09 wrong 0/0/0 nf 0/0/0 speed th 0.4521 nf 0.3246 mean th 0.3829 nf 0.3229 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.627 / 0.603 / 0.658 F 9.95 / 9.27 / 9.27 speed 0.5032 mean 0.3918 failed 0 over0.429 119
+######## Part VI read y
+=== QB0  quarter contact None R 0.0 form P cells 99; chosen clock 0.12 ; works True; first rule: None, 40-fs mean: None
+  clock 0.120 end 42.864 sizes 0.4705 0.5014 angle 33.22 wave 0.2794 margin 0.1397 / 0.1397 / 0.1397 F 10.79 / 10.54 / 10.54 wrong 0/0/0 nf 0/0/0 speed th 0.4888 nf 0.3460 mean th 0.4055 nf 0.3445 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.645 / 0.628 / 0.696 F 9.84 / 10.11 / 10.11 speed 0.4605 mean 0.4104 failed 0 over0.429 78
+    test n=2 pairs 64 decided 1014 no read 10 wrong 0/0/0 lowest 0.269 / 0.386 / 0.311 F 4.70 / 4.91 / 4.91 speed 1.5669 mean 0.5111 failed 1 over0.429 127
+        missing = wrong: 10/10/10 of 1024; missing phasor = 0: 7/3/3 F 4.11 / 4.35 / 4.35 lowest 0.156 / 0.386 / 0.311; without failed pairs: 0/0/0 of 1008, F 4.70 / 4.90 / 4.90
+=== QB150  quarter contact None R 150.0 form P cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 38.864 sizes 0.5232 0.4839 angle 1.41 wave 0.0412 margin 0.0206 / 0.0206 / 0.0206 F 2.21 / 2.10 / 2.10 wrong 2/2/1 nf 0/0/0 speed th 0.3067 nf 0.1959 mean th 0.2465 nf 0.1953 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 31/18/18 lowest 0.010 / 0.010 / 0.011 F 2.09 / 2.04 / 2.04 speed 0.3248 mean 0.2669 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 243/109/125 lowest 0.005 / 0.001 / 0.011 F 1.06 / 1.06 / 1.06 speed 0.6706 mean 0.3382 failed 0 over0.429 67
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.307 / 0.250 / 0.245 F 4.19 / 4.06 / 4.06 speed 0.2639 mean 0.2241 failed 0 over0.429 0
+=== QV150  quarter contact None R 150.0 form V cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 42.864 sizes 0.5318 0.5117 angle 0.18 wave 0.0202 margin 0.0101 / 0.0101 / 0.0101 F 1.09 / 1.13 / 1.13 wrong 25/12/18 nf 0/0/0 speed th 0.2943 nf 0.1943 mean th 0.2502 nf 0.1934 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 239/125/121 lowest 0.002 / 0.002 / 0.003 F 1.04 / 1.03 / 1.03 speed 0.3261 mean 0.2595 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 448/275/242 lowest 0.005 / 0.005 / 0.000 F 0.51 / 0.51 / 0.51 speed 0.5785 mean 0.3760 failed 0 over0.429 42
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 25/15/10 lowest 0.001 / 0.002 / 0.007 F 2.11 / 2.12 / 2.12 speed 0.2510 mean 0.2208 failed 0 over0.429 0
+=== M50  mirror contact c50 R None form V cells 198; chosen clock 0.1 ; works True; first rule: 0.1, 40-fs mean: 0.1
+  clock 0.060 end 46.864 sizes 0.2098 0.2100 angle 26.89 wave 0.1001 margin 0.0353 / 0.0386 / 0.0420 F 3.65 / 3.81 / 4.18 wrong 0/0/0 nf 0/0/0 speed th 0.2579 nf 0.1724 mean th 0.2186 nf 0.1721 failed 0 adm True 
+  clock 0.100 end 46.864 sizes 0.2916 0.3030 angle 21.87 wave 0.1170 margin 0.0412 / 0.0456 / 0.0476 F 4.53 / 4.26 / 4.43 wrong 0/0/0 nf 0/0/0 speed th 0.3447 nf 0.2410 mean th 0.3015 nf 0.2406 failed 0 adm True 
+  clock 0.140 end 46.864 sizes 0.3507 0.3745 angle 17.97 wave 0.1202 margin 0.0423 / 0.0473 / 0.0478 F 4.12 / 4.87 / 4.88 wrong 0/0/0 nf 0/0/0 speed th 0.4292 nf 0.3068 mean th 0.3740 nf 0.3057 failed 0 adm True 
+  clock 0.180 end 42.864 sizes 0.4641 0.4960 angle 13.44 wave 0.1167 margin 0.0392 / 0.0429 / 0.0400 F 4.54 / 4.85 / 4.42 wrong 0/0/0 nf 0/0/0 speed th 0.5043 nf 0.3790 mean th 0.4607 nf 0.3727 failed 0 adm False fluid speed without noise 0.3790 over 0.36
+  clock 0.240 end 42.864 sizes 0.5165 0.5686 angle 11.08 wave 0.1171 margin 0.0435 / 0.0468 / 0.0446 F 5.05 / 5.96 / 5.70 wrong 0/0/0 nf 0/0/0 speed th 0.6106 nf 0.4810 mean th 0.5451 nf 0.4677 failed 0 adm False fluid speed without noise 0.4810 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.356 / 0.374 / 0.404 F 4.07 / 4.33 / 4.51 speed 0.3695 mean 0.3019 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1021 no read 3 wrong 12/9/10 lowest 0.028 / 0.020 / 0.009 F 2.00 / 2.10 / 2.19 speed 0.6148 mean 0.4271 failed 1 over0.429 126
+        missing = wrong: 15/12/13 of 1024; missing phasor = 0: 14/11/10 F 1.97 / 2.07 / 2.16 lowest 0.028 / 0.020 / 0.009; without failed pairs: 12/9/10 of 1008, F 2.00 / 2.09 / 2.19
+=== M220  mirror contact c220 R None form V cells 198; chosen clock 0.14 ; works True; first rule: 0.1, 40-fs mean: 0.14
+  clock 0.060 end 38.864 sizes 0.2377 0.2274 angle 26.39 wave 0.1067 margin 0.0533 / 0.0533 / 0.0533 F 6.44 / 5.68 / 5.67 wrong 0/0/0 nf 0/0/0 speed th 0.2678 nf 0.1628 mean th 0.2147 nf 0.1625 failed 0 adm True 
+  clock 0.100 end 42.864 sizes 0.3364 0.3363 angle 21.84 wave 0.1274 margin 0.0637 / 0.0637 / 0.0637 F 6.48 / 6.31 / 6.31 wrong 0/0/0 nf 0/0/0 speed th 0.3584 nf 0.2370 mean th 0.3006 nf 0.2358 failed 0 adm True 
+  clock 0.140 end 38.864 sizes 0.4073 0.4216 angle 18.67 wave 0.1352 margin 0.0675 / 0.0675 / 0.0675 F 6.61 / 6.76 / 6.76 wrong 0/0/0 nf 0/0/0 speed th 0.4554 nf 0.3062 mean th 0.3838 nf 0.3050 failed 0 adm True 
+  clock 0.180 end 42.864 sizes 0.4598 0.4896 angle 16.52 wave 0.1396 margin 0.0698 / 0.0698 / 0.0698 F 7.07 / 6.86 / 6.86 wrong 0/0/0 nf 0/0/0 speed th 0.5258 nf 0.3724 mean th 0.4851 nf 0.3706 failed 0 adm False fluid speed without noise 0.3724 over 0.36
+  clock 0.240 end 38.864 sizes 0.5162 0.5657 angle 14.76 wave 0.1474 margin 0.0736 / 0.0736 / 0.0736 F 8.35 / 7.43 / 7.43 wrong 0/0/0 nf 0/0/0 speed th 0.6315 nf 0.4657 mean th 0.5633 nf 0.4649 failed 0 adm False fluid speed without noise 0.4657 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.523 / 0.611 / 0.460 F 6.71 / 6.51 / 6.50 speed 0.4745 mean 0.3950 failed 0 over0.429 47
+    test n=2 pairs 64 decided 997 no read 27 wrong 2/0/3 lowest 0.048 / 0.072 / 0.070 F 3.40 / 3.25 / 3.26 speed 0.7513 mean 0.5307 failed 3 over0.429 125
+        missing = wrong: 29/27/30 of 1024; missing phasor = 0: 21/10/12 F 2.78 / 2.55 / 2.58 lowest 0.048 / 0.072 / 0.070; without failed pairs: 2/0/3 of 976, F 3.43 / 3.25 / 3.25
+=== MC1  mirror contact g_c 0.8248 over 250 nm R None form V cells 230; chosen clock 0.155 ; works True; first rule: None, 40-fs mean: 0.12
+  clock 0.100 end 42.864 sizes 0.2683 0.4038 angle 51.81 wave 0.3179 margin 0.1589 / 0.1588 / 0.1589 F 18.57 / 19.82 / 19.83 wrong 0/0/0 nf 0/0/0 speed th 0.3986 nf 0.2241 mean th 0.3207 nf 0.2226 failed 0 adm True 
+  clock 0.120 end 42.864 sizes 0.3181 0.4631 angle 51.06 wave 0.3612 margin 0.1805 / 0.1805 / 0.1806 F 21.64 / 21.72 / 21.73 wrong 0/0/0 nf 0/0/0 speed th 0.4646 nf 0.2693 mean th 0.3619 nf 0.2670 failed 0 adm True 
+  clock 0.140 end 42.864 sizes 0.3650 0.5168 angle 50.18 wave 0.3984 margin 0.1991 / 0.1991 / 0.1991 F 23.01 / 23.59 / 23.60 wrong 0/0/0 nf 0/0/0 speed th 0.5223 nf 0.3139 mean th 0.4135 nf 0.3116 failed 0 adm True 
+  clock 0.155 end 38.864 sizes 0.3981 0.5538 angle 49.46 wave 0.4225 margin 0.2110 / 0.2110 / 0.2111 F 23.44 / 25.13 / 25.14 wrong 0/0/0 nf 0/0/0 speed th 0.6234 nf 0.3479 mean th 0.4446 nf 0.3455 failed 0 adm True 
+  clock 0.175 end 42.864 sizes 0.4391 0.5991 angle 48.52 wave 0.4508 margin 0.2253 / 0.2253 / 0.2253 F 23.95 / 22.80 / 22.81 wrong 0/0/0 nf 0/0/0 speed th 0.6476 nf 0.3922 mean th 0.4945 nf 0.3899 failed 0 adm False fluid speed without noise 0.3922 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.835 / 0.885 / 0.842 F 24.57 / 23.51 / 23.53 speed 0.6244 mean 0.4752 failed 0 over0.429 128
+    test n=2 pairs 64 decided 11 no read 1013 wrong 0/0/0 lowest 0.828 / 0.879 / 0.982 F 12.16 / 16.36 / 16.37 speed 525918838049608394885053706001682052682030741237635457739799342472529156137292278372879939013019749782126592.0000 mean - failed 128 over0.429 0
+        missing = wrong: 1013/1013/1013 of 1024; missing phasor = 0: 495/255/746 F 0.72 / 0.46 / 0.46 lowest 0.694 / 0.732 / 0.658; without failed pairs: -
+=== MC2  mirror contact g_c 0.8248 over 250 nm R None form V cells 230; chosen clock 0.15 ; works True; first rule: 0.13, 40-fs mean: 0.15
+  clock 0.110 end 42.864 sizes 0.3468 0.4522 angle 29.85 wave 0.2296 margin 0.1147 / 0.1147 / 0.1147 F 12.51 / 12.73 / 12.73 wrong 0/0/0 nf 0/0/0 speed th 0.3495 nf 0.2435 mean th 0.2917 nf 0.2305 failed 0 adm True 
+  clock 0.130 end 38.864 sizes 0.4024 0.5094 angle 29.14 wave 0.2517 margin 0.1257 / 0.1256 / 0.1257 F 14.29 / 13.60 / 13.61 wrong 0/0/0 nf 0/0/0 speed th 0.3845 nf 0.2850 mean th 0.3217 nf 0.2661 failed 0 adm True 
+  clock 0.150 end 38.864 sizes 0.4534 0.5611 angle 28.30 wave 0.2690 margin 0.1343 / 0.1343 / 0.1344 F 13.68 / 14.93 / 14.94 wrong 0/0/0 nf 0/0/0 speed th 0.4254 nf 0.3202 mean th 0.3677 nf 0.2981 failed 0 adm True 
+  clock 0.165 end 42.864 sizes 0.4886 0.5967 angle 27.65 wave 0.2797 margin 0.1398 / 0.1398 / 0.1398 F 15.82 / 13.09 / 13.10 wrong 0/0/0 nf 0/0/0 speed th 0.4705 nf 0.3437 mean th 0.3988 nf 0.3220 failed 0 adm True 
+  clock 0.185 end 42.864 sizes 0.5316 0.6403 angle 26.79 wave 0.2914 margin 0.1456 / 0.1456 / 0.1456 F 15.20 / 13.71 / 13.71 wrong 0/0/0 nf 0/0/0 speed th 0.5012 nf 0.3697 mean th 0.4408 nf 0.3524 failed 0 adm False fluid speed without noise 0.3697 over 0.36
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.772 / 0.751 / 0.734 F 13.86 / 13.61 / 13.62 speed 0.4565 mean 0.3846 failed 0 over0.429 10
+    test n=2 pairs 64 decided 994 no read 30 wrong 0/0/0 lowest 0.537 / 0.470 / 0.484 F 7.02 / 6.05 / 6.06 speed 0.8606 mean 0.5277 failed 3 over0.429 125
+        missing = wrong: 30/30/30 of 1024; missing phasor = 0: 18/10/8 F 2.73 / 2.66 / 2.66 lowest 0.255 / 0.470 / 0.233; without failed pairs: 0/0/0 of 976, F 7.00 / 6.06 / 6.07
+=== QB0p  quarter contact None R 0.0 form P cells 99; chosen clock 0.12 ; works True; first rule: None, 40-fs mean: 0.12
+  clock 0.120 end 42.864 sizes 0.4619 0.4929 angle 33.05 wave 0.2732 margin 0.1366 / 0.1366 / 0.1366 F 9.49 / 9.28 / 9.28 wrong 0/0/0 nf 0/0/0 speed th 0.4218 nf 0.3257 mean th 0.3715 nf 0.3241 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.658 / 0.718 / 0.696 F 10.21 / 9.76 / 9.76 speed 0.4265 mean 0.3814 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1011 no read 13 wrong 0/0/0 lowest 0.185 / 0.314 / 0.372 F 4.56 / 4.76 / 4.76 speed 0.6920 mean 0.4614 failed 1 over0.429 127
+        missing = wrong: 13/13/13 of 1024; missing phasor = 0: 8/4/4 F 3.95 / 4.03 / 4.03 lowest 0.185 / 0.314 / 0.177; without failed pairs: 0/0/0 of 1008, F 4.55 / 4.76 / 4.76
+=== QB150p  quarter contact None R 150.0 form P cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 38.864 sizes 0.5225 0.4832 angle 1.48 wave 0.0414 margin 0.0207 / 0.0207 / 0.0207 F 2.26 / 2.21 / 2.21 wrong 2/1/2 nf 0/0/0 speed th 0.2900 nf 0.1925 mean th 0.2377 nf 0.1920 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 29/19/14 lowest 0.013 / 0.006 / 0.017 F 2.10 / 2.05 / 2.05 speed 0.3082 mean 0.2478 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 241/137/122 lowest 0.004 / 0.003 / 0.005 F 1.04 / 1.01 / 1.01 speed 0.4849 mean 0.3463 failed 0 over0.429 17
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 0/0/0 lowest 0.100 / 0.305 / 0.338 F 4.14 / 4.28 / 4.28 speed 0.2499 mean 0.2151 failed 0 over0.429 0
+=== QV150p  quarter contact None R 150.0 form V cells 99; chosen clock 0.4 ; works False; first rule: 0.4, 40-fs mean: 0.4
+  clock 0.400 end 38.864 sizes 0.5312 0.5109 angle 0.20 wave 0.0203 margin 0.0102 / 0.0102 / 0.0102 F 1.02 / 1.08 / 1.08 wrong 33/16/18 nf 0/0/0 speed th 0.3142 nf 0.1928 mean th 0.2419 nf 0.1919 failed 0 adm True 
+    test n=1 pairs 64 decided 1024 no read 0 wrong 231/124/116 lowest 0.008 / 0.007 / 0.002 F 1.06 / 1.06 / 1.06 speed 0.3124 mean 0.2497 failed 0 over0.429 0
+    test n=2 pairs 64 decided 1024 no read 0 wrong 443/257/242 lowest 0.001 / 0.005 / 0.005 F 0.51 / 0.51 / 0.51 speed 0.4729 mean 0.3462 failed 0 over0.429 14
+    test n=0.5 pairs 64 decided 1024 no read 0 wrong 29/13/19 lowest 0.012 / 0.026 / 0.000 F 2.09 / 2.01 / 2.01 speed 0.2463 mean 0.2169 failed 0 over0.429 0

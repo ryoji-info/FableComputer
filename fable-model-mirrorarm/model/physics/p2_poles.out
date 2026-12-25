@@ -1,0 +1,35 @@
+﻿odd wave of M0, no bits, no contact; lengths scaled so that it rings at 1 THz
+   T 295 K, thermal part False friction time      0.30 ps: rings at 1.016 THz, decay time of the size 0.53 ps, Q 1.69
+   T 295 K, thermal part False friction time      0.44 ps: rings at 1.007 THz, decay time of the size 0.74 ps, Q 2.35
+   T 295 K, thermal part False friction time      0.85 ps: rings at 1.003 THz, decay time of the size 1.27 ps, Q 4.00
+   T 295 K, thermal part False friction time      1.20 ps: rings at 1.003 THz, decay time of the size 1.63 ps, Q 5.12
+   T 295 K, thermal part False friction time      2.00 ps: rings at 1.002 THz, decay time of the size 2.24 ps, Q 7.06
+   T 295 K, thermal part False friction time 1000000.00 ps: rings at 1.002 THz, decay time of the size 5.15 ps, Q 16.23
+   T 295 K, thermal part True  friction time      0.30 ps: rings at 0.796 THz, decay time of the size 0.52 ps, Q 1.31
+   T 295 K, thermal part True  friction time      0.44 ps: rings at 1.013 THz, decay time of the size 0.67 ps, Q 2.14
+   T 295 K, thermal part True  friction time      0.85 ps: rings at 1.007 THz, decay time of the size 1.07 ps, Q 3.38
+   T 295 K, thermal part True  friction time      1.20 ps: rings at 1.006 THz, decay time of the size 1.31 ps, Q 4.13
+   T 295 K, thermal part True  friction time      2.00 ps: rings at 1.006 THz, decay time of the size 1.67 ps, Q 5.27
+   T 295 K, thermal part True  friction time 1000000.00 ps: rings at 1.006 THz, decay time of the size 2.84 ps, Q 8.97
+   T 353 K, thermal part False friction time      0.30 ps: rings at 1.017 THz, decay time of the size 0.53 ps, Q 1.69
+   T 353 K, thermal part False friction time      0.44 ps: rings at 1.008 THz, decay time of the size 0.74 ps, Q 2.35
+   T 353 K, thermal part False friction time      0.85 ps: rings at 1.004 THz, decay time of the size 1.26 ps, Q 3.98
+   T 353 K, thermal part False friction time      1.20 ps: rings at 1.003 THz, decay time of the size 1.62 ps, Q 5.10
+   T 353 K, thermal part False friction time      2.00 ps: rings at 1.003 THz, decay time of the size 2.22 ps, Q 7.00
+   T 353 K, thermal part False friction time 1000000.00 ps: rings at 1.002 THz, decay time of the size 5.06 ps, Q 15.95
+   T 353 K, thermal part True  friction time      0.30 ps: rings at 0.769 THz, decay time of the size 0.52 ps, Q 1.25
+   T 353 K, thermal part True  friction time      0.44 ps: rings at 1.016 THz, decay time of the size 0.64 ps, Q 2.06
+   T 353 K, thermal part True  friction time      0.85 ps: rings at 1.010 THz, decay time of the size 1.00 ps, Q 3.17
+   T 353 K, thermal part True  friction time      1.20 ps: rings at 1.009 THz, decay time of the size 1.20 ps, Q 3.82
+   T 353 K, thermal part True  friction time      2.00 ps: rings at 1.008 THz, decay time of the size 1.50 ps, Q 4.76
+   T 353 K, thermal part True  friction time 1000000.00 ps: rings at 1.008 THz, decay time of the size 2.38 ps, Q 7.54
+
+friction time from a sheet resistance at 1e12 per cm^2: tau = EF/(e v^2 n e rho)
+   30 ohm at 300 K, grown with T to 353 K (Chen 2008)                                         rho 35.3 ohm, mobility 176813 cm^2/Vs, friction time 2.06 ps
+   33 ohm at 290 K, grown with T to 353 K (Purdie 2018)                                       rho 40.2 ohm, mobility 155381 cm^2/Vs, friction time 1.81 ps
+   half of 33 ohm from optical phonons of 150 meV at 290 K, both parts carried to 353 K       rho 68.5 ohm, mobility 91143 cm^2/Vs, friction time 1.06 ps
+   Purdie's whole fit at 290 K: 1/(n e 21.7) + 33 ohm                                         rho 61.8 ohm, mobility 101056 cm^2/Vs, friction time 1.18 ps
+   the same at 353 K, phonon part 40.2 ohm                                                    rho 68.9 ohm, mobility 90546 cm^2/Vs, friction time 1.06 ps
+   the same at 353 K, phonon part with optical phonons                                        rho 97.2 ohm, mobility 64185 cm^2/Vs, friction time 0.75 ps
+   the plan's 0.85 ps: rho 85.6 ohm, mobility 72880 cm^2/Vs
+Q at 1 THz = pi f x decay time of the size: 0.38 ps: 1.2, 0.50 ps: 1.6, 0.60 ps: 1.9, 0.75 ps: 2.4, 1.00 ps: 3.1, 1.18 ps: 3.7

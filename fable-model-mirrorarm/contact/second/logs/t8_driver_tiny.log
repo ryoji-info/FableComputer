@@ -1,0 +1,16 @@
+﻿[10:11:01] tune rows: 6, stored already 0, to run 6 in 1 batches of 6
+[10:22:50]   tune_01: 6 rows, return code 0, 709 s with the wait for the graphics processor; log contact\second\rows_tiny\tune_01.log
+clocks of the test rows: {'N 57.2': 0.14}
+[10:22:54] test rows: 8, stored already 0, to run 8 in 1 batches of 8
+[10:28:58]   test_01: 8 rows, return code 0, 365 s with the wait for the graphics processor; log contact\second\rows_tiny\test_01.log
+
+no drift, contact 57.2 ohm um, noise rule B (size 0.00384), tuning rows (32 slots per clock)
+| clock | read end | F SUM / CARRY / OR | wrong | margins | sizes bit 0, bit 1 | phase between | unequal-bit wave | fluid speed: thermal (at x = 0), noise-free | slowest wave / v_F, bit 0, 1 | admissible |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0.140 | 38.864 | 4.50 / 3.88 / 3.87 | 0/0/0 | 0.0187 / 0.0187 / 0.0186 | 0.2576, 0.2316 | 6.3 | 0.0374 | 0.1544 (0.1545), 0.1453 | 1.357, 1.401 | yes |
+chosen by rule 9: clock 0.140, min(F_S, F_C) 3.88
+test rows at the clock 0.140, axes, thresholds and read end 38.864 frozen
+| noise | wrong SUM / CARRY / OR | slots | lowest right level | F | fluid speed (at x = 0) |
+|---|---|---|---|---|---|
+| 1 x | 0/0/0 | 32 | 0.412 / 0.619 / 0.677 | 3.56 / 4.76 / 4.75 | 0.1539 (0.1540) |
+| 2 x | 0/0/0 | 32 | 0.022 / 0.195 / 0.110 | 2.14 / 1.58 / 1.58 | 0.1618 (0.1619) |

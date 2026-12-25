@@ -1,0 +1,22 @@
+﻿elements (5, 4, 2) degree 4
+   20 nm, pump x 0.00                 gain 0.776 / 0.776   largest speed 0.0041 at 0 nm, t 37.4, lowest density 1.360 
+   20 nm, pump x 0.90                 gain 2.856 / 0.324   largest speed 0.4133 at -603 nm, t 7.8, lowest density 0.810 
+   20 nm, pump x 1.00                 gain 3.381 / 0.298   largest speed 0.4735 at 603 nm, t 7.8, lowest density 0.733 
+   10 nm, pump x 0.00                 gain 0.824 / 0.824   largest speed 0.0044 at 0 nm, t 37.5, lowest density 1.360 
+   10 nm, pump x 0.90                 gain 2.885 / 0.352   largest speed 0.3824 at 603 nm, t 7.8, lowest density 0.830 
+   10 nm, pump x 1.00                 gain 3.406 / 0.325   largest speed 0.4406 at -603 nm, t 7.8, lowest density 0.753 
+   sharp, pump x 0.00                 gain 0.848 / 0.848   largest speed 0.0046 at 0 nm, t 37.6, lowest density 1.360 
+   sharp, pump x 0.90                 gain 3.428 / 0.309   largest speed 0.3879 at -295 nm, t 7.6, lowest density 0.813 
+   sharp, pump x 1.00                 gain 4.052 / 0.276   largest speed 0.4280 at 295 nm, t 7.6, lowest density 0.738 
+   steps per period 1968, 66 s
+elements (9, 7, 4) degree 4
+   20 nm, pump x 0.00                 gain 0.777 / 0.776   largest speed 0.0041 at 0 nm, t 37.4, lowest density 1.360 
+   20 nm, pump x 0.90                 gain 2.912 / 0.327   largest speed 0.3763 at -310 nm, t 9.6, lowest density 0.789 
+   20 nm, pump x 1.00                 gain 3.459 / 0.297   largest speed 0.4222 at -310 nm, t 9.5, lowest density 0.698 
+   10 nm, pump x 0.00                 gain 0.825 / 0.825   largest speed 0.0044 at 0 nm, t 37.5, lowest density 1.360 
+   10 nm, pump x 0.90                 gain 2.941 / 0.354   largest speed 0.3888 at -310 nm, t 9.6, lowest density 0.801 
+   10 nm, pump x 1.00                 gain 3.482 / 0.324   largest speed 0.4378 at -310 nm, t 9.6, lowest density 0.717 
+   sharp, pump x 0.00                 gain 0.848 / 0.848   largest speed 0.0046 at 0 nm, t 37.6, lowest density 1.360 
+   sharp, pump x 0.90                 gain 3.272 / 0.307   largest speed 0.3914 at -310 nm, t 9.6, lowest density 0.795 
+   sharp, pump x 1.00                 gain 3.669 / 0.271   largest speed 0.4359 at -310 nm, t 9.6, lowest density 0.698 
+   steps per period 6352, 229 s

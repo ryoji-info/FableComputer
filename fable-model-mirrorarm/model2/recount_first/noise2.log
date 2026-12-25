@@ -1,0 +1,161 @@
+﻿noise2.py 2026-12-24 10:10:09
+
+== M220-M-85
+  tune  clock 0.100 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00560, bit 1 0.00613 | at rest x 1: 0.00652, 0.00651 | ratio 0.859, 0.943 (chance 0.044) | mean moved by 0.00139
+  tune  clock 0.140 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00571, bit 1 0.00586 | at rest x 1: 0.00652, 0.00651 | ratio 0.875, 0.901 (chance 0.044) | mean moved by 0.00145
+  test  clock 0.140 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00587, bit 1 0.00625 | at rest x 1: 0.00652, 0.00651 | ratio 0.900, 0.960 (chance 0.016) | mean moved by 0.00066
+        ratio to the noise at rest at the five read ends: bit 0 0.891 0.900 0.912 0.985 0.997, bit 1 0.946 0.960 0.979 1.021 0.985; largest |<DD>|/<|D|^2>: 0.26
+  test  clock 0.140 scale 2 (128 rows, read end 42.864): rms per quadrature bit 0 0.01155, bit 1 0.01161 | at rest x 2: 0.01304, 0.01301 | ratio 0.886, 0.892 (chance 0.016) | mean moved by 0.00231
+        ratio to the noise at rest at the five read ends: bit 0 0.906 0.886 0.938 0.996 1.012, bit 1 0.947 0.892 0.921 0.999 1.025; largest |<DD>|/<|D|^2>: 0.27
+  old   clock 0.140 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00618, bit 1 0.00659 | at rest x 1: 0.00669, 0.00677 | ratio 0.923, 0.973 (chance 0.016) | mean moved by 0.00218
+        ratio to the noise at rest at the five read ends: bit 0 0.896 0.923 0.940 0.957 0.994, bit 1 0.979 0.973 0.944 0.976 0.987; largest |<DD>|/<|D|^2>: 0.26
+  scale 2 over scale 1 at clock 0.140: bit 0 1.969, bit 1 1.857 (2 expected; chance 0.044)
+
+== MC2-M-85
+  tune  clock 0.130 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00587, bit 1 0.00609 | at rest x 1: 0.00597, 0.00620 | ratio 0.984, 0.983 (chance 0.044) | mean moved by 0.00162
+  tune  clock 0.150 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00559, bit 1 0.00614 | at rest x 1: 0.00597, 0.00620 | ratio 0.937, 0.990 (chance 0.044) | mean moved by 0.00111
+  test  clock 0.130 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00588, bit 1 0.00606 | at rest x 1: 0.00597, 0.00620 | ratio 0.986, 0.978 (chance 0.016) | mean moved by 0.00117
+        ratio to the noise at rest at the five read ends: bit 0 0.969 0.986 0.986 0.978 0.999, bit 1 0.955 0.978 0.988 0.965 0.976; largest |<DD>|/<|D|^2>: 0.24
+  test  clock 0.130 scale 2 (128 rows, read end 42.864): rms per quadrature bit 0 0.01173, bit 1 0.01209 | at rest x 2: 0.01194, 0.01240 | ratio 0.982, 0.976 (chance 0.016) | mean moved by 0.00258
+        ratio to the noise at rest at the five read ends: bit 0 0.982 0.982 0.974 0.955 0.980, bit 1 0.968 0.976 1.000 0.994 1.011; largest |<DD>|/<|D|^2>: 0.26
+  test  clock 0.150 scale 1 (128 rows, read end 38.864): rms per quadrature bit 0 0.00578, bit 1 0.00595 | at rest x 1: 0.00597, 0.00620 | ratio 0.968, 0.960 (chance 0.016) | mean moved by 0.00091
+        ratio to the noise at rest at the five read ends: bit 0 0.968 0.954 0.965 0.978 1.050, bit 1 0.960 0.959 0.985 0.994 0.964; largest |<DD>|/<|D|^2>: 0.30
+  test  clock 0.150 scale 2 (128 rows, read end 38.864): rms per quadrature bit 0 0.01158, bit 1 0.01224 | at rest x 2: 0.01194, 0.01240 | ratio 0.970, 0.987 (chance 0.016) | mean moved by 0.00339
+        ratio to the noise at rest at the five read ends: bit 0 0.970 0.986 0.986 0.980 1.050, bit 1 0.987 0.957 0.994 0.992 0.982; largest |<DD>|/<|D|^2>: 0.31
+  old   clock 0.130 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00618, bit 1 0.00636 | at rest x 1: 0.00618, 0.00640 | ratio 0.999, 0.993 (chance 0.016) | mean moved by 0.00235
+        ratio to the noise at rest at the five read ends: bit 0 0.994 0.999 1.022 0.967 1.000, bit 1 1.012 0.993 0.975 0.994 0.966; largest |<DD>|/<|D|^2>: 0.22
+  scale 2 over scale 1 at clock 0.130: bit 0 1.993, bit 1 1.995 (2 expected; chance 0.044)
+  scale 2 over scale 1 at clock 0.150: bit 0 2.005, bit 1 2.057 (2 expected; chance 0.044)
+
+== M220-G-85
+  tune  clock 0.100 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00564, bit 1 0.00618 | at rest x 1: 0.00652, 0.00651 | ratio 0.866, 0.950 (chance 0.044) | mean moved by 0.00188
+  tune  clock 0.140 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00581, bit 1 0.00667 | at rest x 1: 0.00652, 0.00651 | ratio 0.891, 1.025 (chance 0.044) | mean moved by 0.00097
+  tune  clock 0.180 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00557, bit 1 0.00594 | at rest x 1: 0.00652, 0.00651 | ratio 0.855, 0.913 (chance 0.044) | mean moved by 0.00215
+  tune  clock 0.220 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00566, bit 1 0.00536 | at rest x 1: 0.00652, 0.00651 | ratio 0.869, 0.825 (chance 0.044) | mean moved by 0.00103
+  tune  clock 0.260 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00645, bit 1 0.00602 | at rest x 1: 0.00652, 0.00651 | ratio 0.990, 0.925 (chance 0.044) | mean moved by 0.00139
+  test  clock 0.140 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00602, bit 1 0.00611 | at rest x 1: 0.00652, 0.00651 | ratio 0.923, 0.940 (chance 0.016) | mean moved by 0.00121
+        ratio to the noise at rest at the five read ends: bit 0 0.916 0.923 0.940 0.982 1.004, bit 1 0.959 0.940 0.953 1.006 1.003; largest |<DD>|/<|D|^2>: 0.24
+  test  clock 0.140 scale 2 (128 rows, read end 42.864): rms per quadrature bit 0 0.01166, bit 1 0.01252 | at rest x 2: 0.01304, 0.01301 | ratio 0.894, 0.962 (chance 0.016) | mean moved by 0.00420
+        ratio to the noise at rest at the five read ends: bit 0 0.911 0.894 0.937 0.979 1.008, bit 1 0.953 0.962 0.970 0.999 1.020; largest |<DD>|/<|D|^2>: 0.21
+  scale 2 over scale 1 at clock 0.140: bit 0 1.938, bit 1 2.048 (2 expected; chance 0.044)
+
+== MC2-G-85
+  tune  clock 0.130 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00545, bit 1 0.00596 | at rest x 1: 0.00597, 0.00620 | ratio 0.913, 0.961 (chance 0.044) | mean moved by 0.00147
+  tune  clock 0.150 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00517, bit 1 0.00585 | at rest x 1: 0.00597, 0.00620 | ratio 0.866, 0.944 (chance 0.044) | mean moved by 0.00144
+  tune  clock 0.170 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00543, bit 1 0.00605 | at rest x 1: 0.00597, 0.00620 | ratio 0.909, 0.976 (chance 0.044) | mean moved by 0.00209
+  tune  clock 0.190 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00545, bit 1 0.00520 | at rest x 1: 0.00597, 0.00620 | ratio 0.913, 0.840 (chance 0.044) | mean moved by 0.00188
+  tune  clock 0.210 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00553, bit 1 0.00612 | at rest x 1: 0.00597, 0.00620 | ratio 0.927, 0.987 (chance 0.044) | mean moved by 0.00193
+  test  clock 0.190 scale 1 (128 rows, read end 38.864): rms per quadrature bit 0 0.00551, bit 1 0.00594 | at rest x 1: 0.00597, 0.00620 | ratio 0.922, 0.958 (chance 0.016) | mean moved by 0.00085
+        ratio to the noise at rest at the five read ends: bit 0 0.922 0.935 0.940 0.951 1.030, bit 1 0.958 0.944 0.952 1.004 0.989; largest |<DD>|/<|D|^2>: 0.28
+  test  clock 0.190 scale 2 (128 rows, read end 38.864): rms per quadrature bit 0 0.01107, bit 1 0.01168 | at rest x 2: 0.01194, 0.01240 | ratio 0.927, 0.942 (chance 0.016) | mean moved by 0.00302
+        ratio to the noise at rest at the five read ends: bit 0 0.927 0.933 0.967 0.980 1.020, bit 1 0.942 0.928 0.946 0.989 0.978; largest |<DD>|/<|D|^2>: 0.21
+  scale 2 over scale 1 at clock 0.190: bit 0 2.011, bit 1 1.967 (2 expected; chance 0.044)
+
+== A85-G-85
+  tune  clock 0.125 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00633, bit 1 0.00526 | at rest x 1: 0.00648, 0.00596 | ratio 0.977, 0.883 (chance 0.044) | mean moved by 0.00116
+  tune  clock 0.145 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00600, bit 1 0.00552 | at rest x 1: 0.00648, 0.00596 | ratio 0.926, 0.925 (chance 0.044) | mean moved by 0.00220
+  tune  clock 0.165 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00531, bit 1 0.00619 | at rest x 1: 0.00648, 0.00596 | ratio 0.820, 1.038 (chance 0.044) | mean moved by 0.00286
+  tune  clock 0.185 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00587, bit 1 0.00580 | at rest x 1: 0.00648, 0.00596 | ratio 0.906, 0.973 (chance 0.044) | mean moved by 0.00195
+  tune  clock 0.200 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00566, bit 1 0.00578 | at rest x 1: 0.00648, 0.00596 | ratio 0.873, 0.969 (chance 0.044) | mean moved by 0.00171
+  test  clock 0.185 scale 1 (128 rows, read end 38.864): rms per quadrature bit 0 0.00586, bit 1 0.00597 | at rest x 1: 0.00648, 0.00596 | ratio 0.904, 1.001 (chance 0.016) | mean moved by 0.00123
+        ratio to the noise at rest at the five read ends: bit 0 0.904 0.923 0.941 0.988 0.980, bit 1 1.001 0.979 0.963 0.972 1.016; largest |<DD>|/<|D|^2>: 0.25
+  test  clock 0.185 scale 2 (128 rows, read end 38.864): rms per quadrature bit 0 0.01168, bit 1 0.01155 | at rest x 2: 0.01296, 0.01193 | ratio 0.901, 0.969 (chance 0.016) | mean moved by 0.00335
+        ratio to the noise at rest at the five read ends: bit 0 0.901 0.924 0.920 0.969 1.004, bit 1 0.969 0.960 0.990 1.009 1.026; largest |<DD>|/<|D|^2>: 0.29
+  kap1  clock 0.185 scale 1 (128 rows, read end 38.864): rms per quadrature bit 0 0.00579, bit 1 0.00588 | at rest x 1: 0.00646, 0.00596 | ratio 0.896, 0.987 (chance 0.016) | mean moved by 0.00123
+        ratio to the noise at rest at the five read ends: bit 0 0.896 0.911 0.921 0.998 0.989, bit 1 0.987 0.969 0.985 1.016 1.032; largest |<DD>|/<|D|^2>: 0.21
+  fine  clock 0.185 scale 1 (144 rows, read end 42.864): rms per quadrature bit 0 0.00588, bit 1 0.00574 | at rest x 1: 0.00648, 0.00596 | ratio 0.907, 0.963 (chance 0.015) | mean moved by 0.00108
+        ratio to the noise at rest at the five read ends: bit 0 0.894 0.907 0.929 0.992 0.987, bit 1 0.952 0.963 1.004 0.988 1.019; largest |<DD>|/<|D|^2>: 0.24
+  scale 2 over scale 1 at clock 0.185: bit 0 1.994, bit 1 1.936 (2 expected; chance 0.044)
+
+== A40-G-40
+  tune  clock 0.165 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00622, bit 1 0.00559 | at rest x 1: 0.00634, 0.00603 | ratio 0.981, 0.927 (chance 0.044) | mean moved by 0.00130
+  tune  clock 0.195 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00609, bit 1 0.00557 | at rest x 1: 0.00634, 0.00603 | ratio 0.960, 0.923 (chance 0.044) | mean moved by 0.00100
+  tune  clock 0.225 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00561, bit 1 0.00589 | at rest x 1: 0.00634, 0.00603 | ratio 0.885, 0.977 (chance 0.044) | mean moved by 0.00146
+  tune  clock 0.255 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00535, bit 1 0.00605 | at rest x 1: 0.00634, 0.00603 | ratio 0.844, 1.003 (chance 0.044) | mean moved by 0.00159
+  tune  clock 0.275 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00577, bit 1 0.00624 | at rest x 1: 0.00634, 0.00603 | ratio 0.909, 1.035 (chance 0.044) | mean moved by 0.00161
+  test  clock 0.255 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00558, bit 1 0.00568 | at rest x 1: 0.00634, 0.00603 | ratio 0.880, 0.942 (chance 0.016) | mean moved by 0.00083
+        ratio to the noise at rest at the five read ends: bit 0 0.930 0.880 0.952 0.976 0.994, bit 1 0.947 0.942 0.962 1.018 1.010; largest |<DD>|/<|D|^2>: 0.19
+  test  clock 0.255 scale 2 (128 rows, read end 42.864): rms per quadrature bit 0 0.01156, bit 1 0.01157 | at rest x 2: 0.01268, 0.01206 | ratio 0.912, 0.959 (chance 0.016) | mean moved by 0.00312
+        ratio to the noise at rest at the five read ends: bit 0 0.917 0.912 0.944 0.997 1.020, bit 1 0.959 0.959 0.965 1.024 1.006; largest |<DD>|/<|D|^2>: 0.20
+  kap1  clock 0.255 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00577, bit 1 0.00581 | at rest x 1: 0.00631, 0.00601 | ratio 0.915, 0.966 (chance 0.016) | mean moved by 0.00089
+        ratio to the noise at rest at the five read ends: bit 0 0.900 0.915 0.965 1.001 1.018, bit 1 0.968 0.966 0.990 1.004 1.025; largest |<DD>|/<|D|^2>: 0.19
+  scale 2 over scale 1 at clock 0.255: bit 0 2.073, bit 1 2.036 (2 expected; chance 0.044)
+
+== MC2-G-40
+  tune  clock 0.150 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00513, bit 1 0.00544 | at rest x 1: 0.00585, 0.00606 | ratio 0.878, 0.897 (chance 0.044) | mean moved by 0.00187
+  tune  clock 0.190 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00536, bit 1 0.00585 | at rest x 1: 0.00585, 0.00606 | ratio 0.917, 0.965 (chance 0.044) | mean moved by 0.00161
+  tune  clock 0.230 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00534, bit 1 0.00557 | at rest x 1: 0.00585, 0.00606 | ratio 0.913, 0.919 (chance 0.044) | mean moved by 0.00131
+  tune  clock 0.270 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00501, bit 1 0.00595 | at rest x 1: 0.00585, 0.00606 | ratio 0.856, 0.981 (chance 0.044) | mean moved by 0.00166
+  tune  clock 0.310 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00542, bit 1 0.00544 | at rest x 1: 0.00585, 0.00606 | ratio 0.927, 0.898 (chance 0.044) | mean moved by 0.00202
+  test  clock 0.270 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00555, bit 1 0.00578 | at rest x 1: 0.00585, 0.00606 | ratio 0.948, 0.954 (chance 0.016) | mean moved by 0.00088
+        ratio to the noise at rest at the five read ends: bit 0 0.939 0.948 0.921 0.997 1.011, bit 1 0.941 0.954 0.977 0.995 0.977; largest |<DD>|/<|D|^2>: 0.21
+  test  clock 0.270 scale 2 (128 rows, read end 42.864): rms per quadrature bit 0 0.01088, bit 1 0.01161 | at rest x 2: 0.01170, 0.01212 | ratio 0.930, 0.958 (chance 0.016) | mean moved by 0.00332
+        ratio to the noise at rest at the five read ends: bit 0 0.926 0.930 0.969 1.017 1.047, bit 1 0.935 0.958 0.999 1.008 1.000; largest |<DD>|/<|D|^2>: 0.19
+  scale 2 over scale 1 at clock 0.270: bit 0 1.961, bit 1 2.009 (2 expected; chance 0.044)
+
+== P6N-M
+  tune  clock 0.120 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.00825, bit 1 0.00905 | at rest x 1: 0.00919, 0.00914 | ratio 0.898, 0.990 (chance 0.044) | mean moved by 0.00216
+  test  clock 0.120 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.00871, bit 1 0.00923 | at rest x 1: 0.00919, 0.00914 | ratio 0.949, 1.010 (chance 0.016) | mean moved by 0.00171
+        ratio to the noise at rest at the five read ends: bit 0 0.957 0.949 0.977 1.007 1.048, bit 1 0.971 1.010 0.992 1.037 1.012; largest |<DD>|/<|D|^2>: 0.21
+  fine  clock 0.120 scale 1 (144 rows, read end 38.864): rms per quadrature bit 0 0.00884, bit 1 0.00900 | at rest x 1: 0.00919, 0.00914 | ratio 0.962, 0.985 (chance 0.015) | mean moved by 0.00117
+        ratio to the noise at rest at the five read ends: bit 0 0.962 0.963 0.970 1.011 1.059, bit 1 0.985 0.973 1.013 1.031 0.993; largest |<DD>|/<|D|^2>: 0.30
+
+== P6N-G
+  tune  clock 0.120 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.00814, bit 1 0.00861 | at rest x 1: 0.00919, 0.00914 | ratio 0.887, 0.942 (chance 0.044) | mean moved by 0.00208
+  test  clock 0.120 scale 1 (128 rows, read end 38.864): rms per quadrature bit 0 0.00793, bit 1 0.00913 | at rest x 1: 0.00919, 0.00914 | ratio 0.863, 0.999 (chance 0.016) | mean moved by 0.00096
+        ratio to the noise at rest at the five read ends: bit 0 0.863 0.886 0.907 1.023 1.038, bit 1 0.999 0.979 0.990 1.052 1.006; largest |<DD>|/<|D|^2>: 0.37
+  half  clock 0.120 scale 1 (144 rows, read end 38.864): rms per quadrature bit 0 0.00796, bit 1 0.00907 | at rest x 1: 0.00919, 0.00914 | ratio 0.867, 0.993 (chance 0.015) | mean moved by 0.00105
+        ratio to the noise at rest at the five read ends: bit 0 0.867 0.891 0.908 1.014 1.027, bit 1 0.993 0.976 0.995 1.059 0.996; largest |<DD>|/<|D|^2>: 0.38
+  fine  clock 0.120 scale 1 (144 rows, read end 42.864): rms per quadrature bit 0 0.00799, bit 1 0.00903 | at rest x 1: 0.00919, 0.00914 | ratio 0.870, 0.988 (chance 0.015) | mean moved by 0.00129
+        ratio to the noise at rest at the five read ends: bit 0 0.887 0.870 0.926 0.994 1.022, bit 1 0.997 0.988 1.008 1.043 0.982; largest |<DD>|/<|D|^2>: 0.33
+  finehalf clock 0.120 scale 1 (144 rows, read end 42.864): rms per quadrature bit 0 0.00798, bit 1 0.00904 | at rest x 1: 0.00919, 0.00914 | ratio 0.868, 0.989 (chance 0.015) | mean moved by 0.00130
+        ratio to the noise at rest at the five read ends: bit 0 0.888 0.868 0.923 0.991 1.021, bit 1 0.998 0.989 1.005 1.043 0.981; largest |<DD>|/<|D|^2>: 0.33
+
+== P6D-M
+  tune  clock 0.060 scale 1 ( 16 rows, read end 42.864): rms per quadrature bit 0 0.01311, bit 1 0.01142 | at rest x 1: 0.00919, 0.00914 | ratio 1.428, 1.249 (chance 0.044) | mean moved by 0.00337
+  test  clock 0.060 scale 1 (128 rows, read end 42.864): rms per quadrature bit 0 0.01377, bit 1 0.01115 | at rest x 1: 0.00919, 0.00914 | ratio 1.499, 1.221 (chance 0.016) | mean moved by 0.00187
+        ratio to the noise at rest at the five read ends: bit 0 1.489 1.499 1.526 1.666 1.826, bit 1 1.207 1.221 1.214 1.239 1.208; largest |<DD>|/<|D|^2>: 0.32
+  fine  clock 0.060 scale 1 (144 rows, read end 42.864): rms per quadrature bit 0 0.01408, bit 1 0.01099 | at rest x 1: 0.00919, 0.00914 | ratio 1.533, 1.203 (chance 0.015) | mean moved by 0.00239
+        ratio to the noise at rest at the five read ends: bit 0 1.491 1.533 1.546 1.636 1.754, bit 1 1.210 1.203 1.215 1.215 1.206; largest |<DD>|/<|D|^2>: 0.40
+
+== P6D-G
+  tune  clock 0.060 scale 1 ( 16 rows, read end 38.864): rms per quadrature bit 0 0.01255, bit 1 0.01019 | at rest x 1: 0.00919, 0.00914 | ratio 1.366, 1.115 (chance 0.044) | mean moved by 0.00406
+  test  clock 0.060 scale 1 (128 rows, read end 38.864): rms per quadrature bit 0 0.01143, bit 1 0.01014 | at rest x 1: 0.00919, 0.00914 | ratio 1.244, 1.110 (chance 0.016) | mean moved by 0.00181
+        ratio to the noise at rest at the five read ends: bit 0 1.244 1.219 1.270 1.322 1.303, bit 1 1.110 1.131 1.111 1.130 1.157; largest |<DD>|/<|D|^2>: 0.36
+  fine  clock 0.060 scale 1 (144 rows, read end 38.864): rms per quadrature bit 0 0.01136, bit 1 0.01029 | at rest x 1: 0.00919, 0.00914 | ratio 1.237, 1.126 (chance 0.015) | mean moved by 0.00177
+        ratio to the noise at rest at the five read ends: bit 0 1.237 1.247 1.264 1.308 1.326, bit 1 1.126 1.140 1.118 1.106 1.121; largest |<DD>|/<|D|^2>: 0.28
+
+== are the noise rows independent of each other?  correlation of the deviations D, all five read ends and 16 slots (80 complex numbers per row)
+  M220-M-85  test      clock 0.140 scale 1: 128 rows, largest correlation of two rows 0.549 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.178; neighbouring slots 0.005
+  M220-M-85  test      clock 0.140 scale 2: 128 rows, largest correlation of two rows 0.518 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.174; neighbouring slots 0.017
+  M220-M-85  old       clock 0.140 scale 1: 128 rows, largest correlation of two rows 0.480 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.179; neighbouring slots 0.010
+  MC2-M-85   test      clock 0.130 scale 1: 128 rows, largest correlation of two rows 0.524 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.196; neighbouring slots 0.037
+  MC2-M-85   test      clock 0.130 scale 2: 128 rows, largest correlation of two rows 0.566 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.174; neighbouring slots 0.018
+  MC2-M-85   test      clock 0.150 scale 1: 128 rows, largest correlation of two rows 0.483 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.191; neighbouring slots 0.014
+  MC2-M-85   test      clock 0.150 scale 2: 128 rows, largest correlation of two rows 0.541 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.162; neighbouring slots 0.020
+  MC2-M-85   old       clock 0.130 scale 1: 128 rows, largest correlation of two rows 0.495 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.184; neighbouring slots 0.008
+  M220-G-85  test      clock 0.140 scale 1: 128 rows, largest correlation of two rows 0.553 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.172; neighbouring slots 0.011
+  M220-G-85  test      clock 0.140 scale 2: 128 rows, largest correlation of two rows 0.527 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.175; neighbouring slots 0.023
+  MC2-G-85   test      clock 0.190 scale 1: 128 rows, largest correlation of two rows 0.536 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.185; neighbouring slots 0.043
+  MC2-G-85   test      clock 0.190 scale 2: 128 rows, largest correlation of two rows 0.529 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.191; neighbouring slots 0.027
+  A85-G-85   test      clock 0.185 scale 1: 128 rows, largest correlation of two rows 0.525 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.182; neighbouring slots 0.012
+  A85-G-85   test      clock 0.185 scale 2: 128 rows, largest correlation of two rows 0.507 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.186; neighbouring slots 0.008
+  A85-G-85   kap1      clock 0.185 scale 1: 128 rows, largest correlation of two rows 0.509 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.164; neighbouring slots 0.027
+  A85-G-85   fine      clock 0.185 scale 1: 144 rows, largest correlation of two rows 0.517 (chance for 32 numbers and 10296 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.173; neighbouring slots 0.011
+  A40-G-40   test      clock 0.255 scale 1: 128 rows, largest correlation of two rows 0.548 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.172; neighbouring slots 0.028
+  A40-G-40   test      clock 0.255 scale 2: 128 rows, largest correlation of two rows 0.523 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.188; neighbouring slots 0.039
+  A40-G-40   kap1      clock 0.255 scale 1: 128 rows, largest correlation of two rows 0.531 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.170; neighbouring slots 0.003
+  MC2-G-40   test      clock 0.270 scale 1: 128 rows, largest correlation of two rows 0.481 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.172; neighbouring slots 0.032
+  MC2-G-40   test      clock 0.270 scale 2: 128 rows, largest correlation of two rows 0.479 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.164; neighbouring slots 0.025
+  P6N-M      test      clock 0.120 scale 1: 128 rows, largest correlation of two rows 0.541 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.189; neighbouring slots 0.015
+  P6N-M      fine      clock 0.120 scale 1: 144 rows, largest correlation of two rows 0.510 (chance for 32 numbers and 10296 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.187; neighbouring slots 0.009
+  P6N-G      test      clock 0.120 scale 1: 127 rows, largest correlation of two rows 0.516 (chance for 32 numbers and 8001 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.175; neighbouring slots 0.017
+  P6N-G      half      clock 0.120 scale 1: 144 rows, largest correlation of two rows 0.516 (chance for 32 numbers and 10296 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.176; neighbouring slots 0.021
+  P6N-G      fine      clock 0.120 scale 1: 143 rows, largest correlation of two rows 0.543 (chance for 32 numbers and 10153 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.185; neighbouring slots 0.012
+  P6N-G      finehalf  clock 0.120 scale 1: 142 rows, largest correlation of two rows 0.541 (chance for 32 numbers and 10011 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.185; neighbouring slots 0.014
+  P6D-M      test      clock 0.060 scale 1: 128 rows, largest correlation of two rows 0.519 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.183; neighbouring slots 0.034
+  P6D-M      fine      clock 0.060 scale 1: 144 rows, largest correlation of two rows 0.593 (chance for 32 numbers and 10296 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.174; neighbouring slots 0.034
+  P6D-G      test      clock 0.060 scale 1: 128 rows, largest correlation of two rows 0.499 (chance for 32 numbers and 8128 pairs of rows: about 0.53); seeds different True; pair A-B rms 0.171; neighbouring slots 0.017
+  P6D-G      fine      clock 0.060 scale 1: 144 rows, largest correlation of two rows 0.550 (chance for 32 numbers and 10296 pairs of rows: about 0.54); seeds different True; pair A-B rms 0.175; neighbouring slots 0.044
+
+written noise2.json 10:11:16

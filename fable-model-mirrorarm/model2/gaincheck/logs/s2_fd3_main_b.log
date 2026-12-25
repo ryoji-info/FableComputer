@@ -1,0 +1,13 @@
+﻿2026-12-24 18:03:37 main 100,200 0.004
+N 100 per half, filter 0.004
+   no pump                                        gain 0.805 / 0.805   largest speed 0.0013, lowest density 1.305 
+   x 0.9                                          gain 2.743 / 0.639   largest speed 0.3298, lowest density 0.739 
+   x 1.0                                          gain 3.488 / 0.531   largest speed 0.3573, lowest density 0.656 
+   x 1.05                                         gain 3.336 / 0.554   largest speed 0.3671, lowest density 0.603 
+   1456 steps per period, 27 s
+N 200 per half, filter 0.004
+   no pump                                        gain 0.806 / 0.806   largest speed 0.0013, lowest density 1.305 
+   x 0.9                                          gain 2.627 / 0.632   largest speed 0.3302, lowest density 0.741 
+   x 1.0                                          gain 3.265 / 0.531   largest speed 0.3597, lowest density 0.655 
+   x 1.05                                         gain 3.143 / 0.544   largest speed 0.3695, lowest density 0.602 
+   2912 steps per period, 83 s

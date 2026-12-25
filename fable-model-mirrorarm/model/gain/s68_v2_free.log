@@ -1,0 +1,46 @@
+﻿free:none:lev generation 60: stack 27.59/5.87/50.53 nm, lengths 318.4/282.3/52.5 nm, rest density Si 1.425 gap 1.268 So 1.378, Si:2 0.3345@263.7 So:2 0.4498@212.7 T:2 0.1969@236.8
+   half.py  84 cells, smoothing 0.20: -0.064(0.38) spread 0.0000 | 4 s
+   half.py  84 cells, smoothing 0.05: -0.063(0.39) spread 0.0000 | 7 s
+   half.py 126 cells, smoothing 0.20: -0.067(0.38) spread 0.0000 | 13 s
+   half.py 126 cells, smoothing 0.05: -0.057(0.39) spread 0.0000 | 18 s
+   half.py 168 cells, smoothing 0.20: -0.085(0.40) spread 0.0000 | 26 s
+   half.py 168 cells, smoothing 0.05: -0.084(0.40) spread 0.0000 | 33 s
+   as found                           smoothing 0.20: -0.064(0.38)   0.05: -0.060(0.39)
+   friction 0.40 ps                   smoothing 0.20: -0.857(0.25)   0.05: -0.850(0.26)
+   friction 0.60 ps                   smoothing 0.20: -0.344(0.32)   0.05: -0.345(0.32)
+   friction 1.00 ps                   smoothing 0.20: +0.028(0.40)   0.05: +0.036(0.42)
+   friction 1.20 ps                   smoothing 0.20: +0.114(0.43)   0.05: +0.120(0.43)
+   friction 1.50 ps                   smoothing 0.20: +0.199(0.46)   0.05: +0.200(0.46)
+   friction 2.00 ps                   smoothing 0.20: +0.291(0.49)   0.05: +0.296(0.50)
+   friction 3.00 ps                   smoothing 0.20: +0.384(0.51)   0.05: +0.380(0.52)
+   voltages x 0.00                    smoothing 0.20: -0.672(0.00)   0.05: -0.672(0.00)
+   voltages x 0.25                    smoothing 0.20: -0.664(0.07)   0.05: -0.664(0.07)
+   voltages x 0.50                    smoothing 0.20: -0.394(0.17)   0.05: -0.393(0.17)
+   voltages x 0.75                    smoothing 0.20: -0.192(0.27)   0.05: -0.191(0.27)
+   voltages x 0.90                    smoothing 0.20: -0.105(0.34)   0.05: -0.104(0.34)
+   voltages x 1.10                    smoothing 0.20: -0.055(0.43)   0.05: -0.048(0.45)
+   voltages x 1.20                    smoothing 0.20: -0.033(0.49)   0.05: -0.044(0.50)
+   without Si                         smoothing 0.20: +0.089(0.62)   0.05: +0.087(0.64)
+   without So                         smoothing 0.20: -0.415(0.16)   0.05: -0.414(0.16)
+   without T                          smoothing 0.20: -0.111(0.34)   0.05: -0.103(0.36)
+   only Si                            smoothing 0.20: -0.070(0.44)   0.05: -0.073(0.47)
+   only So                            smoothing 0.20: -0.183(0.30)   0.05: -0.197(0.30)
+   only T                             smoothing 0.20: -0.138(0.34)   0.05: -0.148(0.36)
+   one phase                          smoothing 0.20: -0.360(0.18)   0.05: -0.359(0.19)
+   no levels                          smoothing 0.20: -0.264(0.40)   0.05: -0.156(0.42)
+   levels: mean density everywhere    smoothing 0.20: -0.055(0.42)   0.05: -0.060(0.43)
+   all lengths x 0.90                 smoothing 0.20: -0.686(0.52)   0.05: -0.613(0.56)
+   all lengths x 0.95                 smoothing 0.20: -0.047(0.44)   0.05: -0.047(0.47)
+   all lengths x 1.05                 smoothing 0.20: -0.369(0.30)   0.05: -0.328(0.31)
+   all lengths x 1.10                 smoothing 0.20: -0.695(0.21)   0.05: -0.696(0.21)
+   top gate distance x 0.80           smoothing 0.20: -0.246(0.30)   0.05: -0.187(0.31)
+   top gate distance x 1.25           smoothing 0.20: -0.030(0.46)   0.05: -0.033(0.48)
+   S gate distance x 0.80             smoothing 0.20: -0.359(0.30)   0.05: -0.350(0.31)
+   S gate distance x 1.25             smoothing 0.20: -0.131(0.44)   0.05: -0.137(0.47)
+   ground depth in the gap x 0.50     smoothing 0.20: -0.310(0.29)   0.05: -0.321(0.30)
+   ground depth in the gap x 2.00     smoothing 0.20: -0.035(0.45)   0.05: -0.033(0.48)
+   c50, exchange                      smoothing 0.20: -0.105(0.38)   0.05: -0.108(0.38)
+   c220, exchange                     smoothing 0.20: -0.267(0.41)   0.05: -0.263(0.41)
+58 s
+   cell.py  63 cells, smoothing 0.20: -0.066(0.38) spread 0.0000 | 85 s
+   cell.py  63 cells, smoothing 0.05: -0.044(0.39) spread 0.0000 | 111 s

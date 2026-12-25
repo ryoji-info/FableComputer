@@ -1,0 +1,92 @@
+﻿with_gpu: first_t9_kap1 waits for the graphics processor, held by second_sets3
+with_gpu: first_t9_kap1 waits for the graphics processor, held by second_sets3
+>>> rows3.py run kap1 A85-G-85 A40-G-40 05:22:39
+kap1_A85-G-85.json: 130 rows on 214 cells, 15.3 s on the card, rows lost 0, 05:23:00
+kap1_A40-G-40.json: 130 rows on 214 cells, 15.4 s on the card, rows lost 0, 05:23:18
+>>> rows3.py run fine A85-G-85 05:23:18
+fine_A85-G-85.json: 146 rows on 428 cells, 68.4 s on the card, rows lost 0, 05:24:32
+>>> t9_eval.py A85-G-85 05:24:33
+{
+ "set": "A85-G-85",
+ "clock": 0.185,
+ "passed": true,
+ "F_usual": [
+  36.2731973092,
+  34.794703371,
+  34.8829726956
+ ],
+ "F_twice_the_cells": [
+  35.7460556404,
+  36.1168271653,
+  36.1706358922
+ ],
+ "ratio": [
+  0.9854674606071657,
+  1.0379978464021609,
+  1.0369138034145358
+ ],
+ "chance": [
+  0.028144292011947358,
+  0.0314784075980748,
+  0.0314784075980748
+ ],
+ "spread_usual": {
+  "SUM": 0.00846908572622,
+  "CARRY": 0.00882848129006,
+  "OR": 0.00882848129006
+ },
+ "spread_twice": {
+  "SUM": 0.00851781332194,
+  "CARRY": 0.00843024353293,
+  "OR": 0.00843024353293
+ },
+ "margin_usual": {
+  "SUM": 0.307200817576,
+  "CARRY": 0.307184387704,
+  "OR": 0.307963671785
+ },
+ "margin_twice": {
+  "SUM": 0.304478228941,
+  "CARRY": 0.30447364864,
+  "OR": 0.304927269312
+ },
+ "read_end": [
+  38.864,
+  42.864
+ ],
+ "wave": [
+  0.616900674193,
+  0.610422700955
+ ],
+ "speed_noise_free": [
+  0.349913819691,
+  0.348450349327
+ ],
+ "density_noise_free": [
+  0.466252325316,
+  0.465146931658
+ ],
+ "density_with_noise": [
+  0.411227946266,
+  0.398726840549
+ ],
+ "rows_lost": [
+  0,
+  0
+ ],
+ "wrong": [
+  {
+   "SUM": 0,
+   "CARRY": 0,
+   "OR": 0
+  },
+  {
+   "SUM": 0,
+   "CARRY": 0,
+   "OR": 0
+  }
+ ],
+ "short": "**passed.** A85-G-85 at 0.185: F of SUM / CARRY / OR 36.27 / 34.79 / 34.88 on 214 cells and 35.75 / 36.12 / 36.17 on 428 cells, ratio 0.985 / 1.038 / 1.037 with a chance of 0.031; rows lost 0; wrong 0; wave for unequal bits 0.6169 and 0.6104"
+}
+batch: 115 s
+with_gpu: first_t9_kap1 held the graphics processor for 115 s, exit code 0

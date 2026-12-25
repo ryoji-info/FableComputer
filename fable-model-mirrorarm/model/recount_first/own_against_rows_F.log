@@ -1,0 +1,14 @@
+﻿M50   SUM   F mine over stored 0.932 (chance 0.049, -1.4 standard deviations), margin 0.977, spread 1.049
+M50   CARRY F mine over stored 0.906 (chance 0.049, -1.9 standard deviations), margin 0.985, spread 1.088
+      expected wrong outputs in 1,024 slots from a normal distribution, SUM CARRY OR together: with my margins and spread 0.033, with those of the stored rows 0.0082
+M220  SUM   F mine over stored 0.987 (chance 0.049, -0.3 standard deviations), margin 0.987, spread 1.000
+M220  CARRY F mine over stored 0.957 (chance 0.049, -0.9 standard deviations), margin 0.987, spread 1.031
+      expected wrong outputs in 1,024 slots from a normal distribution, SUM CARRY OR together: with my margins and spread 3.7e-07, with those of the stored rows 7.1e-08
+MC1   SUM   F mine over stored 0.956 (chance 0.066, -0.7 standard deviations), margin 1.006, spread 1.052
+MC1   CARRY F mine over stored 0.931 (chance 0.066, -1.0 standard deviations), margin 1.006, spread 1.080
+      expected wrong outputs in 1,024 slots from a normal distribution, SUM CARRY OR together: with my margins and spread 1.6e-114, with those of the stored rows 3.1e-132
+MC2   SUM   F mine over stored 0.975 (chance 0.066, -0.4 standard deviations), margin 0.999, spread 1.024
+MC2   CARRY F mine over stored 0.968 (chance 0.066, -0.5 standard deviations), margin 0.999, spread 1.032
+      expected wrong outputs in 1,024 slots from a normal distribution, SUM CARRY OR together: with my margins and spread 8.4e-41, with those of the stored rows 1.4e-43
+all eight together: F 0.950, margin 0.991, spread 1.044; chance of the mean of F 0.020, so 2.5 standard deviations below 1
+for comparison, the driver's finest check rows over its counted rows, same eight values: 0.954 0.959 1.044 0.983 1.012 0.984 0.994 0.930 | mean 0.982, chance of one value 0.031

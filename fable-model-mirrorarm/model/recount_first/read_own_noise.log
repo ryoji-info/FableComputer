@@ -1,0 +1,16 @@
+﻿M220     n = 1: my rows 16 pairs, 256 slots with a read, lost rows 0 of 32
+     margin 0.0666 / 0.0667 / 0.0666 | rows of the first code 0.0675 / 0.0675 / 0.0675
+     spread 0.01008 / 0.01070 / 0.01070 | 0.01008 / 0.01038 / 0.01038;  ratio 1.000 / 1.031 / 1.031;  chance of mine 4.4 %
+     F 6.61 / 6.23 / 6.23 | 6.70 / 6.51 / 6.51;  wrong 0/0/0 of 256 | 0/0/0 of 1024
+     lowest density 0.294 (rows that did not fail), largest speed 0.502 (without noise 0.3101) | rows of the first code: lowest density 0.325, speed 0.475, failed 0 of 128
+M220     n = 2: my rows 8 pairs, 60 slots with a read, lost rows 9 of 16 (first at slot 2.4, 2.7, 2.7, 3.5, 7.3, 9.6, 11.6, 12.6)
+     margin 0.0666 / 0.0667 / 0.0666 | rows of the first code 0.0675 / 0.0675 / 0.0675
+     spread 0.01990 / 0.02028 / 0.02028 | 0.01993 / 0.02076 / 0.02076;  ratio 0.999 / 0.977 / 0.977;  chance of mine 9.1 %
+     F 3.35 / 3.29 / 3.29 | 3.39 / 3.25 / 3.25;  wrong 0/0/0 of 60 | 1/0/3 of 997
+     lowest density 0.047 (rows that did not fail), largest speed 0.719 (without noise 0.3101) | rows of the first code: lowest density 0.040, speed 0.751, failed 3 of 128
+M50      n = 1: my rows 16 pairs, 256 slots with a read, lost rows 0 of 32
+     margin 0.0404 / 0.0447 / 0.0466 | rows of the first code 0.0413 / 0.0454 / 0.0471
+     spread 0.01063 / 0.01138 / 0.01140 | 0.01014 / 0.01046 / 0.01054;  ratio 1.049 / 1.088 / 1.081;  chance of mine 4.4 %
+     F 3.80 / 3.93 / 4.08 | 4.08 / 4.34 / 4.47;  wrong 0/0/0 of 256 | 0/0/0 of 1024
+     lowest density 0.341 (rows that did not fail), largest speed 0.372 (without noise 0.2614) | rows of the first code: lowest density 0.357, speed 0.369, failed 0 of 128
+MC1      n = 1: my rows 8 pairs, 128 slots with a read, lost rows 0 of 16

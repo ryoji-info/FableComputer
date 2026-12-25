@@ -1,0 +1,65 @@
+﻿sets, clocks and nominal clocks of the plan:
+   M220-M-85  law M tau 3.4359 clocks [0.1, 0.14] nominal 0.14
+   MC2-M-85   law M tau 3.4359 clocks [0.13, 0.15] nominal 0.13
+   M220-G-85  law G tau 3.4359 clocks [0.1, 0.14, 0.18, 0.22, 0.26] nominal 0.14
+   MC2-G-85   law G tau 3.4359 clocks [0.13, 0.15, 0.17, 0.19, 0.21] nominal 0.19
+   A85-G-85   law G tau 3.4359 clocks [0.125, 0.145, 0.165, 0.185, 0.2] nominal 0.185
+   A40-G-40   law G tau 1.6169 clocks [0.165, 0.195, 0.225, 0.255, 0.275] nominal 0.255
+   MC2-G-40   law G tau 1.6169 clocks [0.15, 0.19, 0.23, 0.27, 0.31] nominal 0.27
+   A85-G-40   law G tau 1.6169 clocks [0.165, 0.195, 0.225, 0.255, 0.275] nominal 0.255
+
+file, rows (noise-free / scale 1 / scale 2), cells, dx in nm, steps per half period, time written
+   fine_P6D-G.json                  146 (2 / 144 / 0)  198  1.8051  800  2026-12-24 06:19:03
+   fine_P6D-M.json                  146 (2 / 144 / 0)  198  1.8051  800  2026-12-24 06:17:39
+   fine_P6N-G.json                  146 (2 / 144 / 0)  198  1.8051  800  2026-12-24 06:17:02
+   fine_P6N-M.json                  146 (2 / 144 / 0)  198  1.8051  800  2026-12-24 06:15:39
+   finehalf_P6N-G.json              146 (2 / 144 / 0)  198  1.8051  1600  2026-12-24 06:33:06
+   half_P6N-G.json                  146 (2 / 144 / 0)  99  3.6101  800  2026-12-24 06:01:31
+   test_P6D-G_c0.060.json           128 (0 / 128 / 0)  99  3.6101  400  2026-12-24 05:49:58
+   test_P6D-M_c0.060.json           128 (0 / 128 / 0)  99  3.6101  400  2026-12-24 05:49:28
+   test_P6N-G_c0.120.json           128 (0 / 128 / 0)  99  3.6101  400  2026-12-24 05:49:12
+   test_P6N-M_c0.120.json           128 (0 / 128 / 0)  99  3.6101  400  2026-12-24 05:48:40
+   tune_P6D-G.json                   18 (2 / 16 / 0)  99  3.6101  400  2026-12-24 05:49:36
+   tune_P6D-M.json                   18 (2 / 16 / 0)  99  3.6101  400  2026-12-24 05:49:17
+   tune_P6N-G.json                   18 (2 / 16 / 0)  99  3.6101  400  2026-12-24 05:48:49
+   tune_P6N-M.json                   18 (2 / 16 / 0)  99  3.6101  400  2026-12-24 05:48:29
+   fine_A85-G-85.json               146 (2 / 144 / 0)  428  1.7991  800  2026-12-24 05:24:32
+   kap1_A40-G-40.json               130 (2 / 128 / 0)  214  3.5981  400  2026-12-24 05:23:17
+   kap1_A85-G-85.json               130 (2 / 128 / 0)  214  3.5981  400  2026-12-24 05:22:59
+   old_M220-M-85.json               128 (0 / 128 / 0)  198  3.6101  400  2026-12-24 04:31:54
+   old_MC2-M-85.json                128 (0 / 128 / 0)  230  3.6087  400  2026-12-24 04:32:06
+   test_A40-G-40_c0.255.json        256 (0 / 128 / 128)  214  3.5981  400  2026-12-24 05:10:16
+   test_A85-G-85_c0.185.json        256 (0 / 128 / 128)  214  3.5981  400  2026-12-24 05:09:43
+   test_M220-G-85_c0.140.json       256 (0 / 128 / 128)  198  3.6101  400  2026-12-24 04:30:23
+   test_M220-M-85_c0.140.json       256 (0 / 128 / 128)  198  3.6101  400  2026-12-24 04:28:28
+   test_MC2-G-40_c0.270.json        256 (0 / 128 / 128)  230  3.6087  400  2026-12-24 05:10:53
+   test_MC2-G-85_c0.190.json        256 (0 / 128 / 128)  230  3.6087  400  2026-12-24 04:29:49
+   test_MC2-M-85_c0.130.json        256 (0 / 128 / 128)  230  3.6087  400  2026-12-24 04:28:49
+   test_MC2-M-85_c0.150.json        256 (0 / 128 / 128)  230  3.6087  400  2026-12-24 04:29:11
+   tune_A40-G-40.json                90 (10 / 80 / 0)  214  3.5981  400  2026-12-24 05:08:48
+   tune_A85-G-85.json                90 (10 / 80 / 0)  214  3.5981  400  2026-12-24 05:08:34
+   tune_M220-G-85.json               90 (10 / 80 / 0)  198  3.6101  400  2026-12-24 04:27:34
+   tune_M220-M-85.json               36 (4 / 32 / 0)  198  3.6101  400  2026-12-24 04:27:15
+   tune_MC2-G-40.json                90 (10 / 80 / 0)  230  3.6087  400  2026-12-24 05:09:03
+   tune_MC2-G-85.json                90 (10 / 80 / 0)  230  3.6087  400  2026-12-24 04:27:09
+   tune_MC2-M-85.json                36 (4 / 32 / 0)  230  3.6087  400  2026-12-24 04:27:21
+
+test files against the clocks that the rule asks for (own choice of my recount, nominal clock of the plan):
+   M220-M-85  have [0.14], needed [0.14]
+   MC2-M-85   have [0.13, 0.15], needed [0.13, 0.15]
+   M220-G-85  have [0.14], needed [0.14]
+   MC2-G-85   have [0.19], needed [0.19]
+   A85-G-85   have [0.185], needed [0.185]
+   A40-G-40   have [0.255], needed [0.255]
+   MC2-G-40   have [0.27], needed [0.27]
+   P6N-M      have [0.12], needed [0.12]
+   P6N-G      have [0.12], needed [0.12]
+   P6D-M      have [0.06], needed [0.06]
+   P6D-G      have [0.06], needed [0.06]
+
+seeds: 4320 different ones in 4608 rows with noise; seeds used more than once: 288
+   shared by ('fine_P6N-G.json', 'finehalf_P6N-G.json') : 144 seeds
+   shared by ('half_P6N-G.json', 'tune_P6N-G.json') : 16 seeds
+   shared by ('half_P6N-G.json', 'test_P6N-G_c0.120.json') : 128 seeds
+
+70105 values looked at; different from the plan: 0

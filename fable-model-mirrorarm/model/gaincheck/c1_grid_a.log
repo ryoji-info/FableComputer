@@ -1,0 +1,36 @@
+﻿elements (5, 4, 2) degree 4, steps per period 1072, 14 s
+   kw 0 x 0.50    rate -0.3609 turn 0.0 (next -1.141) speed 0.1413 lowest density 1.034 drift 2.1e-05
+   kw 0 x 0.90    rate -0.1382 turn 0.0 (next -1.718) speed 0.3014 lowest density 0.867 drift 9.5e-07
+   kw 0 x 1.00    rate -0.0976 turn 0.0 (next -1.530) speed 0.3454 lowest density 0.830 drift 1.1e-06
+   kw 0 x 1.10    rate -0.0667 turn 0.0 (next -1.636) speed 0.3810 lowest density 0.770 drift 1.8e-07
+   kw 20 x 0.50   rate -0.3278 turn 0.0 (next -1.057) speed 0.1442 lowest density 1.030 drift 1.8e-05
+   kw 20 x 0.90   rate -0.1207 turn 0.0 (next -1.502) speed 0.2961 lowest density 0.871 drift 1.4e-06
+   kw 20 x 1.00   rate -0.0851 turn 0.0 (next -2.243) speed 0.3404 lowest density 0.838 drift 6.0e-07
+   kw 20 x 1.10   rate -0.0568 turn 0.0 (next -1.634) speed 0.3785 lowest density 0.801 drift 1.6e-07
+elements (8, 6, 3) degree 4, steps per period 2144, 29 s
+   kw 0 x 0.50    rate -0.3623 turn 0.0 (next -1.077) speed 0.1409 lowest density 1.036 drift 1.7e-05
+   kw 0 x 0.90    rate -0.1245 turn 0.0 (next -1.732) speed 0.3009 lowest density 0.868 drift 1.9e-06
+   kw 0 x 1.00    rate -0.0874 turn 0.0 (next -1.450) speed 0.3420 lowest density 0.828 drift 1.2e-06
+   kw 0 x 1.10    rate -0.0524 turn 0.0 (next -1.592) speed 0.3907 lowest density 0.781 drift 4.7e-07
+   kw 20 x 0.50   rate -0.3275 turn 0.0 (next -1.069) speed 0.1439 lowest density 1.031 drift 2.1e-05
+   kw 20 x 0.90   rate -0.1165 turn 0.0 (next -1.632) speed 0.3062 lowest density 0.865 drift 2.8e-06
+   kw 20 x 1.00   rate -0.0799 turn 0.0 (next -1.701) speed 0.3649 lowest density 0.810 drift 9.6e-07
+   kw 20 x 1.10   rate -0.0472 turn 0.0 (next -1.616) speed 0.4159 lowest density 0.779 drift 2.5e-07
+elements (8, 6, 3) degree 5, steps per period 3344, 46 s
+   kw 0 x 0.50    rate -0.3639 turn 0.0 (next -1.112) speed 0.1404 lowest density 1.037 drift 1.9e-05
+   kw 0 x 0.90    rate -0.1282 turn 0.0 (next -1.838) speed 0.3159 lowest density 0.848 drift 1.9e-06
+   kw 0 x 1.00    rate -0.0967 turn 0.0 (next -1.518) speed 0.3353 lowest density 0.829 drift 8.9e-07
+   kw 0 x 1.10    rate -0.0636 turn 0.0 (next -1.667) speed 0.3925 lowest density 0.778 drift 1.1e-06
+   kw 20 x 0.50   rate -0.3282 turn 0.0 (next -1.123) speed 0.1431 lowest density 1.032 drift 2.3e-05
+   kw 20 x 0.90   rate -0.1182 turn 0.0 (next -1.776) speed 0.3151 lowest density 0.845 drift 3.2e-06
+   kw 20 x 1.00   rate -0.0806 turn 0.0 (next -1.844) speed 0.3669 lowest density 0.806 drift 1.2e-06
+   kw 20 x 1.10   rate -0.0537 turn 0.0 (next -1.602) speed 0.4160 lowest density 0.758 drift 3.1e-07
+elements (14, 9, 4) degree 4, steps per period 3472, 55 s
+   kw 0 x 0.50    rate -0.3672 turn 0.0 (next -1.141) speed 0.1405 lowest density 1.036 drift 2.0e-05
+   kw 0 x 0.90    rate -0.1308 turn 0.0 (next -2.098) speed 0.3219 lowest density 0.869 drift 2.1e-06
+   kw 0 x 1.00    rate -0.1021 turn 0.0 (next -1.691) speed 0.3393 lowest density 0.828 drift 7.0e-07
+   kw 0 x 1.10    rate -0.0677 turn 0.0 (next -1.784) speed 0.3783 lowest density 0.768 drift 1.3e-06
+   kw 20 x 0.50   rate -0.3286 turn 0.0 (next -1.126) speed 0.1437 lowest density 1.033 drift 2.5e-05
+   kw 20 x 0.90   rate -0.1204 turn 0.0 (next -1.559) speed 0.3107 lowest density 0.860 drift 3.5e-06
+   kw 20 x 1.00   rate -0.0817 turn 0.0 (next -1.866) speed 0.3703 lowest density 0.822 drift 1.3e-06
+   kw 20 x 1.10   rate -0.0542 turn 0.0 (next -1.605) speed 0.3943 lowest density 0.778 drift 2.9e-07

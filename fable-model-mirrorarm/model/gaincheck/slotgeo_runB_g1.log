@@ -1,0 +1,7 @@
+﻿   0 nm, pump x 0.00                  gain 1.364 / 1.364   largest speed 0.0074 at -7 nm, t 35.6, lowest density 1.211 
+   0 nm, pump x 0.90                  gain 3.541 / 0.731   largest speed 0.2562 at -320 nm, t 10.7, lowest density 0.887 
+   0 nm, pump x 1.00                  gain 3.880 / 0.703   largest speed 0.2878 at 372 nm, t 8.7, lowest density 0.851 
+   10 nm, pump x 0.00                 gain 1.371 / 1.371   largest speed 0.0074 at 7 nm, t 37.6, lowest density 1.211 
+   10 nm, pump x 0.90                 gain 4.656 / 0.636   largest speed 0.3081 at -314 nm, t 10.6, lowest density 0.846 
+   10 nm, pump x 1.00                 gain 5.302 / 0.581   largest speed 0.3576 at -329 nm, t 10.6, lowest density 0.799 
+runB.json, grid 1: elements (9, 12, 5) degree 5, smallest 1.86 nm, 25952 steps per period, 282 s

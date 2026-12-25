@@ -1,0 +1,17 @@
+﻿check: iso with X = gam_c is the full exchange for the density and the momentum but not for higher harmonics; numbers below
+M0 c50   model with contact 2.975 | kinetic: none 2.328, density only 2.325, with the strip's momentum loss 2.272, full exchange 2.162 | t 0.48 0.35, X 0.279-0.024i 0.206-0.013i per ps, gam_c 0.89 0.65 per ps
+M0 c220  model with contact 2.584 | kinetic: none 2.328, density only 2.103, with the strip's momentum loss 1.927, full exchange 1.626 | t 0.48 0.35, X 0.279-0.024i 0.206-0.013i per ps, gam_c 0.89 0.65 per ps
+MC1      model with contact 3.600 | kinetic: none 2.719, density only 2.615, with the strip's momentum loss 2.505, full exchange 2.300 | t 0.62 0.29, X 0.354-0.039i 0.170-0.009i per ps, gam_c 1.15 0.53 per ps
+MC2      model with contact 2.503 | kinetic: none 1.459, density only 1.424, with the strip's momentum loss 1.372, full exchange 1.273 | t 0.52 0.34, X 0.299-0.028i 0.199-0.012i per ps, gam_c 0.96 0.62 per ps
+MC3      model with contact 3.442 | kinetic: none 2.450, density only 2.350, with the strip's momentum loss 2.245, full exchange 2.048 | t 0.52 0.29, X 0.299-0.028i 0.170-0.009i per ps, gam_c 0.96 0.53 per ps
+
+best lengths with the strip's momentum loss:
+M0 c220  model: angle -32.8, D 2.584.  0.74: 2.56/1.86 -17 D 0.95  0.76: 2.86/2.08 -19 D 1.13  0.78: 3.18/2.33 -22 D 1.34  0.80: 3.50/2.61 -25 D 1.58  0.82: 3.78/2.92 -28 D 1.82  0.84: 4.02/3.26 -31 D 2.06  0.86: 4.17/3.61 -33 D 2.27  0.88: 4.24/3.96 -34 D 2.43  0.90: 4.23/4.29 -34 D 2.52  0.92: 4.16/4.55 -33 D 2.52  0.94: 4.04/4.73 -31 D 2.44  0.96: 3.90/4.81 -28 D 2.30  0.98: 3.75/4.80 -25 D 2.12  1.00: 3.60/4.71 -22 D 1.93
+         largest D 2.526 at 0.911 (0.98 of the model); the model's angle at nan with D nan
+MC1      model: angle -51.8, D 3.600.  0.74: 3.17/2.48 -88 D 3.95  0.76: 3.08/2.80 -88 D 4.09  0.78: 2.98/3.15 -87 D 4.22  0.80: 2.89/3.52 -84 D 4.33  0.82: 2.80/3.90 -81 D 4.40  0.84: 2.71/4.25 -75 D 4.43  0.86: 2.63/4.55 -69 D 4.38  0.88: 2.56/4.76 -62 D 4.24  0.90: 2.49/4.86 -55 D 4.02  0.92: 2.43/4.86 -49 D 3.73  0.94: 2.37/4.76 -43 D 3.42  0.96: 2.32/4.61 -37 D 3.09  0.98: 2.28/4.43 -32 D 2.79  1.00: 2.24/4.24 -28 D 2.51
+         largest D 4.429 at 0.836 (1.23 of the model); the model's angle at nan with D nan
+MC2      model: angle -27.2, D 2.503.  0.74: 3.85/3.29 -62 D 3.70  0.76: 3.78/3.72 -62 D 3.88  0.78: 3.67/4.16 -61 D 3.97  0.80: 3.53/4.55 -57 D 3.96  0.82: 3.39/4.85 -52 D 3.85  0.84: 3.25/5.02 -46 D 3.62  0.86: 3.12/5.04 -40 D 3.31  0.88: 3.00/4.93 -34 D 2.96  0.90: 2.89/4.75 -29 D 2.61  0.92: 2.79/4.52 -24 D 2.29  0.94: 2.70/4.29 -21 D 2.01  0.96: 2.62/4.07 -18 D 1.76  0.98: 2.55/3.86 -15 D 1.55  1.00: 2.49/3.67 -13 D 1.37
+         largest D 3.980 at 0.789 (1.59 of the model); the model's angle at nan with D nan
+MC3      model: angle -48.7, D 3.442.  0.74: 3.79/2.48 -72 D 3.84  0.76: 3.72/2.80 -74 D 4.02  0.78: 3.62/3.15 -75 D 4.15  0.80: 3.49/3.52 -74 D 4.24  0.82: 3.36/3.90 -72 D 4.29  0.84: 3.23/4.25 -68 D 4.27  0.86: 3.11/4.55 -63 D 4.18  0.88: 3.00/4.76 -57 D 4.01  0.90: 2.90/4.86 -51 D 3.76  0.92: 2.80/4.86 -44 D 3.46  0.94: 2.72/4.76 -39 D 3.14  0.96: 2.64/4.61 -34 D 2.82  0.98: 2.57/4.43 -29 D 2.52  1.00: 2.51/4.24 -25 D 2.24
+         largest D 4.287 at 0.825 (1.25 of the model); the model's angle at nan with D nan
+time 51 s

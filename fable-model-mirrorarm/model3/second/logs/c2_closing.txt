@@ -1,0 +1,10 @@
+part6 package: 601 files in the list, 601 files there; different 0, missing 0, new 0; folders __pycache__: 0
+part5 package: 665 files in the list, 665 files there; different 0, missing 0, new 0; folders __pycache__: 0
+round 1 (part7\model): 1900 files, newer than 24 December 2026 03:50 JST: 0
+round 2, this code (part7\model2\second): 376 files, newer than 24 December 2026 11:01 JST: 0
+round 2, common files without the lock's state files (part7\model2\common): 7 files, newer than 24 December 2026 11:01 JST: 0
+contact test (part7\contact): 883 files, newer than 24 December 2026 11:01 JST: 0
+part 1's files in this folder: 55 in the table of REPORT.md, different or missing now: 0 
+files of this folder changed after 12:30 JST that are not part 2's (c2_..., REPORT_C2.md, notes.md): 0 
+folders __pycache__: my folder 0, round 2's folder of this code 0, contact test 0
+checked 2026-12-24 19:46:47

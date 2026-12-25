@@ -1,0 +1,48 @@
+﻿m 3 onset   2/2/2 density R 0 p 0.14           sm 0.40 -0.032  sm 0.20 -0.033  sm 0.10 -0.033  sm 0.05 -0.034 | speed 0.12
+m 3 onset   2/2/2 density R 0 p 0.15           sm 0.40 +0.033  sm 0.20 +0.033  sm 0.10 +0.032  sm 0.05 +0.032 | speed 0.13
+m 3 onset   2/2/2 density R 20 p 0.13          sm 0.40 +0.000  sm 0.20 -0.002  sm 0.10 -0.004  sm 0.05 -0.005 | speed 0.12
+m 3 onset   2/2/2 density R 20 p 0.14          sm 0.40 +0.064  sm 0.20 +0.061  sm 0.10 +0.059  sm 0.05 +0.058 | speed 0.13
+m 3 onset   2/2/2 density R 20 p 0.20          sm 0.40 +0.405  sm 0.20 +0.398  sm 0.10 +0.395  sm 0.05 +0.393 | speed 0.20
+m 3 onset   2/2/2 density R 20 p 0.26          sm 0.40 +0.715  sm 0.20 +0.668  sm 0.10 +0.671  sm 0.05 +0.676 | speed 0.29
+m 3 onset   5/5/5 density R 20 p 0.11          sm 0.40 +0.015  sm 0.20 +0.013  sm 0.10 +0.012  sm 0.05 +0.012 | speed 0.13
+m 3 onset   5/5/5 density R 20 p 0.18          sm 0.40 +0.460  sm 0.20 +0.458  sm 0.10 +0.456  sm 0.05 +0.451 | speed 0.25
+m 3 onset   5/5/5 density R 20 p 0.23          sm 0.40 +0.716  sm 0.20 +0.737  sm 0.10 +0.774  sm 0.05 +0.678 | speed 0.35
+m 3 onset   5/5/5 closed p 0.02                sm 0.40 -0.691  sm 0.20 -0.691  sm 0.10 -0.691  sm 0.05 -0.691 | speed 0.08
+m 3 onset   5/5/5 closed p 0.13                sm 0.40 -0.695  sm 0.20 -0.692  sm 0.10 -0.689  sm 0.05 -0.700 | speed 0.38
+m 3 onset   2/2/2 closed p 0.02                sm 0.40 -0.728  sm 0.20 -0.728  sm 0.10 -0.728  sm 0.05 -0.728 | speed 0.06
+m 3 onset   2/2/2 closed p 0.13                sm 0.40 -0.784  sm 0.20 -0.783  sm 0.10 -0.780  sm 0.05 -0.778 | speed 0.27
+m 3 onset   5/5/5 head R 0 p 0.28              sm 0.40 -0.515  sm 0.20 -0.523  sm 0.10 -0.544  sm 0.05 chokes | speed 0.40
+m 3 onset   5/5/5 head R 20 p 0.20             sm 0.40 -0.542  sm 0.20 -0.557  sm 0.10 -0.567  sm 0.05 -0.574 | speed 0.29
+m 3 onset   5/5/5 head R 20 p 0.24             sm 0.40 -0.404  sm 0.20 -0.449  sm 0.10 -0.582  sm 0.05 chokes | speed 0.35
+m 3 onset   2/2/2 head R 20 p 0.24             sm 0.40 -0.570  sm 0.20 -0.587  sm 0.10 -0.612  sm 0.05 -0.649 | speed 0.26
+45 s
+m 3 half    2/2/2 x 1.9 density R 10 p 0.20    sm 0.40 -0.014  sm 0.20 -0.017  sm 0.10 -0.019  sm 0.05 -0.020 | speed 0.21
+m 3 half    2/2/2 x 1.9 density R 10 p 0.22    sm 0.40 +0.056  sm 0.20 +0.052  sm 0.10 +0.049  sm 0.05 +0.048 | speed 0.24
+m 3 half    2/2/2 x 1.9 density R 10 p 0.30    sm 0.40 +0.290  sm 0.20 +0.281  sm 0.10 +0.274  sm 0.05 +0.271 | speed 0.36
+m 3 half    2/2/2 x 1.9 density R 15 p 0.30    sm 0.40 +0.264  sm 0.20 +0.256  sm 0.10 +0.246  sm 0.05 fails  | speed 0.35
+m 3 half    5/5/5 x 2.0 density R 10 p 0.18    sm 0.40 -0.008  sm 0.20 -0.010  sm 0.10 -0.011  sm 0.05 -0.012 | speed 0.29
+m 3 half    5/5/5 x 2.0 density R 10 p 0.20    sm 0.40 +0.062  sm 0.20 +0.060  sm 0.10 +0.059  sm 0.05 +0.059 | speed 0.34
+m 3 half    5/5/5 x 2.0 density R 30 p 0.25    sm 0.40 +0.090  sm 0.20 +0.048  sm 0.10 -0.072  sm 0.05 -0.286 | speed 0.37
+m 3 half    search 555:hR15:lev                sm 0.40 +0.243  sm 0.20 +0.242  sm 0.10 +0.238  sm 0.05 +0.216 | speed 0.32
+m 3 half    search 222:hR15:lev                sm 0.40 +0.428  sm 0.20 +0.409  sm 0.10 +0.385  sm 0.05 +0.369 | speed 0.42
+m 3 half    search free:hR15:lev               sm 0.40 +0.224  sm 0.20 +0.206  sm 0.10 +0.179  sm 0.05 +0.115 | speed 0.28
+m 3 half    search 555:hR0:lev                 sm 0.40 -0.640  sm 0.20 -0.638  sm 0.10 -0.637  sm 0.05 -0.636 | speed 0.25
+150 s
+m 3 closed  p1_085 555:none:lev                sm 0.40 -0.456  sm 0.20 -0.457  sm 0.10 -0.450  sm 0.05 -0.425 | speed 0.35
+m 3 closed  p1_085 222:none:lev                sm 0.40 -0.448  sm 0.20 fails   sm 0.10 fails   sm 0.05 fails  | speed 11.32
+m 3 closed  p1_085 free:none:lev,cut           sm 0.40 -0.661  sm 0.20 -0.661  sm 0.10 -0.661  sm 0.05 -0.661 | speed 0.02
+m 3 closed  p2_085 555:none:lev                sm 0.40 -0.415  sm 0.20 -0.433  sm 0.10 -0.486  sm 0.05 -0.821 | speed 0.38
+m 3 closed  p2_085 222:none:lev                sm 0.40 -0.458  sm 0.20 -0.448  sm 0.10 -0.587  sm 0.05 -0.689 | speed 0.29
+m 3 closed  p2_085 free:none:lev               sm 0.40 -0.345  sm 0.20 -0.351  sm 0.10 -0.392  sm 0.05 -0.447 | speed 0.45
+m 3 closed  p2_085 555:none:lev,cut            sm 0.40 -0.434  sm 0.20 -0.439  sm 0.10 -0.469  sm 0.05 -0.555 | speed 0.38
+m 3 closed  p2_085 free:none:lev,cut           sm 0.40 -0.650  sm 0.20 -0.603  sm 0.10 -0.533  sm 0.05 -0.496 | speed 0.34
+232 s
+m 3 open    x2_085 555:k15:lev                 sm 0.40 -0.266  sm 0.20 -0.255  sm 0.10 -0.248  sm 0.05 -0.312 | speed 0.36
+m 3 open    x2_085 222:k15:lev                 sm 0.40 -0.534  sm 0.20 -0.555  sm 0.10 -0.580  sm 0.05 -0.617 | speed 0.31
+m 3 open    x2_085 free:k15:lev                sm 0.40 -0.105  sm 0.20 -0.188  sm 0.10 -0.654  sm 0.05 -0.851 | speed 0.37
+m 3 open    x2_085 free:k0:lev                 sm 0.40 -0.388  sm 0.20 -0.402  sm 0.10 -0.404  sm 0.05 -0.381 | speed 0.41
+m 3 open    x1_085 555:k15:lev                 sm 0.40 -0.301  sm 0.20 -0.304  sm 0.10 -0.308  sm 0.05 -0.311 | speed 0.34
+m 3 open    x1_085 222:k15:lev                 sm 0.40 -0.310  sm 0.20 -0.316  sm 0.10 -0.322  sm 0.05 -0.327 | speed 0.41
+m 3 open    x1_085 free:k15:lev                sm 0.40 -0.376  sm 0.20 -0.377  sm 0.10 -0.377  sm 0.05 -0.377 | speed 0.29
+m 3 open    x1_085 free:k0:lev                 sm 0.40 -0.356  sm 0.20 -0.356  sm 0.10 -0.356  sm 0.05 -0.357 | speed 0.28
+340 s

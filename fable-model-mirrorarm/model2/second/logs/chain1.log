@@ -1,0 +1,114 @@
+﻿with_gpu: second_t5b_tune waits for the graphics processor, held by first_bridge
+[04:39:59] chain: tests3.py run t5b (870 s left)
+[04:41:06]     33 %, 60 s
+[04:42:06]     67 %, 120 s
+[04:43:06]    100 %, 180 s
+[04:43:07] t5_q_G_2: law G, 192 rows on 480 cells (1 blocks per row), m 3083 (needed 3083), 714784 steps, 181 s; lost 0; largest speed 0.1529, lowest density 0.7876
+[04:44:09]     29 %, 60 s
+[04:45:09]     58 %, 120 s
+[04:46:09]     87 %, 180 s
+[04:46:38] t5_m_G_2: law G, 144 rows on 960 cells (2 blocks per row), m 3083 (needed 3083), 714784 steps, 207 s; lost 0; largest speed 0.0661, lowest density 0.7157
+[04:46:38] chain: tests3.py read t5 (471 s left)
+### T5: thermal noise at rest, no clock, W = 1 um, smoothing 15 nm; rms per quadrature of the read of 1.5 over one carrier period; reads 4 periods apart, the first 30 time units left out
+
+| cell | law | grid cells | R or level | rows | own linear value (fluid at x = 0 flowing in / out) | rows over linear | one standard deviation | passed (3 % + 2 deviations) | linear value over that without smoothing | over round 1's value |
+|---|---|---|---|---|---|---|---|---|---|---|
+| quarter | M | 240 | 0 ohm um | 0.007986 | 0.007992 / 0.007974 | 1.0004 | 0.0061 (6720 reads) | yes | 0.9710 / 0.9098 | 0.9697 |
+| quarter | M | 240 | 150 ohm um | 0.005723 | 0.005727 / 0.005748 | 0.9975 | 0.0061 (6720 reads) | yes | 0.9895 / 0.9833 | 0.9901 |
+| quarter | G | 240 | 0 ohm um | 0.007991 | 0.007992 / 0.007974 | 1.0010 | 0.0061 (6720 reads) | yes | 0.9710 / 0.9098 | 0.9697 |
+| quarter | G | 240 | 150 ohm um | 0.005712 | 0.005727 / 0.005748 | 0.9955 | 0.0061 (6720 reads) | yes | 0.9895 / 0.9833 | 0.9901 |
+| quarter | G | 480 | 0 ohm um | 0.008064 | 0.007994 / 0.007978 | 1.0097 | 0.0098 (2592 reads) | yes | 0.9711 / 0.8987 | 0.9701 |
+| quarter | G | 480 | 150 ohm um | 0.005757 | 0.005727 / 0.005748 | 1.0035 | 0.0098 (2592 reads) | yes | 0.9895 / 0.9821 | 0.9901 |
+| mirror, c220, kappa 0.45 | M | 480 | +0.00 | 0.005638 | 0.005647 | 0.9984 | 0.0086 (3360 reads) | yes | 0.9836 | 0.9744 |
+| mirror, c220, kappa 0.45 | M | 480 | -0.20 | 0.005436 | 0.005409 | 1.0051 | 0.0086 (3360 reads) | yes | 0.9750 | - |
+| mirror, c220, kappa 0.45 | M | 480 | +0.40 | 0.005493 | 0.005402 | 1.0169 | 0.0086 (3360 reads) | yes | 0.9646 | - |
+| mirror, c220, kappa 0.45 | G | 480 | +0.00 | 0.005617 | 0.005647 | 0.9948 | 0.0086 (3360 reads) | yes | 0.9836 | 0.9744 |
+| mirror, c220, kappa 0.45 | G | 480 | -0.20 | 0.005265 | 0.005408 | 0.9735 | 0.0086 (3360 reads) | yes | 0.9750 | - |
+| mirror, c220, kappa 0.45 | G | 480 | +0.40 | 0.005461 | 0.005400 | 1.0112 | 0.0086 (3360 reads) | yes | 0.9646 | - |
+| mirror, c220, kappa 0.45 | G | 960 | +0.00 | 0.005555 | 0.005648 | 0.9836 | 0.0139 (1296 reads) | yes | - | 0.9746 |
+| mirror, c220, kappa 0.45 | G | 960 | -0.20 | 0.005457 | 0.005402 | 1.0101 | 0.0139 (1296 reads) | yes | - | - |
+| mirror, c220, kappa 0.45 | G | 960 | +0.40 | 0.005410 | 0.005386 | 1.0043 | 0.0139 (1296 reads) | yes | - | - |
+
+Mirrored arm, level 0, kappa 0 and round 1's contact rule, linear, smoothed: ['0.005695', '0.005695']; over round 1's 0.005795: ['0.9827', '0.9827']
+
+PASSED
+
+[04:46:45] chain: tests3.py run charge (464 s left)
+[04:46:54] t7c_M: law M, 8 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 253728 steps, 5 s; lost 0; largest speed 0.5138, lowest density 0.2054
+[04:47:01] t7c_G: law G, 8 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 253728 steps, 6 s; lost 0; largest speed 0.4186, lowest density 0.1489
+[04:47:01] chain: tests3.py read charge (448 s left)
+### T7, charge: mirrored arm (M220's lengths), five slots, bits switching, kappa 0.45; charge in length units at density 1
+
+| law | clock | noise | contact | largest change of the charge | change at the end | time integral of the current through the contact | difference |
+|---|---|---|---|---|---|---|---|
+| M | 0.06 | none | none | 2.665e-15 | +0.000000000 | +0.000000000 | 2.2e-15 |
+| M | 0.06 | none | c220 | 2.900e-01 | +0.283422138 | +0.283422138 | -1.4e-14 |
+| M | 0.06 | thermal | none | 2.887e-15 | -0.000000000 | +0.000000000 | -6.7e-16 |
+| M | 0.06 | thermal | c220 | 3.100e-01 | +0.283953437 | +0.283953437 | -3.4e-15 |
+| M | 0.18 | none | none | 1.554e-15 | +0.000000000 | +0.000000000 | 1.1e-15 |
+| M | 0.18 | none | c220 | 3.123e-01 | +0.284320623 | +0.284320623 | 9.3e-15 |
+| M | 0.18 | thermal | none | 1.332e-15 | -0.000000000 | +0.000000000 | -4.4e-16 |
+| M | 0.18 | thermal | c220 | 3.230e-01 | +0.302531830 | +0.302531830 | -2.0e-15 |
+| G | 0.06 | none | none | 1.776e-15 | +0.000000000 | +0.000000000 | 1.1e-15 |
+| G | 0.06 | none | c220 | 2.843e-01 | +0.282971616 | +0.282971616 | -8.5e-15 |
+| G | 0.06 | thermal | none | 1.776e-15 | +0.000000000 | +0.000000000 | 6.7e-16 |
+| G | 0.06 | thermal | c220 | 2.938e-01 | +0.284842219 | +0.284842219 | 7.2e-16 |
+| G | 0.18 | none | none | 1.554e-15 | +0.000000000 | +0.000000000 | 1.1e-15 |
+| G | 0.18 | none | c220 | 2.893e-01 | +0.281755716 | +0.281755716 | 3.9e-15 |
+| G | 0.18 | thermal | none | 1.554e-15 | -0.000000000 | +0.000000000 | -6.7e-16 |
+| G | 0.18 | thermal | c220 | 2.984e-01 | +0.277954679 | +0.277954679 | 2.2e-16 |
+
+PASSED
+
+[04:47:05] chain: t7_gpu.py gpu long mGlong mMlong qGlong pGlong mGlong@2 (444 s left)
+mGlong row 0: lost at [inf, inf]; largest difference 3.9e-15 (yr); read 3.4e-16; largest speed 0.255, lowest density 0.497
+mGlong row 1: lost at [inf, inf]; largest difference 4.7e-15 (yr); read 2.5e-16; largest speed 0.219, lowest density 0.566
+mGlong row 2: lost at [inf, inf]; largest difference 5.3e-15 (hr); read 3.9e-16; largest speed 0.238, lowest density 0.566
+mGlong row 3: lost at [inf, inf]; largest difference 6.5e-15 (yl); read 4.5e-16; largest speed 0.277, lowest density 0.480
+mGlong row 4: lost at [inf, inf]; largest difference 4.1e-15 (yr); read 3.4e-16; largest speed 0.331, lowest density 0.431
+mGlong 558 cells in 1 blocks, 53728 steps, 1.5 s; registers 96, threads possible 640, local bytes 440, shared 40736
+mMlong row 0: lost at [inf, inf]; largest difference 1.0e-14 (yl); read 4.0e-16; largest speed 0.279, lowest density 0.504
+mMlong row 1: lost at [inf, inf]; largest difference 1.2e-14 (yr); read 2.8e-16; largest speed 0.283, lowest density 0.566
+mMlong row 2: lost at [inf, inf]; largest difference 2.3e-14 (yl); read 3.9e-16; largest speed 0.311, lowest density 0.604
+mMlong row 3: lost at [inf, inf]; largest difference 6.3e-14 (hr); read 7.0e-16; largest speed 0.310, lowest density 0.481
+mMlong row 4: lost at [inf, inf]; largest difference 2.6e-14 (hr); read 4.5e-16; largest speed 0.382, lowest density 0.444
+mMlong 558 cells in 1 blocks, 53728 steps, 1.2 s; registers 96, threads possible 640, local bytes 520, shared 31776
+qGlong row 0: lost at [inf, inf]; largest difference 5.2e-15 (umax); read 3.2e-16; largest speed 0.363, lowest density 0.538
+qGlong row 1: lost at [inf, inf]; largest difference 5.7e-15 (yr); read 5.0e-16; largest speed 0.223, lowest density 0.580
+qGlong row 2: lost at [inf, inf]; largest difference 8.9e-15 (yr); read 1.0e-15; largest speed 0.306, lowest density 0.583
+qGlong row 3: lost at [inf, inf]; largest difference 3.2e-15 (yr); read 2.8e-16; largest speed 0.099, lowest density 0.790
+qGlong 240 cells in 1 blocks, 53728 steps, 1.7 s; registers 128, threads possible 512, local bytes 240, shared 17888
+pGlong row 0: lost at [inf, inf]; largest difference 1.5e-14 (hr); read 1.0e-15; largest speed 0.268, lowest density 0.815
+pGlong row 1: lost at [inf, inf]; largest difference 1.1e-14 (yr); read 6.9e-16; largest speed 0.219, lowest density 0.833
+pGlong 806 cells in 2 blocks, 99808 steps, 2.0 s; registers 128, threads possible 512, local bytes 56, shared 32000
+mGlong@2 row 0: lost at [inf, inf]; largest difference 3.9e-15 (yr); read 3.4e-16; largest speed 0.255, lowest density 0.497
+mGlong@2 row 1: lost at [inf, inf]; largest difference 4.7e-15 (yr); read 2.5e-16; largest speed 0.219, lowest density 0.566
+mGlong@2 row 2: lost at [inf, inf]; largest difference 5.3e-15 (hr); read 3.9e-16; largest speed 0.238, lowest density 0.566
+mGlong@2 row 3: lost at [inf, inf]; largest difference 6.5e-15 (yl); read 4.5e-16; largest speed 0.277, lowest density 0.480
+mGlong@2 row 4: lost at [inf, inf]; largest difference 4.1e-15 (yr); read 3.4e-16; largest speed 0.331, lowest density 0.431
+mGlong@2 558 cells in 2 blocks, 53728 steps, 0.9 s; registers 128, threads possible 512, local bytes 248, shared 23024
+[04:47:22] chain: drive3.py go 427 tune:MC2-G-85 tune:M220-M-85 tune:MC2-M-85 tune:M220-G-85 freeze:M220-M-85 freeze:MC2-M-85 test:M220-M-85 test:MC2-M-85 (427 s left)
+[04:47:25] tune:MC2-G-85: 0 s gone, part 1 of 1, 90 rows, about 81 s
+[04:48:26]     88 %, 60 s
+[04:48:36]    tune_MC2-G-85: law G, 90 rows on 558 cells (1 blocks per row), m 1751 (needed 1544), 863520 steps, 69 s, 0 rows lost; largest speed 0.3747, lowest density 0.3523
+[04:48:36]    stored tune_MC2-G-85_01.json, 90 rows, 71 s in all, SHA-256 c9828e01b22b15c060504fca4f9aad64ad1db90d43f8ba53bb0dd7cd6851275f
+[04:48:36] tune:M220-M-85: 74 s gone, part 1 of 1, 36 rows, about 40 s
+[04:49:05]    tune_M220-M-85: law M, 36 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 863520 steps, 27 s, 0 rows lost; largest speed 0.3371, lowest density 0.4525
+[04:49:06]    stored tune_M220-M-85_01.json, 36 rows, 29 s in all, SHA-256 507c416544cadd9aae9761166ac4c2c8f705ffa99c324ab92d2109cb8820db36
+[04:49:06] tune:MC2-M-85: 103 s gone, part 1 of 1, 36 rows, about 46 s
+[04:49:39]    tune_MC2-M-85: law M, 36 rows on 558 cells (1 blocks per row), m 1751 (needed 1544), 863520 steps, 31 s, 0 rows lost; largest speed 0.3713, lowest density 0.4607
+[04:49:39]    stored tune_MC2-M-85_01.json, 36 rows, 33 s in all, SHA-256 1d46bb12a2afeea96ab3a2ac6f5bfe412d38192941b6d2e31ae585e33557bdd3
+[04:49:39] tune:M220-G-85: 137 s gone, part 1 of 1, 90 rows, about 70 s
+[04:50:40]     99 %, 60 s
+[04:50:42]    tune_M220-G-85: law G, 90 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 863520 steps, 61 s, 20 rows lost; largest speed 0.4290, lowest density 0.0088
+[04:50:42]    stored tune_M220-G-85_01.json, 90 rows, 63 s in all, SHA-256 11362aa44662700bb56668ed657eab3c08e7dbeaf751d384fc24c56e33394e11
+[04:50:43] M220-M-85: own choice 0.140 (smaller F 7.52, read end 42.864); nominal 0.14; frozen, SHA-256 463fb84b2002dd823b1144a6f86295f6880392a9116439c0e9b39ab8e4f4b849
+[04:50:43] MC2-M-85: own choice 0.150 (smaller F 14.81, read end 38.864); nominal 0.13; frozen, SHA-256 6e47222ba340e89eadfc828b2a97a826502d912d80afc00c2112805a81b52dcf
+[04:50:43] test:M220-M-85: 201 s gone, part 1 of 1, 256 rows, about 149 s
+[04:51:43]     45 %, 60 s
+[04:52:43]     89 %, 120 s
+[04:53:01]    test_M220-M-85: law M, 256 rows on 480 cells (1 blocks per row), m 1751 (needed 1542), 863520 steps, 134 s, 0 rows lost; largest speed 0.4203, lowest density 0.3309
+[04:53:02]    stored test_M220-M-85_01.json, 256 rows, 139 s in all, SHA-256 59bc51f5b3fcb9a1586d2220bcf19aa81613d3f2628522f8ab0e1c0d43d40cf5
+[04:53:02] test:MC2-M-85: 340 s gone, part 1 of 2 (272 rows) needs about 172 s: left for the next job
+[04:53:03] chain: done, 784 s
+with_gpu: second_t5b_tune held the graphics processor for 784 s, exit code 0

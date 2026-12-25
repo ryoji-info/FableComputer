@@ -1,0 +1,158 @@
+﻿2026-12-24 19:54:02 start
+noise-free rows for the twins: 456; keys 1298; keys met again 7350, largest difference between two rows with the same key 3.58e-10
+
+G3-85  arm A85  0.85 ps  clock 0.185   works True   lost tuning rows 0
+  clock 0.185 theta 326.0 | c -0.4185 0.1939 0.8063 | m 0.30527 0.30462 0.30397 | spread 0.010502 | F 29.07 29.00 28.94 | inside True | free u 0.3482 h 0.4667 | wrong free {'MAJ': 0, 'SUM': 0, 'CARRY': 0} level 0; noisy tuning {'MAJ': 0, 'SUM': 0, 'CARRY': 0} level 0 lowest 0.913
+     levels seen 0:19 1:37 2:52 3:20 | rule 1.1 theta 326.0 m 0.30566 0.30515 0.30472
+     read end 38.864 theta 326.0 m 0.30520 0.30422 0.30324 spread 0.010626 F_min 28.54
+     read end 46.864 theta 330.0 m 0.23610 0.24107 0.24603 spread 0.011717 F_min 20.15
+  random          x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.8750 | spread 0.010527 F 29.00 28.94 28.88 | u 0.396 h 0.407 | no twin 0 
+  random          x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.7891 | spread 0.020643 F 14.79 14.76 14.73 | u 0.424 h 0.341 | no twin 0 
+  program_mode_1  x1 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.8664 | spread 0.010546 F 28.95 28.88 28.82 | u 0.399 h 0.408 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 512, 'wrong': 0}}
+  program_mode_1  x2 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.7280 | spread 0.021464 F 14.22 14.19 14.16 | u 0.421 h 0.323 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 512, 'wrong': 0}}
+  program_mode_2  x1 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.9004 | spread 0.010874 F 28.07 28.01 27.95 | u 0.393 h 0.410 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 128, 'wrong': 0}}
+  program_mode_2  x2 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.8042 | spread 0.020774 F 14.69 14.66 14.63 | u 0.420 h 0.346 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 128, 'wrong': 0}}
+
+G3-40  arm A85  0.40 ps  clock 0.255   works True   lost tuning rows 0
+  clock 0.255 theta 318.5 | c -0.2868 0.1320 0.5508 | m 0.20868 0.20825 0.20783 | spread 0.011802 | F 17.68 17.65 17.61 | inside True | free u 0.3485 h 0.4878 | wrong free {'MAJ': 0, 'SUM': 0, 'CARRY': 0} level 0; noisy tuning {'MAJ': 0, 'SUM': 0, 'CARRY': 0} level 0 lowest 0.808
+     levels seen 0:18 1:50 2:46 3:14 | rule 1.1 theta 318.5 m 0.20880 0.20837 0.20845
+     read end 38.864 theta 319.0 m 0.20828 0.20771 0.20715 spread 0.010521 F_min 19.69
+     read end 46.864 theta 320.0 m 0.11593 0.11914 0.12236 spread 0.009680 F_min 11.98
+  random          x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.8400 | spread 0.010164 F 20.53 20.49 20.45 | u 0.406 h 0.415 | no twin 0 
+  random          x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.6849 | spread 0.021105 F 9.89 9.87 9.85 | u 0.428 h 0.207 | no twin 0 
+  program_mode_1  x1 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.8494 | spread 0.010043 F 20.78 20.74 20.69 | u 0.405 h 0.429 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 512, 'wrong': 0}}
+  program_mode_1  x2 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.6229 | spread 0.023028 F 9.06 9.04 9.02 | u 0.428 h 0.163 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 512, 'wrong': 0}}
+  program_mode_2  x1 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.8645 | spread 0.010347 F 20.17 20.13 20.09 | u 0.408 h 0.422 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 128, 'wrong': 0}}
+  program_mode_2  x2 s None groups 32 read 512/512 lost 0 | wrong level 0 {'MAJ': 0, 'SUM': 0, 'CARRY': 0} | lowest 0.7208 | spread 0.020858 F 10.00 9.98 9.96 | u 0.429 h 0.004 | no twin 0 {'slots_AND': 256, 'slots_OR': 256, 'wrong_AND': 0, 'wrong_OR': 0, 'first_slots_after_a_change': {'slots': 128, 'wrong': 0}}
+
+G7-85  arm A85  0.85 ps  clock 0.185   works True   lost tuning rows 0
+  clock 0.185 theta 326.0 | c -1.3845 -0.7720 -0.1596 0.4528 1.0653 1.6777 2.2901 | m 0.30443 0.30378 0.30314 0.30249 0.30184 0.30119 0.30054 | spread 0.016278 | F 18.70 18.66 18.62 18.58 18.54 18.50 18.46 | inside True | free u 0.3482 h 0.4667 | wrong free {'bit0': 0, 'bit1': 0, 'bit2': 0} level 0; noisy tuning {'bit0': 0, 'bit1': 0, 'bit2': 0} level 0 lowest 0.846
+     levels seen 0:3 1:6 2:29 3:30 4:36 5:20 6:4 7:0 | rule 1.1 None
+     read end 38.864 theta 326.0 m 0.30463 0.30365 0.30267 0.30169 0.30071 0.29973 0.29875 spread 0.017754 F_min 16.83
+     read end 46.864 theta 335.5 m 0.15969 0.16517 0.17065 0.17613 0.18161 0.18709 0.19257 spread 0.015916 F_min 10.03
+  random          x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'bit0': 0, 'bit1': 0, 'bit2': 0} | lowest 0.8199 | spread 0.016157 F 18.84 18.80 18.76 18.72 18.68 18.64 18.60 | u 0.400 h 0.403 | no twin 0 
+  random          x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'bit0': 0, 'bit1': 0, 'bit2': 0} | lowest 0.5904 | spread 0.034251 F 8.89 8.87 8.85 8.83 8.81 8.79 8.77 | u 0.423 h 0.317 | no twin 0 
+
+G7-40  arm A85  0.40 ps  clock 0.255   works True   lost tuning rows 0
+  clock 0.255 theta 319.0 | c -0.9852 -0.5664 -0.1476 0.2712 0.6900 1.1088 1.5276 | m 0.20801 0.20759 0.20716 0.20673 0.20630 0.20588 0.20545 | spread 0.015962 | F 13.03 13.01 12.98 12.95 12.92 12.90 12.87 | inside True | free u 0.3485 h 0.4878 | wrong free {'bit0': 0, 'bit1': 0, 'bit2': 0} level 0; noisy tuning {'bit0': 0, 'bit1': 0, 'bit2': 0} level 0 lowest 0.788
+     levels seen 0:0 1:8 2:15 3:38 4:42 5:16 6:8 7:1 | rule 1.1 None
+     read end 38.864 theta 319.0 m 0.20734 0.20678 0.20621 0.20565 0.20509 0.20452 0.20396 spread 0.015786 F_min 12.92
+     read end 46.864 theta 301.0 m 0.01783 0.01817 0.01851 0.01885 0.01919 0.01953 0.01987 spread 0.015988 F_min 1.12
+  random          x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'bit0': 0, 'bit1': 0, 'bit2': 0} | lowest 0.7579 | spread 0.015739 F 13.22 13.19 13.16 13.14 13.11 13.08 13.05 | u 0.409 h 0.423 | no twin 0 
+  random          x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'bit0': 0, 'bit1': 0, 'bit2': 0} | lowest 0.5199 | spread 0.032565 F 6.39 6.37 6.36 6.35 6.34 6.32 6.31 | u 0.428 h 0.189 | no twin 0 
+
+HS-85  arm A85S  0.85 ps  clock 0.260   works True   lost tuning rows 0
+  clock 0.236 theta 328.0 | c -0.1975 0.3462 | m 0.27127 0.27073 | spread 0.008463 | F 32.05 31.99 | inside True | free u 0.3169 h 0.5208 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.913
+     levels seen 0:31 1:72 2:25 | rule 1.1 theta 328.0 m 0.27142 0.27083
+     read end 38.864 theta 328.0 m 0.27110 0.27039 spread 0.008227 F_min 32.87
+     read end 46.864 theta 331.0 m 0.22969 0.23238 spread 0.008474 F_min 27.10
+  clock 0.260 theta 326.5 | c -0.2014 0.3718 | m 0.28595 0.28532 | spread 0.008948 | F 31.96 31.89 | inside True | free u 0.3400 h 0.4716 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.905
+     levels seen 0:34 1:55 2:39 | rule 1.1 theta 326.5 m 0.28612 0.28547
+     read end 38.864 theta 326.5 m 0.28577 0.28497 spread 0.008638 F_min 32.99
+     read end 46.864 theta 328.5 m 0.24163 0.24395 spread 0.007884 F_min 30.65
+  clock 0.267 theta 326.0 | c -0.2010 0.3796 | m 0.28968 0.28902 | spread 0.008223 | F 35.23 35.15 | inside True | free u 0.3465 h 0.4540 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.935
+     levels seen 0:35 1:64 2:29 | rule 1.1 theta 326.0 m 0.28982 0.28917
+     read end 38.864 theta 326.0 m 0.28949 0.28866 spread 0.009133 F_min 31.61
+     read end 46.864 theta 328.0 m 0.24464 0.24686 spread 0.008903 F_min 27.48
+  random          x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.9056 | spread 0.008578 F 33.34 33.26 | u 0.394 h 0.375 | no twin 0 
+  random          x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.8145 | spread 0.017198 F 16.63 16.59 | u 0.417 h 0.291 | no twin 0 
+
+HS-40  arm A85S  0.40 ps  clock 0.375   works True   lost tuning rows 0
+  clock 0.338 theta 316.5 | c -0.1271 0.2443 | m 0.18510 0.18477 | spread 0.007939 | F 23.31 23.27 | inside True | free u 0.3277 h 0.5077 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.895
+     levels seen 0:25 1:58 2:45 | rule 1.1 theta 316.5 m 0.18514 0.18494
+     read end 38.864 theta 316.5 m 0.18482 0.18438 spread 0.008144 F_min 22.64
+     read end 46.864 theta 318.5 m 0.12761 0.12757 spread 0.008032 F_min 15.88
+  clock 0.375 theta 314.5 | c -0.1254 0.2721 | m 0.19809 0.19773 | spread 0.008670 | F 22.85 22.81 | inside True | free u 0.3548 h 0.4630 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.879
+     levels seen 0:35 1:75 2:18 | rule 1.1 theta 314.5 m 0.19815 0.19777
+     read end 38.864 theta 314.5 m 0.19779 0.19731 spread 0.008713 F_min 22.64
+     read end 46.864 theta 316.0 m 0.13719 0.13640 spread 0.007197 F_min 18.95
+  clock 0.380 theta 314.5 | c -0.1304 0.2704 | m 0.19970 0.19931 | spread 0.007862 | F 25.40 25.35 | inside True | free u 0.3582 h 0.4552 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.876
+     levels seen 0:33 1:59 2:36 | rule 1.1 theta 314.5 m 0.19974 0.19952
+     read end 38.864 theta 314.5 m 0.19940 0.19890 spread 0.007621 F_min 26.10
+     read end 46.864 theta 315.5 m 0.13843 0.13731 spread 0.008665 F_min 15.85
+  random          x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.8927 | spread 0.007689 F 25.76 25.72 | u 0.413 h 0.376 | no twin 0 
+  random          x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.7499 | spread 0.016392 F 12.08 12.06 | u 0.428 h 0.139 | no twin 0 
+
+C0-85  arm A85  0.85 ps  clock 0.185   works True   lost tuning rows 0
+  clock 0.185 theta 326.0 | c -0.1772 0.4353 | m 0.30567 0.30491 | spread 0.007729 | F 39.55 39.45 | inside True | free u 0.3482 h 0.4670 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.924
+     levels seen 0:4 1:8 2:4 | rule 1.1 theta 326.0 m 0.30588 0.30543
+     read end 38.864 theta 326.0 m 0.30545 0.30459 spread 0.007852 F_min 38.79
+     read end 46.864 theta 329.0 m 0.25564 0.26158 spread 0.008704 F_min 29.37
+  part_VI_sequence x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.9226 | spread 0.008251 F 37.05 36.96 | u 0.391 h 0.406 | no twin 0 
+  part_VI_sequence x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.8277 | spread 0.017118 F 17.86 17.81 | u 0.423 h 0.337 | no twin 0 
+  round 2 against round 3, noise-free: {'keys_in_both': 31, 'keys_of_round_2': 31, 'largest_difference': 1.9905086970290262e-10}
+  Part VI's read at 38.864: tuning F 37.23/38.82/38.92 wrong 0/0/0 | test_scale_1 F 36.48/34.15/34.23 wrong 0/0/0 | test_scale_2 F 17.48/17.37/17.41 wrong 0/0/0
+  Part VI's read at 42.864: tuning F 34.01/39.52/39.57 wrong 0/0/0 | test_scale_1 F 35.86/37.02/37.07 wrong 0/0/0 | test_scale_2 F 17.52/17.84/17.87 wrong 0/0/0
+
+C0-40  arm A85  0.40 ps  clock 0.255   works True   lost tuning rows 0
+  clock 0.255 theta 318.5 | c -0.1214 0.2973 | m 0.20888 0.20842 | spread 0.009044 | F 23.10 23.05 | inside True | free u 0.3483 h 0.4878 | wrong free {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0, 'OR': 0} level 0 lowest 0.879
+     levels seen 0:4 1:8 2:4 | rule 1.1 theta 318.5 m 0.20909 0.20872
+     read end 38.864 theta 318.5 m 0.20858 0.20809 spread 0.007995 F_min 26.03
+     read end 46.864 theta 320.5 m 0.14123 0.14617 spread 0.007719 F_min 18.30
+  part_VI_sequence x1 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.8672 | spread 0.008679 F 24.07 24.01 | u 0.403 h 0.422 | no twin 0 
+  part_VI_sequence x2 s None groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0, 'OR': 0} | lowest 0.7436 | spread 0.016817 F 12.42 12.39 | u 0.429 h 0.096 | no twin 0 
+  round 2 against round 3, noise-free: {'keys_in_both': 31, 'keys_of_round_2': 31, 'largest_difference': 1.547336093490736e-10}
+  Part VI's read at 38.864: tuning F 24.64/26.04/26.11 wrong 0/0/0 | test_scale_1 F 24.40/23.55/23.61 wrong 0/0/0 | test_scale_2 F 12.46/11.49/11.52 wrong 0/0/0
+  Part VI's read at 42.864: tuning F 24.22/23.08/23.12 wrong 0/0/0 | test_scale_1 F 24.34/24.05/24.09 wrong 0/0/0 | test_scale_2 F 12.66/12.41/12.43 wrong 0/0/0
+
+ACC-85  arm A85  0.85 ps  clock 0.185   works True   lost tuning rows 0
+  clock 0.185 theta 326.0 | c -0.1771 0.4354 | m 0.30548 0.30483 | spread 0.008755 | F 34.89 34.82 | inside True | free u 0.3482 h 0.4667 | wrong free {'SUM': 0} level 0; noisy tuning {'SUM': 0} level 0 lowest 0.930
+     levels seen 0:33 1:64 2:31 | rule 1.1 theta 326.0 m 0.30570 0.30499
+     read end 38.864 theta 326.0 m 0.30534 0.30436 spread 0.008735 F_min 34.84
+     read end 46.864 theta 329.0 m 0.25543 0.26030 spread 0.008353 F_min 30.58
+  toggle          x1 s 0 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8924 | spread 0.008422 F 36.27 36.19 | u 0.396 h 0.397 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x1 s 1 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8760 | spread 0.008658 F 35.28 35.21 | u 0.397 h 0.394 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x2 s 0 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8195 | spread 0.016956 F 18.02 17.98 | u 0.420 h 0.338 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x2 s 1 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7452 | spread 0.017423 F 17.53 17.50 | u 0.423 h 0.334 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x1 s 0 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9344 | spread 0.008823 F 34.62 34.55 | u 0.393 h 0.405 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x1 s 1 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8656 | spread 0.008592 F 35.55 35.48 | u 0.402 h 0.406 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x2 s 0 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8181 | spread 0.017352 F 17.60 17.57 | u 0.422 h 0.331 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x2 s 1 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7754 | spread 0.017267 F 17.69 17.65 | u 0.423 h 0.344 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold_96         x1 s 1 groups 4 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8952 | spread 0.008234 F 37.10 37.02 | u 0.391 h 0.406 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 4, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold_96         x2 s 1 groups 4 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8223 | spread 0.017052 F 17.91 17.88 | u 0.422 h 0.319 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 4, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold_96         x0 s 0 groups 2 read 192/192 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9982 | spread 0.000000 F - | u 0.346 h 0.466 | no twin 0 {'updates': 192, 'wrong_updates': 0, 'slot_0': {'updates': 2, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 192, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x0 s 0 groups 2 read 48/48 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9990 | spread 0.000000 F - | u 0.348 h 0.466 | no twin 0 {'updates': 48, 'wrong_updates': 0, 'slot_0': {'updates': 2, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 48, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x0 s 0 groups 2 read 48/48 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9982 | spread 0.000000 F - | u 0.346 h 0.466 | no twin 0 {'updates': 48, 'wrong_updates': 0, 'slot_0': {'updates': 2, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 48, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+
+ACC-40  arm A85  0.40 ps  clock 0.255   works True   lost tuning rows 0
+  clock 0.255 theta 318.5 | c -0.1215 0.2973 | m 0.20885 0.20842 | spread 0.008971 | F 23.28 23.23 | inside True | free u 0.3485 h 0.4878 | wrong free {'SUM': 0} level 0; noisy tuning {'SUM': 0} level 0 lowest 0.887
+     levels seen 0:30 1:65 2:33 | rule 1.1 theta 318.5 m 0.20890 0.20873
+     read end 38.864 theta 318.5 m 0.20851 0.20795 spread 0.008597 F_min 24.19
+     read end 46.864 theta 321.0 m 0.14071 0.14407 spread 0.008023 F_min 17.54
+  toggle          x1 s 0 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8730 | spread 0.008413 F 24.82 24.77 | u 0.405 h 0.422 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x1 s 1 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7972 | spread 0.008680 F 24.06 24.01 | u 0.403 h 0.423 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x2 s 0 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7598 | spread 0.017294 F 12.08 12.05 | u 0.425 h 0.303 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x2 s 1 groups 32 read 768/768 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.6787 | spread 0.016964 F 12.31 12.29 | u 0.429 h 0.012 | no twin 0 {'updates': 768, 'wrong_updates': 0, 'slot_0': {'updates': 32, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 768, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x1 s 0 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8727 | spread 0.008820 F 23.68 23.63 | u 0.408 h 0.424 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x1 s 1 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7783 | spread 0.008390 F 24.89 24.84 | u 0.405 h 0.422 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x2 s 0 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.8093 | spread 0.016284 F 12.83 12.80 | u 0.428 h 0.230 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x2 s 1 groups 16 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7241 | spread 0.016795 F 12.44 12.41 | u 0.425 h 0.271 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 16, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold_96         x1 s 1 groups 4 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7949 | spread 0.008737 F 23.91 23.86 | u 0.402 h 0.429 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 4, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold_96         x2 s 1 groups 4 read 384/384 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.7712 | spread 0.015852 F 13.18 13.15 | u 0.429 h 0.064 | no twin 0 {'updates': 384, 'wrong_updates': 0, 'slot_0': {'updates': 4, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 384, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold_96         x0 s 0 groups 2 read 192/192 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9989 | spread 0.000000 F - | u 0.349 h 0.487 | no twin 0 {'updates': 192, 'wrong_updates': 0, 'slot_0': {'updates': 2, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 192, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  toggle          x0 s 0 groups 2 read 48/48 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9987 | spread 0.000000 F - | u 0.349 h 0.488 | no twin 0 {'updates': 48, 'wrong_updates': 0, 'slot_0': {'updates': 2, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 48, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+  hold            x0 s 0 groups 2 read 48/48 lost 0 | wrong level 0 {'SUM': 0} | lowest 0.9992 | spread 0.000000 F - | u 0.349 h 0.488 | no twin 0 {'updates': 48, 'wrong_updates': 0, 'slot_0': {'updates': 2, 'wrong': 0}, 'reads_against_ideal_sequence': {'reads': 48, 'wrong': 0}, 'rows_with_an_error': 0, 'where_wrong': []}
+
+SER-85  arm A85  0.85 ps  clock 0.185   works True   lost tuning rows 0
+  clock 0.185 theta 326.0 | c -0.4185 0.1939 0.8063 | m 0.30527 0.30462 0.30397 | spread 0.009448 | F 32.31 32.24 32.17 | inside True | free u 0.3482 h 0.4667 | wrong free {'SUM': 0, 'CARRY': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0} level 0 lowest 0.929
+     levels seen 0:15 1:43 2:56 3:14 | rule 1.1 theta 326.0 m 0.30563 0.30513 0.30462
+     read end 38.864 theta 326.0 m 0.30520 0.30422 0.30324 spread 0.010073 F_min 30.10
+     read end 46.864 theta 330.0 m 0.23610 0.24107 0.24603 spread 0.010427 F_min 22.64
+  words           x1 s 0 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.8750 | spread 0.010466 F 29.17 29.11 29.04 | u 0.391 h 0.409 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x1 s 1 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.8293 | spread 0.010463 F 29.17 29.11 29.05 | u 0.395 h 0.404 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x2 s 0 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.7712 | spread 0.021713 F 14.06 14.03 14.00 | u 0.423 h 0.321 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x2 s 1 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.7616 | spread 0.021182 F 14.41 14.38 14.35 | u 0.427 h 0.258 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x0 s 0 groups 4 read 64/64 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 1.0014 | spread 0.000000 F - | u 0.348 h 0.467 | no twin 0 {'sum_bits': 64, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 64, 'carries_written': 56, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 8, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+
+SER-40  arm A85  0.40 ps  clock 0.255   works True   lost tuning rows 0
+  clock 0.255 theta 318.5 | c -0.2868 0.1320 0.5508 | m 0.20868 0.20825 0.20783 | spread 0.009840 | F 21.21 21.16 21.12 | inside True | free u 0.3485 h 0.4878 | wrong free {'SUM': 0, 'CARRY': 0} level 0; noisy tuning {'SUM': 0, 'CARRY': 0} level 0 lowest 0.877
+     levels seen 0:14 1:39 2:51 3:24 | rule 1.1 theta 318.5 m 0.20882 0.20836 0.20804
+     read end 38.864 theta 319.0 m 0.20828 0.20771 0.20715 spread 0.009309 F_min 22.25
+     read end 46.864 theta 320.0 m 0.11593 0.11914 0.12236 spread 0.010798 F_min 10.74
+  words           x1 s 0 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.8280 | spread 0.010371 F 20.12 20.08 20.04 | u 0.406 h 0.418 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x1 s 1 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.7804 | spread 0.010250 F 20.36 20.32 20.28 | u 0.409 h 0.424 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x2 s 0 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.7263 | spread 0.021110 F 9.89 9.87 9.85 | u 0.427 h 0.245 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x2 s 1 groups 64 read 1024/1024 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 0.6630 | spread 0.020912 F 9.98 9.96 9.94 | u 0.426 h 0.234 | no twin 0 {'sum_bits': 1024, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 1024, 'carries_written': 896, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 128, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+  words           x0 s 0 groups 4 read 64/64 lost 0 | wrong level 0 {'SUM': 0, 'CARRY': 0} | lowest 1.0006 | spread 0.000000 F - | u 0.348 h 0.488 | no twin 0 {'sum_bits': 64, 'wrong_sum_bits': 0, 'wrong_sum_bits_against_the_exact_sum': 0, 'carries_decided': 64, 'carries_written': 56, 'wrong_carries': 0, 'wrong_carries_against_the_exact_sum': 0, 'words': 8, 'wrong_words': 0, 'rows_with_an_error': 0, 'where_wrong': []}
+
+ 2026-12-24 19:54:07 part_ladder.json written, SHA-256 603eca6f4df4de83fcf27d10293d06fbcc140e9b985b316afdaf4a89898fb0d9

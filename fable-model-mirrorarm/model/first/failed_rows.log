@@ -1,0 +1,10 @@
+======== 2026-12-23 19:16:43   failed_rows.py
+| row | seed | noise scale | as it was: failed at (time units after the start of the slot) | time step 1/4: failed at | twice the cells, time step 1/2: failed at | lowest density in the three runs | largest speed |
+|---|---|---|---|---|---|---|---|
+| M220_c0.140_A_n2_0 | 841021000 | 2 | slot 11 + 10.30 | slot 11 + 10.29 | did not fail | failed / failed / 0.126 | failed / failed / 0.739 |
+| M220_c0.140_A_n2_13 | 841021013 | 2 | slot 9 + 28.72 | slot 9 + 28.70 | slot 9 + 28.72 | failed / failed / failed | failed / failed / failed |
+| M220_c0.140_A_n2_17 | 841021017 | 2 | slot 4 + 8.37 | slot 4 + 8.34 | slot 4 + 8.34 | failed / failed / failed | failed / failed / failed |
+| M50_c0.100_B_n2_29 | 831011529 | 2 | slot 14 + 10.64 | slot 14 + 10.62 | did not fail | failed / failed / 0.178 | failed / failed / 0.560 |
+| QB0_c0.120_B_n2_54 | 801001554 | 2 | slot 6 + 44.31 | slot 6 + 44.28 | did not fail | failed / failed / 0.048 | failed / failed / 0.588 |
+| QB0p_c0.120_A_n2_4 | 804001004 | 2 | slot 4 + 40.38 | slot 4 + 40.37 | did not fail | failed / failed / 0.077 | failed / failed / 0.590 |
+======== exit code 0, 84 s

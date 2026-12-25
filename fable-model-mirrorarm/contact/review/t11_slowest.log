@@ -1,0 +1,10 @@
+﻿rule 9, slowest wave against the drift (limit 0.429)
+  first code N_R57.2_B_c0.320_A_t3      J 0.00000 R 57.2  slow0 0.5823 slow1 0.6009 umax 0.3427 dead False
+  first code N_R57.2_A_c0.200_B_t0      J 0.00000 R 57.2  slow0 0.5823 slow1 0.6009 umax 0.2141 dead False
+  first code D_R57.2_B_c0.260_B_t7      J 0.05975 R 57.2  slow0 0.5076 slow1 0.5411 umax 0.3787 dead False
+  first code N_R150_B_c0.400_A_t1       J 0.00000 R 150   slow0 0.5823 slow1 0.6009 umax 0.2050 dead False
+  first code D_R57.2_B_c0.140_A_nf      J 0.05975 R 57.2  slow0 0.5076 slow1 0.5411 umax 0.2348 dead False
+  first code N_R100_B_c0.260_B_n2_63    J 0.00000 R 100   slow0 0.5823 slow1 0.6009 umax 0.1879 dead False
+  first code D_R57.2_B_c0.200_A_n1_5    J 0.05975 R 57.2  slow0 0.5076 slow1 0.5411 umax 0.3115 dead False
+  second code, design N: 0.5823 0.6009
+  second code, design D: 0.5078 0.5412

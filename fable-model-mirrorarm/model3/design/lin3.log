@@ -1,0 +1,8 @@
+﻿A85  0.85 ps 200 cells: bit 0 0.005408 (friction 0.004716 stress 0.002523 contact 0.000796), bit 1 0.004969 (0.004451 0.002098 0.000692), rms 0.005193; two arms of W0 at scale 1: 0.008867   1 s
+A85  0.85 ps 400 cells: bit 0 0.005387 (friction 0.004698 stress 0.002515 contact 0.000793), bit 1 0.004934 (0.004419 0.002085 0.000687), rms 0.005166; two arms of W0 at scale 1: 0.008820   1 s
+A85S 0.85 ps 200 cells: bit 0 0.005409 (friction 0.004630 stress 0.002689 contact 0.000771), bit 1 0.005026 (0.004335 0.002457 0.000660), rms 0.005221; two arms of W0 at scale 1: 0.008915   2 s
+A85S 0.85 ps 400 cells: bit 0 0.005389 (friction 0.004612 stress 0.002680 contact 0.000768), bit 1 0.004992 (0.004303 0.002444 0.000656), rms 0.005194; two arms of W0 at scale 1: 0.008869   3 s
+A85  0.40 ps 200 cells: bit 0 0.005286 (friction 0.004893 stress 0.001903 contact 0.000617), bit 1 0.005021 (0.004720 0.001630 0.000517), rms 0.005155; two arms of W0 at scale 1: 0.008802   3 s
+A85  0.40 ps 400 cells: bit 0 0.005271 (friction 0.004879 stress 0.001899 contact 0.000615), bit 1 0.004996 (0.004697 0.001624 0.000515), rms 0.005136; two arms of W0 at scale 1: 0.008769   4 s
+A85S 0.40 ps 200 cells: bit 0 0.005244 (friction 0.004757 stress 0.002124 contact 0.000595), bit 1 0.005011 (0.004550 0.002040 0.000492), rms 0.005129; two arms of W0 at scale 1: 0.008757   5 s
+A85S 0.40 ps 400 cells: bit 0 0.005229 (friction 0.004743 stress 0.002119 contact 0.000593), bit 1 0.004987 (0.004527 0.002033 0.000489), rms 0.005109; two arms of W0 at scale 1: 0.008724   6 s

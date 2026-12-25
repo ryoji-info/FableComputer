@@ -1,0 +1,14 @@
+﻿2026-12-24 18:05:47 grids N=63,84,126 filt=0.004 name=A2g35 | cell 93.3 3.7 85.8 245.7 466.9 22.1 -0.011 0.287 0 0.658 221 0 0
+63 cells, filter 0.004             x0 -0.6890 (u 0.0000, h 0.989, on 0.000, turn 57)  x0.95 -0.0632 (u 0.3390, h 0.375, on 0.407)  x1 +0.0168 (u 0.3494, h 0.374, on 0.418)  x1.05 +0.0909 (u 0.3627, h 0.370, on 0.428)
+python.exe : model2\gaincheck\s2_half.py:83: RuntimeWarning: invalid value 
+encountered in sqrt
+At line:1 char:727
++ ... gaincheck"; & $py -B -X utf8 "$d\s2_verify.py" grids file:s2_search_A ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (...untered in sqrt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  rh = np.sqrt(h)
+84 cells, filter 0.004             x0 -0.6901 (u 0.0000, h 0.989, on 0.000, turn 57)  x0.95 -0.0748 (u 0.3372, h 0.366, on 0.410)  x1 -0.0040 (u 0.3512, h 0.365, on 0.418)  x1.05 +nan (u 0.0000, h 0.989, on 0.429, turn nan, LOST)
+126 cells, filter 0.004            x0 -0.6911 (u 0.0000, h 0.989, on 0.000, turn 57)  x0.95 -0.0620 (u 0.3360, h 0.369, on 0.417)  x1 +0.0049 (u 0.3492, h 0.368, on 0.429)  x1.05 +nan (u 0.0000, h 0.989, on 0.429, turn nan, LOST)
+48 s

@@ -1,0 +1,4 @@
+2026-12-24 18:31:31 waits for process 2264 ; list: runs_a85s_076_85_p1_slow, runs_a85s_076_40_p1_slow, runs_a85s_076_85_p1_rare, runs_a85s_076_40_p1_rare, p1_memory, levA_076_40_p1, levB_076_40_p1, p2_pairs_40
+2026-12-24 18:34:09 runs_a85s_076_85_p1_slow starts
+2026-12-24 18:35:39 runs_a85s_076_85_p1_slow ended, exit code 0, .json written
+2026-12-24 18:35:39 runs_a85s_076_40_p1_slow starts

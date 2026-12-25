@@ -1,0 +1,5 @@
+part6 package: 601 files in the list, 601 files there; different 0, missing 0, new 0; folders __pycache__: 0
+part5 package: 665 files in the list, 665 files there; different 0, missing 0, new 0; folders __pycache__: 0
+round 1 (part7\model): 1900 files, newer than 24 December 2026 03:50 JST: 0
+my folder: folders __pycache__: 0
+checked 2026-12-24 06:07:28

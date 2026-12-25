@@ -1,0 +1,30 @@
+﻿P6N-M wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} read 1024 lost 0 admissible True works True | report: **0 / 0 / 0** 0
+P6N-G wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} read 1008 lost 1 admissible True works False | report: **0 / 0 / 0** (1,008 read) **1**
+P6D-M wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} read 1024 lost 0 admissible False works True | report: **0 / 0 / 0** 0
+P6D-G wrong {'SUM': 0, 'CARRY': 0, 'OR': 0} read 1024 lost 0 admissible True works True | report: **0 / 0 / 0** 0
+held: {"held_150_ohm_um": {"law": "G", "R_ohm_um": 150, "read_end": 42.864, "N": {"clock": 0.12, "drift_J": 0.0, "sizes": [0.1576340354068681, 0.14508849995529355], "angle_deg": 1.0254958028836465, "wave_unequal": 0.012834208779500094, "umax": [0.05750316631908144, 0.03451211696778346], "density_min": 0.7608513952589492, "lost": false}, "D": {"clock": 0.06, "drift_J": 0.05975, "sizes": [0.07857237625520894, 0.07167193622624024], "angle_deg": 0.6994824010068355, "wave_unequal": 0.0069609899963152914, "umax": [0.10319843600167687, 0.07715406210489406], "density_min": 0.7800726705362874, "lost": false}}}
+B2 M 0.85, 0 onset 0.1424966239853688 speed 0.11469545523119816
+B2 M 0.85, 20 onset 0.2822746233964188 speed 0.2647698605806969
+B2 M 0.85, 57.2 onset None speed None
+B2 M 0.85, 150 onset None speed None
+B2 M 0.40, 0 onset 0.25418472582012824 speed 0.20196547441571794
+B2 G 0.85, 0 onset 0.26939247798407817 speed 0.21408324658647185
+B2 G 0.85, 20 onset None speed None
+B2 G 0.85, 57.2 onset None speed None
+B2 G 0.85, 150 onset None speed None
+B2 G 0.40, 0 onset 0.3904532155960665 speed 0.29951925087980347
+B2_with_both_conditions_at_all_times M 0.85, 0 onset 0.14530620050891274 speed 0.11680594449641993
+B2_with_both_conditions_at_all_times M 0.85, 20 onset 0.2821394191318077 speed 0.2642560207700211
+B2_with_both_conditions_at_all_times M 0.85, 57.2 onset None speed None
+B2_with_both_conditions_at_all_times M 0.85, 150 onset None speed None
+B2_with_both_conditions_at_all_times M 0.40, 0 onset 0.2576257021588627 speed 0.20392192483128668
+B2_with_both_conditions_at_all_times G 0.85, 0 onset 0.27283233175128596 speed 0.2117725728393018
+B2_with_both_conditions_at_all_times G 0.85, 20 onset None speed None
+B2_with_both_conditions_at_all_times G 0.85, 57.2 onset None speed None
+B2_with_both_conditions_at_all_times G 0.85, 150 onset None speed None
+B2_with_both_conditions_at_all_times G 0.40, 0 onset 0.39969549165542306 speed 0.2888381447561918
+law_G_cell law_G_closed M rates [(0.0, -0.681, 0.0), (1.0, -0.443, 0.321)] gains [(0.0, 3.47, 3.46), (0.8, 8.6, 2.33), (0.9, 9.05, 2.13), (1.0, 8.91, 1.94)] input 0.002 [(0.0, 3.46), (0.8, 9.31), (0.9, 9.12), (1.0, 9.13)]
+law_G_cell law_G_closed G rates [(0.0, -0.681, 0.0), (1.0, -0.467, 0.266)] gains [(0.0, 3.47, 3.46), (0.8, 5.3, 3.03), (0.9, 6.42, 2.88), (1.0, 7.93, 2.61)] input 0.002 [(0.0, 3.46), (0.8, 5.25), (0.9, 6.2), (1.0, 8.27)]
+law_G_cell_loaded law_G_loaded G rates [(0, -0.899, 0.0), (0.9, -0.317, 0.327), (1.0, -0.279, 0.353), (1.05, -0.314, 0.36)] gains [(0.0, 0.81, 0.81), (0.9, 3.15, 0.65), (1.0, 3.48, 0.56), (1.05, 3.21, 0.57), (0.0, 0.81, 0.81), (0.9, 3.12, 0.65), (1.0, 3.43, 0.57), (1.05, 3.17, 0.57)] input 0.002 []
+law_G_cell_loaded law_G_loaded M rates [(0, -0.899, 0.0), (0.9, -0.154, 0.333), (1.0, -0.147, 0.379), (1.05, -0.183, 0.402)] gains [(0.0, 0.81, 0.81), (0.9, 5.09, 0.48), (1.0, 5.09, 0.4), (1.05, 4.53, 0.39), (0.0, 0.81, 0.81), (0.9, 4.85, 0.47), (1.0, 4.78, 0.4), (1.05, 4.37, 0.37)] input 0.002 []
+430 numbers compared, 0 differ

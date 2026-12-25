@@ -1,0 +1,5 @@
+﻿lane D, first program 0.80; 2.26/0.67; 3.0/0.57; 3.08/0.54 (speeds 0.321, 0.358, 0.371; densities 0.76, 0.69, 0.65), second 0.79; 2.08/0.69; 2.83/0.60; 3.07/0.55 (0.309, 0.348, 0.36)
+file     126 cells: x 0.00 0.807/0.807 (speed 0.001, density 1.31); x 0.90 3.424/0.653 (speed 0.330, density 0.74); x 1.00 4.104/0.569 (speed 0.358, density 0.66); x 1.05 3.843/0.554 (speed 0.368, density 0.60) | 86 s
+no head  126 cells: x 0.00 0.807/0.807 (speed 0.001, density 1.31); x 0.90 2.853/0.639 (speed 0.330, density 0.74); x 1.00 3.681/0.552 (speed 0.359, density 0.65); x 1.05 3.592/0.560 (speed 0.378, density 0.59) | 91 s
+head     126 cells: x 0.00 0.807/0.807 (speed 0.001, density 1.31); x 0.90 2.878/0.639 (speed 0.331, density 0.74); x 1.00 3.712/0.552 (speed 0.359, density 0.64); x 1.05 3.592/0.565 (speed 0.379, density 0.59) | 106 s
+stress   126 cells: x 0.00 0.771/0.771 (speed 0.001, density 1.31); x 0.90 2.312/0.682 (speed 0.313, density 0.78); x 1.00 3.240/0.587 (speed 0.352, density 0.70); x 1.05 3.414/0.562 (speed 0.364, density 0.66) | 140 s

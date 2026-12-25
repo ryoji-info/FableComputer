@@ -1,0 +1,10 @@
+A85S  as the plan says                                   largest difference from the stored output, slots 1 to 4: 4.6e-13  5.9e-13
+A85S  noise 1 % larger                                   largest difference from the stored output, slots 1 to 4: 1.1e-04  6.0e-05
+A85S  noise of another width (W 21 % larger, g_c kept)   largest difference from the stored output, slots 1 to 4: 9.8e-04  5.4e-04
+A85S  g_c 1 % larger                                     largest difference from the stored output, slots 1 to 4: 1.6e-04  3.2e-04
+A85S  friction time 1 % longer                           largest difference from the stored output, slots 1 to 4: 3.4e-03  2.5e-03
+A85S  clock 0.5 % larger                                 largest difference from the stored output, slots 1 to 4: 2.4e-03  2.6e-03
+A85S  exchange kappa 0.50                                largest difference from the stored output, slots 1 to 4: 1.4e-03  2.2e-03
+A85S  next seed                                          largest difference from the stored output, slots 1 to 4: 1.9e-02  1.6e-02
+A85S  level of slot 2 off by 0.01                        largest difference from the stored output, slots 1 to 4: 4.3e-03  7.2e-03
+      rows: ['HS-40_c0.375_tune_n1_g2_a', 'Q3S_85_w0.7_cor_n1_g3_A'] 19:35:53

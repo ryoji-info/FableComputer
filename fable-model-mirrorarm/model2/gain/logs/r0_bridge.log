@@ -1,0 +1,4 @@
+closed cell of run B with its pump                                          fields differ by 0.0e+00, 1-THz phasor by 0.0e+00, speeds [0.3566 0.3516]
+mirrored 5/5/5 with the contacts c50 and c220, clock on TL and TR 0.10      fields differ by 0.0e+00, 1-THz phasor by 0.0e+00, speeds [0.2183 0.207 ]
+Part V's quarter cell, ends both, density, pressure, R = 20, pump 0.13      fields differ by 0.0e+00, 1-THz phasor by 0.0e+00, speeds [0.1099 0.1106 0.11   0.1143]
+quarter 5/5/5 with a drift 0.05975                                          fields differ by 0.0e+00, 1-THz phasor by 0.0e+00, speeds [0.2151]

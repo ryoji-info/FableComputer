@@ -1,0 +1,20 @@
+﻿smoothing at the faces x 0.5   (elements (5, 4, 3) degree 4, steps per period 2144, 37 s)
+   run B sharp                              rate  -0.0928 turn    0 speed 0.358 | slot: gain 4.886 / 0.555 speed 0.379 at -323 nm, t 10.7 
+   run B 20 nm                              rate  -0.0802 turn    0 speed 0.351 | slot: gain 4.973 / 0.562 speed 0.365 at  323 nm, t 12.7 
+   run B 20 nm x 1.10                       rate  -0.0553 turn    0 speed 0.394 | slot: gain 5.386 / 0.517 speed 0.410 at  306 nm, t 12.6 
+smoothing at the faces x 2 (half the time step)   (elements (5, 4, 3) degree 4, steps per period 4288, 77 s)
+   run B sharp                              rate  -0.0859 turn    0 speed 0.332 | slot: gain 4.940 / 0.556 speed 0.359 at -323 nm, t 10.7 
+   run B 20 nm                              rate  -0.0852 turn    0 speed 0.335 | slot: gain 4.945 / 0.567 speed 0.359 at  312 nm, t 12.7 
+   run B 20 nm x 1.10                       rate  -0.0556 turn    0 speed 0.383 | slot: gain 5.446 / 0.517 speed 0.407 at  312 nm, t 12.6 
+half the time step   (elements (5, 4, 3) degree 4, steps per period 4288, 75 s)
+   run B sharp                              rate  -0.0895 turn    0 speed 0.345 | slot: gain 4.921 / 0.557 speed 0.368 at -323 nm, t 10.7 
+   run B 20 nm                              rate  -0.0850 turn    0 speed 0.340 | slot: gain 4.952 / 0.566 speed 0.358 at  312 nm, t 12.7 
+   run B 20 nm x 1.10                       rate  -0.0567 turn    0 speed 0.383 | slot: gain 5.422 / 0.517 speed 0.401 at  312 nm, t 12.6 
+degree 3   (elements (8, 6, 4) degree 3, steps per period 1952, 35 s)
+   run B sharp                              rate  -0.0827 turn    0 speed 0.347 | slot: gain 5.048 / 0.558 speed 0.375 at -325 nm, t 10.7 
+   run B 20 nm                              rate  -0.0838 turn    0 speed 0.348 | slot: gain 4.985 / 0.564 speed 0.369 at  319 nm, t 12.7 
+   run B 20 nm x 1.10                       rate  -0.0539 turn    0 speed 0.392 | slot: gain 5.486 / 0.516 speed 0.417 at  319 nm, t 12.6 
+degree 6   (elements (4, 3, 2) degree 6, steps per period 2416, 42 s)
+   run B sharp                              rate  -0.0877 turn    0 speed 0.352 | slot: gain 4.873 / 0.562 speed 0.371 at  328 nm, t 12.7 
+   run B 20 nm                              rate  -0.0786 turn    0 speed 0.358 | slot: gain 5.046 / 0.564 speed 0.390 at -390 nm, t 12.7 
+   run B 20 nm x 1.10                       rate  -0.0386 turn    0 speed 0.408 | slot: gain 5.606 / 0.512 speed 0.433 at -390 nm, t 10.7 

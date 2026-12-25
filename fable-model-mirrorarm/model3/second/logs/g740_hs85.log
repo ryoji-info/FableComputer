@@ -1,0 +1,32 @@
+﻿with_gpu: second_g740_hs85 waits for the graphics processor, held by first_tests2
+[11:54:06] tune:G7-40: 1 s gone, part 1 of 1, 112 rows, about 95 s
+[11:55:10]     83 %, 60 s
+[11:55:23]    A85: 112 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 73 s, 0 rows lost; largest speed 0.3988, lowest density 0.4288
+[11:55:23]    stored tune_G7-40_01.json, 112 rows, SHA-256 7d7c13037d6852efed3fc1f0ff6741dd3538b69ca532e3fa08c3eac0f1de7453
+[11:55:23] G7-40 frozen at the clock 0.255: axis 319.0 deg, thresholds ['-0.9852', '-0.5664', '-0.1476', '0.2712', '0.6900', '1.1088', '1.5276'], margins ['0.2080', '0.2076', '0.2072', '0.2067', '0.2063', '0.2059', '0.2054'], spread 0.01596, F ['13.03', '13.01', '12.98', '12.95', '12.92', '12.90', '12.87']; SHA-256 6fc76ffe828c6840b8f7563d0117a9f21bad4b1b56693eccd89aaf518eab948a
+[11:55:23] test:G7-40: 78 s gone, part 1 of 4, 272 rows, about 182 s
+[11:56:23]     35 %, 60 s
+[11:57:23]     69 %, 120 s
+[11:58:18]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4086, lowest density 0.4235
+[11:58:19]    stored test_G7-40_01.json, 272 rows, SHA-256 06db68eff2fcb5e566e14342c3174d31fd66d710cd7e8d712067c9406505031b
+[11:58:19] test:G7-40: 254 s gone, part 2 of 4, 272 rows, about 182 s
+[11:59:19]     35 %, 60 s
+[12:00:19]     69 %, 120 s
+[12:01:14]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4275, lowest density 0.1890
+[12:01:14]    stored test_G7-40_02.json, 272 rows, SHA-256 e0113c1dfe5f64df7e53b7ba7c4720d0c4e9f479ec1a65424e1ce61b4e24c039
+[12:01:14] test:G7-40: 429 s gone, part 3 of 4, 272 rows, about 182 s
+[12:02:15]     35 %, 60 s
+[12:03:15]     69 %, 120 s
+[12:04:09]    A85: 272 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 174 s, 0 rows lost; largest speed 0.4254, lowest density 0.2549
+[12:04:10]    stored test_G7-40_03.json, 272 rows, SHA-256 78684f6a6024dcbf9ac53a6740603004ec93442aae45be9eda6a6dcfcbe82ba1
+[12:04:10] test:G7-40: 605 s gone, part 4 of 4, 80 rows, about 74 s
+[12:05:10]     93 %, 60 s
+[12:05:15]    A85: 80 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 65 s, 0 rows lost; largest speed 0.4284, lowest density 0.2656
+[12:05:15]    stored test_G7-40_04.json, 80 rows, SHA-256 de1a0c9403eac0ca45f82855b71da55f15e9afc03113453e088226483f682b2f
+[12:05:16] tune:HS-85: 671 s gone, part 1 of 1, 96 rows, about 74 s
+[12:06:17]     92 %, 60 s
+[12:06:23]    A85S: 96 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 65 s, 0 rows lost; largest speed 0.3914, lowest density 0.3782
+[12:06:23]    stored tune_HS-85_01.json, 96 rows, SHA-256 60b9c337e2d053855ea6a200dff603d07b51f5c28b1370b57d202b46c0c29a51
+[12:06:23] HS-85 frozen at the clock 0.260: axis 326.5 deg, thresholds ['-0.2014', '0.3718'], margins ['0.2860', '0.2853'], spread 0.00895, F ['31.96', '31.89']; SHA-256 7e8510e017b022f35693c07a212c6ef185437d170605a0c0c99b8b1fad08e9e2
+[12:06:23] all steps done, 738 s
+with_gpu: second_g740_hs85 held the graphics processor for 739 s, exit code 0

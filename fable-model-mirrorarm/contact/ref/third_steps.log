@@ -1,0 +1,19 @@
+﻿N clock 0.140 level -0.2 R   0.0 density  |Z| 0.51716, change of Z at 38.864 / 42.864: 7.8e-05 7.9e-05, of the largest speed 0.3874: +9.4e-06
+N clock 0.140 level +0.4 R   0.0 density  |Z| 0.56540, change of Z at 38.864 / 42.864: 1.4e-05 1.1e-05, of the largest speed 0.3078: -1.4e-04
+N clock 0.140 level -0.2 R  57.2 density  |Z| 0.25783, change of Z at 38.864 / 42.864: 2.3e-06 2.3e-06, of the largest speed 0.1456: +4.4e-06
+N clock 0.140 level +0.4 R  57.2 density  |Z| 0.23199, change of Z at 38.864 / 42.864: 2.9e-06 2.9e-06, of the largest speed 0.0906: -1.2e-06
+N clock 0.140 level -0.2 R 200.0 density  |Z| 0.17270, change of Z at 38.864 / 42.864: 2.2e-06 2.2e-06, of the largest speed 0.0517: -5.7e-05
+N clock 0.140 level +0.4 R 200.0 density  |Z| 0.16031, change of Z at 38.864 / 42.864: 2.0e-06 2.0e-06, of the largest speed 0.0325: +5.4e-05
+N clock 0.400 level -0.2 R   0.0 density  |Z| nan, change of Z at 38.864 / 42.864: nan nan, of the largest speed 0.6909: +1.9e-02
+N clock 0.400 level +0.4 R   0.0 density  |Z| 0.97670, change of Z at 38.864 / 42.864: 1.2e-05 3.7e-05, of the largest speed 0.6004: +6.9e-06
+N clock 0.400 level -0.2 R  57.2 density  |Z| 0.67776, change of Z at 38.864 / 42.864: 2.0e-05 2.0e-05, of the largest speed 0.4121: +6.4e-05
+N clock 0.400 level +0.4 R  57.2 density  |Z| 0.64964, change of Z at 38.864 / 42.864: 9.8e-06 9.8e-06, of the largest speed 0.2635: -4.4e-05
+N clock 0.400 level -0.2 R 200.0 density  |Z| 0.49301, change of Z at 38.864 / 42.864: 4.9e-06 4.9e-06, of the largest speed 0.1509: -3.7e-05
+N clock 0.400 level +0.4 R 200.0 density  |Z| 0.45840, change of Z at 38.864 / 42.864: 2.4e-06 2.4e-06, of the largest speed 0.0955: +1.1e-05
+N clock 0.400 level -0.2 R   0.0 pressure |Z| nan, change of Z at 38.864 / 42.864: nan nan, of the largest speed 0.7407: +5.6e-01
+N clock 0.400 level +0.4 R   0.0 pressure |Z| 0.97209, change of Z at 38.864 / 42.864: 6.5e-05 4.3e-05, of the largest speed 0.5485: -6.4e-05
+N clock 0.400 level -0.2 R  57.2 pressure |Z| 0.67331, change of Z at 38.864 / 42.864: 4.5e-06 4.5e-06, of the largest speed 0.3845: -1.5e-04
+N clock 0.400 level +0.4 R  57.2 pressure |Z| 0.64547, change of Z at 38.864 / 42.864: 2.0e-06 2.0e-06, of the largest speed 0.2600: -7.4e-07
+N clock 0.400 level -0.2 R 200.0 pressure |Z| 0.49269, change of Z at 38.864 / 42.864: 2.0e-06 2.0e-06, of the largest speed 0.1492: -3.9e-05
+N clock 0.400 level +0.4 R 200.0 pressure |Z| 0.45791, change of Z at 38.864 / 42.864: 2.0e-06 2.0e-06, of the largest speed 0.0954: +5.5e-05
+N: largest change 7.9e-05, speed 1.5e-04; 330 s and 239 s

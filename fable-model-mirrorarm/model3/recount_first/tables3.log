@@ -1,0 +1,31 @@
+﻿
+table                                               equal   differ
+REPORT 1 all sets                                     136        0
+REPORT 3 C0                                           118        0
+REPORT 4.1 axis, thresholds, margins                  168        0
+REPORT 4.1 levels and bounds                          178        0
+REPORT 4.2 other read ends                            140        0
+REPORT 4.3 counts                                     336        0
+REPORT 4.3 program bit                                 72        0
+REPORT 4.3 twins                                       23        0
+REPORT 4.4 strip read, three clocks                   108        0
+REPORT 4.6 noise of the arms                          300        0
+REPORT_C2 1 Q1                                         60        0
+REPORT_C2 1 counts                                    160        0
+REPORT_C2 2 stored state                               96        0
+REPORT_C2 4 cases                                     140        0
+REPORT_C2 4 inverse                                   132        0
+REPORT_C2 4 tables                                    180        0
+REPORT_C2 4 u(lambda)                                 246        0
+REPORT_C2 5.1 counts                                   98        0
+REPORT_C2 5.1 details                                 174        0
+REPORT_C2 5.2 counts                                  194        0
+REPORT_C2 5.2 details                                 156        0
+REPORT_C2 5.3 the other zero                           90        0
+REPORT_C2 5.4 per x                                   336        0
+REPORT_C2 5.4 thresholds                               62        0
+REPORT_C2 6 cuts                                       76        0
+REPORT_C2 6 loop counts                               326        0
+REPORT_C2 6 loop details                              366        0
+REPORT_C2 6 read ends                                  60        0
+together                                             4531        0

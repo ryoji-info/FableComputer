@@ -1,0 +1,17 @@
+﻿M0 c220  model  clock 0.005: sizes 0.0240 0.0216, apart  33.3, D 0.0133, D per clock 2.655 (1.00 of the weak clock), largest speed 0.0162 = 0.04 v_F ; 2-THz density middle 0.0008 0.0006, end 0.0008 0.0006
+M0 c220  model  clock 0.060: sizes 0.2379 0.2285, apart  26.5, D 0.1071, D per clock 1.785 (0.67 of the weak clock), largest speed 0.1630 = 0.38 v_F ; 2-THz density middle 0.0570 0.0523, end 0.0536 0.0509
+M0 c220  model  clock 0.100: sizes 0.3350 0.3365, apart  21.7, D 0.1265, D per clock 1.265 (0.48 of the weak clock), largest speed 0.2363 = 0.55 v_F ; 2-THz density middle 0.0989 0.0960, end 0.0908 0.0930
+M0 c220  model  clock 0.140: sizes 0.4034 0.4197, apart  18.4, D 0.1326, D per clock 0.947 (0.36 of the weak clock), largest speed 0.3048 = 0.71 v_F ; 2-THz density middle 0.1351 0.1353, end 0.1196 0.1300
+MC1      model  clock 0.005: sizes 0.0137 0.0243, apart  52.0, D 0.0192, D per clock 3.842 (1.00 of the weak clock), largest speed 0.0096 = 0.02 v_F ; 2-THz density middle 0.0000 0.0004, end 0.0001 0.0004
+MC1      model  clock 0.075: sizes 0.2047 0.3269, apart  52.7, D 0.2603, D per clock 3.470 (0.90 of the weak clock), largest speed 0.1635 = 0.38 v_F ; 2-THz density middle 0.0049 0.0578, end 0.0159 0.0684
+MC1      model  clock 0.115: sizes 0.3087 0.4555, apart  51.7, D 0.3586, D per clock 3.118 (0.81 of the weak clock), largest speed 0.2486 = 0.58 v_F ; 2-THz density middle 0.0104 0.0975, end 0.0367 0.1179
+MC1      model  clock 0.155: sizes 0.4013 0.5590, apart  50.0, D 0.4302, D per clock 2.775 (0.72 of the weak clock), largest speed 0.3209 = 0.75 v_F ; 2-THz density middle 0.0209 0.1332, end 0.0597 0.1626
+MC2      model  clock 0.005: sizes 0.0160 0.0248, apart  27.0, D 0.0127, D per clock 2.547 (1.00 of the weak clock), largest speed 0.0097 = 0.02 v_F ; 2-THz density middle 0.0001 0.0004, end 0.0001 0.0004
+MC2      model  clock 0.080: sizes 0.2569 0.3559, apart  30.4, D 0.1867, D per clock 2.334 (0.92 of the weak clock), largest speed 0.1741 = 0.41 v_F ; 2-THz density middle 0.0150 0.0629, end 0.0292 0.0784
+MC2      model  clock 0.130: sizes 0.4041 0.5112, apart  29.4, D 0.2543, D per clock 1.956 (0.77 of the weak clock), largest speed 0.2820 = 0.66 v_F ; 2-THz density middle 0.0273 0.1065, end 0.0708 0.1400
+MC2      model  clock 0.165: sizes 0.4901 0.5964, apart  27.9, D 0.2813, D per clock 1.705 (0.67 of the weak clock), largest speed 0.3448 = 0.80 v_F ; 2-THz density middle 0.0329 0.1323, end 0.0997 0.1774
+M0 none  model  clock 0.005: sizes 0.0259 0.0228, apart  35.9, D 0.0153, D per clock 3.059 (1.00 of the weak clock), largest speed 0.0177 = 0.04 v_F ; 2-THz density middle 0.0015 0.0010, end 0.0014 0.0010
+M0 none  model  clock 0.060: sizes 0.2400 0.2340, apart  28.7, D 0.1176, D per clock 1.959 (0.64 of the weak clock), largest speed 0.1673 = 0.39 v_F ; 2-THz density middle 0.0685 0.0640, end 0.0668 0.0631
+M0 none  model  clock 0.100: sizes 0.3353 0.3411, apart  24.6, D 0.1444, D per clock 1.444 (0.47 of the weak clock), largest speed 0.2369 = 0.55 v_F ; 2-THz density middle 0.1077 0.1092, end 0.1042 0.1075
+M0 none  model  clock 0.140: sizes 0.4034 0.4237, apart  22.0, D 0.1593, D per clock 1.138 (0.37 of the weak clock), largest speed 0.3098 = 0.72 v_F ; 2-THz density middle 0.1390 0.1488, end 0.1312 0.1450
+time 49 s

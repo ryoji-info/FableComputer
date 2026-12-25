@@ -1,0 +1,47 @@
+﻿rows: 3540 in 12 files
+ok      number of rows per set, clock and noise scale: 76 batches with 3540 rows as the plan asks
+ok      pairs numbered from 0, both arms of every pair, no row twice: 76 batches; wrong ones [], rows twice 0
+ok      test rows at the clock that rule 9 chooses: {'QB0': 0.12, 'QB150': 0.4, 'QV150': 0.4, 'M50': 0.1, 'M220': 0.14, 'QB0p': 0.12, 'QB150p': 0.4, 'QV150p': 0.4, 'MC1': 0.14, 'MC2': 0.13}
+ok      every seed used once: 3488 rows with noise, 3488 different seeds; the 52 rows without noise have none: True
+ok      seeds follow the formula of ROWS.md: 3488 of 3488
+ok      MC1 was run again with new seeds: 336 seeds of the wrong rows of MC1, 0 of them used again
+ok      width of every row belongs to its noise scale: 3540 rows, 0 wrong; Counter({(1, 0.686): 1696, (2, 0.1715): 1280, (0.5, 2.744): 512, (0, None): 52})
+ok      job files and row files name the same rows in the same order: 3540 rows in 12 files; files that differ []
+      ('less_01.json', 'quarter', 256, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('less_02.json', 'quarter', 256, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('test_01.json', 'mirror', 512, 480, 1751, 1587, 863520, True, [136.056, 85.29, 136.056, 136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('test_02.json', 'quarter', 384, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('test_03.json', 'quarter', 384, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('test_04_MC2.json', 'mirror', 512, 480, 1751, 1421, 863520, True, [110.0, 50.0, 255.0, 255.0, 50.0, 110.0], True, 0.0011544415348669628)
+      ('test_05.json', 'quarter', 384, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('test_06.json', 'quarter', 384, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('test_07.json', 'mirror', 256, 480, 1751, 1421, 863520, True, [110.0, 50.0, 255.0, 255.0, 50.0, 110.0], True, 0.0011544415348669628)
+      ('tune_01.json', 'mirror', 180, 480, 1751, 1587, 863520, True, [136.056, 85.29, 136.056, 136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('tune_01.json', 'quarter', 108, 240, 1751, 1587, 863520, True, [136.056, 85.29, 136.056], True, 0.0011544415348669628)
+      ('tune_02_MC2.json', 'mirror', 180, 480, 1751, 1421, 863520, True, [110.0, 50.0, 255.0, 255.0, 50.0, 110.0], True, 0.0011544415348669628)
+      ('tune_03.json', 'mirror', 90, 480, 1751, 1421, 863520, True, [110.0, 50.0, 255.0, 255.0, 50.0, 110.0], True, 0.0011544415348669628)
+ok      lengths, number of cells and geometry of every run: 13 runs; quarter cell 240 cells, mirrored arm 480 (both halves); main lengths [136.056, 85.29, 136.056] nm; MC1 and MC2 inner S 255, gap 50, outer S 110 nm on each side
+ok      time step and length of the runs: step 0.0011544415 = T0/3502 in all runs (T0 = 1/f0), stable limit needs at least T0/(2 x 1587); runs last ['996.883'] time units, the last read ends at 992.163
+ok      mirrored arms, and only they, have phasors of two ends: 1384 rows with two ends, 2156 without
+ok      stored output of a mirrored arm is (right - left)/2 of its two ends: largest difference 7.1e-13
+ok      rows of MC2 in tune_02_MC2.json are those of rows_wrong_K\tune_02.json: 90 rows, equal in every key: True; the file named in its note is this one: True
+ok      rows of MC2 in test_04_MC2.json are those of rows_wrong_K\test_04.json: 256 rows, equal in every key: True; the file named in its note is this one: True
+designs_C.json: [{"name": "MC1", "S": 10, "geometry": "mirror", "design": "MC1", "contact": "c250", "R_ohm_um": null, "form": "V", "clocks": [0.1, 0.12, 0.14, 0.155, 0.175], "end": null, "gc": 0.8248, "lc": 250.0, "lengths": [255.0, 50.0, 110.0], "bit": {"Si": [-0.5, 1.0], "SoL": [1.0, 0.1], "SoR": [1.0, 0.1]}, "clock_on": [["TL", 1, -1.0], ["TR", 1, 1.0]]}, {"name": "MC2", "S": 6, "geometry": "mirror", "design": "MC2", "contact": "c250", "R_ohm_um": null, "form": "V", "clocks": [0.11, 0.13, 0.15, 0.165, 0.185], "end": null, "gc": 0.8248, "lc": 250.0, "lengths": [255.0, 50.0, 110.0], "bit": {"Si": [-0.3, 0.5], "SoL": [0.5, 0.05], "SoR": [0.5, 0.05]}, "clock_on": [["TL", 1, -1.0], ["TR", 1, 1.0]]}]
+ok      no failed row at the thermal noise, at half of it or among the tuning rows: 321 failed rows, all at twice the noise: {'M220': 93, 'M50': 11, 'MC1': 128, 'MC2': 22, 'QB0': 44, 'QB0p': 20, 'QB150': 1, 'QV150': 2}
+      M220    failed in slot: {0: 6, 1: 16, 2: 9, 3: 12, 4: 6, 5: 4, 6: 2, 7: 5, 8: 5, 9: 2, 10: 7, 11: 2, 12: 4, 13: 1, 15: 2, 16: 10}
+      M50     failed in slot: {2: 3, 6: 2, 9: 1, 11: 3, 14: 1, 15: 1}
+      QB150   failed in slot: {10: 1}
+      QV150   failed in slot: {1: 1, 9: 1}
+      QB0     failed in slot: {0: 1, 1: 1, 2: 3, 3: 1, 4: 6, 5: 2, 6: 8, 7: 1, 8: 3, 9: 3, 10: 2, 11: 1, 12: 1, 13: 1, 14: 6, 15: 2, 16: 2}
+      MC2     failed in slot: {0: 6, 1: 1, 2: 1, 3: 5, 5: 1, 7: 1, 9: 1, 10: 4, 12: 1, 13: 1}
+      QB0p    failed in slot: {0: 1, 1: 1, 2: 4, 3: 1, 5: 2, 7: 1, 8: 1, 9: 1, 10: 2, 11: 3, 12: 1, 13: 1, 14: 1}
+      MC1     failed in slot: {0: 128}
+      M220    bit of the slot, clock's window: {(0, 'drive on'): 79, (1, 'drive on'): 14}
+      M50     bit of the slot, clock's window: {(1, 'drive on'): 11}
+      QB150   bit of the slot, clock's window: {(0, 'drive on'): 1}
+      QV150   bit of the slot, clock's window: {(0, 'drive on'): 2}
+      QB0     bit of the slot, clock's window: {(1, 'drive on'): 32, (0, 'drive on'): 12}
+      MC2     bit of the slot, clock's window: {(0, 'drive on'): 22}
+      QB0p    bit of the slot, clock's window: {(1, 'drive on'): 11, (0, 'drive on'): 9}
+      MC1     bit of the slot, clock's window: {(0, 'drive on'): 128}
+15 tests, 0 failed

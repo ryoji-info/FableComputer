@@ -1,0 +1,29 @@
+   DIFFERS table 0, D none B note: printed "", mine "at the end of the list"
+table 0: 14 lines, 310 numbers or words compared, 1 differ, 0 equal only as a tie of the rounding
+   DIFFERS section 3, N 57.2 B clock 0.140 wave: printed 12.9, mine 12.849980457486549
+   DIFFERS section 3, N 57.2 A clock 0.140 wave: printed 12.9, mine 12.849980457496935
+tuning tables of section 3: 63 lines, 1580 numbers or words compared, 2 differ, 0 equal only as a tie of the rounding
+   DIFFERS section 6 (expected), N none x1 expected: printed 9e-37, mine 2.3081265122793402e-36
+   DIFFERS section 6 (expected), D none x1 expected: printed 7e-31, mine 1.7042978347277756e-30
+   DIFFERS section 6 (expected), N 100 x0.25 expected: printed 9e-26, mine 2.182755603490593e-25
+   DIFFERS section 6 (expected), N 150 x0.25 expected: printed 9e-17, mine 2.351633034692246e-16
+   DIFFERS section 6 (expected), N 150, law 0.26 x0.25 expected: printed 1e-17, mine 2.5956479903968307e-17
+   DIFFERS section 6 (expected), D 57.2 x0.25 expected: printed 6e-46, mine 1.586661643488686e-45
+   DIFFERS section 6 (full), N none expected as run: printed 9e-37, mine 2.3081265122793402e-36
+   DIFFERS section 6 (full), N none expected with the full noise: printed 5e-19, mine 1.3317342099758039e-18
+four tables of section 6: 116 lines, 1324 numbers or words compared, 8 differ, 0 equal only as a tie of the rounding
+     section 7, N x1: stored pairs 20 (numbers 0 to 19) of 64: my reading 0 / 0 / 0 of 320; 13.55 / 13.89 / 13.89; 0.363
+     section 7, N x2: stored pairs 10 (numbers 0 to 9) of 64: my reading 0 / 0 / 0 of 160; 6.47 / 6.46 / 6.46; 0.378
+     section 7, N x3: stored pairs 32 (numbers 0 to 31) of 32: my reading 0 / 0 / 0 of 512; 4.67 / 4.60 / 4.60; 0.395
+     section 7, N x4: stored pairs 32 (numbers 0 to 31) of 32: my reading 1 / 0 / 0 of 512; 3.33 / 3.41 / 3.41; 0.417
+     section 7, D x1: stored pairs 20 (numbers 0 to 19) of 64: my reading 0 / 0 / 0 of 320; 11.64 / 11.72 / 11.72; 0.381
+     section 7, D x2: stored pairs 10 (numbers 0 to 9) of 64: my reading 0 / 0 / 0 of 160; 6.41 / 6.23 / 6.22; 0.392
+     section 7, D x3: stored pairs 32 (numbers 0 to 31) of 32: my reading 0 / 0 / 0 of 512; 4.02 / 3.91 / 3.91; 0.415
+     section 7, D x4: stored pairs 32 (numbers 0 to 31) of 32: my reading 2 / 3 / 0 of 512; 3.05 / 3.03 / 3.03; 0.438
+section 7, columns "here": 8 lines, 128 numbers or words compared, 0 differ, 0 equal only as a tie of the rounding
+expected counts of at least 5: 36 numbers, mean of (counted - expected)^2 / expected 0.78 (the report says 36 numbers, 0.78)
+wave of D over wave of N at the same clock: 57.2 at 0.260 1.323, 65 law 0.5 at 0.260 0.975, 150 at 0.320 1.064 (the report says 1.32, 0.97, 1.06)
+lead of the chosen clock over the next admissible one, smallest first: 10.9 % (N 100 B: 2.659 against 2.398); 16.2 % (N 200 B: 1.903 against 1.638); 17.6 % (N 150 B: 2.203 against 1.874); 19.4 % (N 150, law 0.26 B: 2.349 against 1.968)
+lead of the read end over the second best one, smallest first: 0.02 % (N 150, law 0.26 B clock 0.400); 0.06 % (N 150, law 0.26 B clock 0.260); 0.07 % (N 65, law 0.5 B clock 0.260); 0.30 % (D 65, law 0.5 B clock 0.200)
+decisions of the test rows nearest to a threshold, in units of the margin: 3.0e-05 (D 150 x2 SUM); 2.9e-04 (D 150 x1 SUM); 3.6e-04 (N 150, law 0.26 x1 SUM); 4.0e-04 (N 200 x2 SUM)
+ALL: 3342 compared, 11 differ

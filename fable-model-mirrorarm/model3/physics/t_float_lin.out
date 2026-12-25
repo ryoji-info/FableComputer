@@ -1,0 +1,9 @@
+strip not held: 123.5 mV per unit of density = 1.059 E_F, stiffness 2.336 -> 3.394 ; share of the clock 0.206
+linear program, strip held    : bit 0 2.582 at 121.5, bit 1 1.569 at 52.8 per clock ; wave for unequal bits 2.485 at -22.5 deg
+linear program, strip not held: bit 0 2.195 at 104.8, bit 1 1.285 at 41.4 per clock ; wave for unequal bits 1.984 at -39.9 deg
+   not held over held: bit 0 0.850, -16.7 deg ; bit 1 0.819, -11.4 deg ; unequal bits 0.798, -17.4 deg
+kin3 (353 K held, clock 0.01), strip held    : bit 0 2.529 at 117.5, bit 1 1.545 at 49.6 per clock ; wave for unequal bits 2.418 at -26.2 deg
+kin3 (353 K held, clock 0.01), strip not held: bit 0 2.154 at 100.6, bit 1 1.278 at 38.9 per clock ; wave for unequal bits 1.914 at -43.4 deg
+   not held over held: bit 0 0.852, -16.9 deg ; bit 1 0.827, -10.7 deg ; unequal bits 0.791, -17.2 deg ; 87 s
+   the ratios of the two programs differ by at most 0.016
+written 2026-12-24 18:35:14

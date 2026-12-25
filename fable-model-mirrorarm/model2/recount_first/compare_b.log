@@ -1,0 +1,151 @@
+﻿compare_b.py 2026-12-24 10:02:41
+
+=== B2 ===
+cases: mine 20, driver 20, same keys True
+   ('M', 0.85, 0.0, 'density') p 0.36                      lost: mine state False, from rest True; driver True at 24.813017990701432
+('M', 0.85, 0.0, 'density')        onset: mine 0.1431 (cubic, from the table's pumps) / 0.1430 (line), driver 0.1425; speed there mine 0.1152, driver 0.1147
+   ('M', 0.85, 20.0, 'density') p 0.00                     slope -1.8811, two powers -1.8781, three powers -1.8781 | driver: matrix -1.8781 at 0.996 THz, slope -1.8811
+('M', 0.85, 20.0, 'density')       onset: mine 0.2820 (cubic, from the table's pumps) / 0.2821 (line), driver 0.2823; speed there mine 0.2641, driver 0.2648
+('M', 0.85, 57.2, 'density')       onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+   ('M', 0.85, 150.0, 'density') p 0.36                    slope -4.5950, two powers -4.6266, three powers -4.6005 | driver: matrix -4.6005 at 0.000 THz, slope -4.5950
+('M', 0.85, 150.0, 'density')      onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+   ('M', 0.85, 0.0, 'both') p 0.36                         lost: mine state False, from rest True; driver True at 16.757630887406506
+('M', 0.85, 0.0, 'both')           onset: mine 0.1453 (cubic, from the table's pumps) / 0.1453 (line), driver 0.1453; speed there mine 0.1168, driver 0.1168
+   ('M', 0.85, 20.0, 'both') p 0.00                        slope -1.8810, two powers -1.8785, three powers -1.8785 | driver: matrix -1.8785 at 0.996 THz, slope -1.8810
+('M', 0.85, 20.0, 'both')          onset: mine 0.2820 (cubic, from the table's pumps) / 0.2821 (line), driver 0.2821; speed there mine 0.2641, driver 0.2643
+('M', 0.85, 57.2, 'both')          onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+('M', 0.85, 150.0, 'both')         onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+   ('M', 0.4, 0.0, 'density') p 0.00                       slope -1.5528, two powers -1.5493, three powers -1.5493 | driver: matrix -1.5493 at 0.996 THz, slope -1.5528
+('M', 0.4, 0.0, 'density')         onset: mine 0.2547 (cubic, from the table's pumps) / 0.2543 (line), driver 0.2542; speed there mine 0.2018, driver 0.2020
+   ('M', 0.4, 0.0, 'both') p 0.00                          slope -1.5528, two powers -1.5493, three powers -1.5493 | driver: matrix -1.5493 at 0.996 THz, slope -1.5528
+('M', 0.4, 0.0, 'both')            onset: mine 0.2579 (cubic, from the table's pumps) / 0.2577 (line), driver 0.2576; speed there mine 0.2026, driver 0.2039
+('G', 0.85, 0.0, 'density')        onset: mine 0.2691 (cubic, from the table's pumps) / 0.2683 (line), driver 0.2694; speed there mine 0.2139, driver 0.2141
+   ('G', 0.85, 20.0, 'density') p 0.00                     slope -1.8811, two powers -1.8781, three powers -1.8781 | driver: matrix -1.8781 at 0.996 THz, slope -1.8811
+('G', 0.85, 20.0, 'density')       onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+('G', 0.85, 57.2, 'density')       onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+('G', 0.85, 150.0, 'density')      onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+('G', 0.85, 0.0, 'both')           onset: mine 0.2728 (cubic, from the table's pumps) / 0.2723 (line), driver 0.2728; speed there mine 0.2118, driver 0.2118
+   ('G', 0.85, 20.0, 'both') p 0.00                        slope -1.8810, two powers -1.8785, three powers -1.8785 | driver: matrix -1.8785 at 0.996 THz, slope -1.8810
+('G', 0.85, 20.0, 'both')          onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+('G', 0.85, 57.2, 'both')          onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+('G', 0.85, 150.0, 'both')         onset: mine None (cubic, from the table's pumps) / None (line), driver None; speed there mine None, driver None
+   ('G', 0.4, 0.0, 'density') p 0.00                       slope -1.5528, two powers -1.5493, three powers -1.5493 | driver: matrix -1.5493 at 0.996 THz, slope -1.5528
+('G', 0.4, 0.0, 'density')         onset: mine None (cubic, from the table's pumps) / None (line), driver 0.3905; speed there mine None, driver 0.2995
+      ONLY ONE of the two has an onset: {'law': 'G', 'friction_ps': 0.4, 'R_ohm_um': 0.0, 'source_end': 'density', 'onset_p': 0.3904532155960665, 'umax_at_onset': 0.29951925087980347, 'above_0_36': [{'cells': 80, 'followed_to_p': 0.46, 'onsets': [0.3904532155960665], 'rows': [{'p': 0.32, 'rate_per_ps': -0.4606267411982483, 'frequency_THz': 1.0, 'umax': 0.2466474843285131, 'density_min': 0.48690051783761656}, {'p': 0.33, 'rate_per_ps': -0.40754075841271287, 'frequency_THz': 1.0, 'umax': 0.254099276370413, 'density_min': 0.47307247856505047}, {'p': 0.34, 'rate_per_ps': -0.3487685997781639, 'frequency_THz': 1.0, 'umax': 0.261563416354126, 'density_min': 0.45938222831496134}, {'p': 0.35, 'rate_per_ps': -0.2859547059534529, 'frequency_THz': 1.0, 'umax': 0.2690421968446365, 'density_min': 0.4458863969488274}, {'p': 0.36, 'rate_per_ps': -0.21982442922769604, 'frequency_THz': 1.0, 'umax': 0.2765185232510789, 'density_min': 0.4325855162661901}, {'p': 0.37, 'rate_per_ps': -0.1504304993643626, 'frequency_THz': 1.0, 'umax': 0.28404244492126296, 'density_min': 0.4193960281420489}, {'p': 0.38, 'rate_per_ps': -0.07799936564421969, 'frequency_THz': 1.0, 'umax': 0.2915750273560297, 'density_min': 0.4062809461479806}, {'p': 0.39, 'rate_per_ps': -0.0034158594987333114, 'frequency_THz': 1.0, 'umax': 0.2991729115103674, 'density_min': 0.3933571916896411}, {'p': 0.4, 'rate_per_ps': 0.07195355691985213, 'frequency_THz': 1.0, 'umax': 0.3068147352349252, 'density_min': 0.38025615251314315}, {'p': 0.41, 'rate_per_ps': 0.14756270401113317, 'frequency_THz': 1.0, 'umax': 0.3145065603098301, 'density_min': 0.36659016335000333}, {'p': 0.42, 'rate_per_ps': 0.22027207264427034, 'frequency_THz': 1.0, 'umax': 0.3223034501432813, 'density_min': 0.3522617534356323}, {'p': 0.43, 'rate_per_ps': 0.2873571572847465, 'frequency_THz': 1.0, 'umax': 0.3301893775121793, 'density_min': 0.3379955601279205}, {'p': 0.44, 'rate_per_ps': 0.34488145299878953, 'frequency_THz': 1.0, 'umax': 0.33818120303646765, 'density_min': 0.32334570313287037}, {'p': 0.45, 'rate_per_ps': 0.3878848592677626, 'frequency_THz': 1.0, 'umax': 0.34634523883480556, 'density_min': 0.30862739082441965}, {'p': 0.46, 'rate_per_ps': 0.4087127035032189, 'frequency_THz': 1.0, 'umax': 0.35465539244566074, 'density_min': 0.2944153802151062}]}, {'cells': 160, 'followed_to_p': 0.46, 'onsets': [0.39415843749763724], 'rows': [{'p': 0.36, 'rate_per_ps': -0.2514701133865759, 'frequency_THz': 1.0, 'umax': 0.27629096454113655, 'density_min': 0.43366767108104365}, {'p': 0.37, 'rate_per_ps': -0.1799623066404405, 'frequency_THz': 1.0, 'umax': 0.283824224492009, 'density_min': 0.42020010244429934}, {'p': 0.38, 'rate_per_ps': -0.10769427927964234, 'frequency_THz': 1.0, 'umax': 0.29138668470133716, 'density_min': 0.40673512433657927}, {'p': 0.39, 'rate_per_ps': -0.03224317443958618, 'frequency_THz': 1.0, 'umax': 0.29898666083414854, 'density_min': 0.39344320943239397}, {'p': 0.4, 'rate_per_ps': 0.04529357934812033, 'frequency_THz': 1.0, 'umax': 0.30663585518084124, 'density_min': 0.38048886175409796}, {'p': 0.41, 'rate_per_ps': 0.12409264829618397, 'frequency_THz': 1.0, 'umax': 0.31435341197334266, 'density_min': 0.36784129078819294}, {'p': 0.42, 'rate_per_ps': 0.20167472157665123, 'frequency_THz': 1.0, 'umax': 0.3221500404225329, 'density_min': 0.35331505897689214}, {'p': 0.43, 'rate_per_ps': 0.2739958052698697, 'frequency_THz': 1.0, 'umax': 0.33004863423103137, 'density_min': 0.3391483061774407}, {'p': 0.44, 'rate_per_ps': 0.33540569073976956, 'frequency_THz': 1.0, 'umax': 0.33805764405106264, 'density_min': 0.32569519013475046}, {'p': 0.45, 'rate_per_ps': 0.3814470679388734, 'frequency_THz': 1.0, 'umax': 0.34621166673916376, 'density_min': 0.31335778448310253}, {'p': 0.46, 'rate_per_ps': 0.4047056953057565, 'frequency_THz': 1.0, 'umax': 0.35450375196848144, 'density_min': 0.296721474608908}]}]}
+   ('G', 0.4, 0.0, 'both') p 0.00                          slope -1.5528, two powers -1.5493, three powers -1.5493 | driver: matrix -1.5493 at 0.996 THz, slope -1.5528
+('G', 0.4, 0.0, 'both')            onset: mine None (cubic, from the table's pumps) / None (line), driver 0.3997; speed there mine None, driver 0.2888
+      ONLY ONE of the two has an onset: {'law': 'G', 'friction_ps': 0.4, 'R_ohm_um': 0.0, 'source_end': 'both', 'onset_p': 0.39969549165542306, 'umax_at_onset': 0.2888381447561918, 'above_0_36': [{'cells': 80, 'followed_to_p': 0.5, 'onsets': [0.39969549165542306], 'rows': [{'p': 0.32, 'rate_per_ps': -0.4928648269487789, 'frequency_THz': 1.0, 'umax': 0.2365851011335115, 'density_min': 0.523697063678024}, {'p': 0.33, 'rate_per_ps': -0.4388439192570858, 'frequency_THz': 1.0, 'umax': 0.24332644484422883, 'density_min': 0.5117104761156448}, {'p': 0.34, 'rate_per_ps': -0.3822588359022568, 'frequency_THz': 1.0, 'umax': 0.2500079442656921, 'density_min': 0.4999423710738991}, {'p': 0.35, 'rate_per_ps': -0.323076284502944, 'frequency_THz': 1.0, 'umax': 0.25662622494843823, 'density_min': 0.4883993573087732}, {'p': 0.36, 'rate_per_ps': -0.2613763532282941, 'frequency_THz': 1.0, 'umax': 0.2632005767286402, 'density_min': 0.4770661109766944}, {'p': 0.37, 'rate_per_ps': -0.19740946573074855, 'frequency_THz': 1.0, 'umax': 0.2697403793066475, 'density_min': 0.4657642671988848}, {'p': 0.38, 'rate_per_ps': -0.13165085671359075, 'frequency_THz': 1.0, 'umax': 0.2762147197735116, 'density_min': 0.45468541054757433}, {'p': 0.39, 'rate_per_ps': -0.06483531306220029, 'frequency_THz': 1.0, 'umax': 0.2826347041607547, 'density_min': 0.4438320142878725}, {'p': 0.4, 'rate_per_ps': 0.002036296306815471, 'frequency_THz': 1.0, 'umax': 0.28903297751904, 'density_min': 0.4331359881468243}, {'p': 0.41, 'rate_per_ps': 0.0677079471374675, 'frequency_THz': 1.0, 'umax': 0.29536546435129285, 'density_min': 0.4223842849123204}, {'p': 0.42, 'rate_per_ps': 0.1306661945890167, 'frequency_THz': 1.0, 'umax': 0.3016453238563016, 'density_min': 0.41175936054219425}, {'p': 0.43, 'rate_per_ps': 0.189076834415724, 'frequency_THz': 1.0, 'umax': 0.30790886518074984, 'density_min': 0.4012002818509264}, {'p': 0.44, 'rate_per_ps': 0.24059435509639085, 'frequency_THz': 1.0, 'umax': 0.31411443771916964, 'density_min': 0.3904933849168869}, {'p': 0.45, 'rate_per_ps': 0.28195326439847657, 'frequency_THz': 1.0, 'umax': 0.32027585757316757, 'density_min': 0.3795712696406043}, {'p': 0.46, 'rate_per_ps': 0.30817274164088787, 'frequency_THz': 1.0, 'umax': 0.3264450740656093, 'density_min': 0.36847714503235923}, {'p': 0.47, 'rate_per_ps': 0.31059919514084416, 'frequency_THz': 1.0, 'umax': 0.33258825953734317, 'density_min': 0.35730380378114474}, {'p': 0.48, 'rate_per_ps': 0.26664276428758066, 'frequency_THz': 1.0, 'umax': 0.33871715439969624, 'density_min': 0.34605912475863615}, {'p': 0.49, 'rate_per_ps': 0.1353892979067193, 'frequency_THz': 0.9700836592087823, 'umax': 0.34631123187604074, 'density_min': 0.3348550961144762}, {'p': 0.5, 'rate_per_ps': 0.2736519880223095, 'frequency_THz': 0.9487324970099029, 'umax': 0.3536568739559505, 'density_min': 0.3239373746668007}]}, {'cells': 160, 'followed_to_p': 0.49, 'onsets': [0.4020247707343431], 'rows': [{'p': 0.36, 'rate_per_ps': -0.2847714146566447, 'frequency_THz': 1.0, 'umax': 0.26261716515289163, 'density_min': 0.47776603225198633}, {'p': 0.37, 'rate_per_ps': -0.2203070562360264, 'frequency_THz': 1.0, 'umax': 0.2691156821672841, 'density_min': 0.4666583133670605}, {'p': 0.38, 'rate_per_ps': -0.15328989485248906, 'frequency_THz': 1.0, 'umax': 0.27556110677566237, 'density_min': 0.45567975495191515}, {'p': 0.39, 'rate_per_ps': -0.08427175360134581, 'frequency_THz': 1.0, 'umax': 0.2819664635524556, 'density_min': 0.44492194978994076}, {'p': 0.4, 'rate_per_ps': -0.014147474265302301, 'frequency_THz': 1.0, 'umax': 0.28831897089628056, 'density_min': 0.43429651287124393}, {'p': 0.41, 'rate_per_ps': 0.055724506919235035, 'frequency_THz': 1.0, 'umax': 0.294622772667697, 'density_min': 0.42388405685525127}, {'p': 0.42, 'rate_per_ps': 0.12339561700020693, 'frequency_THz': 1.0, 'umax': 0.3008880953973112, 'density_min': 0.41360208297730716}, {'p': 0.43, 'rate_per_ps': 0.18636606014503673, 'frequency_THz': 1.0, 'umax': 0.3071038156834811, 'density_min': 0.40338335701756656}, {'p': 0.44, 'rate_per_ps': 0.24183425255211272, 'frequency_THz': 1.0, 'umax': 0.3132691988206748, 'density_min': 0.3930132404885305}, {'p': 0.45, 'rate_per_ps': 0.2869524865445185, 'frequency_THz': 1.0, 'umax': 0.31939740875886663, 'density_min': 0.3822001464782609}, {'p': 0.46, 'rate_per_ps': 0.31892622210701527, 'frequency_THz': 1.0, 'umax': 0.325487989025407, 'density_min': 0.3708838930555954}, {'p': 0.47, 'rate_per_ps': 0.33564175318067235, 'frequency_THz': 1.0, 'umax': 0.3316155288644834, 'density_min': 0.359055642381653}, {'p': 0.48, 'rate_per_ps': 0.3380227373651622, 'frequency_THz': 1.0, 'umax': 0.3388805450304995, 'density_min': 0.3468945361453782}, {'p': 0.49, 'rate_per_ps': 0.31140157276450997, 'frequency_THz': 1.0, 'umax': 0.348728043276141, 'density_min': 0.33467196553515993}]}]}
+rows compared: 180
+
+=== B3 ===
+driver: run_B run_B law M cells 332 ['one_slot_with_input_0_002']
+driver: run_B run_B law G cells 332 ['one_slot_with_input_0_002']
+driver: cell_W cell_W law M cells 302 ['twice_the_cells', 'one_slot_with_input_0_002']
+driver: cell_W cell_W law G cells 302 ['twice_the_cells', 'one_slot_with_input_0_002']
+driver: law_G_cell law_G_closed law M cells 264 ['twice_the_cells', 'one_slot_with_input_0_002']
+driver: law_G_cell law_G_closed law G cells 264 ['twice_the_cells', 'one_slot_with_input_0_002']
+driver: law_G_cell_loaded law_G_loaded law G cells 236 ['note']
+driver: law_G_cell_loaded law_G_loaded law M cells 236 ['note']
+run_B law M: scales of rates mine [0.0, 0.9, 1.0], driver [0.0, 0.9, 1.0]
+   rate run_B M scale 0.00       mine -0.6684 (slope -0.6674, two powers -0.6684) | driver -0.6684 (slope -0.6674, two powers -0.6684)
+   rate run_B M scale 0.90       mine -0.1361 (slope -0.1361, two powers -0.1361) | driver -0.1361 (slope -0.1361, two powers -0.1361)
+   rate run_B M scale 1.00       mine -0.0985 (slope -0.0985, two powers -0.0985) | driver -0.0985 (slope -0.0985, two powers -0.0985)
+   gain run_B M scale 0.00       mine 1.3710 / 1.3705 | driver 1.3710 / 1.3705
+   gain run_B M scale 0.90       mine 4.3904 / 0.6380 | driver 4.3904 / 0.6380
+   gain run_B M scale 1.00       mine 4.9044 / 0.5906 | driver 4.9044 / 0.5906
+run_B law G: scales of rates mine [0.0, 0.9, 1.0], driver [0.0, 0.9, 1.0]
+   rate run_B G scale 0.00       mine -0.6684 (slope -0.6674, two powers -0.6684) | driver -0.6684 (slope -0.6674, two powers -0.6684)
+   rate run_B G scale 0.90       mine -0.6683 (slope -0.6914, two powers -0.6683) | driver -0.6683 (slope -0.6914, two powers -0.6683)
+   rate run_B G scale 1.00       mine -0.6685 (slope -0.6794, two powers -0.6685) | driver -0.6685 (slope -0.6794, two powers -0.6685)
+   gain run_B G scale 0.00       mine 1.3710 / 1.3705 | driver 1.3710 / 1.3705
+   gain run_B G scale 0.90       mine 2.0178 / 0.9139 | driver 2.0178 / 0.9139
+   gain run_B G scale 1.00       mine 2.0818 / 0.8698 | driver 2.0818 / 0.8698
+cell_W law M: scales of rates mine [0.85, 0.9, 0.95, 1.0], driver [0.85, 0.9, 0.95, 1.0]
+   rate cell_W M scale 0.85      mine -0.0602 (slope -0.0602, two powers -0.0602) | driver -0.0602 (slope -0.0602, two powers -0.0602)
+   rate cell_W M scale 0.90      mine -0.0200 (slope -0.0200, two powers -0.0200) | driver -0.0200 (slope -0.0200, two powers -0.0200)
+   rate cell_W M scale 0.95      mine +0.0182 (slope +0.0182, two powers +0.0182) | driver +0.0182 (slope 0.0182, two powers 0.0182)
+   rate cell_W M scale 1.00      mine +0.0539 (slope +0.0539, two powers +0.0539) | driver +0.0539 (slope 0.0539, two powers 0.0539)
+   gain cell_W M scale 0.00      mine 2.0416 / 2.0411 | driver 2.0416 / 2.0411
+   gain cell_W M scale 0.80      mine 8.0303 / 0.9722 | driver 8.0303 / 0.9722
+   gain cell_W M scale 0.90      mine 10.5981 / 0.8896 | driver 10.5981 / 0.8896
+cell_W law G: scales of rates mine [0.85, 0.9, 0.95, 1.0], driver [0.85, 0.9, 0.95, 1.0]
+   rate cell_W G scale 0.85      mine -0.4349 (slope -0.4349, two powers -0.4349) | driver -0.4349 (slope -0.4349, two powers -0.4349)
+   rate cell_W G scale 0.90      mine -0.4185 (slope -0.4185, two powers -0.4185) | driver -0.4185 (slope -0.4185, two powers -0.4185)
+   rate cell_W G scale 0.95      mine -0.4028 (slope -0.4028, two powers -0.4028) | driver -0.4028 (slope -0.4028, two powers -0.4028)
+   rate cell_W G scale 1.00      mine -0.3884 (slope -0.3884, two powers -0.3884) | driver -0.3884 (slope -0.3884, two powers -0.3884)
+   gain cell_W G scale 0.00      mine 2.0417 / 2.0413 | driver 2.0417 / 2.0413
+   gain cell_W G scale 0.80      mine 3.2796 / 1.4475 | driver 3.2796 / 1.4475
+   gain cell_W G scale 0.90      mine 3.5490 / 1.3708 | driver 3.5490 / 1.3708
+law_G_closed law M: scales of rates mine [0.0, 1.0], driver [0.0, 1.0]
+   rate law_G_closed M scale 0.00 mine -0.6806 (slope -0.6809, two powers -0.6806) | driver -0.6806 (slope -0.6809, two powers -0.6806)
+   rate law_G_closed M scale 1.00 mine -0.4431 (slope -0.4431, two powers -0.4431) | driver -0.4431 (slope -0.4431, two powers -0.4431)
+   gain law_G_closed M scale 0.00 mine 3.4660 / 3.4641 | driver 3.4660 / 3.4641
+   gain law_G_closed M scale 0.80 mine 8.6015 / 2.3276 | driver 8.6015 / 2.3276
+   gain law_G_closed M scale 0.90 mine 9.0512 / 2.1308 | driver 9.0512 / 2.1308
+   gain law_G_closed M scale 1.00 mine 8.9113 / 1.9376 | driver 8.9113 / 1.9376
+law_G_closed law G: scales of rates mine [0.0, 1.0], driver [0.0, 1.0]
+   rate law_G_closed G scale 0.00 mine -0.6806 (slope -0.6809, two powers -0.6806) | driver -0.6806 (slope -0.6809, two powers -0.6806)
+   rate law_G_closed G scale 1.00 mine -0.4668 (slope -0.4668, two powers -0.4668) | driver -0.4668 (slope -0.4668, two powers -0.4668)
+   gain law_G_closed G scale 0.00 mine 3.4666 / 3.4646 | driver 3.4666 / 3.4646
+   gain law_G_closed G scale 0.80 mine 5.3021 / 3.0284 | driver 5.3021 / 3.0284
+   gain law_G_closed G scale 0.90 mine 6.4155 / 2.8823 | driver 6.4155 / 2.8823
+   gain law_G_closed G scale 1.00 mine 7.9343 / 2.6074 | driver 7.9343 / 2.6074
+   not among my closed cells: ('law_G_cell_loaded', 'G') law_G_loaded
+   not among my closed cells: ('law_G_cell_loaded', 'M') law_G_loaded
+my closed cells without a partner: set()
+
+the loaded cell:
+  driver entry law_G_cell law_G_closed M ['cell', 'name_in_the_file', 'law', 'cells', 'npp', 'rates', 'one_slot', 'twice_the_cells', 'one_slot_with_input_0_002']
+     one_slot                           scale 0.00 input 0.01: driver 3.4660 / 3.4641 | mine one_slot_with_load_input_0_01 0.8068 / 0.8068
+     one_slot                           scale 0.80 input 0.01: driver 8.6015 / 2.3276 | mine 
+     one_slot                           scale 0.90 input 0.01: driver 9.0512 / 2.1308 | mine one_slot_with_load_input_0_01 4.8549 / 0.4691
+     one_slot                           scale 1.00 input 0.01: driver 8.9113 / 1.9376 | mine one_slot_with_load_input_0_01 4.7800 / 0.3967
+     one_slot_with_input_0_002          scale 0.00 input 0.002: driver 3.4646 / 3.4626 | mine one_slot_with_load 0.8069 / 0.8068
+     one_slot_with_input_0_002          scale 0.80 input 0.002: driver 9.3077 / 2.2335 | mine 
+     one_slot_with_input_0_002          scale 0.90 input 0.002: driver 9.1207 / 2.0349 | mine one_slot_with_load 5.0937 / 0.4751
+     one_slot_with_input_0_002          scale 1.00 input 0.002: driver 9.1270 / 1.8983 | mine one_slot_with_load 5.0913 / 0.4043
+  driver entry law_G_cell law_G_closed G ['cell', 'name_in_the_file', 'law', 'cells', 'npp', 'rates', 'one_slot', 'twice_the_cells', 'one_slot_with_input_0_002']
+     one_slot                           scale 0.00 input 0.01: driver 3.4666 / 3.4646 | mine one_slot_with_load_input_0_01 0.8069 / 0.8068
+     one_slot                           scale 0.80 input 0.01: driver 5.3021 / 3.0284 | mine 
+     one_slot                           scale 0.90 input 0.01: driver 6.4155 / 2.8823 | mine one_slot_with_load_input_0_01 3.1243 / 0.6456
+     one_slot                           scale 1.00 input 0.01: driver 7.9343 / 2.6074 | mine one_slot_with_load_input_0_01 3.4257 / 0.5660
+     one_slot_with_input_0_002          scale 0.00 input 0.002: driver 3.4646 / 3.4627 | mine one_slot_with_load 0.8069 / 0.8068
+     one_slot_with_input_0_002          scale 0.80 input 0.002: driver 5.2490 / 3.0385 | mine 
+     one_slot_with_input_0_002          scale 0.90 input 0.002: driver 6.1966 / 2.9583 | mine one_slot_with_load 3.1482 / 0.6456
+     one_slot_with_input_0_002          scale 1.00 input 0.002: driver 8.2668 / 2.5786 | mine one_slot_with_load 3.4781 / 0.5586
+  driver entry law_G_cell_loaded law_G_loaded G ['cell', 'name_in_the_file', 'law', 'cells', 'npp', 'note', 'rates', 'one_slot']
+     one_slot                           scale 0.00 input 0.002: driver 0.8069 / 0.8068 | mine one_slot_with_load 0.8069 / 0.8068
+     one_slot                           scale 0.90 input 0.002: driver 3.1482 / 0.6456 | mine one_slot_with_load 3.1482 / 0.6456
+     one_slot                           scale 1.00 input 0.002: driver 3.4781 / 0.5586 | mine one_slot_with_load 3.4781 / 0.5586
+     one_slot                           scale 1.05 input 0.002: driver 3.2091 / 0.5714 | mine one_slot_with_load 3.2091 / 0.5714
+     one_slot                           scale 0.00 input 0.01: driver 0.8069 / 0.8068 | mine one_slot_with_load_input_0_01 0.8069 / 0.8068
+     one_slot                           scale 0.90 input 0.01: driver 3.1243 / 0.6456 | mine one_slot_with_load_input_0_01 3.1243 / 0.6456
+     one_slot                           scale 1.00 input 0.01: driver 3.4257 / 0.5660 | mine one_slot_with_load_input_0_01 3.4257 / 0.5660
+     one_slot                           scale 1.05 input 0.01: driver 3.1734 / 0.5691 | mine one_slot_with_load_input_0_01 3.1734 / 0.5691
+  driver entry law_G_cell_loaded law_G_loaded M ['cell', 'name_in_the_file', 'law', 'cells', 'npp', 'note', 'rates', 'one_slot']
+     one_slot                           scale 0.00 input 0.002: driver 0.8069 / 0.8068 | mine one_slot_with_load 0.8069 / 0.8068
+     one_slot                           scale 0.90 input 0.002: driver 5.0937 / 0.4751 | mine one_slot_with_load 5.0937 / 0.4751
+     one_slot                           scale 1.00 input 0.002: driver 5.0913 / 0.4043 | mine one_slot_with_load 5.0913 / 0.4043
+     one_slot                           scale 1.05 input 0.002: driver 4.5312 / 0.3865 | mine one_slot_with_load 4.5312 / 0.3865
+     one_slot                           scale 0.00 input 0.01: driver 0.8068 / 0.8068 | mine one_slot_with_load_input_0_01 0.8068 / 0.8068
+     one_slot                           scale 0.90 input 0.01: driver 4.8549 / 0.4691 | mine one_slot_with_load_input_0_01 4.8549 / 0.4691
+     one_slot                           scale 1.00 input 0.01: driver 4.7800 / 0.3967 | mine one_slot_with_load_input_0_01 4.7800 / 0.3967
+     one_slot                           scale 1.05 input 0.01: driver 4.3709 / 0.3742 | mine one_slot_with_load_input_0_01 4.3709 / 0.3742
+
+largest differences:
+   rate, slope 20-39, mine - driver's slope 20-39               5.33e-15   (('M', 0.85, 150.0, 'density') p 0.32)
+   rate, mine counted - driver's rate_per_ps (matrix)           0.00551   (('M', 0.85, 150.0, 'density') p 0.36)
+   umax                                                         0   (('M', 0.85, 0.0, 'density') p 0.00)
+   density_min                                                  0   (('M', 0.85, 0.0, 'density') p 0.00)
+   lost flags                                                   0   (('M', 0.85, 0.0, 'density') p 0.36)
+   onset, from the table's pumps - driver's refined             0.000564   (('M', 0.85, 0.0, 'density'))
+   B3 rate, slope 20-39, mine - driver's slope                  8.88e-16   (run_B G scale 0.90)
+   B3 rate, mine counted - driver's rate_per_ps                 3.03e-06   (run_B M scale 0.90)
+   B3 umax                                                      0   (run_B M scale 0.00)
+   B3 density_min                                               0   (run_B M scale 0.00)
+   B3 largest gain                                              0   (run_B M scale 0.00)
+   B3 smallest gain                                             0   (run_B M scale 0.00)
+   B3 response                                                  0   (run_B M scale 0.00)
+   B3 slot umax                                                 0   (run_B M scale 0.00)
+   loaded cell, largest gain                                    4.79   (G one_slot_with_input_0_002 1.00)
+   loaded cell, smallest gain                                   2.66   (G one_slot 0.00)

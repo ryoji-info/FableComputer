@@ -1,0 +1,18 @@
+﻿elements per half (3, 2, 2), degree 5; 2026-12-24 12:24:50
+c  P3's sheet, no friction, no viscosity                        law G: b 0.0 rate -0.0000 (exact 0.0002), f 1.0250 (1.0250) THz; b 0.1 rate -0.1194 (exact 0.1594), f 1.0313 (1.0192) THz; b 0.2 rate -0.6153 (exact 0.3225), f 0.9449 (1.0012) THz; b 0.3 rate -2.0647 (exact 0.4933), f 1.0033 (0.9694) THz
+      change by the drift, per ps: -0.1194 (exact +0.1592), -0.6153 (exact +0.3224), -2.0647 (exact +0.4931)
+c  P3's sheet, no friction, no viscosity                        law M: b 0.0 rate -0.0000 (exact 0.0001), f 1.0250 (1.0250) THz; b 0.1 rate 0.3101 (exact 0.3162), f 1.0207 (1.0188) THz; b 0.2 rate 0.5938 (exact 0.6247), f 0.9826 (1.0004) THz; b 0.3 rate 0.9398 (exact 0.9177), f 1.0265 (0.9697) THz
+      change by the drift, per ps: +0.3101 (exact +0.3161), +0.5938 (exact +0.6246), +0.9398 (exact +0.9176)
+c  the plan's stiffness 5/5/5, no losses                        law G: b 0.0 rate -0.0000 (exact 0.0002), f 1.1117 (1.1117) THz; b 0.1 rate -0.0769 (exact 0.1594), f 1.1139 (1.1057) THz; b 0.2 rate -0.6169 (exact 0.3227), f 1.1269 (1.0872) THz; b 0.3 rate -1.5904 (exact 0.4941), f 1.1320 (1.0546) THz
+      change by the drift, per ps: -0.0769 (exact +0.1592), -0.6169 (exact +0.3226), -1.5904 (exact +0.4939)
+c  the plan's stiffness 5/5/5, no losses                        law M: b 0.0 rate 0.0000 (exact 0.0001), f 1.1117 (1.1117) THz; b 0.1 rate 0.3093 (exact 0.3164), f 1.1049 (1.1060) THz; b 0.2 rate 0.6376 (exact 0.6262), f 1.0952 (1.0890) THz; b 0.3 rate 0.3957 (exact 0.9230), f 1.1227 (1.0607) THz
+      change by the drift, per ps: +0.3093 (exact +0.3163), +0.6376 (exact +0.6262), +0.3957 (exact +0.9229)
+c  the plan's stiffness, 0.85 ps, viscosity                     law G: b 0.0 rate -0.8006 (exact -0.8006), f 1.1246 (1.1246) THz; b 0.1 rate -0.6425 (exact -0.6312), f 1.1201 (1.1203) THz; b 0.2 rate -0.4402 (exact -0.4586), f 1.1086 (1.1034) THz; b 0.3 rate -0.2769 (exact -0.2786), f 1.0708 (1.0723) THz
+      change by the drift, per ps: +0.1581 (exact +0.1694), +0.3604 (exact +0.3420), +0.5237 (exact +0.5220)
+c  the plan's stiffness, 0.85 ps, viscosity                     law M: b 0.0 rate -0.8006 (exact -0.8006), f 1.1246 (1.1246) THz; b 0.1 rate -0.4755 (exact -0.4728), f 1.1213 (1.1213) THz; b 0.2 rate -0.1561 (exact -0.1571), f 1.1075 (1.1072) THz; b 0.3 rate 0.1409 (exact 0.1409), f 1.0827 (1.0827) THz
+      change by the drift, per ps: +0.3252 (exact +0.3279), +0.6445 (exact +0.6435), +0.9415 (exact +0.9415)
+c  the plan's stiffness at the density 1.5, 0.85 ps, viscosity  law G: b 0.0 rate -0.7737 (exact -0.7737), f 1.3775 (1.3775) THz; b 0.1 rate -0.6313 (exact -0.6059), f 1.3731 (1.3719) THz; b 0.2 rate -0.4384 (exact -0.4339), f 1.3551 (1.3525) THz; b 0.3 rate -0.2813 (exact -0.2533), f 1.3172 (1.3175) THz
+      change by the drift, per ps: +0.1424 (exact +0.1678), +0.3354 (exact +0.3398), +0.4924 (exact +0.5204)
+c  the plan's stiffness at the density 1.5, 0.85 ps, viscosity  law M: b 0.0 rate -0.7737 (exact -0.7737), f 1.3775 (1.3775) THz; b 0.1 rate -0.4504 (exact -0.4473), f 1.3747 (1.3743) THz; b 0.2 rate -0.1259 (exact -0.1288), f 1.3627 (1.3624) THz; b 0.3 rate 0.1770 (exact 0.1779), f 1.3417 (1.3417) THz
+      change by the drift, per ps: +0.3233 (exact +0.3265), +0.6479 (exact +0.6449), +0.9507 (exact +0.9516)
+161 s

@@ -1,0 +1,7 @@
+Part V's cell, law M, edge of K 0 nm, middle held through 0: rates first [-0.0985 -0.0331  0.0324  0.0967], second [-0.0983 -0.0329  0.0326  0.0969]; onset first 0.1451, second 0.1450 | 43 s
+Part V's cell, law M, edge of K 10 nm, middle held through 0: rates first [-0.0984 -0.0329  0.0326  0.097 ], second [-0.0982 -0.0328  0.0328  0.0972]; onset first 0.1450, second 0.1450 | 85 s
+run B, law M, edge 0 nm: rate at 0.9 and 1.0: first (63) [-0.1142 -0.0737], second (63) [-0.1142 -0.0737], (84) [-0.1184 -0.076 ]; speed 0.337, 0.335 | 169 s
+run B, one slot: first ['1.36/1.36 (0.007)', '4.68/0.65 (0.323)', '5.28/0.60 (0.359)'], second ['1.37/1.37 (0.000)', '4.82/0.66 (0.313)', '5.55/0.60 (0.363)'] (best / worst phase, speed) | 191 s
+run B, law M, edge 10 nm: rate at 0.9 and 1.0: first (63) [-0.11   -0.0766], second (63) [-0.11   -0.0766], (84) [-0.113  -0.0805]; speed 0.347, 0.347 | 289 s
+run B, one slot: first ['1.36/1.36 (0.007)', '4.62/0.63 (0.325)', '5.10/0.58 (0.367)'], second ['1.37/1.37 (0.000)', '4.80/0.64 (0.324)', '5.34/0.58 (0.371)'] (best / worst phase, speed) | 313 s
+round 1's loaded cells, law M, sharp step, first program: [['0.80/0.80 (0.001)', '2.64/0.33 (0.435)'], ['0.75/0.75 (0.001)', '2.86/0.32 (0.374)']] | 392 s

@@ -1,0 +1,5 @@
+﻿search_c2_W.json N 240 filter 0.001, 2624 steps per period, 262 s
+   nonlocal, length x 0.960, voltage x 0.95       rate -0.0564 (spread 0.0000) speed 0.394 lowest density 0.81
+   nonlocal, length x 0.960, voltage x 1.00       rate +0.0139 (spread 0.0000) speed 0.421 lowest density 0.75
+   nonlocal, length x 0.970, voltage x 0.95       rate +0.0460 (spread 0.0000) speed 0.395 lowest density 0.79
+   nonlocal, length x 0.970, voltage x 1.00       rate +0.0186 (spread 0.0000) speed 0.406 lowest density 0.77

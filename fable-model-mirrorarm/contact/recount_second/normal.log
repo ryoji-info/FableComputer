@@ -1,0 +1,16 @@
+﻿SUM: 36864 values, mean -0.0034, root mean square 1.0000, kurtosis 3.022 (normal: 3), largest 4.07
+   beyond   counted   expected for a normal distribution
+   1.0       11651    11697.3
+   2.0        1683    1677.3
+   2.5         483    457.8
+   3.0         112    99.5
+   3.5          15    17.2
+   4.0           1    2.3
+CARRY: 36864 values, mean 0.0045, root mean square 1.0000, kurtosis 3.004 (normal: 3), largest 4.53
+   beyond   counted   expected for a normal distribution
+   1.0       11738    11697.3
+   2.0        1633    1677.3
+   2.5         477    457.8
+   3.0         109    99.5
+   3.5          18    17.2
+   4.0           3    2.3

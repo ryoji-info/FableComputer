@@ -1,0 +1,37 @@
+﻿[14:26:57] step 4b for: ['N_R100_B', 'N_R150_B', 'N_R200_B', 'N_R150a0.26_B', 'D_R57.2_B', 'D_R150_B']
+[14:26:57] quarter: 512 + 512 + 512 rows in 3 jobs
+[14:26:57] seed check: 5998 rows in the job files, 5872 with noise; 5448 new seeds, 424 of the package repeated on purpose (no contact); all different: True; new ones in the package: 0, in this morning's rows at rest or T6: 0 -> passed
+[14:26:57] seed check: 5998 rows in the job files, 5872 with noise; 5448 new seeds, 424 of the package repeated on purpose (no contact); all different: True; new ones in the package: 0, in this morning's rows at rest or T6: 0 -> passed
+with_gpu: first2_quarter_0 waits for the graphics processor, held by second2_test_05
+with_gpu: first2_quarter_0 waits for the graphics processor, held by second2_test_05
+done 291.1 s, B 512 umax max 0.2883707167131017 dead 0
+with_gpu: first2_quarter_0 held the graphics processor for 294 s, exit code 0
+[14:44:41] quarter_0: 512 rows in 291 s (0.57 s per row), with the wait 1064 s
+[14:45:06] seed check: 5998 rows in the job files, 5872 with noise; 5448 new seeds, 424 of the package repeated on purpose (no contact); all different: True; new ones in the package: 0, in this morning's rows at rest or T6: 0 -> passed
+with_gpu: first2_quarter_1 waits for the graphics processor, held by second2_test_06
+with_gpu: first2_quarter_1 waits for the graphics processor, held by second2_test_06
+done 290.1 s, B 512 umax max 0.1973183024712303 dead 0
+with_gpu: first2_quarter_1 held the graphics processor for 293 s, exit code 0
+[15:02:45] quarter_1: 512 rows in 290 s (0.57 s per row), with the wait 1058 s
+[15:03:10] seed check: 5998 rows in the job files, 5872 with noise; 5448 new seeds, 424 of the package repeated on purpose (no contact); all different: True; new ones in the package: 0, in this morning's rows at rest or T6: 0 -> passed
+with_gpu: first2_quarter_2 waits for the graphics processor, held by second2_less_01
+with_gpu: first2_quarter_2 waits for the graphics processor, held by second2_less_01
+done 277.3 s, B 512 umax max 0.3733808322268446 dead 0
+with_gpu: first2_quarter_2 held the graphics processor for 280 s, exit code 0
+[15:18:40] quarter_2: 512 rows in 277 s (0.54 s per row), with the wait 930 s
+
+test rows, axes, thresholds and read end frozen from the tuning rows
+| design | contact | law | clock | noise | slots | wrong SUM / CARRY / OR | lowest right | F | largest fluid speed | rows that failed |
+|---|---|---|---|---|---|---|---|---|---|---|
+| N | 100 | 0 | 0.400 | 0.5 x (0.006437) | 1024 | 0 / 0 / 0 | 0.427 / 0.438 / 0.457 | 5.52 / 5.52 / 5.52 | 0.2884 | 0 |
+| N | 100 | 0 | 0.400 | 0.25 x (0.003218) | 1024 | 0 / 0 / 0 | 0.705 / 0.739 / 0.641 | 11.01 / 11.37 / 11.37 | 0.2811 | 0 |
+| N | 150 | 0 | 0.400 | 0.5 x (0.008345) | 1024 | 0 / 0 / 0 | 0.141 / 0.289 / 0.182 | 4.47 / 4.29 / 4.29 | 0.2060 | 0 |
+| N | 150 | 0 | 0.400 | 0.25 x (0.004172) | 1024 | 0 / 0 / 0 | 0.598 / 0.684 / 0.671 | 8.95 / 8.95 / 8.95 | 0.2011 | 0 |
+| N | 200 | 0 | 0.400 | 0.5 x (0.010127) | 1024 | 0 / 0 / 0 | 0.091 / 0.175 / 0.273 | 3.98 / 3.97 / 3.97 | 0.1645 | 0 |
+| N | 200 | 0 | 0.400 | 0.25 x (0.005064) | 1024 | 0 / 0 / 0 | 0.603 / 0.538 / 0.629 | 7.76 / 7.82 / 7.82 | 0.1559 | 0 |
+| N | 150 | 0.26 | 0.400 | 0.5 x (0.008310) | 1024 | 0 / 0 / 0 | 0.148 / 0.324 / 0.419 | 4.49 / 4.54 / 4.54 | 0.1973 | 0 |
+| N | 150 | 0.26 | 0.400 | 0.25 x (0.004155) | 1024 | 0 / 0 / 0 | 0.634 / 0.636 / 0.682 | 9.19 / 9.29 / 9.29 | 0.1918 | 0 |
+| D | 57.2 | 0 | 0.260 | 0.5 x (0.004653) | 1024 | 0 / 0 / 0 | 0.512 / 0.498 / 0.545 | 7.44 / 7.47 / 7.47 | 0.3734 | 0 |
+| D | 57.2 | 0 | 0.260 | 0.25 x (0.002326) | 1024 | 0 / 0 / 0 | 0.771 / 0.760 / 0.708 | 14.61 / 14.69 / 14.69 | 0.3675 | 0 |
+| D | 150 | 0 | 0.320 | 0.5 x (0.008345) | 1024 | 0 / 0 / 0 | 0.108 / 0.113 / 0.060 | 3.36 / 3.57 / 3.57 | 0.2474 | 0 |
+| D | 150 | 0 | 0.320 | 0.25 x (0.004172) | 1024 | 0 / 0 / 0 | 0.493 / 0.535 / 0.459 | 6.75 / 6.82 / 6.82 | 0.2452 | 0 |

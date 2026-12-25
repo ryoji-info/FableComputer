@@ -1,0 +1,93 @@
+﻿1. one arm, rms per quadrature about the mean of the batch in each slot, at the read end of the set, over the rest value; and along / across the wave itself
+   QB0     test x 1   | bit 0: 1.031 +- 0.016 of rest (along 0.928, across 1.125), n 1024, mean shift along -0.00003 across -0.00093 | bit 1: 1.049 +- 0.016 of rest (along 1.008, across 1.089), n 1024, mean shift along -0.00035 across -0.00226
+   QB0     test x 2   | bit 0: 1.045 +- 0.018 of rest (along 0.969, across 1.116), n  867, mean shift along -0.00247 across -0.00675 | bit 1: 1.065 +- 0.019 of rest (along 1.018, across 1.111), n  792, mean shift along +0.00021 across -0.00917
+   QB150   test x 1   | bit 0: 1.000 +- 0.016 of rest (along 1.010, across 0.990), n 1024, mean shift along -0.00030 across -0.00138 | bit 1: 1.020 +- 0.016 of rest (along 1.049, across 0.991), n 1024, mean shift along +0.00052 across -0.00111
+   QB150   test x 2   | bit 0: 0.989 +- 0.015 of rest (along 1.001, across 0.977), n 1022, mean shift along -0.00184 across -0.00397 | bit 1: 1.018 +- 0.016 of rest (along 1.045, across 0.991), n 1019, mean shift along +0.00024 across -0.00331
+   QB150   less x 0.5 | bit 0: 1.053 +- 0.016 of rest (along 1.067, across 1.038), n 1024, mean shift along -0.00018 across -0.00038 | bit 1: 1.016 +- 0.016 of rest (along 1.043, across 0.987), n 1024, mean shift along -0.00002 across -0.00032
+   QV150   test x 1   | bit 0: 0.977 +- 0.015 of rest (along 0.986, across 0.967), n 1024, mean shift along +0.00028 across -0.00177 | bit 1: 1.025 +- 0.016 of rest (along 1.033, across 1.016), n 1024, mean shift along +0.00023 across -0.00083
+   QV150   test x 2   | bit 0: 1.023 +- 0.016 of rest (along 1.053, across 0.992), n 1014, mean shift along -0.00277 across -0.00462 | bit 1: 1.037 +- 0.016 of rest (along 1.073, across 1.001), n 1012, mean shift along -0.00022 across -0.00339
+   QV150   less x 0.5 | bit 0: 1.010 +- 0.016 of rest (along 1.022, across 0.999), n 1024, mean shift along -0.00004 across -0.00041 | bit 1: 1.042 +- 0.016 of rest (along 1.055, across 1.029), n 1024, mean shift along -0.00010 across -0.00026
+   M50     test x 1   | bit 0: 0.973 +- 0.015 of rest (along 0.827, across 1.100), n 1024, mean shift along -0.00186 across +0.00001 | bit 1: 0.990 +- 0.015 of rest (along 0.911, across 1.064), n 1024, mean shift along -0.00141 across -0.00171
+   M50     test x 2   | bit 0: 0.963 +- 0.015 of rest (along 0.807, across 1.097), n  988, mean shift along -0.00621 across -0.00045 | bit 1: 0.976 +- 0.016 of rest (along 0.883, across 1.061), n  962, mean shift along -0.00355 across -0.00437
+   M220    test x 1   | bit 0: 0.966 +- 0.015 of rest (along 0.847, across 1.072), n 1024, mean shift along -0.00268 across -0.00002 | bit 1: 0.985 +- 0.015 of rest (along 0.964, across 1.006), n 1024, mean shift along -0.00144 across -0.00233
+   M220    test x 2   | bit 0: 0.952 +- 0.020 of rest (along 0.838, across 1.053), n  559, mean shift along -0.00762 across -0.00163 | bit 1: 0.959 +- 0.022 of rest (along 0.893, across 1.021), n  488, mean shift along -0.00511 across -0.00526
+   MC1     test x 1   | bit 0: 0.967 +- 0.015 of rest (along 0.944, across 0.990), n 1024, mean shift along -0.00292 across +0.00149 | bit 1: 1.000 +- 0.016 of rest (along 0.918, across 1.077), n 1024, mean shift along -0.00131 across -0.00133
+   MC1     test x 2   | bit 0: - | bit 1: -
+   MC2     test x 1   | bit 0: 1.008 +- 0.016 of rest (along 0.916, across 1.092), n 1024, mean shift along -0.00246 across +0.00099 | bit 1: 1.038 +- 0.016 of rest (along 0.927, across 1.139), n 1024, mean shift along -0.00188 across -0.00104
+   MC2     test x 2   | bit 0: 0.998 +- 0.017 of rest (along 0.921, across 1.069), n  903, mean shift along -0.00633 across +0.00243 | bit 1: 1.035 +- 0.017 of rest (along 0.948, across 1.116), n  882, mean shift along -0.00562 across -0.00387
+   QB0p    test x 1   | bit 0: 0.995 +- 0.016 of rest (along 0.913, across 1.071), n 1024, mean shift along +0.00016 across -0.00135 | bit 1: 1.022 +- 0.016 of rest (along 1.006, across 1.037), n 1024, mean shift along -0.00089 across -0.00306
+   QB0p    test x 2   | bit 0: 1.024 +- 0.017 of rest (along 0.954, across 1.089), n  935, mean shift along +0.00004 across -0.00822 | bit 1: 1.030 +- 0.017 of rest (along 0.991, across 1.068), n  913, mean shift along -0.00208 across -0.01165
+   QB150p  test x 1   | bit 0: 1.018 +- 0.016 of rest (along 1.040, across 0.994), n 1024, mean shift along +0.00062 across -0.00100 | bit 1: 1.017 +- 0.016 of rest (along 1.029, across 1.005), n 1024, mean shift along +0.00012 across -0.00036
+   QB150p  test x 2   | bit 0: 1.029 +- 0.016 of rest (along 1.027, across 1.032), n 1024, mean shift along -0.00100 across -0.00319 | bit 1: 1.062 +- 0.017 of rest (along 1.088, across 1.037), n 1024, mean shift along +0.00027 across -0.00251
+   QB150p  less x 0.5 | bit 0: 1.037 +- 0.016 of rest (along 1.056, across 1.017), n 1024, mean shift along +0.00012 across -0.00039 | bit 1: 1.016 +- 0.016 of rest (along 1.026, across 1.007), n 1024, mean shift along +0.00005 across -0.00029
+   QV150p  test x 1   | bit 0: 1.000 +- 0.016 of rest (along 1.031, across 0.968), n 1024, mean shift along -0.00029 across -0.00158 | bit 1: 1.028 +- 0.016 of rest (along 1.052, across 1.002), n 1024, mean shift along +0.00015 across -0.00080
+   QV150p  test x 2   | bit 0: 1.040 +- 0.016 of rest (along 1.076, across 1.004), n 1024, mean shift along -0.00075 across -0.00315 | bit 1: 0.989 +- 0.015 of rest (along 0.995, across 0.983), n 1024, mean shift along -0.00057 across -0.00235
+   QV150p  less x 0.5 | bit 0: 1.019 +- 0.016 of rest (along 1.062, across 0.973), n 1024, mean shift along +0.00017 across -0.00016 | bit 1: 1.020 +- 0.016 of rest (along 1.047, across 0.993), n 1024, mean shift along -0.00011 across -0.00035
+2. the spread of the ports (Appendix C, rule 7) against the noise at rest, and its growth with the noise scale
+   QB0     at rest 0.01378 | x 1: SUM 0.01431 (1.039 +- 0.021) CARRY 0.01563 (1.134 +- 0.025) OR 0.01563 (1.134 +- 0.025) | x 2 over x 1: 2.093 +- 0.074 2.194 +- 0.077
+   QB150   at rest 0.00978 | x 1: SUM 0.01033 (1.056 +- 0.018) CARRY 0.01016 (1.039 +- 0.024) OR 0.01016 (1.039 +- 0.024) | x 2 over x 1: 1.944 +- 0.053 1.947 +- 0.065 | x 0.5 over x 1: 0.500 +- 0.014 0.501 +- 0.015
+   QV150   at rest 0.00978 | x 1: SUM 0.00986 (1.008 +- 0.023) CARRY 0.00993 (1.016 +- 0.021) OR 0.00993 (1.015 +- 0.021) | x 2 over x 1: 2.157 +- 0.066 2.072 +- 0.062 | x 0.5 over x 1: 0.517 +- 0.016 0.509 +- 0.016
+   M50     at rest 0.00975 | x 1: SUM 0.01023 (1.050 +- 0.019) CARRY 0.01079 (1.107 +- 0.024) OR 0.01070 (1.098 +- 0.025) | x 2 over x 1: 2.087 +- 0.066 1.961 +- 0.064
+   M220    at rest 0.00970 | x 1: SUM 0.00993 (1.024 +- 0.021) CARRY 0.01028 (1.060 +- 0.023) OR 0.01029 (1.061 +- 0.024) | x 2 over x 1: 2.064 +- 0.099 2.035 +- 0.082
+   MC1     at rest 0.00874 | x 1: SUM 0.00900 (1.030 +- 0.021) CARRY 0.00866 (0.990 +- 0.020) OR 0.00866 (0.990 +- 0.020)
+   MC2     at rest 0.00914 | x 1: SUM 0.01008 (1.103 +- 0.022) CARRY 0.00985 (1.078 +- 0.023) OR 0.00985 (1.078 +- 0.024) | x 2 over x 1: 2.015 +- 0.067 2.096 +- 0.065
+   QB0p    at rest 0.01378 | x 1: SUM 0.01419 (1.030 +- 0.021) CARRY 0.01491 (1.082 +- 0.024) OR 0.01491 (1.082 +- 0.024) | x 2 over x 1: 2.152 +- 0.070 2.309 +- 0.073
+   QB150p  at rest 0.00978 | x 1: SUM 0.00991 (1.013 +- 0.022) CARRY 0.01035 (1.059 +- 0.023) OR 0.01035 (1.059 +- 0.025) | x 2 over x 1: 2.081 +- 0.066 1.991 +- 0.064 | x 0.5 over x 1: 0.509 +- 0.015 0.491 +- 0.016
+   QV150p  at rest 0.00978 | x 1: SUM 0.01032 (1.055 +- 0.021) CARRY 0.01005 (1.027 +- 0.021) OR 0.01005 (1.027 +- 0.021) | x 2 over x 1: 1.999 +- 0.051 2.004 +- 0.068 | x 0.5 over x 1: 0.497 +- 0.016 0.516 +- 0.016
+ok      spread of the ports at the thermal noise is the thermal noise at rest within 15 %: 10 sets, 2 ports: 0.990 to 1.134 of the value at rest (chance about 0.02)
+ok      half the noise gives half the spread: QB150 SUM 0.500 +- 0.014, QB150 CARRY 0.501 +- 0.015, QV150 SUM 0.517 +- 0.016, QV150 CARRY 0.509 +- 0.016, QB150p SUM 0.509 +- 0.015, QB150p CARRY 0.491 +- 0.016, QV150p SUM 0.497 +- 0.016, QV150p CARRY 0.516 +- 0.016
+ok      twice the noise gives twice the spread, in the sets where at most 2 rows failed: QB150 SUM 1.944 +- 0.053, QB150 CARRY 1.947 +- 0.065, QV150 SUM 2.157 +- 0.066, QV150 CARRY 2.072 +- 0.062, QB150p SUM 2.081 +- 0.066, QB150p CARRY 1.991 +- 0.064, QV150p SUM 1.999 +- 0.051, QV150p CARRY 2.004 +- 0.068
+      sets in which many rows failed (only what was read before the failures): QB0 SUM 2.093 +- 0.074, QB0 CARRY 2.194 +- 0.077, M50 SUM 2.087 +- 0.066, M50 CARRY 1.961 +- 0.064, M220 SUM 2.064 +- 0.099, M220 CARRY 2.035 +- 0.082, MC2 SUM 2.015 +- 0.067, MC2 CARRY 2.096 +- 0.065, QB0p SUM 2.152 +- 0.070, QB0p CARRY 2.309 +- 0.073
+3. independence
+ok      the two arms of a pair have independent noise: 48 batches: |correlation| x sqrt(number) between 0 and 1.9 (chance: above 3.0 once in 8,000)
+ok      the noise of one slot is independent of the slot before: 48 batches: largest 2.8, largest correlation 0.154
+ok      no two rows of a batch have the same or the opposite noise: 48 batches with 16 to 128 rows: largest |correlation| of two rows 0.49 (64 numbers each; chance gives about 0.54)
+ok      no two rows of the whole lane share their noise: 3167 rows without failure, 5.0 million pairs: largest |correlation| 0.62 (chance gives about 0.69), (('QB150p', 'test', 2, 0.4, 55, 'B'), ('QV150p', 'test', 1, 0.4, 30, 'A'))
+4. number of wrong outputs against a normal distribution with the measured spread
+   QB0     x 1    counted 0 / 0 / 0   expected 3.11e-19 +- 5.6e-10 / 7.09e-18 +- 2.7e-09 / 1.22e-17 +- 3.5e-09
+   QB0     x 2    counted 0 / 0 / 0   expected 0.0026 +- 0.051 / 0.00626 +- 0.079 / 0.016 +- 0.13
+   QB150   x 1    counted 41 / 14 / 23   expected 40.6 +- 6.2 / 15.8 +- 3.9 / 20.2 +- 4.4
+   QB150   x 2    counted 236 / 114 / 129   expected 246 +- 13 / 116 +- 9.9 / 130 +- 10
+   QB150   x 0.5  counted 0 / 0 / 0   expected 0.07 +- 0.26 / 0.0226 +- 0.15 / 0.0275 +- 0.17
+   QV150   x 1    counted 230 / 137 / 128   expected 229 +- 13 / 121 +- 10 / 125 +- 10
+   QV150   x 2    counted 459 / 267 / 245   expected 456 +- 15 / 278 +- 14 / 246 +- 13
+   QV150   x 0.5  counted 49 / 24 / 16   expected 37.3 +- 6 / 18.5 +- 4.2 / 17.2 +- 4.1
+   M50     x 1    counted 0 / 0 / 0   expected 0.0235 +- 0.15 / 0.0373 +- 0.19 / 0.351 +- 0.59
+   M50     x 2    counted 15 / 5 / 15   expected 15.9 +- 3.9 / 7.18 +- 2.6 / 18.8 +- 4.1
+   M220    x 1    counted 0 / 0 / 0   expected 5.75e-08 +- 0.00024 / 1.03e-07 +- 0.00032 / 6.33e-08 +- 0.00025
+   M220    x 2    counted 0 / 0 / 0   expected 0.477 +- 0.69 / 0.339 +- 0.58 / 0.241 +- 0.49
+   MC1     x 1    counted 0 / 0 / 0   expected 6.32e-118 +- 2.5e-59 / 1.76e-134 +- 1.3e-67 / 2.56e-126 +- 1.6e-63
+   MC2     x 1    counted 0 / 0 / 0   expected 8.77e-36 +- 3e-18 / 5.14e-39 +- 7.2e-20 / 2.08e-38 +- 1.4e-19
+   MC2     x 2    counted 0 / 0 / 0   expected 1.44e-07 +- 0.00038 / 2.29e-07 +- 0.00048 / 4.82e-08 +- 0.00022
+   QB0p    x 1    counted 0 / 0 / 0   expected 6.26e-19 +- 7.9e-10 / 1.17e-20 +- 1.1e-10 / 3.4e-20 +- 1.8e-10
+   QB0p    x 2    counted 0 / 0 / 0   expected 0.00781 +- 0.088 / 0.0126 +- 0.11 / 0.00416 +- 0.065
+   QB150p  x 1    counted 27 / 9 / 23   expected 28.9 +- 5.3 / 14.9 +- 3.8 / 19.2 +- 4.3
+   QB150p  x 2    counted 242 / 121 / 137   expected 253 +- 14 / 119 +- 10 / 133 +- 10
+   QB150p  x 0.5  counted 0 / 0 / 0   expected 0.0355 +- 0.19 / 0.0211 +- 0.15 / 0.0224 +- 0.15
+   QV150p  x 1    counted 254 / 109 / 127   expected 256 +- 14 / 117 +- 9.9 / 131 +- 10
+   QV150p  x 2    counted 440 / 240 / 259   expected 447 +- 15 / 243 +- 13 / 260 +- 13
+   QV150p  x 0.5  counted 34 / 24 / 15   expected 35.4 +- 5.8 / 20.9 +- 4.5 / 18 +- 4.2
+ok      counts of wrong outputs fit a normal distribution with the measured spread: 69 counts: largest deviation 2.0 standard deviations, root mean square 0.63
+5. against lane C's own program with noise (mir3.py, 100 cells per half, 16 pairs per clock, W = 0.686 um): noise of one arm at the same clock and read end, rms per quadrature
+   M50   0.060 end 46.864: bit 0 0.00710 here (128), 0.00689 there (256)   bit 1 0.00675 here (128), 0.00692 there (256)
+   M50   0.100 end 46.864: bit 0 0.00705 here (128), 0.00710 there (256)   bit 1 0.00673 here (128), 0.00744 there (256)
+   M50   0.140 end 42.864: bit 0 0.00648 here (128), 0.00761 there (256)   bit 1 0.00708 here (128), 0.00771 there (256)
+   M50   0.180 end 42.864: bit 0 0.00621 here (128), 0.00793 there (256)   bit 1 0.00760 here (128), 0.00804 there (256)
+   M50   0.240 end 42.864: bit 0 0.00614 here (128), - there (0)   bit 1 0.00732 here (128), - there (0)
+   M220  0.060 end 42.864: bit 0 0.00619 here (128), 0.00661 there (256)   bit 1 0.00724 here (128), 0.00686 there (256)
+   M220  0.100 end 46.864: bit 0 0.00657 here (128), 0.00699 there (256)   bit 1 0.00693 here (128), 0.00747 there (256)
+   M220  0.140 end 38.864: bit 0 0.00645 here (128), 0.00662 there (256)   bit 1 0.00732 here (128), 0.00787 there (256)
+   M220  0.180 end 38.864: bit 0 0.00640 here (128), 0.00754 there (256)   bit 1 0.00719 here (128), 0.00815 there (256)
+   M220  0.240 end 42.864: bit 0 0.00621 here (128), - there (0)   bit 1 0.00729 here (128), - there (0)
+   MC1   0.100 end 38.864: bit 0 0.00565 here (128), 0.00567 there (256)   bit 1 0.00588 here (128), 0.00674 there (256)
+   MC1   0.120 end 38.864: bit 0 0.00565 here (128), 0.00601 there (256)   bit 1 0.00643 here (128), 0.00737 there (256)
+   MC1   0.140 end 38.864: bit 0 0.00598 here (128), 0.00627 there (240)   bit 1 0.00609 here (128), 0.00713 there (240)
+   MC1   0.155 end 38.864: bit 0 0.00551 here (128), 0.00636 there (216)   bit 1 0.00649 here (128), 0.00742 there (216)
+   MC1   0.175 end 38.864: bit 0 0.00570 here (128), - there (0)   bit 1 0.00620 here (128), - there (0)
+   MC2   0.110 end 38.864: bit 0 0.00640 here (128), 0.00638 there (256)   bit 1 0.00689 here (128), 0.00711 there (256)
+   MC2   0.130 end 42.864: bit 0 0.00637 here (128), 0.00637 there (256)   bit 1 0.00660 here (128), 0.00698 there (256)
+   MC2   0.150 end 42.864: bit 0 0.00605 here (128), 0.00642 there (256)   bit 1 0.00668 here (128), 0.00755 there (256)
+   MC2   0.165 end 42.864: bit 0 0.00674 here (128), 0.00656 there (256)   bit 1 0.00677 here (128), 0.00784 there (256)
+   MC2   0.185 end 42.864: bit 0 0.00600 here (128), 0.00646 there (256)   bit 1 0.00651 here (128), 0.00772 there (256)
+FAILED  noise of one arm under the clock agrees with lane C's own program: 34 values: mean ratio 0.927 +- 0.009, single ones 0.78 to 1.06, largest deviation 4.0 times its chance
+9 tests, 1 failed

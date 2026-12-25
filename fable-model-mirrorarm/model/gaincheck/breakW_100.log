@@ -1,0 +1,35 @@
+﻿search_c2_W.json, voltages x 1.00; elements (5, 4, 2) degree 4
+  base                               rate   0.0771 turn    0 speed 0.371 lowest density 0.70 drift 2e-09
+  all lengths x 0.98                 rate   0.1166 turn    0 speed 0.420 lowest density 0.59 drift 2e-10
+  all lengths x 1.02                 rate   0.0047 turn    0 speed 0.338 lowest density 0.78 drift 1e-08
+  length 1 x 0.98                    rate   0.0813 turn    0 speed 0.389 lowest density 0.66 drift 9e-10
+  length 1 x 1.02                    rate   0.0473 turn    0 speed 0.362 lowest density 0.72 drift 7e-09
+  length 2 x 0.98                    rate   0.1027 turn    0 speed 0.389 lowest density 0.65 drift 9e-10
+  length 2 x 1.02                    rate   0.0493 turn    0 speed 0.355 lowest density 0.73 drift 6e-09
+  length 3 x 0.98                    rate   0.0973 turn    0 speed 0.387 lowest density 0.66 drift 2e-09
+  length 3 x 1.02                    rate   0.0532 turn    0 speed 0.360 lowest density 0.72 drift 3e-09
+  step of K over 5 nm                rate   0.0230 turn    0 speed 0.374 lowest density 0.70 drift 1e-09
+  step of K over 15 nm               rate   0.1057 turn    0 speed 0.391 lowest density 0.64 drift 1e-09
+  step of K over 20 nm               rate   0.1436 turn    0 speed 0.410 lowest density 0.53 drift 7e-10
+  step of K over 30 nm               rate   0.0395 turn    0 speed 0.448 lowest density 0.32 drift 3e-08
+  step of K over 40 nm               rate  -0.1750 turn    0 speed 0.624 lowest density 0.21 drift 7e-08
+  sharp step                         rate   0.0094 turn    0 speed 0.384 lowest density 0.64 drift 7e-11
+  friction 0.40 ps                   rate  -0.7243 turn    0 speed 0.284 lowest density 0.84 drift 2e-12
+  friction 0.50 ps                   rate  -0.4243 turn    0 speed 0.322 lowest density 0.78 drift 3e-11
+  friction 0.60 ps                   rate  -0.2203 turn    0 speed 0.343 lowest density 0.75 drift 2e-10
+  friction 0.70 ps                   rate  -0.0742 turn    0 speed 0.357 lowest density 0.72 drift 6e-10
+  friction 1.00 ps                   rate   0.1776 turn    0 speed 0.385 lowest density 0.67 drift 5e-09
+  viscosity x 0.5                    rate   0.0901 turn    0 speed 0.378 lowest density 0.66 drift 4e-08
+  viscosity x 2.0                    rate  -0.1446 turn    0 speed 0.351 lowest density 0.67 drift 5e-12
+  form P                             rate   0.0498 turn    0 speed 0.368 lowest density 0.71 drift 2e-09
+  levels 0 (uniform rest density)    rate   0.0770 turn    0 speed 0.380 lowest density 0.45 drift 2e-09
+  no voltage on T                    rate  -0.1067 turn    0 speed 0.289 lowest density 0.84 drift 4e-08
+  only So                            rate  -0.3195 turn    0 speed 0.156 lowest density 0.99 drift 3e-07
+  only So x 1.2                      rate  -0.2265 turn    0 speed 0.202 lowest density 0.93 drift 1e-07
+  S gates x 0.90                     rate  -0.0029 turn    0 speed 0.332 lowest density 0.77 drift 6e-09
+  S gates x 1.10                     rate   0.1169 turn    0 speed 0.426 lowest density 0.60 drift 3e-10
+  top gate x 0.90                    rate   0.0448 turn    0 speed 0.353 lowest density 0.73 drift 8e-09
+  top gate x 1.10                    rate   0.1019 turn    0 speed 0.388 lowest density 0.67 drift 6e-10
+  density level -0.03                rate   0.0749 turn    0 speed 0.373 lowest density 0.68 drift 4e-09
+  density level +0.03                rate   0.0770 turn    0 speed 0.374 lowest density 0.71 drift 1e-09
+111 s

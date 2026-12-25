@@ -1,0 +1,97 @@
+﻿A. arm A of the noise-free pairs against the held states (third slot); distance = root mean square over the five read ends
+   M220    0.060 bit 0: nearest 'M0 c220 V' 5.48e-13, next 'M0 c220 P' 3.41e-03, size 0.178 
+   M220    0.060 bit 1: nearest 'M0 c50 P' 6.02e-03, next 'M0 c50 V' 6.26e-03, size 0.176 <-- NOT ITS OWN
+   M220    0.100 bit 0: nearest 'M0 c220 V' 5.92e-13, next 'M0 c50 P' 4.12e-03, size 0.250 
+   M220    0.100 bit 1: nearest 'M0 c50 V' 8.66e-03, next 'M0 c220 V' 9.40e-03, size 0.257 <-- NOT ITS OWN
+   M220    0.140 bit 0: nearest 'M0 c220 V' 5.00e-13, next 'M0 c50 P' 4.64e-03, size 0.300 
+   M220    0.140 bit 1: nearest 'M0 c50 V' 1.18e-02, next 'M0 c220 V' 1.19e-02, size 0.320 <-- NOT ITS OWN
+   M220    0.180 bit 0: nearest 'M0 c220 V' 5.00e-13, next 'M0 c220 P' 7.79e-03, size 0.335 
+   M220    0.180 bit 1: nearest 'M0 c220 V' 1.41e-02, next 'M0 c50 V' 1.59e-02, size 0.369 
+   M220    0.240 bit 0: nearest 'M0 c220 V' 5.00e-13, next 'M0 c220 P' 9.85e-03, size 0.373 
+   M220    0.240 bit 1: nearest 'M0 c220 V' 1.67e-02, next 'M0 c220 P' 1.81e-02, size 0.423 
+   M50     0.060 bit 0: nearest 'M0 c50 V' 4.47e-13, next 'M0 c50 P' 3.36e-03, size 0.184 
+   M50     0.060 bit 1: nearest 'M0 c50 V' 6.33e-03, next 'M0 none V' 6.58e-03, size 0.181 
+   M50     0.100 bit 0: nearest 'M0 c50 V' 5.00e-13, next 'M0 c50 P' 4.79e-03, size 0.254 
+   M50     0.100 bit 1: nearest 'M0 c50 V' 9.20e-03, next 'M0 none V' 1.20e-02, size 0.262 
+   M50     0.140 bit 0: nearest 'M0 c50 V' 4.47e-13, next 'M0 c220 V' 5.50e-03, size 0.304 
+   M50     0.140 bit 1: nearest 'M0 c50 V' 1.17e-02, next 'M0 c220 V' 1.31e-02, size 0.323 
+   M50     0.180 bit 0: nearest 'M0 c50 V' 5.00e-13, next 'M0 c50 P' 7.41e-03, size 0.338 
+   M50     0.180 bit 1: nearest 'M0 c220 V' 1.35e-02, next 'M0 c50 V' 1.39e-02, size 0.371 <-- NOT ITS OWN
+   M50     0.240 bit 0: nearest 'M0 c50 V' 3.87e-13, next 'M0 c50 P' 9.04e-03, size 0.372 
+   M50     0.240 bit 1: nearest 'M0 c220 P' 1.65e-02, next 'M0 c220 V' 1.69e-02, size 0.422 <-- NOT ITS OWN
+   QB0     0.120 bit 0: nearest 'quarter 0 P density' 0.00e+00, next 'quarter 0 P pressure' 8.67e-03, size 0.352 
+   QB0     0.120 bit 1: nearest 'quarter 0 P density' 2.96e-02, next 'quarter 0 P pressure' 3.60e-02, size 0.394 
+   QB0p    0.120 bit 0: nearest 'quarter 0 P pressure' 0.00e+00, next 'quarter 0 P density' 8.67e-03, size 0.345 
+   QB0p    0.120 bit 1: nearest 'quarter 0 P density' 2.51e-02, next 'quarter 0 P pressure' 2.95e-02, size 0.387 <-- NOT ITS OWN
+   QB150   0.400 bit 0: nearest 'quarter 150 P density' 0.00e+00, next 'quarter 150 P pressure' 1.02e-03, size 0.351 
+   QB150   0.400 bit 1: nearest 'quarter 150 P density' 2.88e-02, next 'quarter 150 P pressure' 2.88e-02, size 0.321 
+   QB150p  0.400 bit 0: nearest 'quarter 150 P pressure' 0.00e+00, next 'quarter 150 P density' 1.02e-03, size 0.351 
+   QB150p  0.400 bit 1: nearest 'quarter 150 P density' 2.91e-02, next 'quarter 150 P pressure' 2.91e-02, size 0.320 <-- NOT ITS OWN
+   QV150   0.400 bit 0: nearest 'quarter 150 V density' 0.00e+00, next 'quarter 150 V pressure' 8.03e-04, size 0.357 
+   QV150   0.400 bit 1: nearest 'quarter 150 V density' 3.14e-02, next 'quarter 150 V pressure' 3.15e-02, size 0.341 
+   QV150p  0.400 bit 0: nearest 'quarter 150 V pressure' 0.00e+00, next 'quarter 150 V density' 8.03e-04, size 0.357 
+   QV150p  0.400 bit 1: nearest 'quarter 150 V density' 3.18e-02, next 'quarter 150 V pressure' 3.18e-02, size 0.340 <-- NOT ITS OWN
+FAILED  noise-free pairs against the held states: contact, form and source end: 32 states (bit 0 and bit 1 at every clock of the 8 sets of the plan): the nearest held state is always the set's own; distance for bit 0 at most 5.9e-13, for bit 1 at most 3.2e-02; the next one is at least 8.0e-04 away (smallest ratio next / own 1)
+B. against other programs
+   reference, no contact, clock 0.120: [('density', 100, [0.471, 0.47099], [0.50372, 0.50373], [0.28151, 0.2815], 0.3456), ('density', 200, [0.46954, 0.46954], [0.49954, 0.49955], [0.27833, 0.27832], 0.3447), ('density', 400, [0.46906, 0.46905], [0.49815, 0.49816], [0.27747, 0.27746], 0.3442), ('pressure', 100, [0.46243, 0.46243], [0.49494, 0.49494], [0.27483, 0.27484], 0.3252), ('pressure', 200, [0.46105, 0.46105], [0.49069, 0.49069], [0.27172, 0.27173], 0.3244), ('pressure', 400, [0.46056, 0.46056], [0.48927, 0.48928], [0.2708, 0.27081], 0.324)]
+   QB150  size0 0.50411 (0.52310), size1 0.46469 (0.48392), wave for unequal bits 0.04100 (0.04113), the other form there 0.020162446280023814   | third program of the contact test's reference, 150 ohm um, clock 0.400, swing 'uniform'
+   QV150  size0 0.51303 (0.53154), size1 0.49283 (0.51145), wave for unequal bits 0.02024 (0.02016), the other form there 0.04112986409856341   | third program of the contact test's reference, 150 ohm um, clock 0.400, swing 'voltage'
+   QB0    size0 0.46299 (0.46906), size1 0.49449 (0.49815), wave for unequal bits 0.27788 (0.27747), the other form there None   | reference, no contact, density form, 400 cells
+FAILED  quarter-cell sets against the contact test's reference: largest relative difference 3.97 % in sizes, 0.40 % in the wave for unequal bits
+   lane C's own program (mir3.py, 100 cells per half): sets and clocks [('M220', 0.06), ('M220', 0.1), ('M220', 0.14), ('M220', 0.18), ('M220', 0.24), ('M50', 0.06), ('M50', 0.1), ('M50', 0.14), ('M50', 0.18), ('M50', 0.24), ('MC1', 0.1), ('MC1', 0.12), ('MC1', 0.14), ('MC1', 0.155), ('MC1', 0.175), ('MC2', 0.11), ('MC2', 0.13), ('MC2', 0.15), ('MC2', 0.165), ('MC2', 0.185)]
+   M220  0.060: distance to lane C's own row 0.0055 of size 0.177 (3.1 %), turned by 180 degrees 0.354; nearest of all ('M220', 0.06), next ('M50', 0.06) 0.0114
+   M220  0.100: distance to lane C's own row 0.0085 of size 0.254 (3.3 %), turned by 180 degrees 0.506; nearest of all ('M220', 0.1), next ('M50', 0.1) 0.0132
+   M220  0.140: distance to lane C's own row 0.0111 of size 0.310 (3.6 %), turned by 180 degrees 0.618; nearest of all ('M220', 0.14), next ('M50', 0.14) 0.0162
+   M220  0.180: distance to lane C's own row 0.0133 of size 0.353 (3.8 %), turned by 180 degrees 0.703; nearest of all ('M220', 0.18), next ('M50', 0.18) 0.0218
+   M220  0.240: distance to lane C's own row 0.0161 of size 0.399 (4.0 %), turned by 180 degrees 0.794; nearest of all ('M220', 0.24), next ('M50', 0.24) 0.0355
+   M50   0.060: distance to lane C's own row 0.0055 of size 0.184 (3.0 %), turned by 180 degrees 0.367; nearest of all ('M50', 0.06), next ('M220', 0.06) 0.0147
+   M50   0.100: distance to lane C's own row 0.0083 of size 0.260 (3.2 %), turned by 180 degrees 0.517; nearest of all ('M50', 0.1), next ('M220', 0.1) 0.0177
+   M50   0.140: distance to lane C's own row 0.0109 of size 0.315 (3.5 %), turned by 180 degrees 0.627; nearest of all ('M50', 0.14), next ('M220', 0.14) 0.0194
+   M50   0.180: distance to lane C's own row 0.0134 of size 0.356 (3.8 %), turned by 180 degrees 0.708; nearest of all ('M50', 0.18), next ('M220', 0.18) 0.0211
+   M50   0.240: distance to lane C's own row 0.0174 of size 0.399 (4.4 %), turned by 180 degrees 0.793; nearest of all ('M50', 0.24), next ('M220', 0.24) 0.0270
+   MC1   0.100: distance to lane C's own row 0.0102 of size 0.253 (4.0 %), turned by 180 degrees 0.511; nearest of all ('MC1', 0.1), next ('MC1', 0.12) 0.0470
+   MC1   0.120: distance to lane C's own row 0.0119 of size 0.292 (4.1 %), turned by 180 degrees 0.590; nearest of all ('MC1', 0.12), next ('MC1', 0.1) 0.0353
+   MC1   0.140: distance to lane C's own row 0.0134 of size 0.328 (4.1 %), turned by 180 degrees 0.663; nearest of all ('MC1', 0.14), next ('MC1', 0.12) 0.0321
+   MC1   0.155: distance to lane C's own row 0.0144 of size 0.354 (4.1 %), turned by 180 degrees 0.713; nearest of all ('MC1', 0.155), next ('MC1', 0.14) 0.0222
+   MC1   0.175: distance to lane C's own row 0.0156 of size 0.384 (4.1 %), turned by 180 degrees 0.774; nearest of all ('MC1', 0.175), next ('MC1', 0.155) 0.0277
+   MC2   0.110: distance to lane C's own row 0.0097 of size 0.299 (3.3 %), turned by 180 degrees 0.599; nearest of all ('MC2', 0.11), next ('MC2', 0.13) 0.0452
+   MC2   0.130: distance to lane C's own row 0.0108 of size 0.339 (3.2 %), turned by 180 degrees 0.681; nearest of all ('MC2', 0.13), next ('MC2', 0.11) 0.0410
+   MC2   0.150: distance to lane C's own row 0.0118 of size 0.376 (3.1 %), turned by 180 degrees 0.754; nearest of all ('MC2', 0.15), next ('MC2', 0.165) 0.0309
+   MC2   0.165: distance to lane C's own row 0.0125 of size 0.401 (3.1 %), turned by 180 degrees 0.804; nearest of all ('MC2', 0.165), next ('MC2', 0.15) 0.0264
+   MC2   0.185: distance to lane C's own row 0.0133 of size 0.432 (3.1 %), turned by 180 degrees 0.865; nearest of all ('MC2', 0.185), next ('MC2', 0.165) 0.0319
+ok      mirrored arms against lane C's own program (contact, form, levels, lengths, clock electrodes with their signs): 40 noise-free rows of 17 slots: nearest among lane C's 20 rows per arm is always the same set at the same clock; distance 3.0 to 4.4 % of the wave (100 against 240 cells per half); with the clock's sign turned it would be 200 %
+C. every row with noise against the noise-free pairs of all sets and clocks (same arm, slots that ended before a failure)
+   3347 rows compared, 141 failed before the first read; nearest is another cell in 14 rows: [('M220', 0.14, 2, 4, 'A', 10, ('M50', 0.14), 0.01722, 0.01645), ('M220', 0.14, 2, 14, 'A', 1, ('M50', 0.14), 0.00579, 0.00552), ('M220', 0.14, 2, 16, 'A', 5, ('M50', 0.14), 0.01684, 0.01606), ('M220', 0.14, 2, 44, 'A', 5, ('M50', 0.14), 0.01723, 0.01678), ('M220', 0.14, 2, 47, 'B', 25, ('M50', 0.14), 0.02126, 0.01812), ('M220', 0.14, 2, 52, 'B', 6, ('M50', 0.14), 0.02018, 0.01986), ('M220', 0.14, 2, 55, 'A', 5, ('M50', 0.14), 0.01683, 0.01426), ('M220', 0.14, 2, 56, 'A', 5, ('M50', 0.14), 0.01053, 0.01024), ('M220', 0.14, 2, 58, 'B', 5, ('M50', 0.14), 0.02163, 0.02152), ('M50', 0.1, 2, 13, 'B', 10, ('M220', 0.1), 0.01826, 0.01677), ('M50', 0.1, 2, 18, 'A', 85, ('M220', 0.1), 0.02359, 0.0228), ('M50', 0.1, 2, 44, 'B', 70, ('M220', 0.1), 0.02186, 0.02158), ('M50', 0.1, 2, 49, 'B', 10, ('M220', 0.1), 0.02285, 0.02004), ('M50', 0.1, 2, 56, 'A', 45, ('M220', 0.1), 0.02072, 0.01995)]
+   five smallest ratios (nearest other cell / own): [(np.float64(0.8475744995637745), 'M220', 0.14, 2, 55, 'A', 5, ('M50', 0.14)), (np.float64(0.8523241858186662), 'M220', 0.14, 2, 47, 'B', 25, ('M50', 0.14)), (np.float64(0.8773268839308404), 'M50', 0.1, 2, 49, 'B', 10, ('M220', 0.1)), (np.float64(0.9185303619214933), 'M50', 0.1, 2, 13, 'B', 10, ('M220', 0.1)), (np.float64(0.9527600060298788), 'M220', 0.14, 2, 14, 'A', 1, ('M50', 0.14))]
+   rows nearer to the other arm of their own pair: 9
+FAILED  every row with noise ran the cell, the clock and the bits that its label says: 3347 rows; for 14 of them the noise-free pair of another cell or clock is nearer (10 of these failed early and have fewer than 4 slots); a set and its copy with the pressure kept at the source end count as one here (they are told apart in D)
+D. mean of all rows of a batch minus a noise-free pair, root mean square over slots and read ends; expected from the noise alone in brackets
+   M220    test x 1   0.140 (128 rows): own 0.00254 (0.00118), nearest other ('M50', 0.14) 0.01397 
+   M220    test x 2   0.140 ( 35 rows): own 0.00765 (0.00446), nearest other ('M50', 0.14) 0.01576 
+   M50     test x 1   0.100 (128 rows): own 0.00212 (0.00119), nearest other ('M220', 0.1) 0.01300 
+   M50     test x 2   0.100 (117 rows): own 0.00596 (0.00250), nearest other ('M220', 0.1) 0.01344 
+   MC1     test x 1   0.140 (128 rows): own 0.00235 (0.00107), nearest other ('MC1', 0.155) 0.02691 
+   MC2     test x 1   0.130 (128 rows): own 0.00233 (0.00114), nearest other ('MC2', 0.15) 0.03958 
+   MC2     test x 2   0.130 (106 rows): own 0.00642 (0.00249), nearest other ('MC2', 0.11) 0.03688 
+   QB0     test x 1   0.120 (128 rows): own 0.00315 (0.00180), nearest other ('QB0p', 0.12) 0.00911 
+   QB0     test x 2   0.120 ( 84 rows): own 0.00957 (0.00447), nearest other ('QB0p', 0.12) 0.00996 
+   QB0p    test x 1   0.120 (128 rows): own 0.00335 (0.00174), nearest other ('QB0', 0.12) 0.01108 
+   QB0p    test x 2   0.120 (108 rows): own 0.01000 (0.00381), nearest other ('QB0', 0.12) 0.01712 
+   QB150   less x 0.5 0.400 (128 rows): own 0.00063 (0.00062), nearest other ('QB150p', 0.4) 0.00104 
+   QB150   test x 1   0.400 (128 rows): own 0.00157 (0.00123), nearest other ('QB150p', 0.4) 0.00156 <-- NOT ITS OWN
+   QB150   test x 2   0.400 (127 rows): own 0.00368 (0.00246), nearest other ('QB150p', 0.4) 0.00338 <-- NOT ITS OWN
+   QB150   tune x 1   0.400 ( 16 rows): own 0.00352 (0.00352), nearest other ('QB150p', 0.4) 0.00355 
+   QB150p  less x 0.5 0.400 (128 rows): own 0.00067 (0.00062), nearest other ('QB150', 0.4) 0.00122 
+   QB150p  test x 1   0.400 (128 rows): own 0.00138 (0.00124), nearest other ('QB150', 0.4) 0.00169 
+   QB150p  test x 2   0.400 (128 rows): own 0.00312 (0.00248), nearest other ('QB150', 0.4) 0.00357 
+   QB150p  tune x 1   0.400 ( 16 rows): own 0.00388 (0.00346), nearest other ('QB150', 0.4) 0.00402 
+   QV150   less x 0.5 0.400 (128 rows): own 0.00069 (0.00062), nearest other ('QV150p', 0.4) 0.00101 
+   QV150   test x 1   0.400 (128 rows): own 0.00145 (0.00124), nearest other ('QV150p', 0.4) 0.00154 
+   QV150   test x 2   0.400 (126 rows): own 0.00410 (0.00250), nearest other ('QV150p', 0.4) 0.00391 <-- NOT ITS OWN
+   QV150   tune x 1   0.400 ( 16 rows): own 0.00361 (0.00353), nearest other ('QV150p', 0.4) 0.00363 
+   QV150p  less x 0.5 0.400 (128 rows): own 0.00059 (0.00062), nearest other ('QV150', 0.4) 0.00104 
+   QV150p  test x 1   0.400 (128 rows): own 0.00146 (0.00124), nearest other ('QV150', 0.4) 0.00179 
+   QV150p  test x 2   0.400 (128 rows): own 0.00337 (0.00246), nearest other ('QV150', 0.4) 0.00371 
+   QV150p  tune x 1   0.400 ( 16 rows): own 0.00364 (0.00351), nearest other ('QV150', 0.4) 0.00374 
+FAILED  mean wave of the batches belongs to the set's own noise-free pair: 21 batches with at least 100 rows without failure: own pair the nearest in 18; own distance 0.00059 to 0.01000
+5 tests, 4 failed

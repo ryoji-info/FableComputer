@@ -1,0 +1,39 @@
+tables: 10 arms; largest difference of P0, P1, axis, M, u, lambda from the frozen files: 2.2e-16
+cases: largest difference of theta, G, v_unit, g, v0, T, thresholds from c2_cases.json: 5.6e-17
+Q2, Q3, Q3G, Q3S: 70 cases, 4788 arm rows, 36860 counted reads; 4532 noise seeds, 4532 different; largest difference of a level lambda from Lambda_i(g_i s_i x_i): 2.2e-16; slots in which an arm keeps its level: 0 of 76608
+Q1 0.85 ps scale 0: 128 reads, width 0.00093, shift -0.00019
+Q1 0.85 ps scale 1: 2048 reads, width 0.02070, shift -0.00153
+Q1 0.85 ps scale 2: 1024 reads, width 0.04246, shift -0.00693
+Q1 0.40 ps scale 0: 128 reads, width 0.00129, shift +0.00007
+Q1 0.40 ps scale 1: 2048 reads, width 0.03001, shift -0.00212
+Q1 0.40 ps scale 2: 1024 reads, width 0.05776, shift -0.00521
+ACC-85 hold scale 1 s_stage 0: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.934
+ACC-85 hold scale 1 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.866
+ACC-85 hold scale 2 s_stage 0: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.818
+ACC-85 hold scale 2 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.775
+ACC-85 hold_96 scale 1 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.895
+ACC-85 hold_96 scale 2 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.822
+ACC-85 toggle scale 1 s_stage 0: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.892
+ACC-85 toggle scale 1 s_stage 1: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.876
+ACC-85 toggle scale 2 s_stage 0: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.820
+ACC-85 toggle scale 2 s_stage 1: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.745
+ACC-40 hold scale 1 s_stage 0: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.873
+ACC-40 hold scale 1 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.778
+ACC-40 hold scale 2 s_stage 0: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.809
+ACC-40 hold scale 2 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.724
+ACC-40 hold_96 scale 1 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.795
+ACC-40 hold_96 scale 2 s_stage 1: wrong levels 0, wrong updates 0 of 384 (slot 0: 0), wrong reads 0 of 384, lowest right 0.771
+ACC-40 toggle scale 1 s_stage 0: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.873
+ACC-40 toggle scale 1 s_stage 1: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.797
+ACC-40 toggle scale 2 s_stage 0: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.760
+ACC-40 toggle scale 2 s_stage 1: wrong levels 0, wrong updates 0 of 768 (slot 0: 0), wrong reads 0 of 768, lowest right 0.679
+SER-85 words scale 1 s_stage 0: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.875
+SER-85 words scale 1 s_stage 1: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.829
+SER-85 words scale 2 s_stage 0: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.771
+SER-85 words scale 2 s_stage 1: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.762
+SER-40 words scale 1 s_stage 0: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.828
+SER-40 words scale 1 s_stage 1: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.780
+SER-40 words scale 2 s_stage 0: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.726
+SER-40 words scale 2 s_stage 1: wrong levels 0, wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128, lowest right 0.663
+stage: 19856 decisions made again; largest difference of the stage's random number from its seed: 4.2e-17, of v: 1.6e-12
+0 differences; 4 s; 2026-12-24 19:40:33

@@ -1,0 +1,19 @@
+﻿[10:31:58] tuning: 6 rows in 1 batches
+gpu_go: first_tune_0 started after 0 s
+done 164.7 s, B 6 umax max 0.15289869137225032 dead 0
+with_gpu: first_tune_0 held the graphics processor for 168 s, exit code 0
+[10:34:46] tune_0: 6 rows in 165 s (27.44 s per row), with the wait 168 s
+
+first code, design N, contact 57.2 ohm um, noise rule B (thermal = 0.00380): tuning rows, 32 slots per clock
+| clock | read end | sizes bit 0, bit 1 | angle | wave for unequal bits | margins SUM / CARRY / OR | F SUM / CARRY / OR | wrong | lowest right | fluid speed, thermal (noise-free) | slowest wave | admissible |
+| 0.140 * | 42.864 | 0.2577, 0.2317 | 6.4 | 0.0377 | 0.0189 / 0.0189 / 0.0189 | 4.16 / 4.19 / 4.19 | 0/0/0 | 0.34/0.59/0.56 | 0.1529 (0.1455) | 0.582 | yes |
+chosen: 0.140
+[10:34:46] test: 4 rows in 1 batches
+gpu_go: first_test_0 started after 0 s
+done 167.7 s, B 4 umax max 0.15478671693657206 dead 0
+with_gpu: first_test_0 held the graphics processor for 171 s, exit code 0
+[10:37:38] test_0: 4 rows in 168 s (41.92 s per row), with the wait 172 s
+
+test rows, axes, thresholds and read end frozen from the tuning rows
+| design | contact | clock | noise | slots | wrong SUM / CARRY / OR | lowest right | F | largest fluid speed | rows that failed |
+| N | 57.2 | 0.140 | 1 x | 32 | 0 / 0 / 0 | 0.645 / 0.539 / 0.446 | 4.83 / 4.30 / 4.30 | 0.1548 | 0 |

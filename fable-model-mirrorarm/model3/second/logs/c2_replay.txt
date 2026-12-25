@@ -1,0 +1,10 @@
+[19:39:17] replay, 32 rows of 25 slots: 274 s gone, about 40 s
+[19:39:50]    stored c2_replay_ACC-85_01.json, 16 rows, SHA-256 9d4a884289c176af2997186e112d36c3be35e8b79ca08cb3048164803c9d9d54
+[19:39:50]    stored c2_replay_ACC-40_01.json, 16 rows, SHA-256 508e2f7c3cb57672152a565fbe48564b3e57bde524e53662b1b1cf722ae3e0c4
+[19:39:50] REPLAY: 32 loop rows with noise run again as plain rows with the levels that the stage wrote: largest difference 0.0e+00: PASSED (limit 1e-9)
+[19:39:50] replay, 32 rows of 25 slots done in 33 s
+[19:39:50] replay, 30 rows of 17 slots: 308 s gone, about 30 s
+[19:40:13]    stored c2_replay_SER-85_01.json, 15 rows, SHA-256 8cf146c5c588999589359c9fd475acb91a32a6102f20d09a650d0aa599a45f49
+[19:40:13]    stored c2_replay_SER-40_01.json, 15 rows, SHA-256 b32cba809456714daef0d1cd18ab57ddd5e4b019b302d5746668201b11aa023f
+[19:40:13] REPLAY: 62 loop rows with noise run again as plain rows with the levels that the stage wrote: largest difference 0.0e+00: PASSED (limit 1e-9)
+[19:40:13] replay, 30 rows of 17 slots done in 22 s

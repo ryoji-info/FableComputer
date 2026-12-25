@@ -1,0 +1,25 @@
+﻿QB0     n 1    driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+QB0     n 2    driver   13 (list complete: True), mine    0, in both    0, only driver   13 (all in slots that I count as without a read), only mine 0  ok
+QB150   n 1    driver   73 (list complete: True), mine   73, in both   73, only driver    0, only mine 0  ok
+QB150   n 2    driver  490 (list complete: True), mine  490, in both  490, only driver    0, only mine 0  ok
+QB150   n 0.5  driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+QV150   n 1    driver  492 (list complete: True), mine  492, in both  492, only driver    0, only mine 0  ok
+QV150   n 2    driver  971 (list complete: True), mine  971, in both  971, only driver    0, only mine 0  ok
+QV150   n 0.5  driver   56 (list complete: True), mine   56, in both   56, only driver    0, only mine 0  ok
+M50     n 1    driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+M50     n 2    driver   35 (list complete: True), mine   31, in both   31, only driver    4 (all in slots that I count as without a read), only mine 0  ok
+M220    n 1    driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+M220    n 2    driver   42 (list complete: True), mine    4, in both    4, only driver   38 (all in slots that I count as without a read), only mine 0  ok
+MC1     n 1    driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+MC1     n 2    driver 1496 (list complete: True), mine    0, in both    0, only driver 1496 (all in slots that I count as without a read), only mine 0  ok
+MC2     n 1    driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+MC2     n 2    driver   36 (list complete: True), mine    0, in both    0, only driver   36 (all in slots that I count as without a read), only mine 0  ok
+QB0p    n 1    driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+QB0p    n 2    driver   16 (list complete: True), mine    0, in both    0, only driver   16 (all in slots that I count as without a read), only mine 0  ok
+QB150p  n 1    driver   64 (list complete: True), mine   64, in both   64, only driver    0, only mine 0  ok
+QB150p  n 2    driver  505 (list complete: True), mine  505, in both  505, only driver    0, only mine 0  ok
+QB150p  n 0.5  driver    0 (list complete: True), mine    0, in both    0, only driver    0, only mine 0  ok
+QV150p  n 1    driver  476 (list complete: True), mine  476, in both  476, only driver    0, only mine 0  ok
+QV150p  n 2    driver  949 (list complete: True), mine  949, in both  949, only driver    0, only mine 0  ok
+QV150p  n 0.5  driver   62 (list complete: True), mine   62, in both   62, only driver    0, only mine 0  ok
+wrong outputs in both lists 4173; only in the driver's 1603, all in slots of failed rows without a valid read; result: the same slots

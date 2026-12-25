@@ -1,0 +1,10 @@
+﻿with_gpu: second_noise240 leaves the graphics processor to other waiting jobs for up to 30 s (a job of its group has just had it)
+[18:17:16]     49 %, 60 s
+[18:18:16]     99 %, 120 s
+[18:18:21] t5q_density: 672 rows on 240 cells, 508320 steps of 1.154e-03, 122 s, finite True, largest speed 0.1777, 40-fs average 0.0685, smallest density 0.738
+[18:19:21]     41 %, 60 s
+[18:20:21]     82 %, 120 s
+[18:20:51] t5q_pressure: 672 rows on 240 cells, 508320 steps of 1.154e-03, 147 s, finite True, largest speed 0.1753, 40-fs average 0.0618, smallest density 0.745
+[18:21:51]     50 %, 60 s
+[18:22:53] t5m: 576 rows on 480 cells, 508320 steps of 1.154e-03, 120 s, finite True, largest speed 0.1911, 40-fs average 0.0625, smallest density 0.544
+with_gpu: second_noise240 held the graphics processor for 401 s, exit code 0

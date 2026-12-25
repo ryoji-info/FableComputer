@@ -1,0 +1,105 @@
+ok   Q2-40   w 0.7 +1 corrected   scale 0: wrong signs 0 of 120; |y| < 0.02: 0 of 2; others: 0 of 118; largest |y| 
+ok   Q2-40   w 0.7 +1 corrected   scale 1: wrong signs 14 of 960; |y| < 0.02: 9 of 16; others: 5 of 944; largest |y
+ok   Q2-40   w 0.7 +1 corrected   scale 2: wrong signs 24 of 960; |y| < 0.02: 7 of 16; others: 17 of 944; largest |
+ok   Q2-40   w 0.7 +1 uncorrected scale 0: wrong signs 1 of 120; |y| < 0.02: 0 of 2; others: 1 of 118; largest |y| 
+ok   Q2-40   w 0.7 +1 uncorrected scale 1: wrong signs 17 of 960; |y| < 0.02: 3 of 16; others: 14 of 944; largest |
+ok   Q2-40   w 0.7 +1 uncorrected scale 2: wrong signs 28 of 960; |y| < 0.02: 4 of 16; others: 24 of 944; largest |
+ok   Q2-40   w 0.7 -1 corrected   scale 0: wrong signs 0 of 120; |y| < 0.02: 0 of 2; others: 0 of 118; largest |y| 
+ok   Q2-40   w 0.7 -1 corrected   scale 1: wrong signs 5 of 960; |y| < 0.02: 5 of 16; others: 0 of 944; largest |y|
+ok   Q2-40   w 0.7 -1 corrected   scale 2: wrong signs 18 of 960; |y| < 0.02: 7 of 16; others: 11 of 944; largest |
+ok   Q2-40   w 0.7 -1 uncorrected scale 0: wrong signs 1 of 120; |y| < 0.02: 0 of 2; others: 1 of 118; largest |y| 
+ok   Q2-40   w 0.7 -1 uncorrected scale 1: wrong signs 14 of 960; |y| < 0.02: 3 of 16; others: 11 of 944; largest |
+ok   Q2-40   w 0.7 -1 uncorrected scale 2: wrong signs 18 of 960; |y| < 0.02: 3 of 16; others: 15 of 944; largest |
+ok   Q2-40   w 0.5 +1 corrected   scale 0: wrong signs 0 of 110; |y| < 0.02: 0 of 0; others: 0 of 110; largest |y| 
+ok   Q2-40   w 0.5 +1 corrected   scale 1: wrong signs 0 of 880; |y| < 0.02: 0 of 0; others: 0 of 880; largest |y| 
+ok   Q2-40   w 0.5 +1 corrected   scale 2: wrong signs 1 of 880; |y| < 0.02: 0 of 0; others: 1 of 880; largest |y| 
+ok   Q2-40   w 0.5 +1 uncorrected scale 0: wrong signs 0 of 110; |y| < 0.02: 0 of 0; others: 0 of 110; largest |y| 
+ok   Q2-40   w 0.5 +1 uncorrected scale 1: wrong signs 0 of 880; |y| < 0.02: 0 of 0; others: 0 of 880; largest |y| 
+ok   Q2-40   w 0.5 +1 uncorrected scale 2: wrong signs 7 of 880; |y| < 0.02: 0 of 0; others: 7 of 880; largest |y| 
+ok   Q2-85   w 0.7 +1 corrected   scale 0: wrong signs 0 of 120; |y| < 0.02: 0 of 2; others: 0 of 118; largest |y| 
+ok   Q2-85   w 0.7 +1 corrected   scale 1: wrong signs 6 of 960; |y| < 0.02: 4 of 16; others: 2 of 944; largest |y|
+ok   Q2-85   w 0.7 +1 corrected   scale 2: wrong signs 14 of 960; |y| < 0.02: 8 of 16; others: 6 of 944; largest |y
+ok   Q2-85   w 0.7 +1 uncorrected scale 0: wrong signs 3 of 120; |y| < 0.02: 1 of 2; others: 2 of 118; largest |y| 
+ok   Q2-85   w 0.7 +1 uncorrected scale 1: wrong signs 23 of 960; |y| < 0.02: 6 of 16; others: 17 of 944; largest |
+ok   Q2-85   w 0.7 +1 uncorrected scale 2: wrong signs 28 of 960; |y| < 0.02: 7 of 16; others: 21 of 944; largest |
+ok   Q2-85   w 0.7 -1 corrected   scale 0: wrong signs 0 of 120; |y| < 0.02: 0 of 2; others: 0 of 118; largest |y| 
+ok   Q2-85   w 0.7 -1 corrected   scale 1: wrong signs 7 of 960; |y| < 0.02: 7 of 16; others: 0 of 944; largest |y|
+ok   Q2-85   w 0.7 -1 corrected   scale 2: wrong signs 13 of 960; |y| < 0.02: 8 of 16; others: 5 of 944; largest |y
+ok   Q2-85   w 0.7 -1 uncorrected scale 0: wrong signs 3 of 120; |y| < 0.02: 1 of 2; others: 2 of 118; largest |y| 
+ok   Q2-85   w 0.7 -1 uncorrected scale 1: wrong signs 26 of 960; |y| < 0.02: 7 of 16; others: 19 of 944; largest |
+ok   Q2-85   w 0.7 -1 uncorrected scale 2: wrong signs 25 of 960; |y| < 0.02: 3 of 16; others: 22 of 944; largest |
+ok   Q2-85   w 0.5 +1 corrected   scale 0: wrong signs 0 of 110; |y| < 0.02: 0 of 0; others: 0 of 110; largest |y| 
+ok   Q2-85   w 0.5 +1 corrected   scale 1: wrong signs 0 of 880; |y| < 0.02: 0 of 0; others: 0 of 880; largest |y| 
+ok   Q2-85   w 0.5 +1 corrected   scale 2: wrong signs 0 of 880; |y| < 0.02: 0 of 0; others: 0 of 880; largest |y| 
+ok   Q2-85   w 0.5 +1 uncorrected scale 0: wrong signs 2 of 110; |y| < 0.02: 0 of 0; others: 2 of 110; largest |y| 
+ok   Q2-85   w 0.5 +1 uncorrected scale 1: wrong signs 18 of 880; |y| < 0.02: 0 of 0; others: 18 of 880; largest |y
+ok   Q2-85   w 0.5 +1 uncorrected scale 2: wrong signs 19 of 880; |y| < 0.02: 0 of 0; others: 19 of 880; largest |y
+ok   Q3-40   w 0.7 +1 corrected   scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3-40   w 0.7 +1 corrected   scale 1: wrong symbols 4 of 1000 (first 8 per point: 3 of 200); reads per point 4
+ok   Q3-40   w 0.7 +1 corrected   scale 2: wrong symbols 5 of 200 (first 8 per point: 5 of 200); reads per point 8 
+ok   Q3-40   w 0.7 +1 uncorrected scale 0: wrong symbols 2 of 25 (first 8 per point: 2 of 25); reads per point 1 to
+ok   Q3-40   w 0.7 +1 uncorrected scale 1: wrong symbols 64 of 1000 (first 8 per point: 13 of 200); reads per point
+ok   Q3-40   w 0.7 +1 uncorrected scale 2: wrong symbols 16 of 200 (first 8 per point: 16 of 200); reads per point 
+ok   Q3-40   w 0.5 +1 corrected   scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3-40   w 0.5 +1 corrected   scale 1: wrong symbols 0 of 1000 (first 8 per point: 0 of 200); reads per point 4
+ok   Q3-40   w 0.5 +1 corrected   scale 2: wrong symbols 5 of 200 (first 8 per point: 5 of 200); reads per point 8 
+ok   Q3-40   w 0.5 +1 uncorrected scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3-40   w 0.5 +1 uncorrected scale 1: wrong symbols 3 of 1000 (first 8 per point: 0 of 200); reads per point 4
+ok   Q3-40   w 0.5 +1 uncorrected scale 2: wrong symbols 5 of 200 (first 8 per point: 5 of 200); reads per point 8 
+ok   Q3-85   w 0.7 +1 corrected   scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3-85   w 0.7 +1 corrected   scale 1: wrong symbols 3 of 1000 (first 8 per point: 2 of 200); reads per point 4
+ok   Q3-85   w 0.7 +1 corrected   scale 2: wrong symbols 3 of 200 (first 8 per point: 3 of 200); reads per point 8 
+ok   Q3-85   w 0.7 +1 uncorrected scale 0: wrong symbols 4 of 25 (first 8 per point: 4 of 25); reads per point 1 to
+ok   Q3-85   w 0.7 +1 uncorrected scale 1: wrong symbols 153 of 1000 (first 8 per point: 31 of 200); reads per poin
+ok   Q3-85   w 0.7 +1 uncorrected scale 2: wrong symbols 33 of 200 (first 8 per point: 33 of 200); reads per point 
+ok   Q3-85   w 0.5 +1 corrected   scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3-85   w 0.5 +1 corrected   scale 1: wrong symbols 0 of 1000 (first 8 per point: 0 of 200); reads per point 4
+ok   Q3-85   w 0.5 +1 corrected   scale 2: wrong symbols 1 of 200 (first 8 per point: 1 of 200); reads per point 8 
+ok   Q3-85   w 0.5 +1 uncorrected scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3-85   w 0.5 +1 uncorrected scale 1: wrong symbols 20 of 1000 (first 8 per point: 3 of 200); reads per point 
+ok   Q3-85   w 0.5 +1 uncorrected scale 2: wrong symbols 5 of 200 (first 8 per point: 5 of 200); reads per point 8 
+ok   Q3G-40  w 0.7 +1 corrected   scale 0: wrong symbols 0 of 81 (first 8 per point: 0 of 81); reads per point 1 to
+ok   Q3G-40  w 0.7 +1 corrected   scale 1: wrong symbols 6 of 324 (first 8 per point: 6 of 324); reads per point 4 
+ok   Q3G-85  w 0.7 +1 corrected   scale 0: wrong symbols 0 of 81 (first 8 per point: 0 of 81); reads per point 1 to
+ok   Q3G-85  w 0.7 +1 corrected   scale 1: wrong symbols 3 of 324 (first 8 per point: 3 of 324); reads per point 4 
+ok   Q3S-40  w 0.7 +1 corrected   scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3S-40  w 0.7 +1 corrected   scale 1: wrong symbols 8 of 1000 (first 8 per point: 1 of 200); reads per point 4
+ok   Q3S-40  w 0.7 +1 corrected   scale 2: wrong symbols 7 of 200 (first 8 per point: 7 of 200); reads per point 8 
+ok   Q3S-85  w 0.7 +1 corrected   scale 0: wrong symbols 0 of 25 (first 8 per point: 0 of 25); reads per point 1 to
+ok   Q3S-85  w 0.7 +1 corrected   scale 1: wrong symbols 3 of 1000 (first 8 per point: 0 of 200); reads per point 4
+ok   Q3S-85  w 0.7 +1 corrected   scale 2: wrong symbols 1 of 200 (first 8 per point: 1 of 200); reads per point 8 
+ok   ACC-85: axis 326.0, thresholds [-0.1771  0.4354], margins [0.3055 0.3048], spread 0.00875, smallest F 34.82
+ok   ACC-85 hold     scale 1 s_stage 0: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 hold     scale 1 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 hold     scale 2 s_stage 0: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 hold     scale 2 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 hold_96  scale 0 s_stage 0: wrong updates 0 of 192; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 hold_96  scale 1 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 hold_96  scale 2 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 toggle   scale 1 s_stage 0: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 toggle   scale 1 s_stage 1: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 toggle   scale 2 s_stage 0: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-85 toggle   scale 2 s_stage 1: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40: axis 318.5, thresholds [-0.1215  0.2973], margins [0.2088 0.2084], spread 0.00897, smallest F 23.23
+ok   ACC-40 hold     scale 1 s_stage 0: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 hold     scale 1 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 hold     scale 2 s_stage 0: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 hold     scale 2 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 hold_96  scale 0 s_stage 0: wrong updates 0 of 192; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 hold_96  scale 1 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 hold_96  scale 2 s_stage 1: wrong updates 0 of 384; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 toggle   scale 1 s_stage 0: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 toggle   scale 1 s_stage 1: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 toggle   scale 2 s_stage 0: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   ACC-40 toggle   scale 2 s_stage 1: wrong updates 0 of 768; wrong reads against the ideal sequence 0; levels written =
+ok   SER-85: axis 326.0, thresholds [-0.4185  0.1939  0.8063], margins [0.3053 0.3046 0.304 ], spread 0.00945, smal
+ok   SER-85 words    scale 1 s_stage 0: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-85 words    scale 1 s_stage 1: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-85 words    scale 2 s_stage 0: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-85 words    scale 2 s_stage 1: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-40: axis 318.5, thresholds [-0.2868  0.132   0.5508], margins [0.2087 0.2083 0.2078], spread 0.00984, smal
+ok   SER-40 words    scale 1 s_stage 0: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-40 words    scale 1 s_stage 1: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-40 words    scale 2 s_stage 0: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+ok   SER-40 words    scale 2 s_stage 1: wrong sum bits 0 of 1024, wrong carries 0 of 1024, wrong words 0 of 128; levels wr
+104 lines, 0 do not agree; entries of the result file with rows (Q2, Q3, tests of ACC and SER): 98, compared: 98

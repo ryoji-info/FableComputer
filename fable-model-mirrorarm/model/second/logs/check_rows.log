@@ -1,0 +1,14 @@
+﻿rows 3540, keys 3540, doubles 0
+seeds that do not follow the formula 0; seeds 3488, different 3488; noise-free rows 52
+Z against (right - left)/2 of the mirrored arms: largest difference 5.0e-13
+QB0     test x1: 128, test x2: 128, tune x0: 2, tune x1: 16; failed rows 44
+QB150   less x0.5: 128, test x1: 128, test x2: 128, tune x0: 2, tune x1: 16; failed rows 1
+QV150   less x0.5: 128, test x1: 128, test x2: 128, tune x0: 2, tune x1: 16; failed rows 2
+M50     test x1: 128, test x2: 128, tune x0: 10, tune x1: 80; failed rows 11
+M220    test x1: 128, test x2: 128, tune x0: 10, tune x1: 80; failed rows 93
+MC2     test x1: 128, test x2: 128, tune x0: 10, tune x1: 80; failed rows 22
+QB0p    test x1: 128, test x2: 128, tune x0: 2, tune x1: 16; failed rows 20
+QB150p  less x0.5: 128, test x1: 128, test x2: 128, tune x0: 2, tune x1: 16; failed rows 0
+QV150p  less x0.5: 128, test x1: 128, test x2: 128, tune x0: 2, tune x1: 16; failed rows 0
+MC1     test x1: 128, test x2: 128, tune x0: 10, tune x1: 80; failed rows 128
+result_second.json is the same as before the wrong rows were moved: True

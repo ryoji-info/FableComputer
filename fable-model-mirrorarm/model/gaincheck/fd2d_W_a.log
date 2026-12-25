@@ -1,0 +1,9 @@
+﻿search_c2_W.json N 80 filter 0.002, 912 steps per period, 33 s
+   local 10 nm, length x 1, voltage x 0.90        rate -0.0063 (spread 0.0000) speed 0.333 lowest density 0.80
+   local 10 nm, length x 1, voltage x 1.00        rate +0.0615 (spread 0.0000) speed 0.372 lowest density 0.73
+   nonlocal, length x 0.920, voltage x 0.90       rate -0.0141 (spread 0.0000) speed 0.437 lowest density 0.70
+   nonlocal, length x 0.920, voltage x 1.00       rate +0.0280 (spread 0.0000) speed 0.461 lowest density 0.61
+   nonlocal, length x 0.950, voltage x 0.90       rate +0.0071 (spread 0.0000) speed 0.368 lowest density 0.82
+   nonlocal, length x 0.950, voltage x 1.00       rate -0.0175 (spread 0.0000) speed 0.434 lowest density 0.71
+   nonlocal, length x 0.980, voltage x 0.90       rate -0.0741 (spread 0.0000) speed 0.307 lowest density 0.85
+   nonlocal, length x 0.980, voltage x 1.00       rate -0.1519 (spread 0.0000) speed 0.349 lowest density 0.80

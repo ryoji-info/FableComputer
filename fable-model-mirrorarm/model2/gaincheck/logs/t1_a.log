@@ -1,0 +1,9 @@
+﻿elements per half (7, 6, 3), degree 5; 2026-12-24 12:27:31
+a  law M run B x 0.0: rate -0.6684 per ps, turn 12.1, speed 0.0000, density 1.224, drift 5e-01
+a  law M run B x 0.9: rate -0.1125 per ps, turn 0.0, speed 0.3099, density 0.860, drift 6e-09
+a  law M run B x 1.0: rate -0.0725 per ps, turn 0.0, speed 0.3614, density 0.814, drift 2e-09
+   a  law M run B x 0.0                           gain 1.371 / 1.371   largest speed 0.0074 at 0 nm, t 37.6, lowest density 1.211 
+   a  law M run B x 0.9                           gain 4.680 / 0.637   largest speed 0.3417 at -319 nm, t 10.7, lowest density 0.816 
+   a  law M run B x 1.0                           gain 5.293 / 0.582   largest speed 0.3891 at -319 nm, t 10.6, lowest density 0.770 
+   steps per period 3344, 86 s
+86 s

@@ -1,0 +1,28 @@
+[19:34:45] Q3G-40 part 1, 54 rows: 2 s gone, about 51 s
+[19:35:32]    A85: 54 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 43 s, 0 rows lost; largest speed 0.3994, lowest density 0.4263
+[19:35:32]    stored c2_Q3G-40_01.json, 54 rows, SHA-256 7d20382f6088388cc5de6f5a4619a6ffb1110bfd2188576891551e4487fc8bf4
+[19:35:32] Q3G-40 part 1, 54 rows done in 47 s
+[19:35:32] Q3S-85 part 1, 156 rows: 49 s gone, about 116 s
+[19:36:33]     55 %, 60 s
+[19:37:24]    A85S: 156 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 110 s, 0 rows lost; largest speed 0.4162, lowest density 0.3004
+[19:37:24]    stored c2_Q3S-85_01.json, 156 rows, SHA-256 e5b1ce2971e5ffc4f5bff8547dcdc1cbdc6afeaac114de8f5f9fca160016446b
+[19:37:24] Q3S-85 part 1, 156 rows done in 112 s
+[19:37:24] Q3S-40 part 1, 156 rows: 161 s gone, about 116 s
+[19:38:25]     54 %, 60 s
+[19:39:16]    A85S: 156 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 110 s, 0 rows lost; largest speed 0.4226, lowest density 0.2883
+[19:39:16]    stored c2_Q3S-40_01.json, 156 rows, SHA-256 ad5452bafa3b950dc5b54b1b4268af90ad47c0e19ddedd9c9156910e9d95f7fa
+[19:39:16] Q3S-40 part 1, 156 rows done in 112 s
+[19:39:17] replay, 32 rows of 25 slots: 274 s gone, about 40 s
+[19:39:50]    A85: 32 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 1269472 steps, 32 s, 0 rows lost; largest speed 0.4030, lowest density 0.4119
+[19:39:50]    stored c2_replay_ACC-85_01.json, 16 rows, SHA-256 9d4a884289c176af2997186e112d36c3be35e8b79ca08cb3048164803c9d9d54
+[19:39:50]    stored c2_replay_ACC-40_01.json, 16 rows, SHA-256 508e2f7c3cb57672152a565fbe48564b3e57bde524e53662b1b1cf722ae3e0c4
+[19:39:50] REPLAY: 32 loop rows with noise run again as plain rows with the levels that the stage wrote: largest difference 0.0e+00: PASSED (limit 1e-9)
+[19:39:50] replay, 32 rows of 25 slots done in 33 s
+[19:39:50] replay, 30 rows of 17 slots: 308 s gone, about 30 s
+[19:40:13]    A85: 30 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 863520 steps, 22 s, 0 rows lost; largest speed 0.3940, lowest density 0.4159
+[19:40:13]    stored c2_replay_SER-85_01.json, 15 rows, SHA-256 8cf146c5c588999589359c9fd475acb91a32a6102f20d09a650d0aa599a45f49
+[19:40:13]    stored c2_replay_SER-40_01.json, 15 rows, SHA-256 b32cba809456714daef0d1cd18ab57ddd5e4b019b302d5746668201b11aa023f
+[19:40:13] REPLAY: 62 loop rows with noise run again as plain rows with the levels that the stage wrote: largest difference 0.0e+00: PASSED (limit 1e-9)
+[19:40:13] replay, 30 rows of 17 slots done in 22 s
+[19:40:13] all steps done, 330 s
+with_gpu: second_c2_9 held the graphics processor for 331 s, exit code 0

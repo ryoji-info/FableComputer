@@ -1,0 +1,16 @@
+﻿trial row N_R57.2_B_c0.140_A_nf against mine: largest difference of a phasor 0.0e+00, of the largest speed 0.0e+00
+trial row N_R57.2_B_c0.140_B_nf against mine: largest difference of a phasor 0.0e+00, of the largest speed 0.0e+00
+noise-free pair of this morning's trial comes out again: True
+largest relative difference between a slot of the noise-free rows and the held state of the same bit (read ends 38.864, 42.864):
+  design D, contact 0, law 0: 1.1e-03
+  design D, contact 57.2, law 0: 1.6e-10
+  design D, contact 65, law 0.5: 2.9e-13
+  design D, contact 150, law 0: 3.1e-12
+  design N, contact 0, law 0: 4.6e-05
+  design N, contact 20, law 0: 2.5e-07
+  design N, contact 57.2, law 0: 1.1e-12
+  design N, contact 65, law 0.5: 6.2e-13
+  design N, contact 100, law 0: 1.5e-14
+  design N, contact 150, law 0: 3.7e-12
+  design N, contact 150, law 0.26: 3.0e-12
+  design N, contact 200, law 0: 2.4e-09

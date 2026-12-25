@@ -1,0 +1,20 @@
+﻿E_F over (e n v_F): 72.8 ohm um; perfect contact by arithmetic 0.785 of it = 57.2
+ideal end, friction 0.85 ps, collisions 0.0830 ps, grid 2.5 nm x 48, drift 0.00: 1.033 THz, rate -0.795 per ps ; density 1.000 to 1.000
+ideal end, friction 0.85 ps, collisions 0.0830 ps, grid 2.5 nm x 48, drift 0.30: 0.995 THz, rate -0.448 per ps ; density 0.933 to 1.000
+ideal end, friction 0.85 ps, collisions 0.0083 ps, grid 4.0 nm x 24, drift 0.00: 1.020 THz, rate -0.614 per ps ; density 1.000 to 1.000
+ideal end, friction 0.85 ps, collisions 0.0083 ps, grid 4.0 nm x 24, drift 0.10: 1.014 THz, rate -0.460 per ps ; density 0.979 to 1.000
+ideal end, friction 0.85 ps, collisions 0.0083 ps, grid 4.0 nm x 24, drift 0.20: 0.995 THz, rate -0.312 per ps ; density 0.960 to 1.000
+ideal end, friction 0.85 ps, collisions 0.0083 ps, grid 4.0 nm x 24, drift 0.30: 0.959 THz, rate -0.173 per ps ; density 0.930 to 1.000
+ideal end, friction 0.85 ps, collisions 0.8300 ps, grid 4.0 nm x 24, drift 0.00: 1.096 THz, rate -0.793 per ps ; density 1.000 to 1.000
+ideal end, friction 0.85 ps, collisions 0.8300 ps, grid 4.0 nm x 24, drift 0.10: 1.102 THz, rate -0.574 per ps ; density 0.977 to 1.000
+ideal end, friction 0.85 ps, collisions 0.8300 ps, grid 4.0 nm x 24, drift 0.20: 1.100 THz, rate -0.384 per ps ; density 0.952 to 1.000
+ideal end, friction 0.85 ps, collisions 0.8300 ps, grid 4.0 nm x 24, drift 0.30: 1.095 THz, rate -0.197 per ps ; density 0.917 to 1.000
+ideal end, friction 1.70 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.00: 1.038 THz, rate -0.500 per ps ; density 1.000 to 1.000
+ideal end, friction 1.70 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.10: 1.036 THz, rate -0.351 per ps ; density 0.989 to 1.000
+ideal end, friction 1.70 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.20: 1.025 THz, rate -0.223 per ps ; density 0.980 to 1.000
+ideal end, friction 1.70 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.30: 1.003 THz, rate -0.115 per ps ; density 0.979 to 1.000
+ideal end, friction 0.40 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.00: 1.013 THz, rate -1.460 per ps ; density 1.000 to 1.000
+ideal end, friction 0.40 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.10: 1.010 THz, rate -1.331 per ps ; density 0.952 to 1.000
+ideal end, friction 0.40 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.20: 0.995 THz, rate -1.241 per ps ; density 0.902 to 0.999
+ideal end, friction 0.40 ps, collisions 0.0830 ps, grid 4.0 nm x 24, drift 0.30: 0.966 THz, rate -1.211 per ps ; density 0.846 to 0.999
+time 219 s

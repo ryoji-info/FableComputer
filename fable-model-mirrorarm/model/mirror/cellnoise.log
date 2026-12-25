@@ -1,0 +1,17 @@
+﻿theta at 0.686 um 1.212934919632304e-05 MK1 0.36103228495632494
+arm 415 nm 50 cells of 8.30 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0445, noise 2: 0.0890
+arm 415 nm 50 cells of 8.30 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.0483, noise 2: 0.0966
+arm 415 nm 100 cells of 4.15 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0630, noise 2: 0.1259
+arm 415 nm 100 cells of 4.15 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.0683, noise 2: 0.1366
+arm 415 nm 200 cells of 2.08 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0890, noise 2: 0.1781
+arm 415 nm 200 cells of 2.08 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.0966, noise 2: 0.1932
+arm 415 nm 240 cells of 1.73 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0975, noise 2: 0.1951
+arm 415 nm 240 cells of 1.73 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.1058, noise 2: 0.2117
+arm 357 nm 50 cells of 7.15 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0480, noise 2: 0.0959
+arm 357 nm 50 cells of 7.15 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.0521, noise 2: 0.1041
+arm 357 nm 100 cells of 3.57 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0678, noise 2: 0.1357
+arm 357 nm 100 cells of 3.57 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.0736, noise 2: 0.1472
+arm 357 nm 200 cells of 1.79 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.0959, noise 2: 0.1919
+arm 357 nm 200 cells of 1.79 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.1041, noise 2: 0.2082
+arm 357 nm 240 cells of 1.49 nm, rest density 0.5: scatter of the density of one cell at noise 1: 0.1051, noise 2: 0.2102
+arm 357 nm 240 cells of 1.49 nm, rest density 1.0: scatter of the density of one cell at noise 1: 0.1141, noise 2: 0.2281

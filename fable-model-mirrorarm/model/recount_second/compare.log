@@ -1,0 +1,82 @@
+﻿driver  05833ab714f6adc05c6fdfc34d9054ae9c78e642b7f0bacc902cb7c1bb34c4f1  2026-12-23 19:51:46
+recount 5bf20d998af89904b50399c6c312e90d05054243d6a1bfb191677e241ee3b3e7  2026-12-23 20:16:13
+sets of the driver: ['QB0', 'QB150', 'QV150', 'M50', 'M220', 'MC1', 'MC2', 'QB0p', 'QB150p', 'QV150p']
+sets of the recount: ['QB0', 'QB150', 'QV150', 'M50', 'M220', 'MC1', 'MC2', 'QB0p', 'QB150p', 'QV150p']
+compared: 349 whole numbers, 63 truth values or null, 1254 other numbers, 55 texts
+largest difference of the numbers taken as equal: {'F': '4.2e-10', 'R_ohm_um': '0.0e+00', 'W_um': '0.0e+00', 'angle_deg': '6.9e-11', 'axis': '1.7e-10', 'chosen_clock': '0.0e+00', 'clock_chosen_with_40fs_speed_at_most_0386': '0.0e+00', 'clock_chosen_with_largest_speed_at_most_0386': '0.0e+00', 'density_min_noise_free': '0.0e+00', 'lowest_right': '4.4e-11', 'margin': '9.7e-13', 'margin in axes': '9.7e-13', 'min_F': '4.2e-10', 'read_end': '0.0e+00', 'size0': '2.4e-13', 'size1': '2.7e-13', 'speed': '0.0e+00', 'speed_40fs': '0.0e+00', 'speed_noise_free': '0.0e+00', 'speed_noise_free_40fs': '0.0e+00', 'speed_thermal': '0.0e+00', 'speed_thermal_40fs': '0.0e+00', 'spread': '1.7e-13', 'threshold': '1.1e-12', 'wave_unequal': '5.6e-13'}
+differences: 75
+  QB0 noise x 2 slots                                                    recount 1024   driver 432
+  QB0 noise x 2 lowest_right CARRY                                       recount 0.4275770915357335   driver 0.4748124381647718
+  QB0 noise x 2 lowest_right OR                                          recount 0.26634374372530073   driver 0.39605871264915776
+  QB0 noise x 2 F SUM                                                    recount 4.633251757953818   driver 4.592337783326235
+  QB0 noise x 2 F CARRY                                                  recount 4.043292439772659   driver 4.069825136233709
+  QB0 noise x 2 F OR                                                     recount 4.047133921652464   driver 4.07369182649856
+  QB0 noise x 2 spread SUM                                               recount 0.029956419121040252   driver 0.030223306320910765
+  QB0 noise x 2 spread CARRY                                             recount 0.034281970962455194   driver 0.03405847410468231
+  QB0 noise x 2 spread OR                                                recount 0.034281970962455194   driver 0.03405847410468231
+  QB150 noise x 2 slots                                                  recount 1024   driver 1008
+  QB150 noise x 2 wrong SUM                                              recount 236   driver 234
+  QB150 noise x 2 wrong OR                                               recount 129   driver 126
+  QB150 noise x 2 F SUM                                                  recount 1.0199761087685792   driver 1.019465545534646
+  QB150 noise x 2 F CARRY                                                recount 1.0345393657619766   driver 1.036375461773974
+  QB150 noise x 2 F OR                                                   recount 1.0336264304094618   driver 1.0354609061477262
+  QB150 noise x 2 spread SUM                                             recount 0.020074873118076247   driver 0.02008492690771618
+  QB150 noise x 2 spread CARRY                                           recount 0.019777349487969505   driver 0.019742310919552822
+  QB150 noise x 2 spread OR                                              recount 0.019777349487969505   driver 0.019742310919552822
+  QV150 noise x 2 slots                                                  recount 1024   driver 992
+  QV150 noise x 2 wrong SUM                                              recount 459   driver 453
+  QV150 noise x 2 wrong CARRY                                            recount 267   driver 266
+  QV150 noise x 2 wrong OR                                               recount 245   driver 241
+  QV150 noise x 2 F SUM                                                  recount 0.4745679118813906   driver 0.4739433143538777
+  QV150 noise x 2 F CARRY                                                recount 0.48708335671019765   driver 0.4860636036546815
+  QV150 noise x 2 F OR                                                   recount 0.48757253443285625   driver 0.4865664009918458
+  QV150 noise x 2 spread SUM                                             recount 0.021261090972606363   driver 0.021289110409639288
+  QV150 noise x 2 spread CARRY                                           recount 0.020579523759792686   driver 0.02062269924562895
+  QV150 noise x 2 spread OR                                              recount 0.020581849151896398   driver 0.020624408783361584
+  M50 clock 0.180 why_not (wording)                                      recount 'fluid speed of the noise-free pair 0.4124 > 0.36'   driver 'fluid speed without noise 0.4124 above 0.360'
+  M50 clock 0.240 why_not (wording)                                      recount 'fluid speed of the noise-free pair 0.5208 > 0.36'   driver 'fluid speed without noise 0.5208 above 0.360'
+  M50 noise x 2 slots                                                    recount 1024   driver 848
+  M50 noise x 2 wrong SUM                                                recount 15   driver 12
+  M50 noise x 2 wrong OR                                                 recount 15   driver 14
+  M50 noise x 2 F SUM                                                    recount 1.8330313232286881   driver 1.8602936056016024
+  M50 noise x 2 F CARRY                                                  recount 1.774742243163186   driver 1.7640633760976885
+  M50 noise x 2 F OR                                                     recount 1.496250327103497   driver 1.4844204217771
+  M50 noise x 2 speed                                                    recount 2.1856221085094845   driver 1.329731312169991
+  M50 noise x 2 spread SUM                                               recount 0.021352125132732942   driver 0.02103921341660475
+  M50 noise x 2 spread CARRY                                             recount 0.021168500650521047   driver 0.02129664548236881
+  M50 noise x 2 spread OR                                                recount 0.021102306162966232   driver 0.02127047838690303
+  M220 clock 0.180 why_not (wording)                                     recount 'fluid speed of the noise-free pair 0.3702 > 0.36'   driver 'fluid speed without noise 0.3702 above 0.360'
+  M220 clock 0.240 why_not (wording)                                     recount 'fluid speed of the noise-free pair 0.4706 > 0.36'   driver 'fluid speed without noise 0.4706 above 0.360'
+  M220 noise x 2 slots                                                   recount 1024   driver 80
+  M220 noise x 2 lowest_right SUM                                        recount 0.10570145788485856   driver 0.23055306319611504
+  M220 noise x 2 lowest_right OR                                         recount 0.08574399345879667   driver 0.35344900149737324
+  M220 noise x 2 F SUM                                                   recount 3.1847166989022466   driver 3.5588330460380444
+  M220 noise x 2 F CARRY                                                 recount 3.1177141548966456   driver 3.260691418581682
+  M220 noise x 2 F OR                                                    recount 3.1138483483957735   driver 3.2713748224172803
+  M220 noise x 2 speed_40fs                                              recount 0.5298715598413212   driver 0.5077430012033558
+  M220 noise x 2 spread SUM                                              recount 0.020496379190075912   driver 0.018341731750040995
+  M220 noise x 2 spread CARRY                                            recount 0.02092635641329378   driver 0.020008761708551585
+  M220 noise x 2 spread OR                                               recount 0.020892314295763444   driver 0.019886286926868783
+  MC1 clock 0.175 why_not (wording)                                      recount 'fluid speed of the noise-free pair 0.3872 > 0.36'   driver 'fluid speed without noise 0.3872 above 0.360'
+  MC1 noise x 2 slots                                                    recount 1024   driver 0
+  MC1 noise x 2 wrong                                                    recount {'SUM': 0, 'CARRY': 0, 'OR': 0}   driver None
+  MC1 noise x 2 lowest_right                                             recount {'SUM': None, 'CARRY': None, 'OR': None}   driver None
+  MC1 noise x 2 F                                                        recount {'SUM': None, 'CARRY': None, 'OR': None}   driver None
+  MC1 noise x 2 spread                                                   recount {'SUM': None, 'CARRY': None, 'OR': None}   driver None
+  MC2 clock 0.165 why_not (wording)                                      recount 'fluid speed of the noise-free pair 0.3710 > 0.36'   driver 'fluid speed without noise 0.3710 above 0.360'
+  MC2 clock 0.185 why_not (wording)                                      recount 'fluid speed of the noise-free pair 0.3989 > 0.36'   driver 'fluid speed without noise 0.3989 above 0.360'
+  MC2 noise x 2 slots                                                    recount 1024   driver 720
+  MC2 noise x 2 lowest_right SUM                                         recount 0.5113104958963104   driver 0.5178244575711793
+  MC2 noise x 2 F SUM                                                    recount 6.3575204851686795   driver 6.526271642206246
+  MC2 noise x 2 F CARRY                                                  recount 6.235827212926741   driver 6.246470179881397
+  MC2 noise x 2 F OR                                                     recount 6.257310499111329   driver 6.267990132584344
+  MC2 noise x 2 spread SUM                                               recount 0.020314287153281225   driver 0.019789016424643598
+  MC2 noise x 2 spread CARRY                                             recount 0.020653765359250956   driver 0.02061857470979402
+  MC2 noise x 2 spread OR                                                recount 0.020653765359250956   driver 0.02061857470979402
+  QB0p noise x 2 slots                                                   recount 1024   driver 720
+  QB0p noise x 2 F SUM                                                   recount 4.447177787179385   driver 4.401442905171401
+  QB0p noise x 2 F CARRY                                                 recount 3.944618470381285   driver 3.9995759301211216
+  QB0p noise x 2 F OR                                                    recount 3.9400233627030645   driver 3.994916802196806
+  QB0p noise x 2 spread SUM                                              recount 0.030547675251062882   driver 0.030865092596539308
+  QB0p noise x 2 spread CARRY                                            recount 0.034431135123219415   driver 0.033958023034490074
+  QB0p noise x 2 spread OR                                               recount 0.034431135123219415   driver 0.033958023034490074

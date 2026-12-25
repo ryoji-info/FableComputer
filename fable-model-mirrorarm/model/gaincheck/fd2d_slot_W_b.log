@@ -1,0 +1,5 @@
+﻿search_c2_W.json N 120 filter 0.001, 1312 steps per period, 26 s
+   nonlocal, length x 0.960, voltage x 0.00       gain 2.368 / 2.367  speed 0.000 lowest density 1.27
+   nonlocal, length x 0.960, voltage x 0.80       gain 9.178 / 1.021  speed 0.335 lowest density 0.84
+   nonlocal, length x 0.960, voltage x 0.90       gain 11.925 / 0.860  speed 0.390 lowest density 0.81
+   nonlocal, length x 0.960, voltage x 0.95       gain 13.308 / 0.780  speed 0.425 lowest density 0.77

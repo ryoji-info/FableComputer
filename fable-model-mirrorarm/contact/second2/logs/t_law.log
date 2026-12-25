@@ -1,0 +1,20 @@
+﻿Ref2: 912 updates of the profile from t = 50.001 to 58.414, one every 8 steps (0.0092 time units)
+yes  rest density at x = 0 against the edge of the brief: 2.2e-16
+yes  Z against R/169.75 times that density to the power -p: 0.0e+00;  m K against sqrt(h_s) K: 1.1e-16
+yes  row 0 (R 57.2, law 0.5): density, K, m K and Z start to move in update 109/109/109/109 and end in update 758/758/758/758; Z 63.9515 -> 48.3428 ohm um
+yes  row 1 (R 150, law 0.26): density, K, m K and Z start to move in update 109/109/109/109 and end in update 758/758/758/758; Z 158.9600 -> 137.4352 ohm um
+yes  row 2 (R 65, law 0.5): density, K, m K and Z start to move in update 109/109/109/109 and end in update 758/758/758/758; Z 72.6722 -> 54.9350 ohm um
+yes  row 3 (law 0): Z stays the same
+yes  drain density with Z put in by hand from the formula of the edge: largest difference per row 0.0e+00 0.0e+00 0.0e+00 0.0e+00 (size 0.08)
+yes  held level, 65 ohm um with the exponent 0.5 against one R of 72.67 (bit 0) and 54.94 (bit 1): 0.0e+00 (size 0.37)
+Fast2: 912 updates of the profile from t = 50.001 to 58.414, one every 8 steps (0.0092 time units)
+yes  rest density at x = 0 against the edge of the brief: 2.2e-16
+yes  Z against R/169.75 times that density to the power -p: 0.0e+00;  m K against sqrt(h_s) K: 5.6e-17
+yes  row 0 (R 57.2, law 0.5): density, K, m K and Z start to move in update 109/109/109/109 and end in update 758/758/758/758; Z 63.9515 -> 48.3428 ohm um
+yes  row 1 (R 150, law 0.26): density, K, m K and Z start to move in update 109/109/109/109 and end in update 758/758/758/758; Z 158.9600 -> 137.4352 ohm um
+yes  row 2 (R 65, law 0.5): density, K, m K and Z start to move in update 109/109/109/109 and end in update 758/758/758/758; Z 72.6722 -> 54.9350 ohm um
+yes  row 3 (law 0): Z stays the same
+yes  drain density with Z put in by hand from the formula of the edge: largest difference per row 0.0e+00 0.0e+00 1.6e-15 0.0e+00 (size 0.08)
+yes  held level, 65 ohm um with the exponent 0.5 against one R of 72.67 (bit 0) and 54.94 (bit 1): 0.0e+00 (size 0.37)
+faster against reference step, drain density: 3.1e-13
+passed

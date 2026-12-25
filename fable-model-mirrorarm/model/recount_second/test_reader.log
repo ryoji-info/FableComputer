@@ -1,0 +1,16 @@
+﻿ok      bits of the arms as ROWS.md gives them
+ok      the 16 counted slots pass through all 16 changes of the input pair once each
+ok      8 unequal, 4 (1,1), 12 with at least one 1
+ok      SUM axis, threshold and margin of ideal arms
+ok      CARRY margin of ideal arms, axis within 0.25 degrees of the best
+ok      OR margin equal, its threshold one step below that of CARRY
+ok      no wrong output without noise
+ok      one pushed slot is found at its place
+ok      spread: root mean square over all counted slots
+ok      lowest right level 0.4 of the margin
+ok      a phasor that does not exist makes its slot undecided
+ok      the sign of v_S does not matter for the decision, but it does for the spread
+ok      a noise-free pair with a missing wave has a margin <= 0 and wrong outputs
+ok      80 random readings: counts equal (1648 wrong decisions), other numbers within 1.9e-13
+ok      read end: the one with the largest smaller F of SUM and CARRY
+15 tests, 0 failed

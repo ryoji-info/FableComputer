@@ -1,0 +1,20 @@
+﻿555:k15:lev generation 28: search -0.263, half length 369 nm
+   half.py  84 equal cells: -0.277 (speed 0.36, M^2 0.46, spread 0.00) | 9 s
+   half.py 126 equal cells: -0.296 (speed 0.36, M^2 0.45, spread 0.00) | 23 s
+   half.py 168 equal cells: -0.305 (speed 0.36, M^2 0.45, spread 0.00) | 42 s
+   cell.py  63 cells: -0.260 (speed 0.39, M^2 0.46, spread 0.00) | 131 s
+222:k15:lev generation 29: search -0.406, half length 692 nm
+   half.py  84 equal cells: -0.526 (speed 0.32, M^2 0.39, spread 0.04) | 136 s
+   half.py 126 equal cells: -0.540 (speed 0.31, M^2 0.34, spread 0.03) | 143 s
+   half.py 168 equal cells: -0.556 (speed 0.30, M^2 0.30, spread 0.02) | 154 s
+   cell.py  63 cells: -0.554 (speed 0.31, M^2 0.37, spread 0.04) | 178 s
+free:k15:lev generation 30: search -0.131, half length 490 nm
+   half.py  84 equal cells: -0.131 (speed 0.37, M^2 0.33, spread 0.00) | 185 s
+   half.py 126 equal cells: -0.128 (speed 0.37, M^2 0.32, spread 0.00) | 196 s
+   half.py 168 equal cells: -0.147 (speed 0.37, M^2 0.33, spread 0.00) | 211 s
+   cell.py  63 cells: -0.371 (speed 0.38, M^2 0.33, spread 0.00) | 286 s
+free:k0:lev generation 30: search -0.166, half length 395 nm
+   half.py  84 equal cells: -0.209 (speed 0.38, M^2 0.55, spread 0.00) | 294 s
+   half.py 126 equal cells: -0.465 (speed 0.39, M^2 0.46, spread 0.00) | 307 s
+   half.py 168 equal cells: -0.553 (speed 0.39, M^2 0.39, spread 0.00) | 325 s
+   cell.py  63 cells: -0.489 (speed 0.44, M^2 0.43, spread 0.00) | 425 s

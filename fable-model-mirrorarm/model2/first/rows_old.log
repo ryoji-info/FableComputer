@@ -1,0 +1,4 @@
+﻿with_gpu: first_old waits for the graphics processor, held by second_held
+old_M220-M-85.json: 128 rows on 198 cells, 8.9 s on the card, rows lost 0, 04:31:54
+old_MC2-M-85.json: 128 rows on 230 cells, 9.5 s on the card, rows lost 0, 04:32:06
+with_gpu: first_old held the graphics processor for 29 s, exit code 0

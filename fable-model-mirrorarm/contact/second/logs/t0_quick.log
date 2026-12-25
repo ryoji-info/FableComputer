@@ -1,0 +1,10 @@
+﻿1 wave speeds: largest difference from numpy.roots, fast in 2.0e-15, fast out 2.3e-15; slow wave from the product of the three 1.4e-16 (3943 of 4000 states, fluid slower than 0.9 of the waves)
+2 density  contact law, fluid flows in 9.6e-13, out: law 7.4e-13, pressure 1.5e+00; stress at the end while it flows in 0.0e+00; density there between 0.108 and 4.655
+2 pressure contact law, fluid flows in 9.6e-13, out: law 3.6e-01, pressure 5.0e-13; stress at the end while it flows in 0.0e+00; density there between 0.108 and 4.653
+2 both_end contact law, fluid flows in 9.6e-13; stress at the end while it flows in 0.0e+00; density there between -133.914 and 253.994
+  (form density: 'law' must vanish in both directions; form pressure: 'law' for flow in, 'pressure' for flow out)
+3 density  as control/source_forms.py: 11808 steps, largest difference of the drain wave 5.5e-14 (its size 0.58), of the fluid speed 2.4e-13
+3 pressure as control/source_forms.py: 11808 steps, largest difference of the drain wave 5.1e-15 (its size 0.57), of the fluid speed 3.4e-15
+4 steady state,    0.0 ohm um: after 1696 steps the density moved by 1.3e-08, the current by 8.7e-10; Newton residual 1.1e-15
+4 steady state,   57.2 ohm um: after 1696 steps the density moved by 1.3e-08, the current by 5.6e-10; Newton residual 1.1e-15
+4 steady state, 1000.0 ohm um: after 1696 steps the density moved by 1.4e-08, the current by 7.4e-10; Newton residual 1.1e-15

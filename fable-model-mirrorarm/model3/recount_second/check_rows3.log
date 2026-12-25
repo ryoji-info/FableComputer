@@ -1,0 +1,57 @@
+﻿2026-12-24 20:01:50 12644 arm rows in 84 files
+   families: {'set': 12044, 'loop': 40, 'plain': 40, 'replay': 62, 'table': 410, 'zero': 16, 'ref': 32}
+ok      rows of the sets 2.1 to 2.3: exactly the numbers of the plan, in 68 batches
+ok      the only rows beyond the plan there: 2 groups of the 96-slot hold without noise per set   [{('ACC-40', 'hold_96', 0, 0): 4, ('ACC-85', 'hold_96', 0, 0): 4}]
+ok      analogue sets: every point of every grid is read as often as the plan says, in 74 batches; Q1 128 and 64 rows
+ok      the only analogue batches beyond the plan: 8 rows of Q1 without noise per friction time
+ok      the inputs x are those of the plan's grids
+ok      weight and sign of every case
+ok      every arm row has a name of its own
+ok      every seed of a row with noise is used once (replay rows apart)   [11428 seeds from 7000000000 to 7192000121]
+ok      rows without noise have no seed, rows with noise have one
+ok      the replay rows use seeds of loop rows of the same set, each once (they are meant to)
+ok      every seed is the one of the formula written down before the rows were run
+ok      no seed is one of round 2's stored rows of this code   [3616 seeds of round 2, up to 5221000631]
+ok      no two rows with noise have the same outputs (no arm row stands twice under two names)
+ok      arm names and numbers
+ok      friction time and arm type of every row are those of its set
+ok      clock of every row: the nominal one (HS tuning rows: the three clocks of A3)
+ok      width of every arm
+ok      conductance of the contact g_c = 0.5279 W0/W in every row
+ok      width of the noise: 0.686 um x W/W0 / scale^2, so the random terms carry scale x sqrt(W0/W)
+ok      cells and time step are the same in every run   [{(518, 0.001154442)}]
+        widths by the plan's rule: 1.208712, 0.791288; used 1.2088, 0.7912
+ok      bits of every tuning, random and program row are those of the generator that was written down, and are the levels
+ok      random rows: share of ones   [0.5010 of 49152]
+ok      the program bit changes at 16 slots of a row in mode 1 and at 4 in mode 2   [{'program_mode_1': {16}, 'program_mode_2': {4}}]
+ok      the noise-free and the noisy tuning row of a group and arm have the same bits   [336 pairs]
+ok      the frozen tables are the tables that the stored held rows give   [10 tables, largest difference 2.2e-16]
+ok      lambda of every slot of every analogue row is Lambda_i(g_i s_i x), or (s_i x + 1)/2 if uncorrected   [largest difference 2.2e-16; 5188 rows, 88196 slots]
+        by set: {'Q1 corrected': '1.4e-16', 'Q2 corrected': '2.2e-16', 'Q2 uncorrected': '0.0e+00', 'Q3 corrected': '1.4e-16', 'Q3 uncorrected': '0.0e+00', 'Q3G corrected': '1.4e-16', 'Q3S corrected': '1.4e-16'} ; with straight lines between the 41 levels in place of the smooth monotone curve lambda would differ by up to 2.7e-04
+ok      the levels lie between 0 and 1
+ok      tables and cases were frozen before the first analogue row was begun   [{'c2_tables.json': '2026-12-24 12:34:31', 'c2_tables_A85S.json': '2026-12-24 12:34:31', 'c2_cases.json': '2026-12-24 12:38:14'}; first analogue rows (c2_Q3-85_01.json) begun not before 12:38:17]
+        SHA-256: c2_tables.json e72a16be5aaba3b161cb806c16befc91c5300de822626484481bf9792d44c364, c2_tables_A85S.json 605ebcad46b533d6517884e8c136c02eb6c210bb4de100e4709dfb30bd61fdd2, c2_cases.json badd8794fe9fd8a0ebaedb116a469c6e33896868128c32f9b685fc572d8267d9
+ok      the frozen files were not written again later (time of the file = time written inside)
+ok      the inputs change from slot to slot: both inputs of the pairs, and x of Q1, in every slot   [slots with an unchanged input: 0 and 0]
+ok      read_no counts the reads of a point in the order of the rows, so the first 8 per point are the first 8 that were run
+ok      stage: stored v against my v from the stored outputs   [largest difference 1.6e-12]
+ok      stage: stored random number against the generator x my spread of the tuning rows   [largest difference 3.5e-17]
+ok      stage and loops, cases where the stage's record is not the same in all arm rows of a group: 0
+ok      stage and loops, cases where seed of the stage is not the written one: 0
+ok      stage and loops, cases where stored level is not the decision that the stored read gives: 0
+ok      stage and loops, cases where level written is not what the plan writes for that decision: 0
+ok      stage and loops, cases where level of the next slot is not the level written: 0
+ok      stage and loops, cases where bits are not the levels: 0
+ok      stage and loops, cases where b does not follow the plan: 0
+ok      stage and loops, cases where start value: 0
+ok      stage and loops, cases where ideal course: 0
+ok      stage and loops, cases where words are not those of the generator: 0
+ok      stage and loops, cases where c is not 0 in the slots 0, 1 and 9: 0
+        groups with a loop: 932, slots decided: 20580
+ok      half of the toggle rows, of the hold rows and of the 96-slot rows start with a = 1
+ok      thresholds of the loops were frozen before the first loop row was begun   [2026-12-24 12:46:53; first loop rows (c2_loop_ACC-40_01.json) begun not before 12:47:15]
+ok      loop rows without noise give the outputs of plain rows with the ideal bits   [40 rows, largest difference 0.0e+00]
+ok      loop rows with noise give the outputs of plain rows with the levels that the stage wrote (so the arms really had these levels)   [62 rows, largest difference 0.0e+00]
+ok      held table rows of the standard arm at level 0 and 1 give the outputs of the reference rows with these bits   [largest difference 0.0e+00]
+
+2026-12-24 20:01:55  tests 49, failed 0, 9 s

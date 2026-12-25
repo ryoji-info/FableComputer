@@ -1,0 +1,4 @@
+﻿11428 rows, 65 million pairs; rms correlation 0.1811 (independent: 0.1796)
+pairs with |r| above 0.80: 5 (chance 3); the largest: [(-0.8459944128990173, 'Q2_40_w0.5p_cor_n2_g22_A', 'Q2_40_w0.7p_unc_n2_g51_B'), (0.8182367086410522, 'ACC-85_hold_n2_s0_g11_a', 'SER-40_words_n2_s1_g60_a'), (-0.8105522990226746, 'Q2_85_w0.7m_unc_n1_g24_A', 'SER-85_words_n2_s0_g49_c')]; chance gives a largest one of about 0.82
+arms of one group: 11866 pairs, mean correlation +0.0043 (chance 0.0016), rms 0.1801, largest 0.61
+neighbouring slots of a row: mean correlation +0.0008 (chance 0.0022; -1/16 to 0 expected without a tie)

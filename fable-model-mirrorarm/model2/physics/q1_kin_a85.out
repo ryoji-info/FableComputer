@@ -1,0 +1,49 @@
+﻿   extra friction under the contact, bits 0 and 1: 0.3414 0.2486 per ps
+A85@0.914@0.85@0.083009  (dx 4.00 nm, 24 angles, 556 steps per ps; 91 s)
+   clock 0.005: sizes 0.0207 0.0219, apart  -66.3, D 0.0233, D/clock 4.664 (kept 1.000) ; speed 0.03 0.02 v_F ; density 0.79 to 2.02, 0.98 to 2.02 ; even 2 THz 0.0001 0.0002 ; power 0.02 0.03 uW ; gate 1.9 mV, current per half 0.011 0.026 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.3869 0.4201, apart  -62.5, D 0.4198, D/clock 4.198 (kept 0.900) ; speed 0.48 0.41 v_F ; density 0.59 to 2.36, 0.67 to 2.40 ; even 2 THz 0.0452 0.0632 ; power 7.48 12.59 uW ; gate 38.9 mV, current per half 0.207 0.503 mA ; settled to 0.0000 0.0000
+   clock 0.185: sizes 0.6375 0.7127, apart  -56.7, D 0.6449, D/clock 3.486 (kept 0.748) ; speed 0.77 0.71 v_F ; density 0.48 to 2.62, 0.48 to 2.71 ; even 2 THz 0.1094 0.1599 ; power 22.22 40.65 uW ; gate 72.0 mV, current per half 0.354 0.849 mA ; settled to 0.0001 0.0001
+   91 s
+   extra friction under the contact, bits 0 and 1: 0.3560 0.2252 per ps
+A85@1.00@0.85@0.0083  (dx 4.01 nm, 24 angles, 555 steps per ps; 159 s)
+   clock 0.005: sizes 0.0181 0.0326, apart  -49.4, D 0.0249, D/clock 4.985 (kept 1.000) ; speed 0.02 0.03 v_F ; density 0.79 to 2.01, 0.98 to 2.02 ; even 2 THz 0.0001 0.0004 ; power 0.01 0.05 uW ; gate 1.9 mV, current per half 0.006 0.027 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.3541 0.5955, apart  -47.6, D 0.4423, D/clock 4.423 (kept 0.887) ; speed 0.41 0.53 v_F ; density 0.62 to 2.33, 0.66 to 2.50 ; even 2 THz 0.0207 0.1199 ; power 3.85 18.18 uW ; gate 38.9 mV, current per half 0.114 0.488 mA ; settled to 0.0002 0.0002
+   clock 0.185: sizes 0.6193 0.9655, apart  -43.6, D 0.6710, D/clock 3.627 (kept 0.728) ; speed 0.74 0.86 v_F ; density 0.50 to 2.59, 0.42 to 2.88 ; even 2 THz 0.0615 0.2627 ; power 12.25 52.47 uW ; gate 72.0 mV, current per half 0.215 0.770 mA ; settled to 0.0001 0.0003
+   159 s
+   extra friction under the contact, bits 0 and 1: 0.3402 0.2478 per ps
+A85@0.914@0.40@0.083009  (dx 4.00 nm, 24 angles, 556 steps per ps; 228 s)
+   clock 0.005: sizes 0.0146 0.0151, apart  -41.8, D 0.0106, D/clock 2.122 (kept 1.000) ; speed 0.02 0.02 v_F ; density 0.79 to 2.01, 0.99 to 2.01 ; even 2 THz 0.0000 0.0001 ; power 0.01 0.02 uW ; gate 1.9 mV, current per half 0.010 0.018 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.2841 0.2964, apart  -41.3, D 0.2048, D/clock 2.048 (kept 0.965) ; speed 0.34 0.23 v_F ; density 0.65 to 2.23, 0.78 to 2.26 ; even 2 THz 0.0179 0.0236 ; power 5.59 9.10 uW ; gate 38.9 mV, current per half 0.197 0.362 mA ; settled to 0.0000 0.0000
+   clock 0.255: sizes 0.6432 0.7027, apart  -38.8, D 0.4509, D/clock 1.768 (kept 0.833) ; speed 0.79 0.60 v_F ; density 0.50 to 2.54, 0.53 to 2.65 ; even 2 THz 0.0798 0.1193 ; power 30.57 54.81 uW ; gate 99.2 mV, current per half 0.477 0.860 mA ; settled to 0.0001 0.0001
+   228 s
+   extra friction under the contact, bits 0 and 1: 0.0000 0.0000 per ps
+T4@0.9215@0.85@0.083009  (dx 4.02 nm, 24 angles, 554 steps per ps; 325 s)
+   clock 0.005: odd 1 THz 0.02785, even 2 THz at the ends 0.000592, R2 0.7632 (middle 0.7502) ; speed 0.035 v_F, density 0.97 to 1.03
+   clock 0.020: odd 1 THz 0.10995, even 2 THz at the ends 0.009000, R2 0.7445 (middle 0.7304) ; speed 0.139 v_F, density 0.89 to 1.11
+   clock 0.060: odd 1 THz 0.30295, even 2 THz at the ends 0.058086, R2 0.6329 (middle 0.6043) ; speed 0.366 v_F, density 0.71 to 1.31
+   clock 0.100: odd 1 THz 0.45430, even 2 THz at the ends 0.110194, R2 0.5339 (middle 0.4877) ; speed 0.542 v_F, density 0.58 to 1.48
+   325 s
+   extra friction under the contact, bits 0 and 1: 0.3414 0.2828 per ps
+M220@0.93@0.85@0.083009  (dx 4.00 nm, 24 angles, 555 steps per ps; 399 s)
+   clock 0.005: sizes 0.0218 0.0221, apart  -31.6, D 0.0120, D/clock 2.396 (kept 1.000) ; speed 0.03 0.03 v_F ; density 0.79 to 1.02, 0.98 to 1.41 ; even 2 THz 0.0002 0.0002 ; power 0.03 0.03 uW ; gate 1.9 mV, current per half 0.016 0.023 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.3836 0.4079, apart  -28.7, D 0.1975, D/clock 1.975 (kept 0.824) ; speed 0.54 0.47 v_F ; density 0.61 to 1.39, 0.60 to 1.65 ; even 2 THz 0.0616 0.0687 ; power 9.90 11.69 uW ; gate 38.9 mV, current per half 0.290 0.419 mA ; settled to 0.0000 0.0000
+   clock 0.140: sizes 0.4954 0.5384, apart  -26.8, D 0.2430, D/clock 1.736 (kept 0.725) ; speed 0.69 0.60 v_F ; density 0.56 to 1.52, 0.50 to 1.74 ; even 2 THz 0.0943 0.1098 ; power 17.59 21.64 uW ; gate 54.5 mV, current per half 0.378 0.552 mA ; settled to 0.0000 0.0000
+   399 s
+   extra friction under the contact, bits 0 and 1: 0.3560 0.2252 per ps
+A85@1.00@0.40@0.0083  (dx 4.01 nm, 24 angles, 555 steps per ps; 483 s)
+   clock 0.005: sizes 0.0143 0.0180, apart  -34.6, D 0.0102, D/clock 2.048 (kept 1.000) ; speed 0.02 0.02 v_F ; density 0.79 to 2.01, 0.99 to 2.01 ; even 2 THz 0.0000 0.0001 ; power 0.01 0.03 uW ; gate 1.9 mV, current per half 0.008 0.017 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.2828 0.3539, apart  -34.3, D 0.1996, D/clock 1.996 (kept 0.974) ; speed 0.30 0.26 v_F ; density 0.67 to 2.21, 0.79 to 2.26 ; even 2 THz 0.0121 0.0305 ; power 4.16 10.40 uW ; gate 38.9 mV, current per half 0.162 0.329 mA ; settled to 0.0000 0.0000
+   clock 0.255: sizes 0.6660 0.8388, apart  -32.4, D 0.4513, D/clock 1.770 (kept 0.864) ; speed 0.80 0.67 v_F ; density 0.51 to 2.51, 0.52 to 2.67 ; even 2 THz 0.0668 0.1543 ; power 23.97 61.05 uW ; gate 99.2 mV, current per half 0.416 0.776 mA ; settled to 0.0001 0.0001
+   483 s
+   extra friction under the contact, bits 0 and 1: 0.3414 0.2486 per ps
+A85@0.941@0.85@0.083009  (dx 3.98 nm, 24 angles, 559 steps per ps; 569 s)
+   clock 0.005: sizes 0.0195 0.0245, apart  -61.9, D 0.0230, D/clock 4.598 (kept 1.000) ; speed 0.02 0.02 v_F ; density 0.79 to 2.01, 0.98 to 2.02 ; even 2 THz 0.0001 0.0002 ; power 0.02 0.04 uW ; gate 1.9 mV, current per half 0.009 0.027 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.3712 0.4613, apart  -58.4, D 0.4137, D/clock 4.137 (kept 0.900) ; speed 0.46 0.43 v_F ; density 0.61 to 2.33, 0.67 to 2.42 ; even 2 THz 0.0354 0.0726 ; power 6.48 14.61 uW ; gate 38.9 mV, current per half 0.180 0.506 mA ; settled to 0.0000 0.0001
+   clock 0.185: sizes 0.6265 0.7694, apart  -53.0, D 0.6356, D/clock 3.435 (kept 0.747) ; speed 0.75 0.72 v_F ; density 0.50 to 2.59, 0.49 to 2.74 ; even 2 THz 0.0926 0.1754 ; power 19.83 45.38 uW ; gate 72.0 mV, current per half 0.318 0.841 mA ; settled to 0.0001 0.0002
+   569 s
+   extra friction under the contact, bits 0 and 1: 0.3414 0.2486 per ps
+A85@1.00@0.85@0.083009  (dx 4.01 nm, 24 angles, 555 steps per ps; 655 s)
+   clock 0.005: sizes 0.0171 0.0271, apart  -46.2, D 0.0197, D/clock 3.931 (kept 1.000) ; speed 0.02 0.02 v_F ; density 0.79 to 2.01, 0.98 to 2.02 ; even 2 THz 0.0001 0.0002 ; power 0.01 0.04 uW ; gate 1.9 mV, current per half 0.007 0.024 mA ; settled to 0.0000 0.0000
+   clock 0.100: sizes 0.3337 0.5100, apart  -44.6, D 0.3594, D/clock 3.594 (kept 0.914) ; speed 0.39 0.42 v_F ; density 0.63 to 2.28, 0.69 to 2.42 ; even 2 THz 0.0190 0.0731 ; power 4.68 16.15 uW ; gate 38.9 mV, current per half 0.143 0.456 mA ; settled to 0.0000 0.0001
+   clock 0.185: sizes 0.5835 0.8482, apart  -41.7, D 0.5668, D/clock 3.064 (kept 0.779) ; speed 0.68 0.70 v_F ; density 0.53 to 2.51, 0.52 to 2.74 ; even 2 THz 0.0554 0.1806 ; power 14.97 48.79 uW ; gate 72.0 mV, current per half 0.266 0.756 mA ; settled to 0.0000 0.0002
+   655 s

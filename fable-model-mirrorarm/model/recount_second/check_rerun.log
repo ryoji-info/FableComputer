@@ -1,0 +1,37 @@
+﻿rerun_M0.json        253 phasors compared, largest difference 6.2e-13
+rerun_MC1.json        87 phasors compared, largest difference 5.0e-13
+rerun_MC2.json       116 phasors compared, largest difference 5.1e-13
+rerun_quarter.json   621 phasors compared, largest difference 6.7e-13
+rows run again: 80 ({'M50': 10, 'M220': 10, 'MC1': 8, 'MC2': 8, 'QB0': 8, 'QB150': 7, 'QV150': 7, 'QB0p': 8, 'QB150p': 7, 'QV150p': 7}); by noise scale {0: 24, 1: 24, 2: 28, 0.5: 4}
+ok       1077 phasors of the first three slots: largest difference 6.7e-13 (12 decimals are stored)
+       the 37 phasors of arm B at the end of slot 2 that reach into the switching edge differ by 4.0e-04 to 3.5e-02, as they must
+FAILED   10 rows failed inside the first three slots, at the same time step as stored: [('M50', 13, 'B', 129.8885), ('M50', 28, 'B', 140.0107), ('M220', 1, 'A', 33.6543), ('M220', 14, 'A', 39.7497), ('MC1', 40, 'A', 5.5413), ('MC1', 41, 'B', 2.9923), ('QB0', 15, 'A', 159.4792), ('QB0', 19, 'B', 161.8804), ('QB0p', 1, 'B', 133.8044), ('QB0p', 17, 'B', 149.7264)]
+       other cell M50      0.100 arm B {'form': 'P'}                                                               distance in slots 0, 1, 2: 0.0048 0.0048 0.0061
+       other cell M50      0.100 arm B {'contact': 'none'}                                                         distance in slots 0, 1, 2: 0.0212 0.0229 0.1437
+       other cell M50      0.100 arm B {'contact': 'c220'}                                                         distance in slots 0, 1, 2: 0.0079 0.0066 0.0210
+       other cell M50      0.100 arm B {'electrodes': {'TR': 1.0}}                                                 distance in slots 0, 1, 2: 0.0945 0.0948 0.1046
+       other cell M50      0.100 arm B {'electrodes': {'TL': 1.0, 'TR': -1.0}}                                     distance in slots 0, 1, 2: 0.5078 0.5085 0.5253
+       other cell M50      0.100 arm B {'electrodes': {'SoL': -1.0, 'SoR': 1.0}}                                   distance in slots 0, 1, 2: 0.0848 0.0849 0.0909
+       other cell M220     0.140 arm B {'form': 'P'}                                                               distance in slots 0, 1, 2: 0.0063 0.0063 0.0062
+       other cell M220     0.140 arm B {'contact': 'none'}                                                         distance in slots 0, 1, 2: 0.0389 0.0389 0.1846
+       other cell M220     0.140 arm B {'contact': 'c50'}                                                          distance in slots 0, 1, 2: 0.0062 0.0055 0.0203
+       other cell M220     0.140 arm B {'electrodes': {'TR': 1.0}}                                                 distance in slots 0, 1, 2: 0.1020 0.1025 0.1216
+       other cell M220     0.140 arm B {'electrodes': {'TL': 1.0, 'TR': -1.0}}                                     distance in slots 0, 1, 2: 0.5981 0.5990 0.6299
+       other cell M220     0.140 arm B {'electrodes': {'SoL': -1.0, 'SoR': 1.0}}                                   distance in slots 0, 1, 2: 0.0875 0.0878 0.1038
+       other cell MC1      0.140 arm B {'form': 'P'}                                                               distance in slots 0, 1, 2: 0.0082 0.0082 0.0204
+       other cell MC1      0.140 arm B {'contact': 'none'}                                                         distance in slots 0, 1, 2: 0.0161 0.0161 0.3362
+       other cell MC1      0.140 arm B {'electrodes': {'TR': 1.0}}                                                 distance in slots 0, 1, 2: 0.1227 0.1227 0.1593
+       other cell MC1      0.140 arm B {'electrodes': {'TL': -1.0, 'TR': 1.0, 'SoL': -1.0, 'SoR': 1.0}}            distance in slots 0, 1, 2: 0.1074 0.1075 0.1042
+       other cell MC1      0.140 arm B {'levels': {'Si': [-0.5, -0.5, 1.0]}}                                       distance in slots 0, 1, 2: 0.0249 0.0248 0.0104
+       other cell MC2      0.130 arm B {'form': 'P'}                                                               distance in slots 0, 1, 2: 0.0075 0.0075 0.0141
+       other cell MC2      0.130 arm B {'contact': 'none'}                                                         distance in slots 0, 1, 2: 0.0157 0.0155 0.2537
+       other cell MC2      0.130 arm B {'electrodes': {'TR': 1.0}}                                                 distance in slots 0, 1, 2: 0.1404 0.1404 0.1587
+       other cell MC2      0.130 arm B {'electrodes': {'TL': -1.0, 'TR': 1.0, 'SoL': -1.0, 'SoR': 1.0}}            distance in slots 0, 1, 2: 0.1113 0.1112 0.1016
+       other cell MC2      0.130 arm B {'levels': {'Si': [-0.3, -0.3, 0.5]}}                                       distance in slots 0, 1, 2: 0.0213 0.0212 0.0054
+       other cell QB0      0.120 arm B {'end': 'pressure'}                                                         distance in slots 0, 1, 2: 0.0087 0.0086 0.0096
+       other cell QB0      0.120 arm B {'form': 'V'}                                                               distance in slots 0, 1, 2: 0.0099 0.0098 0.0128
+       other cell QB0      0.120 arm B {'R': 10.0}                                                                 distance in slots 0, 1, 2: 0.0690 0.0716 0.1136
+       other cell QB150    0.400 arm B {'form': 'V'}                                                               distance in slots 0, 1, 2: 0.0062 0.0059 0.0255
+       other cell QB150    0.400 arm B {'end': 'pressure'}                                                         distance in slots 0, 1, 2: 0.0010 0.0009 0.0145
+       other cell QB150    0.400 arm B {'R': 140.0}                                                                distance in slots 0, 1, 2: 0.0100 0.0106 0.0178
+       other cell QV150    0.400 arm B {'R': 140.0}                                                                distance in slots 0, 1, 2: 0.0102 0.0108 0.0179

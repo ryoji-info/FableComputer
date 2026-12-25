@@ -1,0 +1,15 @@
+﻿fluid, weak clock, friction 0.85 ps, kappa 0.00: sizes 4.299 4.141, wave for unequal bits per clock 4.443
+fluid, weak clock, friction 0.85 ps, kappa 0.40: sizes 4.125 4.025, wave for unequal bits per clock 4.133
+fluid, weak clock, friction 0.85 ps, kappa 0.45: sizes 4.104 4.010, wave for unequal bits per clock 4.097
+fluid, weak clock, friction 0.85 ps, kappa 0.50: sizes 4.084 3.996, wave for unequal bits per clock 4.061
+fluid, weak clock, friction 0.85 ps, kappa 0.55: sizes 4.063 3.983, wave for unequal bits per clock 4.026
+fluid, weak clock, friction 0.85 ps, kappa 0.60: sizes 4.043 3.969, wave for unequal bits per clock 3.991
+fluid, weak clock, friction 0.85 ps, kappa 1.00: sizes 3.889 3.861, wave for unequal bits per clock 3.729
+fluid, weak clock, friction 0.40 ps, kappa 0.00: sizes 3.013 2.860, wave for unequal bits per clock 1.946
+fluid, weak clock, friction 0.40 ps, kappa 0.40: sizes 2.934 2.811, wave for unequal bits per clock 1.860
+fluid, weak clock, friction 0.40 ps, kappa 0.45: sizes 2.924 2.805, wave for unequal bits per clock 1.849
+fluid, weak clock, friction 0.40 ps, kappa 0.50: sizes 2.915 2.799, wave for unequal bits per clock 1.839
+fluid, weak clock, friction 0.40 ps, kappa 0.55: sizes 2.905 2.793, wave for unequal bits per clock 1.829
+fluid, weak clock, friction 0.40 ps, kappa 0.60: sizes 2.896 2.788, wave for unequal bits per clock 1.819
+fluid, weak clock, friction 0.40 ps, kappa 1.00: sizes 2.825 2.742, wave for unequal bits per clock 1.744
+4 s

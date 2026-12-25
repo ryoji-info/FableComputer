@@ -1,0 +1,2 @@
+﻿rest, dp 0.20 dt 0.0050 dx 4.0: offsets n 4.9e-07 e 1.7e-04 ; after 2 ps: largest change of the density 0.0200 0.0160 (at the edges), mean density 1.096103 -> 1.096098, temperature 353.03 352.98 K, largest flow 1.3e-01 ; 18.1 s for 400 steps, 2 rows
+rest, dp 0.25 dt 0.0050 dx 5.0: offsets n 5.0e-07 e 3.3e-04 ; after 2 ps: largest change of the density 0.0187 0.0191 (at the edges), mean density 1.096104 -> 1.096056, temperature 353.07 353.05 K, largest flow 1.1e-01 ; 10.3 s for 400 steps, 2 rows

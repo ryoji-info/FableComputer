@@ -1,0 +1,6 @@
+﻿rows 3351, pairs of rows 5612925; largest correlation between two different rows 0.474: ('tune_M50', 'tune', 0.1, 1.0, 'A', 5, 830010005) and ('tune_M50', 'tune', 0.14, 1.0, 'A', 1, 830020001)
+among the 2935 test and half rows (mean taken over 64 pairs): largest 0.448; root mean square 0.1145
+   that is the correlation of vectors of 76 independent complex numbers; the largest of 4305645 such values by chance is about 0.448
+control, same against test, same seed: smallest and median correlation QB0 0.990 0.993, QB150 0.991 0.994, QV150 0.991 0.994, M50 0.996 0.997, M220 0.995 0.997, MC1 0.994 0.996, MC2 0.995 0.997, QB0p 0.989 0.993, QB150p 0.992 0.994, QV150p 0.991 0.994
+control, step against test, same seed: smallest and median correlation QB0 0.993 0.996, QB150 0.995 0.996, QV150 0.994 0.996, M50 0.996 0.998, M220 0.995 0.997
+control, fine against own, same seed QB0 0.991 0.994, QB150 0.994 0.996, QV150 0.994 0.996, M50 0.993 0.996, M220 0.989 0.994, MC1 0.989 0.993, MC2 0.992 0.996, QB0p 0.992 0.994

@@ -1,0 +1,6 @@
+﻿energy without losses, periods 1, 10, 20: 1.0000/0.9818/0.9801 of the first (sheet with its own potential + plate capacitance of the wires)
+ring of 2, one crossed link, 40 cells: 0.85 ps x 0.9: -0.023 (0.415)  0.85 ps x 1.0: -0.024 (0.459)  1.0 ps x 0.75: 0.051 (0.371); input gate 16.9 nm | 61 s
+ring of 4, start + 0 - 0, 40 cells: 0.85 ps x 0.9: -0.023 (0.415)  0.85 ps x 1.0: -0.024 (0.459)  1.0 ps x 0.75: 0.051 (0.371); input gate 16.9 nm | 86 s
+ring of 2 crossed, 63 cells: 0.85 ps x 0.9: -0.030 (0.444)  0.85 ps x 1.0: -0.038 (0.500)  1.0 ps x 0.75: 0.045 (0.407); input gate 17.1 nm | 125 s
+ring of 2 crossed, 63 cells, a quarter of the smoothing: 0.85 ps x 0.9: -0.026 (0.450)  0.85 ps x 1.0: -0.025 (0.497)  1.0 ps x 0.75: 0.042 (0.415); input gate 17.1 nm | 164 s
+ring of 2 crossed, 84 cells: 0.85 ps x 0.9: -0.056 (0.461)  0.85 ps x 1.0: -0.068 (0.512)  1.0 ps x 0.75: 0.027 (0.427); input gate 17.1 nm | 211 s

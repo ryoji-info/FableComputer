@@ -1,0 +1,207 @@
+﻿mine ef6b87e4a72ede068f653425ade8690397610d5b1a7af737a4c113a8249c6aca
+stageB_second.json 41eb7db559e9416fd0af89c498d189f41f2a59fab6b5bf1b45a8c1b48576ac95, written 2026-12-24 07:23:51
+b_phasors.json 0515bc5591081cd3dfa95bb5b814d584b919f6f29807a92d618422d19eb342ea
+keys: ['code', 'part', 'written', 'about', 'B1', 'held_150_ohm_um', 'held_more', 'B2', 'B2_change_spread', 'B2_480_cells', 'B2_control', 'B2_direct_runs', 'B2_independent_program', 'B3_independent_program', 'B2_known_case', 'B2_wave_size', 'B3', 'B3_law_G_loaded']
+
+groups (end, law, friction, resistance, cells, wave): mine 69, in the driver's file 69; mine that the driver's file does not hold: []
+
+onsets, mine (row with the steadiest pumped state for each pump) against the driver's:
+   B2                 M 0.85 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.005                  0.14384   0.14384   difference -2.8e-17; speed 0.1187, 0.1187; between [0.1425, 0.145]
+   B2                 M 0.85 ps 20 ohm um, ideal, edge 10, 240 cells, wave 0.005                 0.27027   0.27027   difference +3.9e-13; speed 0.2607, 0.2607; between [0.27, 0.275]
+   B2                 M 0.85 ps 57.2 ohm um, ideal, edge 10, 240 cells, wave 0.005               none      none      
+   B2                 M 0.85 ps 150 ohm um, ideal, edge 10, 240 cells, wave 0.005                none      none      
+   B2                 M 0.40 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.005                  0.27137   0.27137   difference +1.7e-16; speed 0.2464, 0.2464; between [0.27, 0.275]
+   B2                 G 0.85 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.005                  0.27860   0.27860   difference -1.3e-12; speed 0.2240, 0.2240; between [0.275, 0.28]
+   B2                 G 0.85 ps 20 ohm um, ideal, edge 10, 240 cells, wave 0.005                 none      none      
+   B2                 G 0.85 ps 57.2 ohm um, ideal, edge 10, 240 cells, wave 0.005               none      none      
+   B2                 G 0.85 ps 150 ohm um, ideal, edge 10, 240 cells, wave 0.005                none      none      
+   B2                 G 0.40 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.005                  0.39016   0.39016   difference +4.9e-13; speed 0.3057, 0.3057; between [0.39, 0.395]
+   B2_change_spread   M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.14527   0.14527   difference +0.0e+00; speed 0.1175, 0.1175; between [0.145, 0.1475]
+   B2_change_spread   M 0.85 ps 20 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.26912   0.26912   difference +6.5e-13; speed 0.2593, 0.2593; between [0.265, 0.27]
+   B2_change_spread   M 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 none      none      
+   B2_change_spread   M 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 none      none      
+   B2_change_spread   M 0.40 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.27044   0.27044   difference -5.6e-17; speed 0.2442, 0.2442; between [0.27, 0.275]
+   B2_change_spread   G 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.27729   0.27729   difference +5.6e-17; speed 0.2231, 0.2231; between [0.275, 0.28]
+   B2_change_spread   G 0.85 ps 20 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 none      none      
+   B2_change_spread   G 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 none      none      
+   B2_change_spread   G 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 none      none      
+   B2_change_spread   G 0.40 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.39005   0.39005   difference +5.6e-17; speed 0.3056, 0.3056; between [0.39, 0.395]
+   B2_480_cells       M 0.85 ps 0 ohm um, ideal, edge 10, 480 cells, wave 0.005                  0.14622   0.14622   difference -2.6e-15; speed 0.1234, 0.1234; between [0.145, 0.1475]
+   B2_480_cells       M 0.85 ps 20 ohm um, ideal, edge 10, 480 cells, wave 0.005                 none      none      
+   B2_480_cells       M 0.85 ps 57.2 ohm um, ideal, edge 10, 480 cells, wave 0.005               none      none      
+   B2_480_cells       M 0.85 ps 150 ohm um, ideal, edge 10, 480 cells, wave 0.005                none      none      
+   B2_480_cells       M 0.40 ps 0 ohm um, ideal, edge 10, 480 cells, wave 0.005                  none      none      
+   B2_480_cells       G 0.85 ps 0 ohm um, ideal, edge 10, 480 cells, wave 0.005                  none      none      
+   B2_480_cells       G 0.85 ps 20 ohm um, ideal, edge 10, 480 cells, wave 0.005                 none      none      
+   B2_480_cells       G 0.85 ps 57.2 ohm um, ideal, edge 10, 480 cells, wave 0.005               none      none      
+   B2_480_cells       G 0.85 ps 150 ohm um, ideal, edge 10, 480 cells, wave 0.005                none      none      
+   B2_480_cells       G 0.40 ps 0 ohm um, ideal, edge 10, 480 cells, wave 0.005                  none      none      
+   B2_480_cells       M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 0.14709   0.14709   difference -1.1e-16; speed 0.1214, 0.1214; between [0.145, 0.1475]
+   B2_480_cells       M 0.85 ps 20 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       M 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       M 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       M 0.40 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 0.28267   0.28267   difference -7.2e-16; speed 0.2620, 0.2620; between [0.28, 0.29]
+   B2_480_cells       G 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       G 0.85 ps 20 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       G 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       G 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       G 0.40 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 480 cells, wave 0.005 none      none      
+   B2_480_cells       M 0.85 ps 0 ohm um, control, edge 10, 480 cells, wave 0.005                0.14634   0.14634   difference +2.8e-17; speed 0.1171, 0.1171; between [0.145, 0.1475]
+   B2_480_cells       M 0.85 ps 20 ohm um, control, edge 10, 480 cells, wave 0.005               none      none      
+   B2_480_cells       M 0.40 ps 0 ohm um, control, edge 10, 480 cells, wave 0.005                0.27016   0.27016   difference -5.2e-14; speed 0.2449, 0.2449; between [0.27, 0.28]
+   B2_480_cells       G 0.85 ps 0 ohm um, control, edge 10, 480 cells, wave 0.005                0.27637   0.27637   difference -1.1e-16; speed 0.2134, 0.2134; between [0.27, 0.28]
+   B2_480_cells       G 0.85 ps 20 ohm um, control, edge 10, 480 cells, wave 0.005               none      none      
+   B2_480_cells       G 0.40 ps 0 ohm um, control, edge 10, 480 cells, wave 0.005                0.40152   0.40152   difference -1.1e-12; speed 0.2895, 0.2895; between [0.4, 0.41]
+   B2_control         M 0.85 ps 0 ohm um, control, edge 10, 240 cells, wave 0.005                0.14624   0.14624   difference +0.0e+00; speed 0.1175, 0.1175; between [0.145, 0.1475]
+   B2_control         M 0.85 ps 20 ohm um, control, edge 10, 240 cells, wave 0.005               0.29187   0.29187   difference +1.1e-14; speed 0.3156, 0.3156; between [0.29, 0.3]
+   B2_control         M 0.85 ps 57.2 ohm um, control, edge 10, 240 cells, wave 0.005             none      none      
+   B2_control         M 0.85 ps 150 ohm um, control, edge 10, 240 cells, wave 0.005              none      none      
+   B2_control         M 0.40 ps 0 ohm um, control, edge 10, 240 cells, wave 0.005                0.25949   0.25949   difference +0.0e+00; speed 0.2302, 0.2302; between [0.25, 0.26]
+   B2_control         G 0.85 ps 0 ohm um, control, edge 10, 240 cells, wave 0.005                0.27582   0.27582   difference +1.1e-16; speed 0.2134, 0.2134; between [0.275, 0.28]
+   B2_control         G 0.85 ps 20 ohm um, control, edge 10, 240 cells, wave 0.005               none      none      
+   B2_control         G 0.85 ps 57.2 ohm um, control, edge 10, 240 cells, wave 0.005             none      none      
+   B2_control         G 0.85 ps 150 ohm um, control, edge 10, 240 cells, wave 0.005              none      none      
+   B2_control         G 0.40 ps 0 ohm um, control, edge 10, 240 cells, wave 0.005                0.39965   0.39965   difference +0.0e+00; speed 0.2864, 0.2864; between [0.395, 0.4]
+   B2_known_case      M 0.85 ps 0 ohm um, control, edge 0, 240 cells, wave 0.005                 0.14650   0.14650   difference +2.8e-17; speed 0.1176, 0.1176; between [0.145, 0.1475]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, edge 0, 240 cells, wave 0.002                   0.14517   0.14517   difference +1.2e-15; speed 0.1196, 0.1196; between [0.145, 0.1475]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, edge 0, 240 cells, wave 0.005                   0.14343   0.14343   difference +3.5e-13; speed 0.1184, 0.1184; between [0.1425, 0.145]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, edge 0, 240 cells, wave 0.02                    0.14611   0.14611   difference +2.8e-17; speed 0.1206, 0.1206; between [0.145, 0.1475]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 0, 240 cells, wave 0.0005 0.14546   0.14546   difference +0.0e+00; speed 0.1176, 0.1176; between [0.145, 0.1475]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 0, 240 cells, wave 0.002 0.14547   0.14547   difference +0.0e+00; speed 0.1176, 0.1176; between [0.145, 0.1475]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 0, 240 cells, wave 0.005 0.14554   0.14554   difference -5.6e-17; speed 0.1177, 0.1177; between [0.145, 0.1475]
+   B2_known_case      M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 0, 240 cells, wave 0.02 0.14635   0.14635   difference +5.6e-17; speed 0.1184, 0.1184; between [0.145, 0.1475]
+   B2_wave_size       M 0.85 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.002                  0.14531   0.14531   difference +3.9e-16; speed 0.1198, 0.1198; between [0.145, 0.1475]
+   B2_wave_size       M 0.85 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.02                   0.14579   0.14579   difference +2.8e-17; speed 0.1203, 0.1203; between [0.145, 0.1475]
+   B2_wave_size       M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.0005 0.14518   0.14518   difference +1.1e-16; speed 0.1174, 0.1174; between [0.145, 0.1475]
+   B2_wave_size       M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.002 0.14520   0.14520   difference -5.6e-17; speed 0.1174, 0.1174; between [0.145, 0.1475]
+   B2_wave_size       M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.02 0.14610   0.14610   difference +2.8e-17; speed 0.1182, 0.1182; between [0.145, 0.1475]
+
+where I would take another batch for the same pump (steadier pumped state): 17
+    M 0.85 ps 20 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.28 wide_M 0.08915871523750303 slow_M 0.08915872529149192
+    M 0.85 ps 57.2 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.32 wide_M -4.587223781698533 slow_M -3.67820496246017
+    M 0.85 ps 57.2 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.36 wide_M -2.2959010892756098 slow_M -2.2959010892725358
+    M 0.85 ps 150 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.36 wide_M -3.58957818215948 slow_M -3.5895790075340326
+    M 0.85 ps 150 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.4 wide_M -2.8149823313091336 slow_M -2.8149823313070392
+    G 0.85 ps 0 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.32 wide_G 0.23640898591814244 slow_G 0.23507898004786776
+    G 0.85 ps 20 ohm um, ideal, edge 10, 240 cells, wave 0.005 0.36 wide_G -0.2361628801016252 slow_G -0.2361628801016279
+    M 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.14 slowf_M -0.03471227655964477 nearf_M -0.034712276559636955
+    M 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.32 wfade_M -3.8329558625279385 slowf_M -3.8329567084307223
+    M 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.4 wfade_M -2.4385728760215883 slowf_M -3.253440577263669
+    M 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.32 wfade_M -2.5008129296559605 slowf_M -2.5008129296558783
+    M 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.36 wfade_M -2.9517933899861672 slowf_M -2.9517933899863174
+    M 0.85 ps 150 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.4 wfade_M -3.107695975764663 slowf_M -3.1076959757652034
+    G 0.85 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.36 wfade_G 0.5262975403198712 slowf_G 0.5615976020387934
+    G 0.85 ps 20 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.36 wfade_G -0.2584239394752271 slowf_G -0.2584239394752076
+    G 0.85 ps 57.2 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.32 wfade_G -1.6516398621209532 slowf_G -1.6516398621209538
+    G 0.40 ps 0 ohm um, ideal, change spread over 0.01, edge 10, 240 cells, wave 0.005 0.44 wfade_G None slowf_G None
+
+second program (b_indep2.py), runs: mine 18, the driver's 16; not in the driver's file: ['G20_in_120', 'M20_in_120']
+   G20_in_120b  law G  20.0 ohm um 0.85 ps 120 cells: onset None (driver None)
+   G20_in_240b  law G  20.0 ohm um 0.85 ps 240 cells: onset None (driver None)
+   G40_in_120   law G   0.0 ohm um 0.40 ps 120 cells: onset None (driver None)
+   G40_in_240   law G   0.0 ohm um 0.40 ps 240 cells: onset None (driver None)
+   G57_in_120b  law G  57.2 ohm um 0.85 ps 120 cells: onset 0.2939912281377586 (driver 0.29399122813775874)
+   G_all_240    law G   0.0 ohm um 0.85 ps 240 cells: onset None (driver None)
+   G_in_120     law G   0.0 ohm um 0.85 ps 120 cells: onset 0.2737982792046565 (driver 0.27379827920465655)
+   G_in_240     law G   0.0 ohm um 0.85 ps 240 cells: onset 0.2752759280984651 (driver 0.27527592809846513)
+   M20_in_120b  law M  20.0 ohm um 0.85 ps 120 cells: onset 0.2847499191898157 (driver 0.2847499191898157)
+   M20_in_240b  law M  20.0 ohm um 0.85 ps 240 cells: onset None (driver None)
+   M40_all_240  law M   0.0 ohm um 0.40 ps 240 cells: onset None (driver None)
+   M40_in_120   law M   0.0 ohm um 0.40 ps 120 cells: onset 0.2535209882687858 (driver 0.2535209882687858)
+   M40_in_240   law M   0.0 ohm um 0.40 ps 240 cells: onset None (driver None)
+   M57_in_120b  law M  57.2 ohm um 0.85 ps 120 cells: onset 0.35736928801101403 (driver 0.35736928801101403)
+   M_in_120     law M   0.0 ohm um 0.85 ps 120 cells: onset 0.14354252908698958 (driver 0.1435425290869896)
+   M_in_240     law M   0.0 ohm um 0.85 ps 240 cells: onset 0.1451738415269244 (driver 0.1451738415269244)
+
+B3: cells of mine 10, of the driver's file 10
+
+b_phasors.json: 1088 entries, 77410 phasors; largest relative difference from the raw files 4.8e-08 (8 digits are written)
+
+what                                                                numbers  largest difference
+B2: pumps                                                                10  0.0e+00
+B2: rate                                                                181  1.7e-10
+B2: turn                                                                181  1.5e-13
+B2: slopes                                                              362  3.1e-15
+B2: lost                                                                181  0.0e+00
+B2: speed                                                               181  0.0e+00
+B2: lowest density                                                      181  0.0e+00
+B2: rest of the pumped state                                            181  0.0e+00
+B2: onset from the same rows                                             10  1.3e-12
+B2: speed at the onset                                                   10  1.1e-12
+B2: density at the onset                                                 10  2.4e-12
+B2_change_spread: pumps                                                  10  0.0e+00
+B2_change_spread: rate                                                  181  8.8e-12
+B2_change_spread: turn                                                  181  7.1e-14
+B2_change_spread: slopes                                                362  3.6e-15
+B2_change_spread: lost                                                  181  0.0e+00
+B2_change_spread: speed                                                 181  0.0e+00
+B2_change_spread: lowest density                                        181  0.0e+00
+B2_change_spread: rest of the pumped state                              181  0.0e+00
+B2_change_spread: onset from the same rows                               10  6.5e-13
+B2_change_spread: speed at the onset                                     10  1.0e-12
+B2_change_spread: density at the onset                                   10  8.7e-13
+B2_480_cells: pumps                                                      26  0.0e+00
+B2_480_cells: rate                                                       96  9.2e-12
+B2_480_cells: turn                                                       96  6.0e-11
+B2_480_cells: slopes                                                    192  3.6e-15
+B2_480_cells: lost                                                       96  0.0e+00
+B2_480_cells: speed                                                      96  0.0e+00
+B2_480_cells: lowest density                                             96  0.0e+00
+B2_480_cells: rest of the pumped state                                   96  0.0e+00
+B2_480_cells: onset from the same rows                                   26  1.1e-12
+B2_480_cells: speed at the onset                                         26  5.8e-13
+B2_480_cells: density at the onset                                       26  1.1e-12
+B2_control: pumps                                                        10  0.0e+00
+B2_control: rate                                                        162  1.2e-11
+B2_control: turn                                                        162  2.5e-13
+B2_control: slopes                                                      324  2.7e-15
+B2_control: lost                                                        162  0.0e+00
+B2_control: speed                                                       162  0.0e+00
+B2_control: lowest density                                              162  0.0e+00
+B2_control: rest of the pumped state                                    162  0.0e+00
+B2_control: onset from the same rows                                     10  1.1e-14
+B2_control: speed at the onset                                           10  1.8e-14
+B2_control: density at the onset                                         10  1.7e-14
+B2_known_case: pumps                                                      8  0.0e+00
+B2_known_case: rate                                                      65  2.9e-12
+B2_known_case: turn                                                      65  4.4e-14
+B2_known_case: slopes                                                   130  7.8e-16
+B2_known_case: lost                                                      65  0.0e+00
+B2_known_case: speed                                                     65  0.0e+00
+B2_known_case: lowest density                                            65  0.0e+00
+B2_known_case: rest of the pumped state                                  65  0.0e+00
+B2_known_case: onset from the same rows                                   8  3.5e-13
+B2_known_case: speed at the onset                                         8  2.2e-13
+B2_known_case: density at the onset                                       8  5.8e-13
+B2_wave_size: pumps                                                       5  0.0e+00
+B2_wave_size: rate                                                       40  1.8e-13
+B2_wave_size: turn                                                       40  0.0e+00
+B2_wave_size: slopes                                                     80  4.4e-16
+B2_wave_size: lost                                                       40  0.0e+00
+B2_wave_size: speed                                                      40  0.0e+00
+B2_wave_size: lowest density                                             40  0.0e+00
+B2_wave_size: rest of the pumped state                                   40  0.0e+00
+B2_wave_size: onset from the same rows                                    5  3.9e-16
+B2_wave_size: speed at the onset                                          5  4.3e-16
+B2_wave_size: density at the onset                                        5  6.7e-16
+direct runs: number                                                       1  0.0e+00
+direct runs: slopes                                                     300  3.5e-16
+direct runs: sizes                                                      700  0.0e+00
+direct runs: speed                                                      100  0.0e+00
+direct runs: density                                                    100  0.0e+00
+direct runs: lost at                                                    100  0.0e+00
+second program: onset                                                    16  1.7e-16
+second program: rows                                                    450  1.3e-15
+B3: rate                                                                 32  1.6e-15
+B3: slopes                                                               64  7.2e-16
+B3: speed                                                                32  0.0e+00
+B3: density                                                              32  0.0e+00
+B3: largest gain                                                         64  1.8e-15
+B3: smallest gain                                                        64  2.2e-15
+B3: speed in the slot                                                    64  0.0e+00
+B3: gains out of the response matrix in the driver's file               128  2.2e-15
+B3, loaded cell: gains                                                   96  8.9e-16
+b_phasors.json: empty where the raw file has no number                 1663  0.0e+00
+
+differences larger than rounding: 0
+2026-12-24 09:13:19

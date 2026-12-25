@@ -1,0 +1,4 @@
+﻿step over 0 nm, 63 cells per half: voltage x 0.75: -0.140 (0.300)   voltage x 1.00: -0.033 (0.363) | 37 s
+step over 0 nm, 126 cells per half: voltage x 0.75: -0.151 (0.288)   voltage x 1.00: -0.056 (0.394) | 120 s
+step over 20 nm, 63 cells per half: voltage x 0.75: -0.084 (0.320)   voltage x 1.00: -0.007 (0.404) | 157 s
+step over 20 nm, 126 cells per half: voltage x 0.75: -0.080 (0.312)   voltage x 1.00: -0.028 (0.456) | 241 s

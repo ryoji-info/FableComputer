@@ -1,0 +1,9 @@
+﻿[17:47:50] start: loop4.py
+[17:48:16]    A85: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 305344 steps, 8 s, 0 rows lost; largest speed 0.3858, lowest density 0.4323
+[17:48:24] A85 loop: 8 s for 16 rows; in one go: 8 s
+[17:48:33]    A85S: 16 rows on 518 cells (1 blocks per row), m 1751 (needed 1583), 305344 steps, 8 s, 0 rows lost; largest speed 0.4050, lowest density 0.3891
+[17:48:41] A85S loop: 8 s for 16 rows; in one go: 8 s
+[17:48:41] loop against one go: largest difference of an output, a read inside the loop, a speed or a density: 0.0e+00: PASSED (limit 1e-9)
+[17:48:41] end: loop4.py, exit code 0, 52 s
+[17:48:41] start: c2_go.py 830 ACC-85 SER-85 Q3-40 Q2-85 Q2-40 ACC-40 SER-40 Q1-85 Q1-40 Q3G-85 Q3G-40 Q3S-85 Q3S-40 replay
+[17:48:42] ACC-85 2:0, 48 groups: 0 s gone, about 104 s

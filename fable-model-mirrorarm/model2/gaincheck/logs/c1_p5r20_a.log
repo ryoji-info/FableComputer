@@ -1,0 +1,6 @@
+﻿2026-12-24 12:37:19 p5r20 degree 5 elements (4, 3, 4), settling 24 periods, Arnoldi 6
+   Part V, held behind 20, p 0.220                      rate  -0.1334 per ps, turn     0.0, speed 0.1838 (run 0.1906), density 0.645, drift 4e-15, residual 2e-13 
+   Part V, held behind 20, p 0.240                      rate  -0.0448 per ps, turn     0.0, speed 0.2023 (run 0.2109), density 0.616, drift 4e-15, residual 1e-13 
+   Part V, held behind 20, p 0.250                      rate  -0.0029 per ps, turn     0.0, speed 0.2117 (run 0.2212), density 0.602, drift 4e-15, residual 6e-14 
+   Part V, held behind 20, p 0.260                      rate   0.0368 per ps, turn     0.0, speed 0.2212 (run 0.2317), density 0.588, drift 3e-15, residual 2e-14 
+   steps per period 1488, points 132, 385 s

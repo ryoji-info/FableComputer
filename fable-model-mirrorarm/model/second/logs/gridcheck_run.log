@@ -1,0 +1,9 @@
+[19:44:32] rest densities 0.800 to 1.400, K of the time step right to 5.8e-07
+[19:45:00] M50, M220: 132 rows on 240 cells, 863520 steps, 25 s, failed 0
+[19:45:00] rest densities 0.500 to 2.000, K of the time step right to 8.4e-06 (new fit)
+[19:45:28] MC1, MC2: 132 rows on 240 cells, 863520 steps, 25 s, failed 0
+[19:45:28] rest densities 0.800 to 1.400, K of the time step right to 5.8e-07
+[19:46:30]     25 %, 60 s
+[19:47:30]     50 %, 120 s
+[19:48:30]     75 %, 180 s
+[19:49:34] QB0, QB150, QV150: 198 rows on 480 cells, 1727040 steps, 240 s, failed 0

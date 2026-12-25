@@ -1,0 +1,11 @@
+﻿elements (6, 4, 5) degree 4, steps per period 928, 86 s
+  density R 10 p 0.00    rate -0.6766 turn 173.1 (next [(-0.677, -173), (-1.08, 130)]) speed 0.0000 lowest density 1.000 drift 1.7e-01 residual 7e-10
+  density R 10 p 0.10    rate -0.4004 turn 180.0 (next [(-0.895, 180), (-1.095, 137)]) speed 0.0787 lowest density 0.829 drift 3.2e-08 residual 6e-10
+  density R 10 p 0.20    rate -0.0504 turn 180.0 (next [(-1.178, 180), (-1.776, -88)]) speed 0.1649 lowest density 0.670 drift 2.5e-05 residual 5e-08
+  density R 10 p 0.25    rate 0.1011 turn 180.0 (next [(-1.083, 180), (-1.623, 180)]) speed 0.2105 lowest density 0.592 drift 3.7e-04 residual 1e-07
+  density R 10 p 0.30    rate 0.2330 turn 180.0 (next [(-1.144, 180), (-1.91, 180)]) speed 0.2631 lowest density 0.508 drift 3.3e-03 residual 8e-07
+  head R 0 p 0.00        rate -0.6766 turn 173.1 (next [(-0.677, -173), (-1.08, 130)]) speed 0.0000 lowest density 1.000 drift 1.7e-01 residual 7e-10
+  head R 0 p 0.10        rate -0.6280 turn 180.0 (next [(-0.776, 180), (-1.112, 135)]) speed 0.0800 lowest density 0.819 drift 4.2e-06 residual 1e-07
+  head R 0 p 0.20        rate -0.5513 turn 180.0 (next [(-1.05, 180), (-1.978, -144)]) speed 0.1622 lowest density 0.640 drift 1.2e-05 residual 1e-07
+  head R 0 p 0.25        rate -0.5659 turn 180.0 (next [(-1.474, 180), (-1.831, 180)]) speed 0.2045 lowest density 0.548 drift 7.9e-06 residual 1e-08
+  head R 0 p 0.30        rate -0.5930 turn 180.0 (next [(-1.842, 158), (-1.842, -158)]) speed 0.2578 lowest density 0.450 drift 3.7e-06 residual 5e-09

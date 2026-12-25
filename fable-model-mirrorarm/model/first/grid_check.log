@@ -1,0 +1,16 @@
+﻿with_gpu: first_grid2 waits for the graphics processor, held by second_stage1c
+QB0 146 rows on 198 cells, 29.2 s, failed 0
+QB150 146 rows on 198 cells, 26.4 s, failed 0
+M50 146 rows on 396 cells, 27.9 s, failed 0
+M220 146 rows on 396 cells, 27.9 s, failed 0
+| set | clock | cells | wave for unequal bits | F SUM / CARRY / OR (64 pairs, 1x) | wrong | largest speed at a node (noise-free) | mean over the same time, 40 fs (noise-free) |
+|---|---|---|---|---|---|---|---|
+| QB0 | 0.120 | 99 | 0.2794 | 8.49 / 8.46 / 8.46 | 0/0/0 | 0.5006 (0.3460) | 0.4607 (0.3445) |
+| | | 198 | 0.2775 | 6.38 / 6.36 / 6.36 | 0/0/0 | 0.6000 (0.3448) | 0.4619 (0.3435) |
+| QB150 | 0.400 | 99 | 0.0412 | 2.02 / 2.07 / 2.07 | 40/14/13 | 0.3314 (0.1959) | 0.2652 (0.1953) |
+| | | 198 | 0.0410 | 1.99 / 1.96 / 1.96 | 37/23/20 | 0.3960 (0.1956) | 0.2883 (0.1950) |
+| M50 | 0.100 | 198 | 0.1145 | 3.94 / 4.28 / 4.46 | 0/0/0 | 0.3652 (0.2410) | 0.3140 (0.2406) |
+| | | 396 | 0.1137 | 3.90 / 3.72 / 3.93 | 0/0/0 | 0.4367 (0.2394) | 0.3080 (0.2391) |
+| M220 | 0.100 | 198 | 0.1274 | 6.44 / 6.40 / 6.40 | 0/0/0 | 0.3835 (0.2370) | 0.3154 (0.2358) |
+| | | 396 | 0.1264 | 6.35 / 5.27 / 5.27 | 0/0/0 | 0.4119 (0.2351) | 0.3087 (0.2344) |
+with_gpu: first_grid2 held the graphics processor for 118 s, exit code 0

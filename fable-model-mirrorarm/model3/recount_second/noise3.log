@@ -1,0 +1,145 @@
+﻿own program: 80 held states
+
+1. noise-free outputs of held arms (third slot of the table rows; my program: one slot from rest on cells of 2.98 nm)
+  A85  0.40 ps W 0.7912 clock 0.255 lambda 0.0: stored 0.6243, -146.53 deg; mine 0.6257, -146.43 deg; size +0.23 %, phase +0.10 deg; speed 0.3412, 0.3435; density 0.4926, 0.4912
+  A85  0.40 ps W 0.7912 clock 0.255 lambda 0.5: stored 0.7103, -127.14 deg; mine 0.7121, -127.05 deg; size +0.26 %, phase +0.09 deg; speed 0.2944, 0.2952; density 0.6112, 0.6097
+  A85  0.40 ps W 0.7912 clock 0.255 lambda 1.0: stored 0.6533, -108.99 deg; mine 0.6559, -108.69 deg; size +0.40 %, phase +0.29 deg; speed 0.2572, 0.2590; density 0.5707, 0.5673
+  A85  0.40 ps W 1.0000 clock 0.255 lambda 0.0: stored 0.6286, -146.76 deg; mine 0.6300, -146.66 deg; size +0.23 %, phase +0.09 deg; speed 0.3479, 0.3506; density 0.4878, 0.4865
+  A85  0.40 ps W 1.0000 clock 0.255 lambda 0.5: stored 0.7160, -127.18 deg; mine 0.7179, -127.09 deg; size +0.27 %, phase +0.09 deg; speed 0.2980, 0.2987; density 0.6089, 0.6074
+  A85  0.40 ps W 1.0000 clock 0.255 lambda 1.0: stored 0.6578, -108.80 deg; mine 0.6604, -108.51 deg; size +0.40 %, phase +0.29 deg; speed 0.2620, 0.2641; density 0.5670, 0.5636
+  A85  0.40 ps W 1.2088 clock 0.255 lambda 0.0: stored 0.6315, -146.92 deg; mine 0.6329, -146.82 deg; size +0.23 %, phase +0.09 deg; speed 0.3523, 0.3553; density 0.4844, 0.4831
+  A85  0.40 ps W 1.2088 clock 0.255 lambda 0.5: stored 0.7198, -127.20 deg; mine 0.7217, -127.11 deg; size +0.27 %, phase +0.09 deg; speed 0.3003, 0.3010; density 0.6072, 0.6058
+  A85  0.40 ps W 1.2088 clock 0.255 lambda 1.0: stored 0.6607, -108.67 deg; mine 0.6634, -108.38 deg; size +0.41 %, phase +0.29 deg; speed 0.2654, 0.2674; density 0.5644, 0.5610
+  A85  0.85 ps W 0.7912 clock 0.185 lambda 0.0: stored 0.6091, -146.59 deg; mine 0.6109, -146.55 deg; size +0.29 %, phase +0.04 deg; speed 0.3392, 0.3405; density 0.4731, 0.4719
+  A85  0.85 ps W 0.7912 clock 0.185 lambda 0.5: stored 0.7554, -121.61 deg; mine 0.7583, -121.57 deg; size +0.38 %, phase +0.04 deg; speed 0.3230, 0.3307; density 0.5622, 0.5604
+  A85  0.85 ps W 0.7912 clock 0.185 lambda 1.0: stored 0.6708, -91.00 deg; mine 0.6753, -90.70 deg; size +0.66 %, phase +0.30 deg; speed 0.3248, 0.3341; density 0.5160, 0.5116
+  A85  0.85 ps W 1.0000 clock 0.185 lambda 0.0: stored 0.6160, -147.08 deg; mine 0.6178, -147.04 deg; size +0.29 %, phase +0.04 deg; speed 0.3452, 0.3467; density 0.4679, 0.4669
+  A85  0.85 ps W 1.0000 clock 0.185 lambda 0.5: stored 0.7645, -121.83 deg; mine 0.7674, -121.78 deg; size +0.38 %, phase +0.04 deg; speed 0.3318, 0.3405; density 0.5590, 0.5574
+  A85  0.85 ps W 1.0000 clock 0.185 lambda 1.0: stored 0.6778, -90.77 deg; mine 0.6823, -90.48 deg; size +0.65 %, phase +0.29 deg; speed 0.3349, 0.3437; density 0.5095, 0.5050
+  A85  0.85 ps W 1.2088 clock 0.185 lambda 0.0: stored 0.6207, -147.42 deg; mine 0.6225, -147.38 deg; size +0.29 %, phase +0.04 deg; speed 0.3491, 0.3508; density 0.4644, 0.4634
+  A85  0.85 ps W 1.2088 clock 0.185 lambda 0.5: stored 0.7707, -121.96 deg; mine 0.7736, -121.91 deg; size +0.39 %, phase +0.04 deg; speed 0.3377, 0.3462; density 0.5570, 0.5555
+  A85  0.85 ps W 1.2088 clock 0.185 lambda 1.0: stored 0.6825, -90.62 deg; mine 0.6869, -90.34 deg; size +0.64 %, phase +0.28 deg; speed 0.3413, 0.3536; density 0.5049, 0.5004
+  A85S 0.40 ps W 0.7912 clock 0.375 lambda 0.0: stored 0.5777, -151.50 deg; mine 0.5802, -151.39 deg; size +0.43 %, phase +0.11 deg; speed 0.3465, 0.3501; density 0.4816, 0.4784
+  A85S 0.40 ps W 0.7912 clock 0.375 lambda 0.5: stored 0.6619, -131.48 deg; mine 0.6645, -131.38 deg; size +0.40 %, phase +0.10 deg; speed 0.3150, 0.3167; density 0.6154, 0.6145
+  A85S 0.40 ps W 0.7912 clock 0.375 lambda 1.0: stored 0.6031, -112.83 deg; mine 0.6061, -112.54 deg; size +0.49 %, phase +0.29 deg; speed 0.2777, 0.2790; density 0.5175, 0.5114
+  A85S 0.40 ps W 1.0000 clock 0.338 lambda 0.0: stored 0.5418, -150.27 deg; mine 0.5440, -150.17 deg; size +0.42 %, phase +0.10 deg
+  A85S 0.40 ps W 1.0000 clock 0.338 lambda 1.0: stored 0.5621, -110.97 deg; mine 0.5651, -110.67 deg; size +0.53 %, phase +0.31 deg
+  A85S 0.40 ps W 1.0000 clock 0.375 lambda 0.0: stored 0.5811, -151.69 deg; mine 0.5834, -151.60 deg; size +0.40 %, phase +0.10 deg
+  A85S 0.40 ps W 1.0000 clock 0.375 lambda 1.0: stored 0.6062, -112.60 deg; mine 0.6094, -112.31 deg; size +0.53 %, phase +0.29 deg
+  A85S 0.40 ps W 1.0000 clock 0.380 lambda 0.0: stored 0.5861, -151.89 deg; mine 0.5884, -151.79 deg; size +0.40 %, phase +0.10 deg
+  A85S 0.40 ps W 1.0000 clock 0.380 lambda 1.0: stored 0.6119, -112.83 deg; mine 0.6151, -112.54 deg; size +0.53 %, phase +0.28 deg
+  A85S 0.40 ps W 1.2088 clock 0.375 lambda 0.0: stored 0.5830, -151.85 deg; mine 0.5855, -151.74 deg; size +0.43 %, phase +0.11 deg; speed 0.3583, 0.3629; density 0.4786, 0.4747
+  A85S 0.40 ps W 1.2088 clock 0.375 lambda 0.5: stored 0.6693, -131.49 deg; mine 0.6720, -131.39 deg; size +0.41 %, phase +0.10 deg; speed 0.3221, 0.3236; density 0.6132, 0.6123
+  A85S 0.40 ps W 1.2088 clock 0.375 lambda 1.0: stored 0.6086, -112.45 deg; mine 0.6116, -112.16 deg; size +0.49 %, phase +0.29 deg; speed 0.2832, 0.2844; density 0.5016, 0.4953
+  A85S 0.85 ps W 0.7912 clock 0.260 lambda 0.0: stored 0.5635, -148.42 deg; mine 0.5662, -148.40 deg; size +0.48 %, phase +0.03 deg; speed 0.3281, 0.3298; density 0.5046, 0.5041
+  A85S 0.85 ps W 0.7912 clock 0.260 lambda 0.5: stored 0.6987, -122.81 deg; mine 0.7022, -122.80 deg; size +0.50 %, phase +0.01 deg; speed 0.3164, 0.3175; density 0.5840, 0.5827
+  A85S 0.85 ps W 0.7912 clock 0.260 lambda 1.0: stored 0.6064, -91.21 deg; mine 0.6108, -90.93 deg; size +0.73 %, phase +0.28 deg; speed 0.3049, 0.2999; density 0.5046, 0.4965
+  A85S 0.85 ps W 1.0000 clock 0.236 lambda 0.0: stored 0.5353, -147.98 deg; mine 0.5377, -147.97 deg; size +0.44 %, phase +0.01 deg
+  A85S 0.85 ps W 1.0000 clock 0.236 lambda 1.0: stored 0.5707, -89.15 deg; mine 0.5751, -88.85 deg; size +0.79 %, phase +0.30 deg
+  A85S 0.85 ps W 1.0000 clock 0.260 lambda 0.0: stored 0.5699, -148.82 deg; mine 0.5724, -148.81 deg; size +0.44 %, phase +0.01 deg
+  A85S 0.85 ps W 1.0000 clock 0.260 lambda 1.0: stored 0.6118, -90.88 deg; mine 0.6167, -90.64 deg; size +0.79 %, phase +0.24 deg
+  A85S 0.85 ps W 1.0000 clock 0.267 lambda 0.0: stored 0.5792, -149.07 deg; mine 0.5818, -149.06 deg; size +0.44 %, phase +0.01 deg
+  A85S 0.85 ps W 1.0000 clock 0.267 lambda 1.0: stored 0.6232, -91.42 deg; mine 0.6282, -91.19 deg; size +0.79 %, phase +0.23 deg
+  A85S 0.85 ps W 1.2088 clock 0.260 lambda 0.0: stored 0.5739, -149.12 deg; mine 0.5766, -149.10 deg; size +0.48 %, phase +0.02 deg; speed 0.3383, 0.3400; density 0.4975, 0.4970
+  A85S 0.85 ps W 1.2088 clock 0.260 lambda 0.5: stored 0.7123, -123.10 deg; mine 0.7159, -123.09 deg; size +0.51 %, phase +0.01 deg; speed 0.3223, 0.3277; density 0.5792, 0.5779
+  A85S 0.85 ps W 1.2088 clock 0.260 lambda 1.0: stored 0.6160, -90.71 deg; mine 0.6205, -90.46 deg; size +0.73 %, phase +0.25 deg; speed 0.3225, 0.3181; density 0.4765, 0.4684
+  what the width does (output of a width minus output of the standard arm, relative to the standard arm's size): stored against mine
+    A85  0.85 ps W 1.2088 lambda 0.0: stored -0.0097 +0.0008i, mine -0.0097 +0.0008i
+    A85  0.85 ps W 1.2088 lambda 0.5: stored -0.0062 -0.0056i, mine -0.0062 -0.0057i
+    A85  0.85 ps W 1.2088 lambda 1.0: stored +0.0025 -0.0069i, mine +0.0025 -0.0067i
+    A85  0.85 ps W 0.7912 lambda 0.0: stored +0.0139 -0.0010i, mine +0.0140 -0.0011i
+    A85  0.85 ps W 0.7912 lambda 0.5: stored +0.0094 +0.0081i, mine +0.0094 +0.0081i
+    A85  0.85 ps W 0.7912 lambda 1.0: stored -0.0038 +0.0104i, mine -0.0037 +0.0103i
+    A85  0.40 ps W 1.2088 lambda 0.0: stored -0.0054 -0.0002i, mine -0.0054 -0.0002i
+    A85  0.40 ps W 1.2088 lambda 0.5: stored -0.0035 -0.0040i, mine -0.0035 -0.0040i
+    A85  0.40 ps W 1.2088 lambda 1.0: stored +0.0007 -0.0049i, mine +0.0007 -0.0049i
+    A85  0.40 ps W 0.7912 lambda 0.0: stored +0.0079 +0.0004i, mine +0.0079 +0.0004i
+    A85  0.40 ps W 0.7912 lambda 0.5: stored +0.0053 +0.0059i, mine +0.0053 +0.0059i
+    A85  0.40 ps W 0.7912 lambda 1.0: stored -0.0009 +0.0074i, mine -0.0009 +0.0075i
+    A85S 0.85 ps W 1.2088 lambda 0.0: stored -0.0087 +0.0009i, mine -0.0089 +0.0005i
+    A85S 0.85 ps W 1.2088 lambda 1.0: stored +0.0029 -0.0069i, mine +0.0032 -0.0062i
+    A85S 0.85 ps W 0.7912 lambda 0.0: stored +0.0132 -0.0001i, mine +0.0130 -0.0006i
+    A85S 0.85 ps W 0.7912 lambda 1.0: stored -0.0055 +0.0089i, mine -0.0049 +0.0095i
+    A85S 0.40 ps W 1.2088 lambda 0.0: stored -0.0042 +0.0008i, mine -0.0044 +0.0004i
+    A85S 0.40 ps W 1.2088 lambda 1.0: stored +0.0008 -0.0047i, mine +0.0010 -0.0043i
+    A85S 0.40 ps W 0.7912 lambda 0.0: stored +0.0066 -0.0001i, mine +0.0065 -0.0005i
+    A85S 0.40 ps W 0.7912 lambda 1.0: stored -0.0018 +0.0062i, mine -0.0015 +0.0066i
+
+2. noise at rest (no clock, scale 1), per quadrature: the driver's test rows TC4 (raw\tc4_noise.npz, 34 rows x 35 reads per value; the five cases of one bit and friction time share their seeds) read again, against my program
+  0.85 ps bit 0 wall read  rows 0.006473, 0.005896, 0.007262 (own contacts); over the standard arm 0.9107, 1.1218 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9100, 1.1234; mine 0.006555, 0.005966, 0.007360; rows over mine 0.988, 0.988, 0.987; mine over my standard arm 0.9102, 1.1229
+  0.85 ps bit 0 strip read rows 0.006537, 0.005953, 0.007335 (own contacts); over the standard arm 0.9106, 1.1221 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9100, 1.1235; mine 0.006570, 0.005980, 0.007378; rows over mine 0.995, 0.995, 0.994; mine over my standard arm 0.9102, 1.1230
+  0.85 ps bit 1 wall read  rows 0.005957, 0.005419, 0.006693 (own contacts); over the standard arm 0.9098, 1.1237 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9097, 1.1240; mine 0.006086, 0.005538, 0.006837; rows over mine 0.979, 0.979, 0.979; mine over my standard arm 0.9100, 1.1234
+  0.85 ps bit 1 strip read rows 0.005938, 0.005402, 0.006672 (own contacts); over the standard arm 0.9098, 1.1236 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9097, 1.1240; mine 0.006135, 0.005582, 0.006893; rows over mine 0.968, 0.968, 0.968; mine over my standard arm 0.9099, 1.1235
+  0.40 ps bit 0 wall read  rows 0.006342, 0.005774, 0.007118 (own contacts); over the standard arm 0.9105, 1.1224 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9098, 1.1238; mine 0.006396, 0.005823, 0.007181; rows over mine 0.991, 0.992, 0.991; mine over my standard arm 0.9104, 1.1227
+  0.40 ps bit 0 strip read rows 0.006287, 0.005724, 0.007056 (own contacts); over the standard arm 0.9104, 1.1224 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9098, 1.1238; mine 0.006361, 0.005790, 0.007141; rows over mine 0.988, 0.988, 0.988; mine over my standard arm 0.9103, 1.1228
+  0.40 ps bit 1 wall read  rows 0.005991, 0.005456, 0.006722 (own contacts); over the standard arm 0.9108, 1.1220 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9097, 1.1240; mine 0.006119, 0.005569, 0.006872; rows over mine 0.979, 0.980, 0.978; mine over my standard arm 0.9102, 1.1230
+  0.40 ps bit 1 strip read rows 0.005946, 0.005416, 0.006671 (own contacts); over the standard arm 0.9108, 1.1219 (sqrt(W0/W): 0.9095, 1.1242); with the standard contact 0.9096, 1.1241; mine 0.006097, 0.005549, 0.006847; rows over mine 0.975, 0.976, 0.974; mine over my standard arm 0.9102, 1.1231
+  chance error of one value: 1.4 %
+
+3. noise under the clock at scale 1, per quadrature: rows with whole bits and with levels between, against my program at the levels 0, 1/2, 1
+  A85  0.40 ps clock 0.255 x1 bit 0: rows 0.005792 +- 0.000024 (14448 outputs), mine 0.005822, ratio 0.995 +- 0.004; smallest and largest direction 0.005108, 0.006404; mine 0.005081, 0.006478
+  A85  0.40 ps clock 0.255 x1 bit 1: rows 0.005845 +- 0.000026 (12304 outputs), mine 0.005865, ratio 0.997 +- 0.004; smallest and largest direction 0.005578, 0.006101; mine 0.005620, 0.006100
+  A85  0.40 ps clock 0.255 x2 bit 0: rows 0.011639 +- 0.000050 (13530 outputs), mine 0.011643, ratio 1.000 +- 0.004; smallest and largest direction 0.010271, 0.012864; mine 0.010163, 0.012955
+  A85  0.40 ps clock 0.255 x2 bit 1: rows 0.011625 +- 0.000055 (11302 outputs), mine 0.011730, ratio 0.991 +- 0.005; smallest and largest direction 0.011076, 0.012151; mine 0.011241, 0.012199
+  A85  0.85 ps clock 0.185 x1 bit 0: rows 0.005878 +- 0.000024 (14429 outputs), mine 0.005877, ratio 1.000 +- 0.004; smallest and largest direction 0.005182, 0.006500; mine 0.005004, 0.006636
+  A85  0.85 ps clock 0.185 x1 bit 1: rows 0.005835 +- 0.000026 (12323 outputs), mine 0.005847, ratio 0.998 +- 0.004; smallest and largest direction 0.005350, 0.006283; mine 0.005354, 0.006301
+  A85  0.85 ps clock 0.185 x2 bit 0: rows 0.011743 +- 0.000050 (13522 outputs), mine 0.011754, ratio 0.999 +- 0.004; smallest and largest direction 0.010355, 0.012983; mine 0.010008, 0.013273
+  A85  0.85 ps clock 0.185 x2 bit 1: rows 0.011696 +- 0.000055 (11310 outputs), mine 0.011694, ratio 1.000 +- 0.005; smallest and largest direction 0.010707, 0.012608; mine 0.010709, 0.012602
+  A85S 0.40 ps clock 0.338 x1 bit 0: rows 0.006441 +- 0.000310 (108 outputs), mine 0.005847, ratio 1.102 +- 0.053; smallest and largest direction 0.005441, 0.007358; mine 0.005069, 0.006533
+  A85S 0.40 ps clock 0.338 x1 bit 1: rows 0.005739 +- 0.000236 (148 outputs), mine 0.005707, ratio 1.006 +- 0.041; smallest and largest direction 0.005347, 0.006142; mine 0.005487, 0.005918
+  A85S 0.40 ps clock 0.375 x1 bit 0: rows 0.005732 +- 0.000084 (1165 outputs), mine 0.005790, ratio 0.990 +- 0.015; smallest and largest direction 0.005021, 0.006369; mine 0.004997, 0.006486
+  A85S 0.40 ps clock 0.375 x1 bit 1: rows 0.005476 +- 0.000081 (1139 outputs), mine 0.005653, ratio 0.969 +- 0.014; smallest and largest direction 0.005123, 0.005811; mine 0.005392, 0.005903
+  A85S 0.40 ps clock 0.375 x2 bit 0: rows 0.011234 +- 0.000176 (1019 outputs), mine 0.011580, ratio 0.970 +- 0.015; smallest and largest direction 0.009742, 0.012559; mine 0.009994, 0.012973
+  A85S 0.40 ps clock 0.375 x2 bit 1: rows 0.011553 +- 0.000180 (1029 outputs), mine 0.011306, ratio 1.022 +- 0.016; smallest and largest direction 0.010859, 0.012219; mine 0.010783, 0.011806
+  A85S 0.40 ps clock 0.380 x1 bit 0: rows 0.005655 +- 0.000253 (125 outputs), mine 0.005782, ratio 0.978 +- 0.044; smallest and largest direction 0.004611, 0.006574; mine 0.004990, 0.006479
+  A85S 0.40 ps clock 0.380 x1 bit 1: rows 0.005707 +- 0.000249 (131 outputs), mine 0.005646, ratio 1.011 +- 0.044; smallest and largest direction 0.005027, 0.006353; mine 0.005378, 0.005901
+  A85S 0.85 ps clock 0.236 x1 bit 0: rows 0.005531 +- 0.000239 (134 outputs), mine 0.006035, ratio 0.916 +- 0.040; smallest and largest direction 0.005358, 0.005740; mine 0.005151, 0.006806
+  A85S 0.85 ps clock 0.236 x1 bit 1: rows 0.006356 +- 0.000288 (122 outputs), mine 0.005782, ratio 1.099 +- 0.050; smallest and largest direction 0.005754, 0.006955; mine 0.005467, 0.006081
+  A85S 0.85 ps clock 0.260 x1 bit 0: rows 0.005932 +- 0.000088 (1124 outputs), mine 0.005971, ratio 0.993 +- 0.015; smallest and largest direction 0.004983, 0.006753; mine 0.005071, 0.006753
+  A85S 0.85 ps clock 0.260 x1 bit 1: rows 0.005823 +- 0.000085 (1180 outputs), mine 0.005750, ratio 1.013 +- 0.015; smallest and largest direction 0.005353, 0.006261; mine 0.005372, 0.006105
+  A85S 0.85 ps clock 0.260 x2 bit 0: rows 0.011932 +- 0.000185 (1041 outputs), mine 0.011943, ratio 0.999 +- 0.015; smallest and largest direction 0.010496, 0.013223; mine 0.010143, 0.013505
+  A85S 0.85 ps clock 0.260 x2 bit 1: rows 0.011556 +- 0.000182 (1007 outputs), mine 0.011501, ratio 1.005 +- 0.016; smallest and largest direction 0.010382, 0.012631; mine 0.010745, 0.012210
+  A85S 0.85 ps clock 0.267 x1 bit 0: rows 0.005877 +- 0.000254 (134 outputs), mine 0.005953, ratio 0.987 +- 0.043; smallest and largest direction 0.004957, 0.006711; mine 0.005052, 0.006734
+  A85S 0.85 ps clock 0.267 x1 bit 1: rows 0.005548 +- 0.000251 (122 outputs), mine 0.005742, ratio 0.966 +- 0.044; smallest and largest direction 0.005240, 0.005883; mine 0.005344, 0.006114
+  rows over my program: 24 values, mean 1.0002, weighted mean 0.9973, smallest 0.916 (('A85S', 0.85, 0.236, 1, 0)), largest 1.102 (('A85S', 0.4, 0.338, 1, 0))
+
+4. spread of every set along its axis, scale 1: rows against my program (sum of the variances of the arms, by the bits held)
+  C0-85   F_min in the tuning rows 39.45, from my linear noise 35.51; tuning rows 0.007729, mine 0.008586 (ratio 0.900 +- 0.062); test rows over mine: part_VI_sequence x1 0.961 +- 0.022, part_VI_sequence x2 0.997 +- 0.022
+  C0-40   F_min in the tuning rows 23.05, from my linear noise 24.23; tuning rows 0.009044, mine 0.008601 (ratio 1.052 +- 0.062); test rows over mine: part_VI_sequence x1 1.009 +- 0.022, part_VI_sequence x2 0.978 +- 0.022
+  HS-85   F_min in the tuning rows 31.89, from my linear noise 33.02; tuning rows 0.008948, mine 0.008642 (ratio 1.035 +- 0.062); test rows over mine: random x1 0.991 +- 0.022, random x2 0.989 +- 0.022
+  HS-40   F_min in the tuning rows 22.81, from my linear noise 23.50; tuning rows 0.008670, mine 0.008414 (ratio 1.030 +- 0.062); test rows over mine: random x1 0.921 +- 0.022, random x2 0.982 +- 0.022
+  G3-85   F_min in the tuning rows 28.94, from my linear noise 29.04; tuning rows 0.010502, mine 0.010468 (ratio 1.003 +- 0.062); test rows over mine: random x1 1.001 +- 0.022, random x2 0.982 +- 0.022, program_mode_1 x1 1.005 +- 0.031, program_mode_1 x2 1.018 +- 0.031, program_mode_2 x1 1.031 +- 0.031, program_mode_2 x2 0.989 +- 0.031
+  G3-40   F_min in the tuning rows 17.61, from my linear noise 19.68; tuning rows 0.011802, mine 0.010558 (ratio 1.118 +- 0.062); test rows over mine: random x1 0.966 +- 0.022, random x2 1.002 +- 0.022, program_mode_1 x1 0.952 +- 0.031, program_mode_1 x2 1.091 +- 0.031, program_mode_2 x1 0.983 +- 0.031, program_mode_2 x2 0.987 +- 0.031
+  G7-85   F_min in the tuning rows 18.46, from my linear noise 18.61; tuning rows 0.016278, mine 0.016152 (ratio 1.008 +- 0.062); test rows over mine: random x1 1.007 +- 0.022, random x2 1.066 +- 0.022
+  G7-40   F_min in the tuning rows 12.87, from my linear noise 12.77; tuning rows 0.015962, mine 0.016087 (ratio 0.992 +- 0.062); test rows over mine: random x1 0.977 +- 0.022, random x2 1.011 +- 0.022
+  ACC-85  F_min in the tuning rows 34.82, from my linear noise 35.45; tuning rows 0.008755, mine 0.008599 (ratio 1.018 +- 0.062); test rows over mine: toggle x1 s0 0.969 +- 0.026, toggle x1 s1 0.997 +- 0.026, toggle x2 s0 0.976 +- 0.026, toggle x2 s1 1.003 +- 0.026, hold x1 s0 0.982 +- 0.036, hold x1 s1 0.956 +- 0.036, hold x2 s0 0.965 +- 0.036, hold x2 s1 0.960 +- 0.036, hold_96 x1 s1 0.916 +- 0.036, hold_96 x2 s1 0.948 +- 0.036
+  ACC-40  F_min in the tuning rows 23.23, from my linear noise 24.27; tuning rows 0.008971, mine 0.008589 (ratio 1.044 +- 0.062); test rows over mine: toggle x1 s0 0.971 +- 0.026, toggle x1 s1 1.002 +- 0.026, toggle x2 s0 0.998 +- 0.026, toggle x2 s1 0.979 +- 0.026, hold x1 s0 0.998 +- 0.036, hold x1 s1 0.949 +- 0.036, hold x2 s0 0.921 +- 0.036, hold x2 s1 0.950 +- 0.036, hold_96 x1 s1 0.989 +- 0.036, hold_96 x2 s1 0.897 +- 0.036
+  SER-85  F_min in the tuning rows 32.17, from my linear noise 28.98; tuning rows 0.009448, mine 0.010489 (ratio 0.901 +- 0.062); test rows over mine: words x1 s0 0.986 +- 0.022, words x1 s1 0.985 +- 0.022, words x2 s0 1.025 +- 0.022, words x2 s1 0.995 +- 0.022
+  SER-40  F_min in the tuning rows 21.12, from my linear noise 19.85; tuning rows 0.009840, mine 0.010469 (ratio 0.940 +- 0.062); test rows over mine: words x1 s0 0.978 +- 0.022, words x1 s1 0.970 +- 0.022, words x2 s0 0.996 +- 0.022, words x2 s1 0.988 +- 0.022
+
+4b. F of every set: tuning rows; all test rows x 1; twice that of all test rows x 2; from my linear noise (mean of the slots 1, 8, 16; half of the arms at bit 1)
+  C0-85   margin 0.3049: 39.45; 36.96; 35.62; mine 35.84   (rows over mine, spread: 0.970 +- 0.022, 1.006 +- 0.022)
+  C0-40   margin 0.2084: 23.05; 24.01; 24.79; mine 24.71   (rows over mine, spread: 1.029 +- 0.022, 0.997 +- 0.022)
+  HS-85   margin 0.2853: 31.89; 33.26; 33.18; mine 33.53   (rows over mine, spread: 1.008 +- 0.022, 1.011 +- 0.022)
+  HS-40   margin 0.1977: 22.81; 25.72; 24.13; mine 24.54   (rows over mine, spread: 0.954 +- 0.022, 1.017 +- 0.022)
+  G3-85   margin 0.3040: 28.94; 28.62; 29.11; mine 29.17   (rows over mine, spread: 1.019 +- 0.016, 1.002 +- 0.016)
+  G3-40   margin 0.2078: 17.61; 20.42; 19.30; mine 20.12   (rows over mine, spread: 0.986 +- 0.016, 1.043 +- 0.016)
+  G7-85   margin 0.3005: 18.46; 18.60; 17.55; mine 18.88   (rows over mine, spread: 1.015 +- 0.022, 1.076 +- 0.022)
+  G7-40   margin 0.2054: 12.87; 13.05; 12.62; mine 13.01   (rows over mine, spread: 0.996 +- 0.022, 1.031 +- 0.022)
+  ACC-85  margin 0.3048: 34.82; 35.67; 35.43; mine 35.83   (rows over mine, spread: 1.004 +- 0.014, 1.011 +- 0.014)
+  ACC-40  margin 0.2084: 23.23; 24.26; 24.83; mine 24.71   (rows over mine, spread: 1.019 +- 0.014, 0.995 +- 0.014)
+  SER-85  margin 0.3040: 32.17; 29.05; 28.34; mine 29.17   (rows over mine, spread: 1.004 +- 0.016, 1.029 +- 0.016)
+  SER-40  margin 0.2078: 21.12; 20.16; 19.78; mine 20.12   (rows over mine, spread: 0.998 +- 0.016, 1.017 +- 0.016)
+  24 spreads over mine: mean 1.0099, weighted mean 1.0099 +- 0.0036, chi-square 40.5
+
+5. independence and shape of the noise (rows with noise, scale 1 and 2, all sets with whole bits)
+  two arms of a group: correlation 0.0033 -0.0002i, chance 0.0025 (157952 pairs of outputs)
+  one arm, a slot and the next: correlation 0.0040 +0.0042i, chance 0.0031 (106384 pairs)
+  kurtosis of all deviations 3.050 (3 for a normal distribution), largest deviation 4.6 standard deviations of 225792 numbers
+
+6. the ellipse of the noise by the number of the slot (standard arm A85, whole bits, scale 1 and 2 over their scale): size along the read axis over the mean of both directions
+  0.85 ps bit 0, slot: 1: 1.122 +- 0.012 (mine 1.128); 2: 1.126 +- 0.012; 4: 1.128 +- 0.013; 6: 1.119 +- 0.013; 8: 1.100 +- 0.013 (mine 1.116); 10: 1.107 +- 0.013; 12: 1.099 +- 0.013; 14: 1.084 +- 0.013; 16: 1.089 +- 0.013 (mine 1.081); 20: 1.040 +- 0.029; 24: 1.045 +- 0.029 (mine 1.027)
+  0.85 ps bit 1, slot: 1: 0.914 +- 0.014 (mine 0.932); 2: 0.932 +- 0.014; 4: 0.925 +- 0.014; 6: 0.919 +- 0.013; 8: 0.944 +- 0.014 (mine 0.928); 10: 0.934 +- 0.013; 12: 0.931 +- 0.013; 14: 0.937 +- 0.013; 16: 0.944 +- 0.013 (mine 0.933); 20: 0.922 +- 0.050; 24: 0.907 +- 0.050 (mine 0.943)
+  0.40 ps bit 0, slot: 1: 1.106 +- 0.012 (mine 1.099); 2: 1.117 +- 0.012; 4: 1.086 +- 0.013; 6: 1.086 +- 0.013; 8: 1.090 +- 0.012 (mine 1.074); 10: 1.070 +- 0.013; 12: 1.066 +- 0.013; 14: 1.043 +- 0.013; 16: 1.012 +- 0.013 (mine 1.026); 20: 0.978 +- 0.029; 24: 1.041 +- 0.029 (mine 0.991)
+  0.40 ps bit 1, slot: 1: 0.977 +- 0.014 (mine 0.977); 2: 0.998 +- 0.014; 4: 0.981 +- 0.014; 6: 0.986 +- 0.013; 8: 0.983 +- 0.014 (mine 0.967); 10: 0.961 +- 0.013; 12: 0.975 +- 0.013; 14: 0.978 +- 0.014; 16: 0.965 +- 0.013 (mine 0.959); 20: 0.872 +- 0.050; 24: 0.906 +- 0.050 (mine 0.956)
+2026-12-24 20:41:37

@@ -1,0 +1,15 @@
+﻿   ('QB0', 'tune', 0, 0.12, 0, 'A')           |own - stored| at the five read ends: 5.8e-05 1.1e-04 9.3e-04 1.2e-04 2.2e-04   |Z| 0.4632
+   ('QB0', 'test', 1, 0.12, 17, 'A')          |own - stored| at the five read ends: 4.2e-04 3.0e-04 8.4e-04 3.3e-04 3.1e-05   |Z| 0.4683
+   ('QV150', 'tune', 0, 0.4, 0, 'A')          |own - stored| at the five read ends: 1.5e-04 2.8e-05 2.0e-03 8.2e-05 3.5e-06   |Z| 0.5129
+   ('QV150', 'test', 1, 0.4, 17, 'B')         |own - stored| at the five read ends: 4.1e-05 1.4e-04 1.6e-03 3.2e-04 1.9e-04   |Z| 0.5114
+   ('QB150p', 'less', 0.5, 0.4, 9, 'A')       |own - stored| at the five read ends: 5.3e-04 1.2e-04 1.9e-03 1.6e-04 8.1e-05   |Z| 0.4972
+quarter cell: 5 rows, 171 s
+   ('MC1', 'tune', 0, 0.14, 0, 'A')           |own - stored| at the five read ends: 1.1e-04 1.7e-04 1.1e-03 3.5e-05 1.8e-04   |Z| 0.3493
+   ('MC1', 'test', 1, 0.14, 17, 'B')          |own - stored| at the five read ends: 6.7e-04 3.4e-04 8.5e-04 3.0e-04 3.1e-04   |Z| 0.3416
+   ('MC1', 'tune', 1, 0.1, 2, 'A')            |own - stored| at the five read ends: 9.2e-05 3.2e-05 1.0e-03 2.9e-04 1.2e-04   |Z| 0.2543
+MC1 (rest density 2 at the wall in bit 0): 3 rows, 64 s
+   ('M50', 'tune', 0, 0.1, 0, 'A')            |own - stored| at the five read ends: 3.0e-04 1.1e-04 7.2e-04 6.0e-05 1.6e-04   |Z| 0.3340
+   ('M50', 'test', 1, 0.1, 17, 'B')           |own - stored| at the five read ends: 3.7e-04 2.3e-04 2.2e-04 6.3e-04 1.0e-04   |Z| 0.3207
+   ('M50', 'test', 2, 0.1, 17, 'A')           |own - stored| at the five read ends: 3.6e-04 5.3e-05 7.1e-04 3.9e-05 1.1e-04   |Z| 0.3283
+M50: 3 rows, 61 s
+largest |own - stored| 2.0e-03 in 55 phasors (the noise of one arm is about 0.007)

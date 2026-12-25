@@ -1,0 +1,69 @@
+﻿M220 2 2 A failed at 98.599 (slot 1 + 40.017) slot 1 end 42.864: |Z| = 0.3855
+M220 2 2 A failed at 98.599 (slot 1 + 40.017) slot 1 end 46.864: |Z| = 0.3391
+M220 2 2 A failed at 98.599 (slot 1 + 40.017) slot 1 end 50.864: |Z| = 0.1301
+M220 2 2 A failed at 98.599 (slot 1 + 40.017) slot 1 end 54.864: |Z| = 0.0556
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 9 end 38.864: |Z| = 0.3747
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 9 end 42.864: |Z| = 0.3873
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 9 end 46.864: |Z| = 0.3576
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 9 end 50.864: |Z| = 0.1404
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 9 end 54.864: |Z| = 0.0561
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 10 end 38.864: |Z| = 0.4217
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 10 end 42.864: |Z| = 0.4149
+M220 2 8 B failed at 552.987 (slot 9 + 25.756) slot 10 end 46.864: |Z| = 0.3938
+(slots after the slot of the failure, kind): number {(0, 'failure inside the read period'): 13, (0, 'failure before the read period'): 121, (1, 'failure before the read period'): 100, (2, 'failure before the read period'): 90, (3, 'failure before the read period'): 85, (4, 'failure before the read period'): 85, (5, 'failure before the read period'): 80, (6, 'failure before the read period'): 80, (7, 'failure before the read period'): 75, (8, 'failure before the read period'): 55, (9, 'failure before the read period'): 50, (10, 'failure before the read period'): 40, (11, 'failure before the read period'): 40, (12, 'failure before the read period'): 36, (13, 'failure before the read period'): 30, (14, 'failure before the read period'): 20, (15, 'failure before the read period'): 20, (16, 'failure before the read period'): 15}
+sizes: median 0.352, largest 0.52, zero: 0
+rows with a phasor that ends after the failure: 30; the latest ends 977.98 units after it
+M220 0 B 201.9256777466502
+[[0.372 0.395 0.35  0.119 0.047]
+ [0.381 0.37  0.299 0.106 0.037]
+ [0.421 0.408 0.377 0.177 0.052]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]]
+M220 1 A 33.6542796244417
+[[nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]
+ [nan nan nan nan nan]]
+M220 1 B 533.6659972060206
+[[0.387 0.39  0.336 0.134 0.06 ]
+ [0.383 0.388 0.341 0.135 0.065]
+ [0.407 0.425 0.358 0.165 0.067]
+ [0.393 0.398 0.325 0.125 0.051]
+ [0.399 0.369 0.333 0.126 0.042]
+ [0.378 0.398 0.35  0.13  0.06 ]
+ [0.421 0.426 0.346 0.127 0.045]
+ [0.409 0.397 0.365 0.136 0.065]
+ [0.404 0.414 0.362 0.144 0.043]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]
+ [  nan   nan   nan   nan   nan]]
