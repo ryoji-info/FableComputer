@@ -1,0 +1,26 @@
+      2.00 ps, 8 s
+      4.00 ps, 17 s
+      6.00 ps, 27 s
+      8.00 ps, 35 s
+      10.00 ps, 43 s
+      12.00 ps, 51 s
+      14.00 ps, 60 s
+friction 0.85 ps, divider 0.535, P1 on at 2.0, P2 on at 7.0 ps, edge 3.0; 6 rows, 69 s
+  m  1, S level 0.0, bit +1, P2's pump  259.4 deg: P2 holds   201.0 mV (at  119.5 deg), 20 mV at 9.27 ps, 90 % at 14.10 ps ; P1 174.3 mV at 9.0 deg ; supplies 10.68 10.51 mA ; density 0.44 to 2.49, drift 0.60
+      from 5 ps, per ps: P2 along its axis (mV) 2.4 3.3 4.4 4.8 13.2 34.1 66.5 108.7 149.6 178.3 193.9 ; P1 (mV) 120 144 159 169 174 177 177 176 175 175 174
+      strip read 0.378 0.427 0.453 0.447 0.408 0.344 0.265 0.199 0.166 0.158 ; T (K) 429 472 504 525 536 542 545 549 555 561 ; power into the gate (uW, x 1/m) 12.1 14.3 15.2 15.9 16.8 18.1 19.7 20.8 21.2 21.1 ; into the strips -0.3 -0.4 -0.4 -1.1 -2.5 -4.5 -6.5 -7.7 -8.0 -7.9
+  m  1, S level 0.0, bit +1, P2's pump  299.4 deg: P2 holds   203.2 mV (at  138.9 deg), 20 mV at 9.19 ps, 90 % at 14.00 ps ; P1 178.9 mV at 8.6 deg ; supplies 10.66 10.50 mA ; density 0.47 to 2.49, drift 0.57
+      from 5 ps, per ps: P2 along its axis (mV) 2.7 3.9 5.1 5.6 14.4 36.6 71.0 114.9 155.7 182.9 197.1 ; P1 (mV) 120 144 159 169 174 177 177 177 177 177 178
+      strip read 0.378 0.427 0.453 0.450 0.418 0.369 0.319 0.287 0.277 0.276 ; T (K) 429 472 504 524 535 538 536 534 532 532 ; power into the gate (uW, x 1/m) 12.1 14.3 15.2 15.9 16.7 17.6 18.5 18.8 18.5 18.1 ; into the strips -0.3 -0.4 -0.4 -1.2 -3.0 -5.3 -7.5 -8.6 -8.8 -8.5
+  m  1, S level 0.0, bit +1, P2's pump  339.4 deg: P2 holds   203.1 mV (at  158.0 deg), 20 mV at 9.22 ps, 90 % at 14.03 ps ; P1 183.6 mV at 8.8 deg ; supplies 10.63 10.50 mA ; density 0.49 to 2.49, drift 0.57
+      from 5 ps, per ps: P2 along its axis (mV) 2.7 4.0 5.3 5.8 14.1 35.2 68.4 111.8 153.3 181.7 196.6 ; P1 (mV) 120 144 159 169 174 177 178 179 179 181 182
+      strip read 0.378 0.427 0.454 0.457 0.440 0.418 0.401 0.397 0.402 0.407 ; T (K) 429 472 504 524 534 535 530 522 513 507 ; power into the gate (uW, x 1/m) 12.1 14.3 15.2 15.8 16.2 16.6 16.7 16.3 15.4 14.7 ; into the strips -0.3 -0.4 -0.4 -1.2 -2.9 -5.0 -7.0 -8.0 -8.0 -7.7
+  m  2, S level 0.0, bit +1, P2's pump  258.0 deg: P2 holds   209.3 mV (at  118.1 deg), 20 mV at 8.76 ps, 90 % at 13.19 ps ; P1 145.8 mV at 2.5 deg ; supplies 10.85 10.47 mA ; density 0.44 to 2.45, drift 0.54
+      from 5 ps, per ps: P2 along its axis (mV) 4.6 6.3 8.0 8.7 23.4 58.1 104.7 150.6 182.3 198.9 206.3 ; P1 (mV) 110 126 138 146 152 153 152 150 147 146 146
+      strip read 0.340 0.378 0.401 0.381 0.313 0.220 0.146 0.124 0.132 0.143 ; T (K) 419 454 480 497 508 514 520 527 534 539 ; power into the gate (uW, x 1/m) 9.8 11.5 12.3 13.4 14.8 16.0 16.6 16.4 16.0 15.7 ; into the strips -0.4 -0.6 -0.7 -1.6 -3.5 -5.2 -6.0 -5.7 -5.3 -5.0
+  m  2, S level 0.0, bit +1, P2's pump  298.0 deg: P2 holds   212.4 mV (at  136.9 deg), 20 mV at 8.68 ps, 90 % at 13.09 ps ; P1 159.0 mV at 2.2 deg ; supplies 10.79 10.45 mA ; density 0.47 to 2.43, drift 0.52
+      from 5 ps, per ps: P2 along its axis (mV) 5.2 7.3 9.3 10.1 25.4 62.1 111.0 157.5 187.9 203.2 209.7 ; P1 (mV) 110 126 138 146 151 153 153 153 154 155 157
+      strip read 0.340 0.378 0.401 0.386 0.331 0.271 0.242 0.245 0.257 0.267 ; T (K) 419 454 480 497 506 507 506 506 506 508 ; power into the gate (uW, x 1/m) 9.8 11.5 12.3 13.4 14.5 15.1 15.0 14.3 13.7 13.5 ; into the strips -0.4 -0.6 -0.7 -1.8 -4.1 -6.2 -6.9 -6.6 -6.1 -5.9
+  m  2, S level 0.0, bit +1, P2's pump  338.0 deg: P2 holds   212.6 mV (at  155.3 deg), 20 mV at 8.67 ps, 90 % at 13.12 ps ; P1 171.2 mV at 3.0 deg ; supplies 10.73 10.46 mA ; density 0.49 to 2.44, drift 0.52
+      from 5 ps, per ps: P2 along its axis (mV) 5.1 7.5 9.4 10.3 25.0 59.9 107.7 154.7 186.4 202.6 209.7 ; P1 (mV) 110 126 138 146 152 154 156 158 161 165 169
+      strip read 0.340 0.378 0.402 0.398 0.369 0.348 0.352 0.371 0.388 0.399 ; T (K) 419 454 480 497 504 503 496 489 483 480 ; power into the gate (uW, x 1/m) 9.8 11.5 12.3 13.2 13.8 13.8 13.2 12.1 11.4 11.1 ; into the strips -0.4 -0.6 -0.7 -1.8 -4.0 -5.9 -6.6 -6.2 -5.7 -5.6

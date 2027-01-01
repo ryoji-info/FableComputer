@@ -1,0 +1,48 @@
+﻿
+friction time 0.85 ps, clock 0.260, strip-read arm, 100 cells per half; no row lost: True
+  step 0.5873 of the rest density (Part VII's two codes: 0.578; 0.570), axis at -33.8 deg; halfway levels lie -0.068 steps from the middle (across -0.329)
+  held levels, clock on in every slot: slots 1 to 10 differ from the last by at most 0.0000 steps; largest speed 0.336, lowest density 0.473 (limits of Part VII: 0.36 and 0.45)
+  burst present or absent (held levels), difference from the ideal read, largest along / across: on after on 0.0000 / 0.0000; on after off 0.0000 / 0.0000; off after on 0.0000 / 0.0000; off after off 0.0000 / 0.0000
+     the cell (H against L) in these slots: 0.000 0.000 0.000 1.000 0.000 1.000 1.000 1.000 0.000 0.000 steps along
+  levels changing between slots, first slot after a change of level, burst on (9 slots): largest difference along 0.0014, across 0.0009
+  levels changing between slots, first slot after a change of level, burst off (10 slots): largest difference along 0.0000, across 0.0000
+  levels changing between slots, other slots, burst on (23 slots): largest difference along 0.0000, across 0.0000
+  levels changing between slots, other slots, burst off (18 slots): largest difference along 0.0000, across 0.0000
+  smaller clocks, the cell's read in steps (along, across): clock x 0.25: 0.323, +0.057; clock x 0.33: 0.424, +0.070; clock x 0.50: 0.610, +0.081; clock x 0.67: 0.770, +0.074; clock x 0.75: 0.839, +0.063
+     clock size changing from slot to slot (0, 1/3, 2/3, 1): the cell differs from the held table by at most 0.0000 along, 0.0000 across
+  weight on the inner S gate alone, outer gates held at 0.20: step 0.980 of the full step, -0.0 deg from its axis
+  weight on the inner S gate alone, outer gates held at 0.60: step 0.970 of the full step, -1.2 deg from its axis
+  weight on the inner S gate alone, outer gates held at 1.00: step 0.944 of the full step, -1.3 deg from its axis
+  one arm of a cell cut x 0.98: what is left of a zero: at H levels +0.047 along, +0.140 across; at L levels +0.056 along, -0.017 across
+  one arm of a cell cut x 0.99: what is left of a zero: at H levels +0.028 along, +0.070 across; at L levels +0.027 along, -0.009 across
+  one arm of a cell cut x 1.01: what is left of a zero: at H levels -0.036 along, -0.069 across; at L levels -0.025 along, +0.011 across
+  one arm of a cell cut x 1.02: what is left of a zero: at H levels -0.079 along, -0.136 across; at L levels -0.048 along, +0.023 across
+  arm x 0.99 trimmed by its outer S gates: H levels: no zero within -0.10 to +0.10 (along +0.032 to +0.022); L levels: no zero within -0.10 to +0.10 (along +0.027 to +0.027);
+  arm x 0.99 trimmed by its inner S gates: H levels: no zero within -0.04 to +0.04 (along +0.011 to +0.041); L levels: no zero within -0.04 to +0.04 (along +0.016 to +0.040);
+  arm x 1.01 trimmed by its outer S gates: H levels: no zero within -0.10 to +0.10 (along -0.029 to -0.043); L levels: no zero within -0.10 to +0.10 (along -0.025 to -0.025);
+  arm x 1.01 trimmed by its inner S gates: H levels: no zero within -0.04 to +0.04 (along -0.060 to -0.014); L levels: no zero within -0.04 to +0.04 (along -0.031 to -0.016);
+  all rows: largest speed 0.350, lowest density 0.359
+
+friction time 0.4 ps, clock 0.375, strip-read arm, 100 cells per half; no row lost: True
+  step 0.4067 of the rest density (Part VII's two codes: 0.400; 0.396), axis at -45.5 deg; halfway levels lie +0.020 steps from the middle (across -0.263)
+  held levels, clock on in every slot: slots 1 to 10 differ from the last by at most 0.0000 steps; largest speed 0.357, lowest density 0.473 (limits of Part VII: 0.36 and 0.45)
+  burst present or absent (held levels), difference from the ideal read, largest along / across: on after on 0.0000 / 0.0000; on after off 0.0000 / 0.0000; off after on 0.0000 / 0.0000; off after off 0.0000 / 0.0000
+     the cell (H against L) in these slots: -0.000 -0.000 0.000 1.000 -0.000 1.000 1.000 1.000 -0.000 -0.000 steps along
+  levels changing between slots, first slot after a change of level, burst on (9 slots): largest difference along 0.0016, across 0.0013
+  levels changing between slots, first slot after a change of level, burst off (10 slots): largest difference along 0.0000, across 0.0000
+  levels changing between slots, other slots, burst on (23 slots): largest difference along 0.0000, across 0.0000
+  levels changing between slots, other slots, burst off (18 slots): largest difference along 0.0000, across 0.0000
+  smaller clocks, the cell's read in steps (along, across): clock x 0.25: 0.299, +0.066; clock x 0.33: 0.395, +0.080; clock x 0.50: 0.577, +0.091; clock x 0.67: 0.741, +0.081; clock x 0.75: 0.815, +0.068
+     clock size changing from slot to slot (0, 1/3, 2/3, 1): the cell differs from the held table by at most 0.0000 along, 0.0000 across
+  weight on the inner S gate alone, outer gates held at 0.20: step 0.957 of the full step, -1.8 deg from its axis
+  weight on the inner S gate alone, outer gates held at 0.60: step 0.954 of the full step, -2.5 deg from its axis
+  weight on the inner S gate alone, outer gates held at 1.00: step 0.935 of the full step, -2.6 deg from its axis
+  one arm of a cell cut x 0.98: what is left of a zero: at H levels +0.064 along, +0.119 across; at L levels +0.062 along, +0.009 across
+  one arm of a cell cut x 0.99: what is left of a zero: at H levels +0.034 along, +0.059 across; at L levels +0.031 along, +0.004 across
+  one arm of a cell cut x 1.01: what is left of a zero: at H levels -0.038 along, -0.056 across; at L levels -0.030 along, -0.002 across
+  one arm of a cell cut x 1.02: what is left of a zero: at H levels -0.080 along, -0.110 across; at L levels -0.058 along, -0.003 across
+  arm x 0.99 trimmed by its outer S gates: H levels: no zero within -0.10 to +0.10 (along +0.038 to +0.028); L levels: no zero within -0.10 to +0.10 (along +0.034 to +0.028);
+  arm x 0.99 trimmed by its inner S gates: H levels: no zero within -0.04 to +0.04 (along +0.015 to +0.051); L levels: no zero within -0.04 to +0.04 (along +0.005 to +0.058);
+  arm x 1.01 trimmed by its outer S gates: H levels: no zero within -0.10 to +0.10 (along -0.032 to -0.045); L levels: no zero within -0.10 to +0.10 (along -0.026 to -0.032);
+  arm x 1.01 trimmed by its inner S gates: H levels: no zero within -0.04 to +0.04 (along -0.060 to -0.017); L levels: no zero within -0.04 to +0.04 (along -0.052 to -0.006);
+  all rows: largest speed 0.365, lowest density 0.391

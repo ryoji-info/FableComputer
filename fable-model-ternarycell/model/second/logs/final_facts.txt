@@ -1,0 +1,127 @@
+sizes: {'R-SG-85': 'full', 'R-SG-40': 'full', 'R-OO-85': 'full', 'R-OO-40': 'full', 'S-SG-85': 'full', 'S-SG-40': 'full', 'B2-SG-85': 'full', 'B2-SG-40': 'full', 'B2-OO-85': 'full', 'B2-OO-40': 'full', 'A8-85': 'full', 'A8-40': 'full'} {'U-85': 'full', 'U-40': 'full'}
+arm rows: {'R-SG-85': 3328, 'R-SG-40': 3328, 'R-OO-85': 3328, 'R-OO-40': 3328, 'S-SG-85': 1664, 'S-SG-40': 1664, 'B2-SG-85': 1152, 'B2-SG-40': 1152, 'B2-OO-85': 640, 'B2-OO-40': 640, 'A8-85': 1024, 'A8-40': 1024} {'U-85': 1024, 'U-40': 1024} together 24320 + noise-free twins of S-SG 256
+K 16 scale 1 R sets: plain 0 of 4096; parity 0 of 2048
+K 16 scale 1 R 0.85: plain 0 of 2048; parity 0 of 1024
+K 16 scale 1 R 0.40: plain 0 of 2048; parity 0 of 1024
+K 16 scale 1 S-SG: plain 0 of 1024; parity 0 of 1024
+K 16 scale 1 R and S: plain 0 of 5120; parity 0 of 3072
+K 16 scale 1 R and S 0.85: plain 0 of 2560; parity 0 of 1536
+K 16 scale 1 R and S 0.40: plain 0 of 2560; parity 0 of 1536
+K 16 scale 2 R sets: plain 0 of 2014; parity 0 of 1016
+K 16 scale 2 R 0.85: plain 0 of 1024; parity 0 of 512
+K 16 scale 2 R 0.40: plain 0 of 990; parity 0 of 504
+K 16 scale 2 S-SG: plain 0 of 512; parity 0 of 512
+K 16 scale 2 R and S: plain 0 of 2526; parity 0 of 1528
+K 16 scale 2 R and S 0.85: plain 0 of 1280; parity 0 of 768
+K 16 scale 2 R and S 0.40: plain 0 of 1246; parity 0 of 760
+K 32 scale 1 R sets: plain 0 of 2048; parity 0 of 1024
+K 32 scale 1 R 0.85: plain 0 of 1024; parity 0 of 512
+K 32 scale 1 R 0.40: plain 0 of 1024; parity 0 of 512
+K 32 scale 1 S-SG: plain 0 of 512; parity 0 of 512
+K 32 scale 1 R and S: plain 0 of 2560; parity 0 of 1536
+K 32 scale 1 R and S 0.85: plain 0 of 1280; parity 0 of 768
+K 32 scale 1 R and S 0.40: plain 0 of 1280; parity 0 of 768
+K 32 scale 2 R sets: plain 14 of 990; parity 0 of 504
+K 32 scale 2 R 0.85: plain 4 of 512; parity 0 of 256
+K 32 scale 2 R 0.40: plain 10 of 478; parity 0 of 248
+K 32 scale 2 S-SG: plain 3 of 256; parity 0 of 256
+K 32 scale 2 R and S: plain 17 of 1246; parity 0 of 760
+K 32 scale 2 R and S 0.85: plain 4 of 640; parity 0 of 384
+K 32 scale 2 R and S 0.40: plain 13 of 606; parity 0 of 376
+K 64 scale 1 R sets: plain 3 of 1024; parity 0 of 512
+K 64 scale 1 R 0.85: plain 0 of 512; parity 0 of 256
+K 64 scale 1 R 0.40: plain 3 of 512; parity 0 of 256
+K 64 scale 1 S-SG: plain 0 of 256; parity 0 of 256
+K 64 scale 1 R and S: plain 3 of 1280; parity 0 of 768
+K 64 scale 1 R and S 0.85: plain 0 of 640; parity 0 of 384
+K 64 scale 1 R and S 0.40: plain 3 of 640; parity 0 of 384
+K 64 scale 2 R sets: plain 41 of 490; parity 0 of 248
+K 64 scale 2 R 0.85: plain 13 of 256; parity 0 of 128
+K 64 scale 2 R 0.40: plain 28 of 234; parity 0 of 120
+K 64 scale 2 S-SG: plain 4 of 128; parity 0 of 128
+K 64 scale 2 R and S: plain 45 of 618; parity 0 of 376
+K 64 scale 2 R and S 0.85: plain 13 of 320; parity 0 of 192
+K 64 scale 2 R and S 0.40: plain 32 of 298; parity 0 of 184
+all wrong plain reads: [('R-SG-85', 64, 2, 5, 128), ('R-SG-40', 32, 2, 5, 248), ('R-SG-40', 64, 1, 2, 256), ('R-SG-40', 64, 2, 14, 120), ('R-OO-85', 32, 2, 4, 256), ('R-OO-85', 64, 2, 8, 128), ('R-OO-40', 32, 2, 5, 230), ('R-OO-40', 64, 1, 1, 256), ('R-OO-40', 64, 2, 14, 114), ('S-SG-40', 32, 2, 3, 128), ('S-SG-40', 64, 2, 4, 64)]
+all wrong parity reads: []
+test arm rows with noise: {1: 16384, 2: 5120} largest speed {1: 0.41884610056877136, 2: 0.42895485813401535} lowest density of rows that were not lost {1: [0.3393600583076477, 'S-SG-40_test1_g07.json cell 8 P'], 2: [0.010387112386524677, 'R-SG-40_test2_g08.json cell 8 N']} 
+lost rows: 4 
+   R-OO-40_test2_g14 cell 10 P, states L, lost at 183.0 (slot 3), engine cell8_f4.KernelF, card, single precision
+   R-OO-40_test2_g15 cell 15 P, states L, lost at 302.1 (slot 5), engine cell8_f4.KernelF, card, single precision
+   R-SG-40_test2_g07 cell 5 N, states L, lost at 682.1 (slot 11), engine processor
+   R-SG-40_test2_g26 cell 15 N, states L, lost at 886.3 (slot 15), engine cell8_f4.KernelF, card, single precision
+R-SG-85: step 0.57354 (against Part VII ['-0.8 %', '+0.6 %']; against the cloud record's step -2.3 %), F one cell 33.96 (-0.1 % against 34), F 16 cells 8.61 +- 0.19 (+6.4 % against 8.1); tuning F16 6.80 (-16 %); F sqrt K 33.8 to 34.7; variance over K: 16: 0.97 64: 1.01; noise-free largest at 16: 0.0054, 64: [0.010872572645887146]
+    F of rows, test reads, against the cloud record: {'4': '17.15 +- 0.19 (16.2, +6 %)', '8': '12.01 +- 0.19 (11.9, +1 %)', '16': '8.61 +- 0.19 (8.1, +6 %)', '32': '6.14 +- 0.19 (5.8, +6 %)', '64': '4.22 +- 0.19 (4.1, +3 %)'}
+    works up to K = 64 not at [] ; scale 2, K 16 F 4.19, estimate plain 0.014
+    engines, K = 1: processor 4096 reads 0.01470 (0.00016); card, single 12288 reads 0.01473 (0.00009)
+    engines, K = 16: processor 256 reads 0.05686 (0.00251); card, single 768 reads 0.05843 (0.00149)
+R-SG-40: step 0.39795 (against Part VII ['-0.5 %', '+0.5 %']; against the cloud record's step -2.2 %), F one cell 24.93 (+3.9 % against 24), F 16 cells 6.23 +- 0.14 (+7.5 % against 5.8); tuning F16 7.63 (+32 %); F sqrt K 24.4 to 25.1; variance over K: 16: 1.00 64: 1.04; noise-free largest at 16: 0.0037, 64: [0.005485331421709816]
+    F of rows, test reads, against the cloud record: {'4': '12.26 +- 0.14 (11.5, +7 %)', '8': '8.87 +- 0.14 (8.2, +8 %)', '16': '6.23 +- 0.14 (5.8, +7 %)', '32': '4.31 +- 0.13 (4.1, +5 %)', '64': '3.05 +- 0.13 (2.9, +5 %)'}
+    works up to K = 64 not at [] ; scale 2, K 16 F 3.28, estimate plain 0.53
+    engines, K = 1: processor 4096 reads 0.02030 (0.00022); card, single 12288 reads 0.01998 (0.00013)
+    engines, K = 16: processor 256 reads 0.08555 (0.00378); card, single 768 reads 0.07835 (0.00200)
+R-OO-85: step 0.57355 (against Part VII ['-0.8 %', '+0.6 %']; against the cloud record's step -2.3 %), F one cell 32.91 (-3.2 % against 34), F 16 cells 8.17 +- 0.18 (+0.8 % against 8.1); tuning F16 8.82 (+9 %); F sqrt K 32.2 to 32.9; variance over K: 16: 1.01 64: 1.05; noise-free largest at 16: 0.0051, 64: [0.0026540224599775897]
+    F of rows, test reads, against the cloud record: {'4': '16.30 +- 0.18 (16.2, +1 %)', '8': '11.61 +- 0.18 (11.9, -2 %)', '16': '8.17 +- 0.18 (8.1, +1 %)', '32': '5.74 +- 0.18 (5.8, -1 %)', '64': '4.02 +- 0.18 (4.1, -2 %)'}
+    works up to K = 64 not at [] ; scale 2, K 16 F 4.26, estimate plain 0.011
+    engines, K = 1: processor 768 reads 0.01487 (0.00038); card, double 3328 reads 0.01543 (0.00019); card, single 12288 reads 0.01515 (0.00010)
+    engines, K = 16: processor 48 reads 0.06157 (0.00628); card, double 208 reads 0.06618 (0.00324); card, single 768 reads 0.05977 (0.00153)
+R-OO-40: step 0.39796 (against Part VII ['-0.5 %', '+0.5 %']; against the cloud record's step -2.1 %), F one cell 23.53 (-2.0 % against 24), F 16 cells 5.86 +- 0.13 (+1.0 % against 5.8); tuning F16 7.03 (+21 %); F sqrt K 23.2 to 23.8; variance over K: 16: 1.01 64: 1.03; noise-free largest at 16: 0.0023, 64: [0.0023465180038604316]
+    F of rows, test reads, against the cloud record: {'4': '11.90 +- 0.13 (11.5, +3 %)', '8': '8.25 +- 0.13 (8.2, +1 %)', '16': '5.86 +- 0.13 (5.8, +1 %)', '32': '4.21 +- 0.13 (4.1, +3 %)', '64': '2.89 +- 0.13 (2.9, -0 %)'}
+    works up to K = 32 not at [64] ; scale 2, K 16 F 3.03, estimate plain 1.2
+    engines, K = 1: card, double 4096 reads 0.02100 (0.00023); card, single 12288 reads 0.02133 (0.00014)
+    engines, K = 16: card, double 256 reads 0.08268 (0.00365); card, single 768 reads 0.08621 (0.00220)
+S-SG-85: step 0.57319 (against Part VII ['-0.8 %', '+0.6 %']; against the cloud record's step -2.4 %), F one cell 33.56 (-1.3 % against 34), F 16 cells 8.52 +- 0.27 (+5.2 % against 8.1); tuning F16 8.52 (+5 %); F sqrt K 32.4 to 34.1; variance over K: 16: 0.97 64: 1.07; noise-free largest at 16: 0.0087, 64: [0.014637585647639284]
+    F of rows, test reads, against the cloud record: {'4': '17.03 +- 0.27 (16.2, +5 %)', '8': '11.93 +- 0.26 (11.9, +0 %)', '16': '8.52 +- 0.27 (8.1, +5 %)', '32': '5.82 +- 0.26 (5.8, +0 %)', '64': '4.05 +- 0.25 (4.1, -1 %)'}
+    works up to K = 64 not at [] ; scale 2, K 16 F 4.41, estimate plain 0.0027
+    engines, K = 1: card, single 8192 reads 0.01490 (0.00012)
+    engines, K = 16: card, single 512 reads 0.05869 (0.00183)
+S-SG-40: step 0.39754 (against Part VII ['-0.6 %', '+0.4 %']; against the cloud record's step -2.3 %), F one cell 24.52 (+2.1 % against 24), F 16 cells 6.07 +- 0.19 (+4.6 % against 5.8); tuning F16 5.17 (-11 %); F sqrt K 23.8 to 25.1; variance over K: 16: 1.02 64: 1.06; noise-free largest at 16: 0.0100, 64: [0.011928546289120323]
+    F of rows, test reads, against the cloud record: {'4': '12.13 +- 0.19 (11.5, +5 %)', '8': '8.63 +- 0.19 (8.2, +5 %)', '16': '6.07 +- 0.19 (5.8, +5 %)', '32': '4.44 +- 0.20 (4.1, +8 %)', '64': '2.97 +- 0.19 (2.9, +2 %)'}
+    works up to K = 64 not at [] ; scale 2, K 16 F 2.99, estimate plain 0.7
+    engines, K = 1: card, single 8192 reads 0.02039 (0.00016)
+    engines, K = 16: card, single 512 reads 0.08240 (0.00258)
+U-85 K 1: 8192 reads; rms with noise 0.0473, without 0.0445, noise alone 0.0148; wrong plain 0 (0.0 %) and 0 without noise, from 0 of 0 groups or pairs; parity 0 and 0; lowest right parity 0.838; Gaussian estimate parity 3e-99 of the reads
+U-85 K 8: 1024 reads; rms with noise 0.1333, without 0.1252, noise alone 0.0408; wrong plain 0 (0.0 %) and 0 without noise, from 0 of 0 groups or pairs; parity 0 and 0; lowest right parity 0.597; Gaussian estimate parity 6.2e-14 of the reads
+U-85 K 16: 512 reads; rms with noise 0.1888, without 0.1790, noise alone 0.0585; wrong plain 4 (0.8 %) and 3 without noise, from 4 of 32 groups or pairs; parity 0 and 0; lowest right parity 0.397; Gaussian estimate parity 1.2e-07 of the reads
+U-85 K 32: 256 reads; rms with noise 0.2667, without 0.2518, noise alone 0.0839; wrong plain 14 (5.5 %) and 7 without noise, from 10 of 16 groups or pairs; parity 0 and 0; lowest right parity 0.225; Gaussian estimate parity 0.00018 of the reads
+U-40 K 1: 8192 reads; rms with noise 0.0533, without 0.0494, noise alone 0.0200; wrong plain 0 (0.0 %) and 0 without noise, from 0 of 0 groups or pairs; parity 0 and 0; lowest right parity 0.816; Gaussian estimate parity 1.5e-78 of the reads
+U-40 K 8: 1024 reads; rms with noise 0.1519, without 0.1412, noise alone 0.0586; wrong plain 2 (0.2 %) and 0 without noise, from 2 of 32 groups or pairs; parity 0 and 0; lowest right parity 0.459; Gaussian estimate parity 4.6e-11 of the reads
+U-40 K 16: 512 reads; rms with noise 0.2206, without 0.2036, noise alone 0.0821; wrong plain 15 (2.9 %) and 9 without noise, from 10 of 32 groups or pairs; parity 0 and 0; lowest right parity 0.231; Gaussian estimate parity 5.8e-06 of the reads
+U-40 K 32: 256 reads; rms with noise 0.2978, without 0.2771, noise alone 0.1115; wrong plain 27 (10.5 %) and 20 without noise, from 12 of 16 groups or pairs; parity 0 and 0; lowest right parity 0.089; Gaussian estimate parity 0.00079 of the reads
+B2-SG-85 K 1: tuning F 10.64 / 21.27; test F 10.93 / 21.85; 8192 reads, wrong plain 0, parity 0; largest 0.175; noise-free tuning reads largest 0.0029; without table: largest 0.26, wrong 0 / 0 of 8192; works True
+B2-SG-85 K 2: tuning F 7.94 / 15.87; test F 7.71 / 15.43; 4096 reads, wrong plain 0, parity 0; largest 0.238; noise-free tuning reads largest 0.0057; without table: largest 0.51, wrong 218 / 0 of 4096; works True
+B2-SG-85 K 4: tuning F 5.69 / 11.39; test F 5.49 / 10.97; 2048 reads, wrong plain 0, parity 0; largest 0.309; noise-free tuning reads largest 0.0057; without table: largest 1.02, wrong 365 / 4 of 2048; works True
+B2-SG-85 K 8: tuning F 3.88 / 7.76; test F 3.86 / 7.73; 1024 reads, wrong plain 0, parity 0; largest 0.452; noise-free tuning reads largest 0.0054; without table: largest 1.53, wrong 344 / 32 of 1024; works True
+B2-SG-85 K 16: tuning F 2.56 / 5.12; test F 2.73 / 5.46; 512 reads, wrong plain 4, parity 0; largest 0.613; noise-free tuning reads largest 0.0059; without table: largest 2.05, wrong 252 / 61 of 512; works True
+B2-SG-40 K 1: tuning F 7.75 / 15.51; test F 7.88 / 15.75; 8192 reads, wrong plain 0, parity 0; largest 0.260; noise-free tuning reads largest 0.0021; without table: largest 0.18, wrong 0 / 0 of 8192; works True
+B2-SG-40 K 2: tuning F 5.34 / 10.68; test F 5.60 / 11.21; 4096 reads, wrong plain 0, parity 0; largest 0.308; noise-free tuning reads largest 0.0025; without table: largest 0.35, wrong 0 / 0 of 4096; works True
+B2-SG-40 K 4: tuning F 3.61 / 7.23; test F 3.95 / 7.89; 2048 reads, wrong plain 0, parity 0; largest 0.460; noise-free tuning reads largest 0.0043; without table: largest 0.71, wrong 50 / 0 of 2048; works True
+B2-SG-40 K 8: tuning F 3.10 / 6.20; test F 2.82 / 5.64; 1024 reads, wrong plain 4, parity 0; largest 0.574; noise-free tuning reads largest 0.0057; without table: largest 1.06, wrong 128 / 1 of 1024; works True
+B2-SG-40 K 16: tuning F 2.02 / 4.04; test F 2.00 / 3.99; 512 reads, wrong plain 26, parity 0; largest 0.773; noise-free tuning reads largest 0.0066; without table: largest 1.24, wrong 133 / 10 of 512; works True
+B2-OO-85 K 1: tuning F 11.22 / None; test F 10.75 / None; 4096 reads, wrong plain 0, parity None; largest 0.178; noise-free tuning reads largest 0.0029; without table: largest 0.30, wrong 0 / None of 4096; works True
+B2-OO-85 K 2: tuning F 7.57 / None; test F 7.55 / None; 2048 reads, wrong plain 0, parity None; largest 0.262; noise-free tuning reads largest 0.0057; without table: largest 0.59, wrong 118 / None of 2048; works True
+B2-OO-85 K 4: tuning F 5.42 / None; test F 5.31 / None; 1024 reads, wrong plain 0, parity None; largest 0.317; noise-free tuning reads largest 0.0086; without table: largest 0.89, wrong 202 / None of 1024; works True
+B2-OO-85 K 8: tuning F 3.72 / None; test F 3.79 / None; 512 reads, wrong plain 0, parity None; largest 0.471; noise-free tuning reads largest 0.0074; without table: largest 1.40, wrong 172 / None of 512; works True
+B2-OO-85 K 16: tuning F 2.37 / None; test F 2.57 / None; 256 reads, wrong plain 5, parity None; largest 0.617; noise-free tuning reads largest 0.0068; without table: largest 1.99, wrong 118 / None of 256; works False
+B2-OO-40 K 1: tuning F 7.79 / None; test F 7.82 / None; 4096 reads, wrong plain 0, parity None; largest 0.223; noise-free tuning reads largest 0.0021; without table: largest 0.21, wrong 0 / None of 4096; works True
+B2-OO-40 K 2: tuning F 5.53 / None; test F 5.53 / None; 2048 reads, wrong plain 0, parity None; largest 0.312; noise-free tuning reads largest 0.0040; without table: largest 0.43, wrong 0 / None of 2048; works True
+B2-OO-40 K 4: tuning F 3.93 / None; test F 3.95 / None; 1024 reads, wrong plain 0, parity None; largest 0.470; noise-free tuning reads largest 0.0060; without table: largest 0.86, wrong 42 / None of 1024; works True
+B2-OO-40 K 8: tuning F 2.87 / None; test F 2.82 / None; 512 reads, wrong plain 5, parity None; largest 0.667; noise-free tuning reads largest 0.0059; without table: largest 1.07, wrong 74 / None of 512; works False
+B2-OO-40 K 16: tuning F 2.07 / None; test F 2.15 / None; 256 reads, wrong plain 6, parity None; largest 0.746; noise-free tuning reads largest 0.0062; without table: largest 1.31, wrong 63 / None of 256; works False
+A8-85 K 1: 4096 reads; rms sum 0.497; e 0.00016 without, 0.0157 (0.0002) with noise; ratio 70.1 and 30.0 dB; against the average sum 29.6 dB
+A8-85 K 16: 256 reads; rms sum 2.187; e 0.00067 without, 0.0661 (0.0029) with noise; ratio 70.3 and 30.4 dB; against the average sum 29.1 dB
+A8-85 K 64: 64 reads; rms sum 3.988; e 0.00120 without, 0.1209 (0.0107) with noise; ratio 70.4 and 30.4 dB; against the average sum 29.9 dB
+A8-40 K 1: 4096 reads; rms sum 0.463; e 0.00020 without, 0.0215 (0.0002) with noise; ratio 67.2 and 26.7 dB; against the average sum 26.9 dB
+A8-40 K 16: 256 reads; rms sum 1.933; e 0.00090 without, 0.0795 (0.0035) with noise; ratio 66.7 and 27.7 dB; against the average sum 27.5 dB
+A8-40 K 64: 64 reads; rms sum 3.764; e 0.00177 without, 0.1807 (0.0160) with noise; ratio 66.6 and 26.4 dB; against the average sum 26.4 dB
+noise, all sets, one cell: {'1': {'reads': 131072, 'lag_1': -0.00105952476956932, 'lag_1_chance_error': 0.00285272165367274, 'excess': 0.04341799364735399, 'excess_chance_error': 0.013531646934131853}, '2': {'reads': 40926, 'lag_1': -0.007677940058103215, 'lag_1_chance_error': 0.005105222937629039, 'excess': 0.016647480311963746, 'excess_chance_error': 0.024216198668765246}}
+one cell by size and kind: 
+   no burst (g = 0): {'0.85': '0.01569 (0.00012)', '0.40': '0.02228 (0.00016)'} 
+   size above 0, up to 0.25: {'0.85': '0.01609 (0.00032)', '0.40': '0.02258 (0.00045)'} 
+   0.25 to 0.5: {'0.85': '0.01569 (0.00014)', '0.40': '0.02194 (0.00020)'} 
+   0.5 to 0.75: {'0.85': '0.01555 (0.00024)', '0.40': '0.02143 (0.00034)'} 
+   0.75 to below 1: {'0.85': '0.01423 (0.00039)', '0.40': '0.02023 (0.00054)'} 
+   full burst (size 1): {'0.85': '0.01479 (0.00005)', '0.40': '0.02015 (0.00007)'} 
+   full burst, cell +1 or -1: {'0.85': '0.01473 (0.00006)', '0.40': '0.02017 (0.00009)'} 
+   full burst, zero-high cell: {'0.85': '0.01327 (0.00012)', '0.40': '0.01920 (0.00017)'} 
+   full burst, zero-low cell: {'0.85': '0.01656 (0.00016)', '0.40': '0.02113 (0.00020)'}

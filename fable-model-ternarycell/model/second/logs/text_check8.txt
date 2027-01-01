@@ -1,0 +1,36 @@
+T0 0.85 ps: step 0.57354, against Part VII ['-0.77 %', '+0.62 %']; mirror {'H': 0.0, 'L': 0.0}; largest history (size) 3.71e-06; weight change (size) ['1.37e-03 along, 9.78e-04 across, worst 0.0015027487991299464', '1.37e-03 along, 9.78e-04 across, worst 0.0015027487991299464']; slot to slot 1.5e-03
+T0 0.40 ps: step 0.39800, against Part VII ['-0.50 %', '+0.51 %']; mirror {'H': 0.0, 'L': 0.0}; largest history (size) 1.27e-05; weight change (size) ['1.89e-03 along, 1.34e-03 across, worst 0.0023196866886671355', '1.89e-03 along, 1.34e-03 across, worst 0.0023196866886671355']; slot to slot 1.3e-03
+K = 16, scale 1: [('R-SG-85', 1024, 0, 0), ('R-SG-40', 1024, 0, 0), ('R-OO-85', 1024, 0, None), ('R-OO-40', 1024, 0, None)]
+K = 16, scale 2: reads together 2014 wrong plain 0 ; at 0.40 ps plain 990
+all wrong plain reads: [('R-SG-85', 64, 2, 5, 128), ('R-SG-40', 32, 2, 5, 248), ('R-SG-40', 64, 1, 2, 256), ('R-SG-40', 64, 2, 14, 120), ('R-OO-85', 32, 2, 4, 256), ('R-OO-85', 64, 2, 8, 128), ('R-OO-40', 32, 2, 5, 230), ('R-OO-40', 64, 1, 1, 256), ('R-OO-40', 64, 2, 14, 114)] parity: []
+arm rows at scale 2: 4096 lost 4 ; at scale 1: 8192 lost 0
+R-SG-85: F of one cell 33.96 (tuning 33.42); of 16: test 8.61 (+6 %), tuning 6.80 (-16 %); variance of 16 cells over 16 times that of one: test 0.97, tuning 1.51; F sqrt(K): 33.8 to 34.7; largest noise-free deviation K 16 0.0054, K 64 0.0109; Gaussian rate K 64: plain 2.4e-05, parity 3e-17
+   step and angle against T0: +0.00000, +0.030 deg ; rows by engine {'processor, double precision, without noise': 128, 'processor, single precision, with noise': 896, 'card, single precision, with noise': 2304} {'processor, double precision, without noise': 24.58, 'processor, single precision, with noise': 15.3, 'card, single precision, with noise': 0.04}
+R-SG-40: F of one cell 24.93 (tuning 25.71); of 16: test 6.23 (+7 %), tuning 7.63 (+32 %); variance of 16 cells over 16 times that of one: test 1.00, tuning 0.71; F sqrt(K): 24.4 to 25.1; largest noise-free deviation K 16 0.0037, K 64 0.0055; Gaussian rate K 64: plain 0.0023, parity 1.1e-09
+   step and angle against T0: -0.00005, +0.029 deg ; rows by engine {'processor, single precision, without noise': 128, 'processor, single precision, with noise': 896, 'card, single precision, with noise': 2304} {'processor, single precision, without noise': 10.68, 'processor, single precision, with noise': 14.54, 'card, single precision, with noise': 0.04}
+R-OO-85: F of one cell 32.91 (tuning 34.19); of 16: test 8.17 (+1 %), tuning 8.82 (+9 %); variance of 16 cells over 16 times that of one: test 1.01, tuning 0.94; F sqrt(K): 32.2 to 32.9; largest noise-free deviation K 16 0.0051, K 64 0.0027; Gaussian rate K 64: plain 5.8e-05, parity nan
+   step and angle against T0: +0.00000, +0.031 deg ; rows by engine {'processor, single precision, without noise': 128, 'processor, single precision, with noise': 224, 'card, double precision, with noise': 672, 'card, single precision, with noise': 2304} {'processor, single precision, without noise': 10.9, 'processor, single precision, with noise': 16.11, 'card, double precision, with noise': 0.65, 'card, single precision, with noise': 0.04}
+R-OO-40: F of one cell 23.53 (tuning 24.39); of 16: test 5.86 (+1 %), tuning 7.03 (+21 %); variance of 16 cells over 16 times that of one: test 1.01, tuning 0.75; F sqrt(K): 23.2 to 23.8; largest noise-free deviation K 16 0.0023, K 64 0.0023; Gaussian rate K 64: plain 0.0038, parity nan
+   step and angle against T0: -0.00004, +0.029 deg ; rows by engine {'processor, single precision, without noise': 128, 'processor, single precision, with noise': 128, 'card, double precision, with noise': 768, 'card, single precision, with noise': 2304} {'processor, single precision, without noise': 10.44, 'processor, single precision, with noise': 14.69, 'card, double precision, with noise': 0.67, 'card, single precision, with noise': 0.04}
+U: one arm 1 % off, zero cells: |v| 0.0232 to 0.0402, |w| up to 0.0649
+   trim zero-high 0.85: d per 1 %: ['0.069', '0.071', '0.077', '0.081']; left across ['0.0113', '0.0039', '0.0000', '0.0046']; lowest density 0.4640, largest speed 0.3228; no zero: 0
+   trim zero-high 0.40: d per 1 %: ['0.076', '0.079', '0.085', '0.089']; left across ['0.0111', '0.0039', '0.0004', '0.0030']; lowest density 0.4858, largest speed 0.2946; no zero: 0
+   trim zero-low 0.85: d per 1 %: ['0.142', '0.092', '0.086']; left across ['0.1182', '0.0633', '0.1102']; lowest density 0.4014, largest speed 0.3455; no zero: 1
+   trim zero-low 0.40: d per 1 %: ['0.044', '0.045', '0.047', '0.048']; left across ['0.0813', '0.0400', '0.0383', '0.0745']; lowest density 0.4030, largest speed 0.3683; no zero: 0
+   U-85 K 16: rms with noise 0.1888, without 0.1790; wrong plain 4 and 3, parity 0 and 0 of 512; drawn eps: 0.0102; speed 0.4001 density 0.3400
+   U-40 K 16: rms with noise 0.2206, without 0.2036; wrong plain 15 and 9, parity 0 and 0 of 512; drawn eps: 0.0102; speed 0.4152 density 0.3724
+against the design program's numbers in plan8_values.json: step ['R-SG-85 -2.3 %', 'R-SG-40 -2.2 %', 'R-OO-85 -2.3 %', 'R-OO-40 -2.1 %'] ; F of one cell ['-2 %', '+2 %', '-5 %', '-4 %']
+   F of rows of 4 cells, test reads: ['R-SG-85 17.15 (16.2, +6 %, chance 1 %)', 'R-SG-40 12.26 (11.5, +7 %, chance 1 %)', 'R-OO-85 16.30 (16.2, +1 %, chance 1 %)', 'R-OO-40 11.90 (11.5, +3 %, chance 1 %)']
+   F of rows of 8 cells, test reads: ['R-SG-85 12.01 (11.9, +1 %, chance 2 %)', 'R-SG-40 8.87 (8.2, +8 %, chance 2 %)', 'R-OO-85 11.61 (11.9, -2 %, chance 2 %)', 'R-OO-40 8.25 (8.2, +1 %, chance 2 %)']
+   F of rows of 16 cells, test reads: ['R-SG-85 8.61 (8.1, +6 %, chance 2 %)', 'R-SG-40 6.23 (5.8, +7 %, chance 2 %)', 'R-OO-85 8.17 (8.1, +1 %, chance 2 %)', 'R-OO-40 5.86 (5.8, +1 %, chance 2 %)']
+   F of rows of 32 cells, test reads: ['R-SG-85 6.14 (5.8, +6 %, chance 3 %)', 'R-SG-40 4.31 (4.1, +5 %, chance 3 %)', 'R-OO-85 5.74 (5.8, -1 %, chance 3 %)', 'R-OO-40 4.21 (4.1, +3 %, chance 3 %)']
+   F of rows of 64 cells, test reads: ['R-SG-85 4.22 (4.1, +3 %, chance 4 %)', 'R-SG-40 3.05 (2.9, +5 %, chance 4 %)', 'R-OO-85 4.02 (4.1, -2 %, chance 4 %)', 'R-OO-40 2.89 (2.9, -0 %, chance 4 %)']
+   table of clock sizes, 0.85 ps:  ['0.25: 0.319 (0.323)', '0.33: 0.414 (0.424)', '0.50: 0.604 (0.610)', '0.67: 0.768 (0.770)', '0.75: 0.836 (0.839)']
+   table of clock sizes, 0.40 ps:  ['0.25: 0.297 (0.299)', '0.33: 0.388 (0.395)', '0.50: 0.574 (0.577)', '0.67: 0.741 (0.741)', '0.75: 0.813 (0.815)']
+card f8 against rows stored in double precision: 472 rows, largest 1.74e-12 steps
+card f4 against rows stored in double precision: 480 rows, largest 2.96e-07 steps
+card in double precision: 2 of 8160 values differ from the stored ones, largest difference 1.0e-12 in y
+chance of 5 or more wrong of 128 at a rate of 2 %: 0.115
+noise of one cell over the largest rounding of the single-precision engine: 49804
+trimmed arm: +1 and -1 cells ['-0.9997', '-0.9999', '0.9997', '0.9999'] ...; most left across, zero-low, d = None: [[0.01536996650840456, 0.20093021054447027]]
+f4 against f8: 1440 rows, largest 1.5207539998490885e-07 steps; seconds per arm row 0.043

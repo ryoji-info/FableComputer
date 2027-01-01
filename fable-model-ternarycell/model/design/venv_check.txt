@@ -1,0 +1,1 @@
+Python 3.11.6, numpy 2.4.6, scipy 1.17.1: 25179 numbers of 7 files agree with a largest relative difference of 4.9e-15.

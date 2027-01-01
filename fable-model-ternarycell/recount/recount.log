@@ -1,0 +1,258 @@
+
+Table 7. One arm and one cell (without noise but for the last row) (first ; second code)
+  quantity                                                           | 0.85 ps                                 | 0.40 ps
+  step, in units of the rest density                                 | 0.5791 ; 0.5735                         | 0.4021 ; 0.3980
+  angle of the read axis                                             | −33.7 ; −33.5°                          | −45.6 ; −45.6°
+  wave of arm P at the high set: size, angle                         | 0.618 ; 0.612 at −90.7 ; −90.9°         | 0.611 ; 0.606 at −112.3 ; −112.6°
+  wave of arm P at the low set: size, angle                          | 0.573 ; 0.570 at −148.8 ; −148.8°       | 0.584 ; 0.581 at −151.6 ; −151.7°
+  arm N against minus arm P, largest difference                      | 4 × 10^−10 ; 0                          | 8 × 10^−11 ; 0
+  what the two slots before leave, at most                           | 3 × 10^−6 ; 3 × 10^−6                   | 1.3 × 10^−5 ; 1.3 × 10^−5
+  what a weight that has just changed leaves: along; across the axis | 0.0014 ; 0.0014, across 0.0009 ; 0.0010 | 0.0020 ; 0.0019, across 0.0012 ; 0.0013
+  largest fluid speed                                                | 0.343 ; 0.340                           | 0.360 ; 0.355
+  lowest density                                                     | 0.463 ; 0.472                           | 0.457 ; 0.464
+  spread of the read at thermal noise                                | 0.0148 ; 0.0147                         | 0.0207 ; 0.0201
+
+Table 8. Rows with noise; nearest count (first ; second code)
+  weights, input, friction time, noise | F, 1 cell   | F, 16 cells | wrong, 16 cells    | wrong, 32 cells     | wrong, 64 cells
+  held, sign, 0.85 ps, thermal         | 33.8 ; 34.0 | 8.1 ; 8.6   | 0 ; 0 of 1,024     | 0 ; 0 of 512        | 0 ; 0 of 256
+  held, sign, 0.40 ps, thermal         | 24.2 ; 24.9 | 6.0 ; 6.2   | 0 ; 0 of 1,024     | 0 ; 0 of 512        | 1 ; 2 of 256
+  held, on or off, 0.85 ps, thermal    | 32.8 ; 32.9 | 8.0 ; 8.2   | 0 ; 0 of 1,024     | 0 ; 0 of 512        | 1 ; 0 of 256
+  held, on or off, 0.40 ps, thermal    | 23.1 ; 23.5 | 5.9 ; 5.9   | 0 ; 0 of 1,024     | 0 ; 0 of 512        | 1 ; 1 of 256
+  swapped, sign, 0.85 ps, thermal      | 33.1 ; 33.6 | 7.9 ; 8.5   | 0 ; 0 of 512       | 0 ; 0 of 256        | 1 ; 0 of 128
+  swapped, sign, 0.40 ps, thermal      | 24.1 ; 24.5 | 6.1 ; 6.1   | 0 ; 0 of 512       | 0 ; 0 of 256        | 0 ; 0 of 128
+  held, sign, 0.85 ps, twice           | 17.0 ; 16.9 | 4.2 ; 4.2   | 0 ; 0 of 512       | 1 ; 0 of 256        | 4 ; 5 of 128
+  held, sign, 0.40 ps, twice           | 12.3 ; 12.5 | 3.1 ; 3.3   | 1 ; 0 of 512 (504) | 5 ; 5 of 256 (248)  | 15 ; 14 of 128 (120)
+  held, on or off, 0.85 ps, twice      | 16.2 ; 16.5 | 4.2 ; 4.3   | 0 ; 0 of 512       | 0 ; 4 of 256        | 5 ; 8 of 128
+  held, on or off, 0.40 ps, twice      | 11.6 ; 11.8 | 2.9 ; 3.0   | 2 ; 0 of 512 (486) | 13 ; 5 of 256 (230) | 23 ; 14 of 128 (114)
+  swapped, sign, 0.85 ps, twice        | 16.7 ; 16.5 | 4.3 ; 4.4   | 0 ; 0 of 256       | 1 ; 0 of 128        | 3 ; 0 of 64
+  swapped, sign, 0.40 ps, twice        | 12.2 ; 12.4 | 3.3 ; 3.0   | 0 ; 0 of 256       | 1 ; 3 of 128        | 8 ; 4 of 64
+
+Table 9. Rows of unequal arms (first ; second code)
+  friction time | cells | reads | wrong, nearest | fixed error   | error with noise
+  0.85 ps       | 8     | 1,024 | 0 ; 0          | 0.116 ; 0.125 | 0.124 ; 0.133
+  0.85 ps       | 16    | 512   | 0 ; 4          | 0.161 ; 0.179 | 0.169 ; 0.189
+  0.85 ps       | 32    | 256   | 9 ; 14         | 0.222 ; 0.252 | 0.237 ; 0.267
+  0.40 ps       | 8     | 1,024 | 0 ; 2          | 0.134 ; 0.141 | 0.145 ; 0.152
+  0.40 ps       | 16    | 512   | 8 ; 15         | 0.191 ; 0.204 | 0.205 ; 0.221
+  0.40 ps       | 32    | 256   | 16 ; 27        | 0.264 ; 0.277 | 0.273 ; 0.298
+
+Table B1. Held weights, sign input (first ; second code)
+  friction time, noise | cells | reads         | wrong, nearest | wrong, parity | spread          | F, nearest
+  0.85 ps, thermal     | 1     | 16,384        | 0 ; 0          | 0 ; 0         | 0.0148 ; 0.0147 | 33.8 ; 34.0
+  0.85 ps, thermal     | 2     | 8,192         | 0 ; 0          | 0 ; 0         | 0.0209 ; 0.0206 | 23.9 ; 24.3
+  0.85 ps, thermal     | 4     | 4,096         | 0 ; 0          | 0 ; 0         | 0.0301 ; 0.0292 | 16.6 ; 17.2
+  0.85 ps, thermal     | 8     | 2,048         | 0 ; 0          | 0 ; 0         | 0.0426 ; 0.0416 | 11.7 ; 12.0
+  0.85 ps, thermal     | 16    | 1,024         | 0 ; 0          | 0 ; 0         | 0.0615 ; 0.0580 | 8.1 ; 8.6
+  0.85 ps, thermal     | 32    | 512           | 0 ; 0          | 0 ; 0         | 0.0845 ; 0.0815 | 5.9 ; 6.1
+  0.85 ps, thermal     | 64    | 256           | 0 ; 0          | 0 ; 0         | 0.111 ; 0.118   | 4.5 ; 4.2
+  0.85 ps, twice       | 1     | 8,192         | 0 ; 0          | 0 ; 0         | 0.0295 ; 0.0297 | 17.0 ; 16.9
+  0.85 ps, twice       | 2     | 4,096         | 0 ; 0          | 0 ; 0         | 0.0412 ; 0.0414 | 12.1 ; 12.1
+  0.85 ps, twice       | 4     | 2,048         | 0 ; 0          | 0 ; 0         | 0.0577 ; 0.0587 | 8.7 ; 8.5
+  0.85 ps, twice       | 8     | 1,024         | 0 ; 0          | 0 ; 0         | 0.0811 ; 0.0829 | 6.2 ; 6.0
+  0.85 ps, twice       | 16    | 512           | 0 ; 0          | 0 ; 0         | 0.119 ; 0.119   | 4.2 ; 4.2
+  0.85 ps, twice       | 32    | 256           | 1 ; 0          | 0 ; 0         | 0.173 ; 0.165   | 2.9 ; 3.0
+  0.85 ps, twice       | 64    | 128           | 4 ; 5          | 0 ; 0         | 0.240 ; 0.231   | 2.1 ; 2.2
+  0.40 ps, thermal     | 1     | 16,384        | 0 ; 0          | 0 ; 0         | 0.0207 ; 0.0201 | 24.2 ; 24.9
+  0.40 ps, thermal     | 2     | 8,192         | 0 ; 0          | 0 ; 0         | 0.0291 ; 0.0287 | 17.2 ; 17.4
+  0.40 ps, thermal     | 4     | 4,096         | 0 ; 0          | 0 ; 0         | 0.0413 ; 0.0408 | 12.1 ; 12.3
+  0.40 ps, thermal     | 8     | 2,048         | 0 ; 0          | 0 ; 0         | 0.0583 ; 0.0564 | 8.6 ; 8.9
+  0.40 ps, thermal     | 16    | 1,024         | 0 ; 0          | 0 ; 0         | 0.0837 ; 0.0802 | 6.0 ; 6.2
+  0.40 ps, thermal     | 32    | 512           | 0 ; 0          | 0 ; 0         | 0.121 ; 0.116   | 4.1 ; 4.3
+  0.40 ps, thermal     | 64    | 256           | 1 ; 2          | 0 ; 0         | 0.170 ; 0.164   | 2.9 ; 3.0
+  0.40 ps, twice       | 1     | 8,192 ; 8,184 | 0 ; 0          | 0 ; 0         | 0.0407 ; 0.0399 | 12.3 ; 12.5
+  0.40 ps, twice       | 2     | 4,096 ; 4,088 | 0 ; 0          | 0 ; 0         | 0.0570 ; 0.0567 | 8.8 ; 8.8
+  0.40 ps, twice       | 4     | 2,048 ; 2,040 | 0 ; 0          | 0 ; 0         | 0.0811 ; 0.0805 | 6.2 ; 6.2
+  0.40 ps, twice       | 8     | 1,024 ; 1,016 | 0 ; 0          | 0 ; 0         | 0.112 ; 0.111   | 4.5 ; 4.5
+  0.40 ps, twice       | 16    | 512 ; 504     | 1 ; 0          | 0 ; 0         | 0.160 ; 0.153   | 3.1 ; 3.3
+  0.40 ps, twice       | 32    | 256 ; 248     | 5 ; 5          | 0 ; 0         | 0.224 ; 0.211   | 2.2 ; 2.4
+  0.40 ps, twice       | 64    | 128 ; 120     | 15 ; 14        | 0 ; 0         | 0.324 ; 0.303   | 1.5 ; 1.7
+
+Table B2. Held weights, bursts on or off (first ; second code)
+  friction time, noise | cells | reads         | wrong, nearest | spread          | F, nearest
+  0.85 ps, thermal     | 1     | 16,384        | 0 ; 0          | 0.0152 ; 0.0152 | 32.8 ; 32.9
+  0.85 ps, thermal     | 2     | 8,192         | 0 ; 0          | 0.0217 ; 0.0217 | 23.0 ; 23.0
+  0.85 ps, thermal     | 4     | 4,096         | 0 ; 0          | 0.0306 ; 0.0307 | 16.3 ; 16.3
+  0.85 ps, thermal     | 8     | 2,048         | 0 ; 0          | 0.0433 ; 0.0431 | 11.5 ; 11.6
+  0.85 ps, thermal     | 16    | 1,024         | 0 ; 0          | 0.0622 ; 0.0612 | 8.0 ; 8.2
+  0.85 ps, thermal     | 32    | 512           | 0 ; 0          | 0.0863 ; 0.0872 | 5.8 ; 5.7
+  0.85 ps, thermal     | 64    | 256           | 1 ; 0          | 0.128 ; 0.124   | 3.9 ; 4.0
+  0.85 ps, twice       | 1     | 8,192         | 0 ; 0          | 0.0308 ; 0.0303 | 16.2 ; 16.5
+  0.85 ps, twice       | 2     | 4,096         | 0 ; 0          | 0.0442 ; 0.0427 | 11.3 ; 11.7
+  0.85 ps, twice       | 4     | 2,048         | 0 ; 0          | 0.0619 ; 0.0610 | 8.1 ; 8.2
+  0.85 ps, twice       | 8     | 1,024         | 0 ; 0          | 0.0860 ; 0.0838 | 5.8 ; 6.0
+  0.85 ps, twice       | 16    | 512           | 0 ; 0          | 0.119 ; 0.118   | 4.2 ; 4.3
+  0.85 ps, twice       | 32    | 256           | 0 ; 4          | 0.171 ; 0.172   | 2.9 ; 2.9
+  0.85 ps, twice       | 64    | 128           | 5 ; 8          | 0.230 ; 0.237   | 2.2 ; 2.1
+  0.40 ps, thermal     | 1     | 16,384        | 0 ; 0          | 0.0217 ; 0.0213 | 23.1 ; 23.5
+  0.40 ps, thermal     | 2     | 8,192         | 0 ; 0          | 0.0305 ; 0.0297 | 16.4 ; 16.8
+  0.40 ps, thermal     | 4     | 4,096         | 0 ; 0          | 0.0437 ; 0.0420 | 11.4 ; 11.9
+  0.40 ps, thermal     | 8     | 2,048         | 0 ; 0          | 0.0618 ; 0.0606 | 8.1 ; 8.3
+  0.40 ps, thermal     | 16    | 1,024         | 0 ; 0          | 0.0854 ; 0.0853 | 5.9 ; 5.9
+  0.40 ps, thermal     | 32    | 512           | 0 ; 0          | 0.123 ; 0.119   | 4.1 ; 4.2
+  0.40 ps, thermal     | 64    | 256           | 1 ; 1          | 0.165 ; 0.173   | 3.0 ; 2.9
+  0.40 ps, twice       | 1     | 8,192 ; 8,166 | 0 ; 0          | 0.0432 ; 0.0425 | 11.6 ; 11.8
+  0.40 ps, twice       | 2     | 4,096 ; 4,070 | 0 ; 0          | 0.0618 ; 0.0602 | 8.1 ; 8.3
+  0.40 ps, twice       | 4     | 2,048 ; 2,022 | 0 ; 0          | 0.0869 ; 0.0838 | 5.8 ; 6.0
+  0.40 ps, twice       | 8     | 1,024 ; 998   | 0 ; 0          | 0.125 ; 0.115   | 4.0 ; 4.3
+  0.40 ps, twice       | 16    | 512 ; 486     | 2 ; 0          | 0.174 ; 0.165   | 2.9 ; 3.0
+  0.40 ps, twice       | 32    | 256 ; 230     | 13 ; 5         | 0.248 ; 0.225   | 2.0 ; 2.2
+  0.40 ps, twice       | 64    | 128 ; 114     | 23 ; 14        | 0.355 ; 0.333   | 1.4 ; 1.5
+
+Table B3. Swapped weights, sign input (first ; second code)
+  friction time, noise | cells | reads | wrong, nearest | wrong, parity | spread          | F, nearest
+  0.85 ps, thermal     | 1     | 8,192 | 0 ; 0          | 0 ; 0         | 0.0151 ; 0.0149 | 33.1 ; 33.6
+  0.85 ps, thermal     | 2     | 4,096 | 0 ; 0          | 0 ; 0         | 0.0215 ; 0.0208 | 23.3 ; 24.0
+  0.85 ps, thermal     | 4     | 2,048 | 0 ; 0          | 0 ; 0         | 0.0301 ; 0.0294 | 16.6 ; 17.0
+  0.85 ps, thermal     | 8     | 1,024 | 0 ; 0          | 0 ; 0         | 0.0434 ; 0.0419 | 11.5 ; 11.9
+  0.85 ps, thermal     | 16    | 512   | 0 ; 0          | 0 ; 0         | 0.0635 ; 0.0587 | 7.9 ; 8.5
+  0.85 ps, thermal     | 32    | 256   | 0 ; 0          | 0 ; 0         | 0.0928 ; 0.0860 | 5.4 ; 5.8
+  0.85 ps, thermal     | 64    | 128   | 1 ; 0          | 0 ; 0         | 0.133 ; 0.123   | 3.8 ; 4.1
+  0.85 ps, twice       | 1     | 4,096 | 0 ; 0          | 0 ; 0         | 0.0299 ; 0.0304 | 16.7 ; 16.5
+  0.85 ps, twice       | 2     | 2,048 | 0 ; 0          | 0 ; 0         | 0.0421 ; 0.0425 | 11.9 ; 11.8
+  0.85 ps, twice       | 4     | 1,024 | 0 ; 0          | 0 ; 0         | 0.0595 ; 0.0585 | 8.4 ; 8.5
+  0.85 ps, twice       | 8     | 512   | 0 ; 0          | 0 ; 0         | 0.0813 ; 0.0799 | 6.1 ; 6.3
+  0.85 ps, twice       | 16    | 256   | 0 ; 0          | 0 ; 0         | 0.115 ; 0.113   | 4.3 ; 4.4
+  0.85 ps, twice       | 32    | 128   | 1 ; 0          | 0 ; 0         | 0.176 ; 0.158   | 2.8 ; 3.2
+  0.85 ps, twice       | 64    | 64    | 3 ; 0          | 0 ; 0         | 0.278 ; 0.209   | 1.8 ; 2.4
+  0.40 ps, thermal     | 1     | 8,192 | 0 ; 0          | 0 ; 0         | 0.0207 ; 0.0204 | 24.1 ; 24.5
+  0.40 ps, thermal     | 2     | 4,096 | 0 ; 0          | 0 ; 0         | 0.0291 ; 0.0290 | 17.2 ; 17.2
+  0.40 ps, thermal     | 4     | 2,048 | 0 ; 0          | 0 ; 0         | 0.0407 ; 0.0412 | 12.3 ; 12.1
+  0.40 ps, thermal     | 8     | 1,024 | 0 ; 0          | 0 ; 0         | 0.0570 ; 0.0579 | 8.8 ; 8.6
+  0.40 ps, thermal     | 16    | 512   | 0 ; 0          | 0 ; 0         | 0.0823 ; 0.0824 | 6.1 ; 6.1
+  0.40 ps, thermal     | 32    | 256   | 0 ; 0          | 0 ; 0         | 0.113 ; 0.113   | 4.4 ; 4.4
+  0.40 ps, thermal     | 64    | 128   | 0 ; 0          | 0 ; 0         | 0.157 ; 0.168   | 3.2 ; 3.0
+  0.40 ps, twice       | 1     | 4,096 | 0 ; 0          | 0 ; 0         | 0.0409 ; 0.0405 | 12.2 ; 12.4
+  0.40 ps, twice       | 2     | 2,048 | 0 ; 0          | 0 ; 0         | 0.0586 ; 0.0568 | 8.5 ; 8.8
+  0.40 ps, twice       | 4     | 1,024 | 0 ; 0          | 0 ; 0         | 0.0830 ; 0.0803 | 6.0 ; 6.2
+  0.40 ps, twice       | 8     | 512   | 0 ; 0          | 0 ; 0         | 0.113 ; 0.112   | 4.4 ; 4.5
+  0.40 ps, twice       | 16    | 256   | 0 ; 0          | 0 ; 0         | 0.152 ; 0.167   | 3.3 ; 3.0
+  0.40 ps, twice       | 32    | 128   | 1 ; 3          | 0 ; 0         | 0.215 ; 0.238   | 2.3 ; 2.1
+  0.40 ps, twice       | 64    | 64    | 8 ; 4          | 0 ; 0         | 0.305 ; 0.295   | 1.6 ; 1.7
+
+Table B4. Two bits per slot, signed sizes; spread in thirds of a step (first ; second code)
+  friction time | cells | reads | wrong, nearest | wrong, parity | spread        | F, parity
+  0.85 ps       | 1     | 8,192 | 0 ; 0          | 0 ; 0         | 0.046 ; 0.046 | 21.7 ; 21.9
+  0.85 ps       | 2     | 4,096 | 0 ; 0          | 0 ; 0         | 0.065 ; 0.065 | 15.5 ; 15.4
+  0.85 ps       | 4     | 2,048 | 0 ; 0          | 0 ; 0         | 0.091 ; 0.091 | 10.9 ; 11.0
+  0.85 ps       | 8     | 1,024 | 0 ; 0          | 0 ; 0         | 0.129 ; 0.129 | 7.7 ; 7.7
+  0.85 ps       | 16    | 512   | 4 ; 4          | 0 ; 0         | 0.182 ; 0.183 | 5.5 ; 5.5
+  0.40 ps       | 1     | 8,192 | 0 ; 0          | 0 ; 0         | 0.065 ; 0.063 | 15.5 ; 15.8
+  0.40 ps       | 2     | 4,096 | 0 ; 0          | 0 ; 0         | 0.090 ; 0.089 | 11.1 ; 11.2
+  0.40 ps       | 4     | 2,048 | 1 ; 0          | 0 ; 0         | 0.126 ; 0.127 | 7.9 ; 7.9
+  0.40 ps       | 8     | 1,024 | 2 ; 4          | 0 ; 0         | 0.182 ; 0.177 | 5.5 ; 5.6
+  0.40 ps       | 16    | 512   | 24 ; 26        | 0 ; 0         | 0.250 ; 0.251 | 4.0 ; 4.0
+
+Table B5. Two bits per slot, sizes from zero; spread in thirds of a step (first ; second code)
+  friction time | cells | reads | wrong, nearest | spread        | F, nearest
+  0.85 ps       | 1     | 4,096 | 0 ; 0          | 0.047 ; 0.047 | 10.7 ; 10.7
+  0.85 ps       | 2     | 2,048 | 0 ; 0          | 0.065 ; 0.066 | 7.6 ; 7.6
+  0.85 ps       | 4     | 1,024 | 0 ; 0          | 0.093 ; 0.094 | 5.4 ; 5.3
+  0.85 ps       | 8     | 512   | 1 ; 0          | 0.133 ; 0.132 | 3.8 ; 3.8
+  0.85 ps       | 16    | 256   | 1 ; 5          | 0.186 ; 0.194 | 2.7 ; 2.6
+  0.40 ps       | 1     | 4,096 | 0 ; 0          | 0.065 ; 0.064 | 7.7 ; 7.8
+  0.40 ps       | 2     | 2,048 | 0 ; 0          | 0.092 ; 0.090 | 5.4 ; 5.5
+  0.40 ps       | 4     | 1,024 | 0 ; 0          | 0.130 ; 0.127 | 3.9 ; 3.9
+  0.40 ps       | 8     | 512   | 0 ; 5          | 0.175 ; 0.177 | 2.9 ; 2.8
+  0.40 ps       | 16    | 256   | 6 ; 6          | 0.228 ; 0.232 | 2.2 ; 2.2
+
+Table B6. One slot per activation, not rounded (first ; second code)
+  friction time | cells | reads | error with noise | dB without noise | dB with noise
+  0.85 ps       | 16    | 256   | 0.0654 ; 0.0661  | 96.7 ; 70.3      | 29.0 ; 30.4
+  0.85 ps       | 64    | 64    | 0.1208 ; 0.1209  | 95.9 ; 70.4      | 28.9 ; 30.4
+  0.40 ps       | 16    | 256   | 0.0861 ; 0.0795  | 100.2 ; 66.7     | 27.1 ; 27.7
+  0.40 ps       | 64    | 64    | 0.1759 ; 0.1807  | 100.4 ; 66.6     | 27.0 ; 26.4
+
+Table B7. Arms whose lengths scatter by 1 % (first ; second code)
+  friction time | cells | reads | wrong, nearest | wrong, parity | error without noise | error with noise
+  0.85 ps       | 1     | 8,192 | 0 ; 0          | 0 ; 0         | 0.041 ; 0.044       | 0.043 ; 0.047
+  0.85 ps       | 2     | 4,096 | 0 ; 0          | 0 ; 0         | 0.058 ; 0.062       | 0.061 ; 0.067
+  0.85 ps       | 4     | 2,048 | 0 ; 0          | 0 ; 0         | 0.081 ; 0.088       | 0.087 ; 0.093
+  0.85 ps       | 8     | 1,024 | 0 ; 0          | 0 ; 0         | 0.116 ; 0.125       | 0.124 ; 0.133
+  0.85 ps       | 16    | 512   | 0 ; 4          | 0 ; 0         | 0.161 ; 0.179       | 0.169 ; 0.189
+  0.85 ps       | 32    | 256   | 9 ; 14         | 0 ; 0         | 0.222 ; 0.252       | 0.237 ; 0.267
+  0.40 ps       | 1     | 8,192 | 0 ; 0          | 0 ; 0         | 0.047 ; 0.049       | 0.051 ; 0.053
+  0.40 ps       | 2     | 4,096 | 0 ; 0          | 0 ; 0         | 0.066 ; 0.069       | 0.072 ; 0.075
+  0.40 ps       | 4     | 2,048 | 0 ; 0          | 0 ; 0         | 0.093 ; 0.096       | 0.102 ; 0.105
+  0.40 ps       | 8     | 1,024 | 0 ; 2          | 0 ; 0         | 0.134 ; 0.141       | 0.145 ; 0.152
+  0.40 ps       | 16    | 512   | 8 ; 15         | 0 ; 0         | 0.191 ; 0.204       | 0.205 ; 0.221
+  0.40 ps       | 32    | 256   | 16 ; 27        | 0 ; 0         | 0.264 ; 0.277       | 0.273 ; 0.298
+
+Table B8. The trim of one arm, without noise (first ; second code)
+  friction time | arm P longer by | zero cell | shift of the inner gate | read left across
+  0.85 ps       | −2 %            | high      | −0.134 ; −0.137         | +0.016 ; +0.011
+  0.85 ps       | −2 %            | low       | none ; none             | none ; none
+  0.85 ps       | −1 %            | high      | −0.069 ; −0.071         | +0.006 ; +0.004
+  0.85 ps       | −1 %            | low       | −0.137 ; −0.142         | +0.113 ; +0.118
+  0.85 ps       | +1 %            | high      | +0.074 ; +0.077         | −0.003 ; 0
+  0.85 ps       | +1 %            | low       | +0.091 ; +0.092         | −0.063 ; −0.063
+  0.85 ps       | +2 %            | high      | +0.154 ; +0.161         | −0.002 ; +0.005
+  0.85 ps       | +2 %            | low       | +0.171 ; +0.171         | −0.109 ; −0.110
+  0.40 ps       | −2 %            | high      | −0.148 ; −0.152         | +0.014 ; +0.011
+  0.40 ps       | −2 %            | low       | −0.088 ; −0.088         | +0.081 ; +0.081
+  0.40 ps       | −1 %            | high      | −0.077 ; −0.079         | +0.006 ; +0.004
+  0.40 ps       | −1 %            | low       | −0.045 ; −0.045         | +0.040 ; +0.040
+  0.40 ps       | +1 %            | high      | +0.083 ; +0.085         | −0.003 ; 0
+  0.40 ps       | +1 %            | low       | +0.047 ; +0.047         | −0.038 ; −0.038
+  0.40 ps       | +2 %            | high      | +0.172 ; +0.178         | −0.002 ; +0.003
+  0.40 ps       | +2 %            | low       | +0.095 ; +0.095         | −0.074 ; −0.075
+
+Table B9. What a held cell of weight +1 reads when the burst is smaller (first ; second code)
+  clock factor | 0.85 along      | 0.85 across      | 0.40 along      | 0.40 across
+  0.0          | 0.0000 ; 0.0000 | 0.0000 ; 0.0000  | 0.0000 ; 0.0000 | 0.0000 ; 0.0000
+  0.1          | 0.1303 ; 0.1297 | 0.0265 ; 0.0259  | 0.1201 ; 0.1200 | 0.0303 ; 0.0303
+  0.2          | 0.2580 ; 0.2567 | 0.0501 ; 0.0489  | 0.2388 ; 0.2386 | 0.0570 ; 0.0568
+  0.3          | 0.3810 ; 0.3791 | 0.0685 ; 0.0669  | 0.3549 ; 0.3545 | 0.0775 ; 0.0769
+  0.4          | 0.4975 ; 0.4952 | 0.0805 ; 0.0786  | 0.4670 ; 0.4666 | 0.0902 ; 0.0894
+  0.5          | 0.6063 ; 0.6038 | 0.0853 ; 0.0835  | 0.5741 ; 0.5736 | 0.0947 ; 0.0937
+  0.6          | 0.7063 ; 0.7037 | 0.0829 ; 0.0812  | 0.6752 ; 0.6746 | 0.0911 ; 0.0901
+  0.7          | 0.7964 ; 0.7942 | 0.0730 ; 0.0719  | 0.7693 ; 0.7687 | 0.0795 ; 0.0787
+  0.8          | 0.8761 ; 0.8743 | 0.0558 ; 0.0554  | 0.8555 ; 0.8549 | 0.0602 ; 0.0598
+  0.9          | 0.9443 ; 0.9432 | 0.0313 ; 0.0319  | 0.9328 ; 0.9322 | 0.0335 ; 0.0339
+  1.0          | 1.0000 ; 0.9999 | −0.0000 ; 0.0015 | 1.0000 ; 0.9996 | −0.0000 ; 0.0013
+
+Clock sizes and the weight on one gate (first ; second code)
+  0.85 ps: a third of a step asks for a burst of 0.261 ; 0.262, two thirds for 0.559 ; 0.562; half the burst gives 0.61 ; 0.60 of a step; weight on the inner gate alone, outer gates at +0.20: 0.982 ; 0.983 of the full step, speed 0.351 ; 0.347
+  0.40 ps: a third of a step asks for a burst of 0.281 ; 0.281, two thirds for 0.591 ; 0.592; half the burst gives 0.57 ; 0.57 of a step; weight on the inner gate alone, outer gates at +0.20: 0.958 ; 0.956 of the full step, speed 0.367 ; 0.361
+
+Two bits per slot without the table of sizes, rows of 16, no noise, parity rule, wrong of 512: 0.85 ps 75 ; 61, 0.40 ps 10 ; 10
+
+One slot per activation, rows of 16, ratio with the expected size of the sums, dB: 0.85 ps 29.2 ; 29.1, 0.40 ps 26.8 ; 27.5
+
+Counts that no blind recount made
+  unequal arms, 64 cells, 0.85 ps: reads 128, wrong_nearest 13, wrong_parity 0 ; reads 128, wrong_nearest 28, wrong_parity 1
+  two bits per slot, signed, 32 cells, 0.85 ps: reads 256, wrong_nearest 15, wrong_parity 0 ; reads 256, wrong_nearest 15, wrong_parity 0
+  bursts on or off, one cell, noise of a slot without a burst over one with a burst, 0.85 ps: 1.069813 ; 1.065200
+  unequal arms, 64 cells, 0.40 ps: reads 128, wrong_nearest 30, wrong_parity 1 ; reads 128, wrong_nearest 30, wrong_parity 1
+  two bits per slot, signed, 32 cells, 0.40 ps: reads 256, wrong_nearest 49, wrong_parity 1 ; reads 256, wrong_nearest 42, wrong_parity 2
+  bursts on or off, one cell, noise of a slot without a burst over one with a burst, 0.40 ps: 1.101061 ; 1.112206
+  equal arms, 128 cells, 0.85 ps, noise x1: reads 128, wrong_nearest 0, wrong_parity 0 ; reads 128, wrong_nearest 0, wrong_parity 0
+  equal arms, 128 cells, 0.85 ps, noise x2: reads 64, wrong_nearest 14, wrong_parity 0 ; reads 64, wrong_nearest 12, wrong_parity 0
+  equal arms, 128 cells, 0.40 ps, noise x1: reads 128, wrong_nearest 6, wrong_parity 0 ; reads 128, wrong_nearest 6, wrong_parity 0
+  equal arms, 128 cells, 0.40 ps, noise x2: reads 64, wrong_nearest 17, wrong_parity 1 ; reads 56, wrong_nearest 11, wrong_parity 0
+  reads of one cell, one-bit sets: 122880 ; 122846
+  of these beyond four spreads: 14 ; 11
+  expected beyond four spreads: 7.783524 ; 7.781371
+  held weights, 0.40 ps, arms at the low set, noise x1: arms 1981, median_of_the_lowest_density 0.4287, below_0_2 0 ; arms 1984, median_of_the_lowest_density 0.4218, below_0_2 0
+  held weights, 0.40 ps, arms at the low set, noise x2: arms 988, median_of_the_lowest_density 0.3730, below_0_2 0 ; arms 987, median_of_the_lowest_density 0.2984, below_0_2 55
+  16 cells without noise, weights that stay, largest distance from the count, 0.85 ps: 0.000009 ; 0.005436
+  16 cells without noise, weights that change, largest distance from the count, 0.85 ps: 0.005000 ; 0.008705
+  16 cells without noise, weights that stay, largest distance from the count, 0.40 ps: 0.000036 ; 0.003733
+  16 cells without noise, weights that change, largest distance from the count, 0.40 ps: 0.006618 ; 0.010047
+  noise of one cell, second code against the first, 0.85 ps along: -0.4 % +- 0.4, from set to set -1.7 to +1.7
+  noise of one cell, second code against the first, 0.85 ps across: +2.4 % +- 0.4, from set to set +1.4 to +3.1
+  noise of one cell, second code against the first, 0.40 ps along: -2.1 % +- 0.4, from set to set -3.0 to -1.1
+  noise of one cell, second code against the first, 0.40 ps across: +5.3 % +- 0.4, from set to set +4.3 to +6.0
+  along the axis in the largest set at 0.40 ps: -3.9 chance errors
+
+Wrong reads inside the 95 % ranges that the design program had stored before (inside, compared)
+  first, nearest count: 113 of 116
+  first, parity rule: 78 of 78
+  second, nearest count: 114 of 116
+  second, parity rule: 78 of 78
+  outside: first code, R-OO-85, 64 cells, noise x1, plain: 1 of 256, range [0, 0]
+  outside: second code, R-OO-85, 32 cells, noise x2, plain: 4 of 256, range [0, 3]
+  outside: first code, S-SG-85, 64 cells, noise x1, plain: 1 of 128, range [0, 0]
+  outside: first code, B2-OO-40, 16 cells, noise x1, plain: 6 of 256, range [7, 22]
+  outside: second code, B2-OO-40, 16 cells, noise x1, plain: 6 of 256, range [8, 23]
+
+arm rows in the counted sets with their tuning rows: 24,320 ; 24,320

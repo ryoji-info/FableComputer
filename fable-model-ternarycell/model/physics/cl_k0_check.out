@@ -1,0 +1,5 @@
+﻿SciPy present
+friction 0.85 ps: bit 0 0.5031 at 140.9 deg, bit 1 0.4727 at 71.6 deg, wave for unequal bits 0.5556 ; power 16.7 24.9 uW ; T 568 619 K ; 34 s
+   package:        bit 0 0.5031 at 140.9 deg, bit 1 0.4727 at 71.6 deg, wave for unequal bits 0.5556 ; power 16.7 24.9 uW
+friction 0.40 ps: bit 0 0.5245 at 148.2 deg, bit 1 0.5311 at 106.6 deg, wave for unequal bits 0.3747 ; power 23.9 44.8 uW ; T 624 726 K ; 37 s
+   package:        bit 0 0.5245 at 148.2 deg, bit 1 0.5311 at 106.6 deg, wave for unequal bits 0.3747 ; power 23.9 44.8 uW

@@ -1,0 +1,1 @@
+From lane design only the parts that were finished are used (its predictions and its budget of a row; its report was still an interim form of 04:20 JST, and its choice of the unit was open). Lane physics had not started, so its reader, its source and its tiers are not in these numbers.

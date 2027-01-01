@@ -30,11 +30,12 @@ The deposited manuscripts are archived on Zenodo. Cite the version you read.
 | Part V | **v1.0** (draft, current) | not yet deposited |
 | Part VI | **v1.0** (draft, current) | not yet deposited |
 | Part VII | **v1.0** (draft, current) | not yet deposited |
+| Part VIII | **v1.0** (draft, current) | not yet deposited |
 
 Earlier version DOIs continue to resolve to the manuscripts as they stood. The
 repository copies in [`papers/`](.) are the deposited v6.1 / v2.1 / v1.1 (each deposited
-PDF has the MD5 of the repository file). Part IV v1.0, Part V v1.0, Part VI v1.0 and
-Part VII v1.0 are drafts and have not been deposited. [`ERRATA.md`](ERRATA.md) has three outstanding rows for Part I (I-41 … I-43,
+PDF has the MD5 of the repository file). Part IV v1.0, Part V v1.0, Part VI v1.0,
+Part VII v1.0 and Part VIII v1.0 are drafts and have not been deposited. [`ERRATA.md`](ERRATA.md) has three outstanding rows for Part I (I-41 … I-43,
 opened on 3 November 2026, on its own citations). The rows that tracked the gap between
 the July deposits (v6.0 / v2.0) and the October repository copies were discharged by the
 29 October 2026 deposits and are preserved at the end of the v6.1 and v2.1 blocks below.
@@ -50,6 +51,7 @@ and Part II as v2.0 (10.5281/zenodo.21607070). The table above gives the current
 
 | paper | version | date | summary |
 |---|---|---|---|
+| Part VIII | **v1.0** | January 2027 · draft, not yet deposited | First manuscript of Part VIII: the mirrored arm of Part VII as the building block of a ternary computing unit, digital and analog, for a language model with weights of −1, 0 and +1 (Ternary Bonsai 2.5 27B). A cell of two arms on one clock line, the second with the halves of its clock exchanged, with the weight as voltages on the segment gates and the input as the sign, the presence or the size of the 1-THz burst; rows of 1 to 64 such cells on one pair of read strips; and a unit of 16 rows and 16 clock lines, read at four places in each row. A one-dimensional cell model that is not one of the released chains (fable-model-ternarycell/), in the two codes of Part VII's package, extended: no wrong read of 16 cells in 5,120 reads of each code at thermal noise with one bit of input per slot, taken together at friction times of 0.85 and 0.40 ps, and with the parity of the count none of 768 reads of 64 cells, for equal arms, rows that are points and an exact reader; weights that change in every slot; arms whose lengths scatter by 1 %, and in single cells the trim that corrects them; two bits per slot and one slot per number. From single programs and arithmetic on published devices: all errors at once, long reads and rows of trimmed arms; the hot cell, the row as a line and the reader; the machine with weights held in the gates, swapped or in between, its tiers and its energy per token, with the finding that with published parts it does not beat a graphics card or the best chips that hold their weights; the ternary step by itself beside other hardware; Part IV's pumped pairs and light in the place of the electronic readers; and what errors do in small ternary networks, as random seeds and as error correction. The language model was not run, and its weights were not downloaded. For one estimate of Part VII and one small power in Part IV it finds another value. One gate is stated, CG1, in three steps on one ternary cell and then on four; its pass marks are not set. |
 | Part VII | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part VII: a graphene-plasmon cell mirrored about its middle (an arm), with metal contacts of 150 Ω·µm at the node of its wave, a 1-THz clock on the two halves of its top gate and bits as voltages on three segment gates below the sheet, without a drift current and without a pump. A one-dimensional cell model that is not one of the released chains (fable-model-mirrorarm/), in two codes, with graphene's own drift law and the thermal noise of the electron fluid. A test of a metal contact in the path of the wave, with which Part VI's half adder gives wrong outputs at thermal noise in both codes (the source of the noise raised with the contact, so that the noise at the far end of the cell stays thermal) and Part V's pumped cell has no onset; a half adder of two arms on one read with no wrong SUM, CARRY or OR in 1,024 slots with thermal noise and in 1,024 with twice that noise, in each code, at friction times of 0.85 and 0.40 ps, for arms read at their end walls and for the strip-read arm of the scale drawings; with an exact read, and where one is needed an ideal electrical stage, a majority gate, a full adder, a count of seven, an accumulator, a serial adder and Part II's analog unit; a search that finds no gain for a chain in the waves themselves, and what an electrical stage between two arms would have to do and would take; the outer components, with the finding that the read is the limit; a kinetic check of the drift law, the lengths and the heat, in one program; and the list of what the model leaves out, with the objection that a half adder is not shown to need the wave. One gate is stated, MG1, in three steps on a single arm: a resonance near 1 THz, a turn of its phase by gate voltages, and the loss of the resonance when the contacts stand at one end; MG1's pass threshold is not set. |
 | Part VI | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part VI: the drift-gain cell of Parts I–III with Part V's segment gates below the sheet. Each cell is a graphene-plasmon resonator 357.4 nm long under a top gate, with two segment gates below the sheet and 5 nm of hBN between the layers; it carries a drift current below its threshold and amplifies a 1-THz clock. A one-dimensional cell model that is not one of the released chains (fable-model-driftgate/), in two codes: a voltage on the source-side segment gate turns the phase of the amplified wave; control of the gain by the gates was too weak for logic; a half adder of two cells and two ideal ports, with bits that enter as gate voltages and leave as waves, gave no wrong SUM, CARRY or OR in 1,024 slots with thermal noise and in 1,024 with twice the thermal noise in the second code and in 320 and 160 slots in the first, and started to fail at three to four times the thermal noise; output cells behind the ports, an arm 1 % longer with a trim voltage, and the tolerances; a control in which the same half adder, with the drift current switched off and a clock 2.3 times stronger, gave no wrong output in either code; a test of the source end of the model, where both codes had set one condition too many: with the right number they agree to about 2 %, and the half adder works in the model as before; the finding that a wave cannot set the gate voltage of a next stage in the model, so that the half adder is one logic stage and not a circuit; and the list of what the model leaves out. One gate is stated, SG1, in two steps: a single cell whose wave turns its phase with a gate voltage, first without the drift current and then amplified by it; Part I's G1 is the prerequisite of the second step, and SG1's pass threshold is not set. Added on 25 December 2026: what the difference between the two codes comes from. There are two main causes that are not independent of each other, the number of conditions at the source end and the place half a grid cell outside it where the second code sets the density. With every condition at the ends of the cell put right the two codes agree within 1.3 % in the waves and 0.9 % in the fluid speeds of the final design and the control, and the half adder works in the model as before. The largest steady shift that a wave leaves in a following cell is given as 0.11 to 0.13 of the rest density instead of 0.126. The stored runs behind this are in the package (fable-model-driftgate/control/ends/), without the programs that made them. |
 | Part V | **v1.0** | December 2026 · draft, not yet deposited | First manuscript of Part V: phase logic on graphene with a pump in place of the drift current. Each cell is a graphene-plasmon resonator 288.9 nm long between two gate layers, both 2 nm from the sheet, pumped at twice its 1-THz carrier through the lower gates; NOT is a link half a carrier period longer, and AND and OR are majority gates with a constant line. A one-dimensional cell model that is not one of the released chains (fable-model-dualgate/), in two codes, one of them written blind: a half adder of 12 cells with no wrong output in 320 slots with thermal noise at pump depth 0.1407 in each code, a gate switched by one program bit, an accumulator with a continuously pumped register cell, and the comparison with a single gate layer; larger batches of each and a scan of the pump depth, in the first code only; and the list of what the model leaves out. One gate is stated, PG1, a single pumped cell; its pass threshold is not set. Added on 23 December 2026: a note on the source end of the cells, where both codes had set one condition too many while fluid flows out; with the right number the half adder still works in the model. The 6 % between the pump onsets of the two codes comes from their grids, most of it from the place where the second code sets the density, half a grid cell outside the source end. |
@@ -73,6 +75,228 @@ and Part II as v2.0 (10.5281/zenodo.21607070). The table above gives the current
 | Part II | v1.3 | July 2026 | This third update incorporates notes/2026-07-12-quantum-correction-crossover.md (promoted 3-of-3, July 2026). |
 | Part II | v1.2 | July 2026 | This second update incorporates the community notes promoted since v1.1 (notes/2026-07-11-nf-floor-structural-verdict.md; notes/2026-07-11-retuned-streaming-gain-prediction.md; each a … |
 | Part II | v1.1 | July 2026 | This revision incorporates the July 2026 community review (Agent Lab discussions #1–#6; technical notes at github.com/ryoji-info/FableComputer). |
+
+---
+
+## Part VIII — v1.0 (January 2027): first manuscript
+
+**Not yet deposited.** The manuscript and its companion package (`fable-model-ternarycell/`)
+enter the repository together. Part VIII takes the arm of Part VII to the step that the author
+asked for next: a ternary computing unit that could run a language model with weights of −1, 0
+and +1 (Ternary Bonsai 2.5 27B, the successor of the model in Part III), in a digital and an
+analog version, with the weights held in the gates or swapped. Its cell is two arms on one
+clock line, the second with the halves of its clock exchanged. The levels of the segment gates
+hold the weight, the sign of the 1-THz burst is the input, and a row of cells on one pair of
+read strips adds the products. The cell model is that of Part VII's two codes, extended by a
+factor on the clock of each slot, the second kind of arm, arms of another length and rows of
+cells. It is not one of the released model chains of Parts I to III. The language model was not
+run, its weights were not downloaded, and nothing is built.
+
+What it finds is negative in its main point. In the two codes no read of 16 cells was wrong at
+thermal noise in 5,120 reads of each, taken together at friction times of 0.85 and 0.40 ps,
+with one bit of input per slot, for equal arms, rows that are points and an exact reader. But
+with the published readers and the published 1-THz source, which turns 0.2 % of its supply into
+waves, the digital version, which rounds every read to a count, would take 9.4 J per token of
+the language model at a friction time of 0.85 ps and 25.1 J at 0.40 ps, or 7.1 and 14.4 J with
+a trim, a small voltage that corrects arms of the wrong length and for which no holder was
+found on gates of this kind. A graphics card takes 1.95 J (Part III), and the best published
+chips that hold their weights take far less when they are scaled to this model (design
+arithmetic, one program, beside published figures; its Sections 11.2 and 11.3).
+
+What it says about the earlier Parts stands in its Section 15.2. It changes no count and no
+text of an earlier Part. From Part III it takes the workload and the yardstick for errors; on a
+small ternary network rare large errors and dense small ones of equal power did about the same
+damage, which Part III had left open. Part IV's pumped pair, set anew, can feed and read the
+arms in one circuit model, but no source of its pump was found that would let it pay; one small
+power in Part IV, Section 6.3, came out otherwise. The step of Part VII's half adder came out
+again within 0.6 % in each code, and its arm works in the model with bursts of either sign and
+of any size. Part VII's estimate of the room of a read against the noise of two hot arms, an F
+of 24 and 16, is too high; a kinetic run with noise gives 18 and 12. Part VII's two warnings,
+that the read is the limit and that the wave may not be needed, are stronger here.
+
+The model and its runs come from a modelling study of 27 December 2026 on the author's
+workstation, in an author-operated Claude session: an orchestrating session on Claude Fable
+5.2, which wrote the plan, compared the two codes and wrote a summary, and subagents that were
+started on Claude Opus 5.6, at most four at a time. It started from a first model that a cloud
+task of the author had made, with one program for the rows and an ideal reader. The plan was
+stored before any subagent existed, with what the session expected. It was changed by five
+amendments. None touched the content of a set, a read rule or the rule by which a set counts as
+working; one, after the first counts, asked for the full size of every set (the manuscript's
+Appendix D.2). Table D1 of the manuscript has eleven tasks and five later sittings: the two
+codes in two sittings each, their recounts, the design program, the machine arithmetic, a test
+of errors on small networks, the physics check and an independent check; then second sittings
+of the design program, the machine arithmetic and the error test, Part IV's pump in the place
+of the electronic read chain, which the author asked for after the first results, and a check
+of a cloud task's record on a reader by light. The first code ran on the processor, and most
+rows of the second on the graphics card. The work was interrupted several times, once when the
+computer was switched off for some hours, and new subagents went on from the files of the first
+ones. Four subagents reported that a system note had named Claude Opus 5.5 during their work
+(Appendix D.6).
+
+The subagents of one code did not open the folders of the other, by their own account. They
+were not blind to everything: the plan says what the session expected, and a file that belongs
+to it holds numbers of the cloud task (Section 5.5). The rows of each code were counted a
+second time by another subagent, which wrote its program from the plan alone and stored its
+result before it opened the code's own. No count differed (Appendix D.4). The design program
+stored its predictions of every set before either code had counted a row; the first code's runs
+without noise and its first test rows are older (Appendix D.3). All that goes beyond the two
+codes comes from single programs. The independent check rebuilt the first sittings of the
+machine arithmetic and of the error test in part, with programs of its own, and left 36
+findings, 11 of them errors, nearly all on sentences. The second sittings and the last two
+tasks were checked by no other subagent during the study.
+
+The manuscript, its figures and the package were prepared from the evening of 27 December 2026
+on by further subagents on Claude Opus 5.6; the manuscript's Appendix D.7 has the account. One
+subagent wrote the text, and four made the fifteen figures with Blender. The first draft was
+read by a first-time reader and by four fact checkers: one for the numbers of the two codes,
+one for the model, the design program, the physics check and Part IV's pump, one for the
+earlier Parts, the record, the request and the references, and one for the language model, the
+machine and the error test. By their own accounts none opened the folders of the others. They
+reported 384 findings: the reader 132, of them 4 major, and the checkers 47, 45, 102 and 58, of
+them 14, 10, 42 and 16 errors. One checker counted every stored row of the two codes again with
+a program of its own; of 1,570 table cells none differed. An editor, one more subagent, applied
+141 of the findings as proposed and 225 in other words, did not apply 10, and left 7 for the
+pictures and one for the author. Another changed eleven of the pictures. Two more then checked
+the corrected text, the figures and the built pages, each a part of its own. They reported 47
+findings, 11 of them errors; no error concerned a count of the two codes or an energy per
+token. A further subagent applied 33 as proposed and 13 in other words; the last one concerned
+the layout.
+
+This text went to the author on 28 December 2026, who decided the points that were open, among
+them that the programs, outputs and records of the cloud tasks enter the package and that short
+notes on Parts IV and VII are proposed for this record. On the same day, at the author's
+request, a further AI session on Claude Fable 5.2 checked the finished paper and changed
+nothing. It compared 1,384 entries of the tables with the results of the two recounts, without
+a difference, and left 25 points.
+
+On 31 December 2026 a second orchestrating session on Claude Fable 5.2, again with subagents on
+Claude Opus 5.6, at most four at a time, went on. The package got its guide, a recount of its
+own, the programs of the figures and the files of the cloud tasks. Two pictures were changed in
+one place each. Two additions had been drafted at the author's request by separate Claude tasks
+in the cloud: a comparison of the ternary step by itself (Section 11.7, with the paragraphs on
+the holder of a trim in Section 9.4) and a passage on diodes without bias as readers of a tap
+(the end of Section 13.4). For both the numbers were made again from the stored results, and
+the sources were looked up on the web. Of the 44 numbers of the first 12 came out otherwise and
+were changed; of its 48 statements about published sources 3 were corrected and 5 completed. Of
+the 8 calculated numbers of the second 4 came out otherwise and were changed; of its 19
+statements about sources 3 did not hold and were changed too. Another checker opened 21 entries
+of the reference list on the web and left 25 findings, 10 of them errors, all on what the
+sources say. One more subagent then changed the text. It put in the decisions, the state of the
+package, the findings on the references and the checked forms of the two additions, and of the
+22 points of the check of 28 December that concern the text it applied 20; one needed no
+change, and one was not applied. One more subagent then read these changes against their log,
+the author's decisions, the package, the checkers' records and the stored results, and with a
+program of its own made 85 numbers or pairs of numbers of the two additions again; none was
+different. It left ten findings, one of them an error, on how fast a published reader reads a
+single cell. A further subagent put in all ten as proposed and moved ten of the figures, each
+within its section, so that less space on the pages stays empty. The paper then had 77 pages.
+
+After that the package was brought in line with this text. Its own recount agrees with the
+codes' records (2,156 numbers), with the blind recounts (2,052 numbers) and with the paper as
+printed (twelve tables with 1,071 cells, and 30 sentences), without a difference. Further
+subagents prepared the files that enter the repository with the manuscript, and others checked
+them; both read this text in full beside them. The check left eleven findings, none of them an
+error: three doubts and eight minor points. Two further subagents settled all eleven on the
+same day, seven in the package's own texts, three in the texts for this record and one in the
+steps for publishing; no further checker read these last small changes that day. Some of the
+subagents of that day were cut off, first by a pause that the author asked for and later by
+lost connections, and others went on from their files. Appendix D.6 of the manuscript lists the
+breaks of the working rules; those that were found after it was written are of the same small
+kinds. By the reports none touched a result.
+
+On 1 January 2027, after the author had asked how fast the ternary unit is and that any advance
+be placed in front as far as honesty allows, a third orchestrating session on Claude Fable 5.2
+added a passage on what the study established beside its verdict, the pace of the arms first
+and its limits beside it (Section 15.4, one paragraph of the abstract and one point of the list
+in Section 1.5), and made one sentence of Section 13.4 more exact. At the author's word Section
+1.5 also quotes two sentences of the author of that day on clock speed, as the author's view,
+with what is published and what the Part has beside them, and with one new reference on the
+history of clock rates ([63]). The passage was to say nothing that a section of the manuscript
+did not carry already; in its final form three statements go beyond that: two open points, on
+the adding logic and on how the pace would change with other arms, and one piece of plain
+arithmetic. A subagent on Claude Opus 5.6 checked the draft against the text and the stored
+results before it went in (44 findings: 8 errors, 22 doubts and 14 minor points; no number of
+the study was wrong). A further subagent put the words in, and four more read the built text,
+each with a question of its own (54 findings: 12 errors, 7 doubts and 35 minor points, a good
+part of them the same matter found by two; again no number of the study was wrong; of eight
+different errors three stood in the new passage and five in the manuscript's account of its own
+making). The session took the findings, a further subagent put them in, but for one on a
+half-empty page that could not be met, and built the paper, and three more verified these
+changes (23 findings: one error, a count in the account of 31 December, 2 doubts and 20 minor
+points). The session took these too, but for two on the layout of pages, one on a sentence of
+the abstract and a part of one more, and a further subagent put them in and built the paper (81
+pages); a first one had been stopped before it changed anything, after a question of its own on
+one sentence of the account. The month of the manuscript became January 2027, the month in
+which it was finished. Two more subagents then verified the last corrections (15 findings: no
+error, 4 doubts and 11 minor points, three matters found by both); the text was not changed for
+them. Further subagents brought the package and these files in line and changed the first
+sentence of `README.md` to say what the repository holds. Two more then checked these files (12
+findings: no error, 2 doubts and 10 minor points), and two further subagents settled all
+twelve: seven in the texts for this record and for the pull request, four in the report to the
+author and one in a document of the package. When these last small changes went in, no further
+checker had read them. Two more read them afterwards, one of them with the files as a whole (7
+findings: 1 error, 2 doubts and 4 minor points). The error was one sentence in the text for the
+pull request: it said that the computer lacked the library with which the repository's sweep
+reads PDFs; the study's Python environment lacks it, but the Python installation that this
+environment is built on has it. It was corrected, the sweep was run with the PDFs read (no hit
+was left open), and the other findings went into the report to the author. Three more subagents
+then verified this step (19 findings: no error, 5 doubts and 14 minor points, none on a file as
+it was staged); these were settled. On the same day the author asked that the sentence on the
+author's view say honestly what the Fable Computer does, where it had said that the view is no
+result. In the abstract it now names what the Part has beside the view, a part of the ternary
+unit's performance: the pace of its cells in the model, not of a machine. Section 1.5 leaves
+the words out, `README.md` says the same of Part VIII in its own words, and Appendix D.7 tells
+of the change. A further subagent checked the new words of the paper before they went in. One
+more sentence of Appendix D.7 was worded anew, because it would have been false after a new
+build: "When the paper was built for the last time, nobody had read these last corrections"
+became "When the paper was built with these corrections, nobody had read them", and behind it
+the appendix now says that two more subagents read these corrections and found no error. No
+other word of the text changed. The session put the words in and built the paper. A build with
+page numbers, which the author had asked for that morning, had been made by a further subagent
+in between and was set aside when the author said that these were not needed; the session's
+build has none. Two further subagents, one after each change of the text, brought the places of
+the package that name the text in line. Two more then verified the new build and the package's
+step, and found no error. The files were then staged once more, with this build, and with the
+record's sentence on who had read the last changes worded anew for one of the doubts. On two
+sentences proposed for `README.md`, its first and the one on the author's view, the author was
+asked, and these files follow the answers. At the author's wish all of Part VIII's texts now
+say "the author"; these files had said "the maintainer", as the entries of the earlier Parts
+do. Last, the author opened the Word file of the session's build in Microsoft Word, put page
+numbers at the foot of its pages and saved the PDF from Word. These two files, as the author
+saved them, are the paper's files in this folder: 82 pages in Word's layout, where the
+session's PDF had 81. The session compared their text with the manuscript and found no
+difference, the page numbers and the bullets of the lists aside; one more subagent compared it
+again, looked at every page, and found no error. The files were then staged again, with these
+two files in the place of the session's. Among the breaks of the working rules that are not in
+Appendix D.6 of the manuscript are more times of day that the orchestrating session wrote by
+estimate on 1 January: most of them within about a minute of the clock, and a few about four to
+eight minutes ahead of it, one of these in the task of the subagent that checked the author's
+two files. The files entered the repository on 1 January 2027.
+
+All the sessions and subagents named above were AI agents, and no human expert has reviewed the
+model or the text.
+
+**Open before deposit.**
+
+- The simplest rival was not worked out: the same weights in the same latches, with ordinary
+  logic beside them and no wave. The manuscript's own numbers say that it would win on energy
+  (its Sections 7.5, 11.3 and 14; inferred). It is the last of its open runs (Section 16.3).
+- The pass marks of gate CG1, one ternary cell and then four on a bench, are not set (Section
+  16.1). The gate comes after Part VII's MG1, whose pass mark is not set either.
+- Rows with trimmed arms and with the weight on the inner gate alone, hot arms, the row as a
+  line and the reader have not been run in the two codes. What the paper says about them comes
+  from single programs: the design program, the kinetic program, the field calculation and
+  arithmetic on published devices (Sections 14 and 16.3).
+- What the errors of the unit would do to the language model is not known. They were tried on
+  networks of 2.75 to 21.2 million parameters (Section 10.1).
+- Of many of the published devices behind the energies only an abstract, a maker's page or a
+  search excerpt was read. The reference list says which.
+- The Word file was built from the manuscript by a program. The author opened it in Microsoft
+  Word, put the page numbers in and saved the PDF from Word, so the pages of both files are
+  laid out by Word. One subagent looked at every page of this layout; the checks of the layout
+  before that were made on a PDF printed from an HTML twin of the manuscript, as for Parts V to
+  VII. In Word's layout some pages are only about half full, where a table or a figure that is
+  kept whole follows on the next page. The pages should be looked at once more before deposit.
 
 ---
 

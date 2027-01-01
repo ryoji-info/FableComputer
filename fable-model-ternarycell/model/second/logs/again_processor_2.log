@@ -1,0 +1,1 @@
+﻿{"file": "R-SG-40_test1_g05.json", "device": "processor", "engine": "cell8.Tile", "precision": "f4", "rows": 16, "values": 816, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 225.8, "finished": "2026-12-27 09:05:16"}

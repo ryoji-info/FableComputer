@@ -1,0 +1,19 @@
+﻿plain        tap middle K  4: error 0.0123, 0.0121 steps, mean weight held tap 0.9383 (open tap 0.9997) ; formula 0.0123, 0.0121, 0.9383
+plain        tap middle K  8: error 0.4587, 0.4805 steps, mean weight held tap 0.5400 (open tap 0.9961) ; formula 0.4589, 0.4806, 0.5400
+plain        tap middle K 16: error 3.6116, 2.4422 steps, mean weight held tap 0.2365 (open tap 0.9910) ; formula 3.6115, 2.4423, 0.2365
+plain        tap end    K  4: error 0.3245, 0.3398 steps, mean weight held tap 0.5524 (open tap 1.0003) ; formula 0.3245, 0.3398, 0.5523
+plain        tap end    K  8: error 2.5538, 1.7270 steps, mean weight held tap 0.2415 (open tap 1.0044) ; formula 2.5537, 1.7270, 0.2414
+plain        tap end    K 16: error 6.0675, 4.4755 steps, mean weight held tap 0.1218 (open tap 1.0136) ; formula 6.0672, 4.4751, 0.1217
+head A       tap middle K  4: error 0.0106, 0.0106 steps, mean weight held tap 1.0177 (open tap 1.0003) ; formula 0.0106, 0.0106, 1.0177
+head A       tap middle K  8: error 0.0702, 0.0691 steps, mean weight held tap 1.0716 (open tap 1.0006) ; formula 0.0702, 0.0691, 1.0716
+head A       tap middle K 16: error 0.3866, 0.3344 steps, mean weight held tap 1.1969 (open tap 1.0010) ; formula 0.3866, 0.3344, 1.1969
+head A       tap end    K  4: error 0.0497, 0.0489 steps, mean weight held tap 1.0685 (open tap 0.9995) ; formula 0.0497, 0.0489, 1.0685
+head A       tap end    K  8: error 0.2734, 0.2364 steps, mean weight held tap 1.1947 (open tap 0.9990) ; formula 0.2734, 0.2364, 1.1948
+head A       tap end    K 16: error 0.4732, 0.5623 steps, mean weight held tap 0.4657 (open tap 0.9981) ; formula 0.4732, 0.5623, 0.4657
+head B, 300  tap middle K  4: error 0.0117, 0.0117 steps, mean weight held tap 1.0197 (open tap 1.0003) ; formula 0.0117, 0.0117, 1.0197
+head B, 300  tap middle K  8: error 0.0789, 0.0786 steps, mean weight held tap 1.0852 (open tap 1.0006) ; formula 0.0789, 0.0786, 1.0852
+head B, 300  tap middle K 16: error 0.4876, 0.4719 steps, mean weight held tap 1.4309 (open tap 1.0013) ; formula 0.4876, 0.4719, 1.4309
+head B, 300  tap end    K  4: error 0.0558, 0.0556 steps, mean weight held tap 1.0814 (open tap 0.9995) ; formula 0.0558, 0.0556, 1.0814
+head B, 300  tap end    K  8: error 0.3448, 0.3337 steps, mean weight held tap 1.4198 (open tap 0.9989) ; formula 0.3448, 0.3337, 1.4200
+head B, 300  tap end    K 16: error 2.1400, 0.9858 steps, mean weight held tap 0.7120 (open tap 0.9977) ; formula 2.1399, 0.9858, 0.7118
+largest difference 1.9e-04 : passed

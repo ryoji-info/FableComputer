@@ -1,0 +1,18 @@
+      2.00 ps, 5 s
+      4.00 ps, 10 s
+      6.00 ps, 16 s
+      8.00 ps, 21 s
+      10.00 ps, 26 s
+friction 0.40 ps, divider 0.772, P1 on at 2.0 ps, P2's supply off; 4 rows, 32 s ; gate half 0.4385 fF fixed
+  m  1, S level 0.0: P1 holds 174.1 mV at 9 deg (supply 10.69 mA), gate 134.4 mV ; gate half through the sheet: 0.121 fF and 1.149 mS ; arm: T 593 K, clock power 21.0 uW
+      P1 per ps (mV): 9 24 28 68 114 135 150 160 167 171 173 174 ; strip read per ps: 0.018 0.064 0.089 0.175 0.321 0.391 0.430 0.454 0.468 0.475 0.479 0.481
+      current of the strips: held 98.3 uA at 122 deg ; into P2's end 98.3 uA at 122 deg (P2 passive: 6.64 mV) -> pump phase of P2 279 deg
+  m  1, S level 1.0: P1 holds 155.8 mV at 3 deg (supply 10.81 mA), gate 120.3 mV ; gate half through the sheet: 0.374 fF and 2.006 mS ; arm: T 647 K, clock power 29.6 uW
+      P1 per ps (mV): 9 24 28 68 110 127 139 147 152 154 155 156 ; strip read per ps: 0.015 0.051 0.071 0.124 0.256 0.318 0.358 0.389 0.410 0.422 0.430 0.434
+      current of the strips: held 71.9 uA at 153 deg ; into P2's end 71.9 uA at 153 deg (P2 passive: 4.83 mV) -> pump phase of P2 340 deg
+  m  2, S level 0.0: P1 holds 136.4 mV at 4 deg (supply 10.88 mA), gate 105.3 mV ; gate half through the sheet: 0.132 fF and 1.323 mS ; arm: T 537 K, clock power 15.0 uW
+      P1 per ps (mV): 9 24 27 63 98 107 114 120 126 130 134 136 ; strip read per ps: 0.018 0.062 0.085 0.163 0.282 0.322 0.343 0.359 0.372 0.383 0.391 0.397
+      current of the strips: held 79.1 uA at 119 deg ; into P2's end 79.1 uA at 119 deg (P2 passive: 10.85 mV) -> pump phase of P2 274 deg
+  m  2, S level 1.0: P1 holds 75.5 mV at -11 deg (supply 11.05 mA), gate 58.3 mV ; gate half through the sheet: 0.464 fF and 1.795 mS ; arm: T 459 K, clock power 6.3 uW
+      P1 per ps (mV): 9 23 27 62 90 90 88 85 82 80 77 76 ; strip read per ps: 0.015 0.049 0.066 0.116 0.213 0.229 0.230 0.227 0.221 0.215 0.209 0.203
+      current of the strips: held 30.4 uA at 152 deg ; into P2's end 30.4 uA at 152 deg (P2 passive: 4.24 mV) -> pump phase of P2 339 deg

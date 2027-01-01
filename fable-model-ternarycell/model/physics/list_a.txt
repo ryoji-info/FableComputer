@@ -1,0 +1,9 @@
+cl_k1_85 | cl_kin_gate.py p7 0.85 cl_k1_85.json 1
+cl_k1_read_85 | cl_k1_read.py cl_k1_85.json cl_k1_85_read.json
+p2_noise8_85_hot_1 | p2_noise8.py 0.85 hot 1
+p2_cell8_B_85 | p2_cell8.py B 0.85
+p2_noise8_85_iso_1 | p2_noise8.py 0.85 iso 1
+p2_cell8_E_85 | p2_cell8.py E 0.85
+t_noise_fdt_85 | t_noise_fdt.py 0.85
+p2_cell8_D_85 | p2_cell8.py D 0.85
+p2_cell8_C_85 | p2_cell8.py C 0.85

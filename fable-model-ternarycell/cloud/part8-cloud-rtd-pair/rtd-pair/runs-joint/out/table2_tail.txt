@@ -1,0 +1,6 @@
+ friction 0.85 ps: next pair alone, strips' current x 0.4: 27 + 39 wrong of 3000 each -> F 2.30 -> 5.74 at full current
+ friction 0.85 ps: next pair alone, strips' current x 0.3: 156 + 119 wrong of 3000 each -> F 1.69 -> 5.63 at full current
+   m 1 joined: F 5.58 to 5.68 ; noise 6.1 to 6.2 x the arm's own (allowed 5 to 9) ; wrong per read 6.6e-09 to 1.2e-08
+   m 2 joined: F 7.04 to 7.33 ; noise 4.7 to 4.9 x the arm's own (allowed 5 to 9) ; wrong per read 1.2e-13 to 9.4e-13
+ friction 0.40 ps: next pair alone, strips' current x 0.4: 16 + 21 wrong of 3000 each -> F 2.51 -> 6.26 at full current
+   m 1 joined: F 6.14 to 6.14 ; noise 3.6 to 3.6 x the arm's own (allowed 3.5 to 7) ; wrong per read 4.2e-10 to 4.2e-10

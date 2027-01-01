@@ -1,0 +1,7 @@
+0.85 ps: wave for unequal bits at the five read ends 0.6257 0.6257 0.6099 0.4291 0.1889; speed 0.3460, lowest density 0.4664; package: 0.6247 / 0.3492 / 0.4669
+        with gate = 1 everywhere the largest difference is 0.0e+00; 445 steps per period, 11.8 s for two runs of 2 rows and 2 slots
+0.40 ps: wave for unequal bits at the five read ends 0.4270 0.4270 0.3997 0.2067 0.0524; speed 0.3498, lowest density 0.4865; package: 0.4261 / 0.3498 / 0.4866
+        with gate = 1 everywhere the largest difference is 0.0e+00; 445 steps per period, 10.7 s for two runs of 2 rows and 2 slots
+64 rows, noise 0: 2.30 ms per step (881 steps)
+64 rows, noise 1: 5.12 ms per step (881 steps)
+256 rows, noise 1: 8.20 ms per step (881 steps)

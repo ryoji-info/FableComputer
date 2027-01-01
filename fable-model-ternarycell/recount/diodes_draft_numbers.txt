@@ -1,0 +1,18 @@
+Numbers of the draft on diodes without bias which diodes_without_bias.py reads and sets beside its own (its parts 3, 5, 6 and 8, there called "relayed" and "the report").
+The draft is a report of a separate cloud task of the author, of 31 December 2026.  It is not in the package.  Its numbers are its own claims, worked out from rounded entries of the paper.
+Of the eight results that its passage for the paper stated, four came out otherwise in the check: diodes_without_bias.json, part 8_table, has both side by side.
+
+The tap is taken as 17 ohm
+F^2 of 51 / 56 left to the reader with a trim and 70 / 100 without
+
+with a trim                                  slots       reference per     pJ per read,   J per token
+                                             per read    diode, mW         supply
+as measured at 0.3 THz                       2 / 2       0.05 / 0.11       4.7 / 6.6      0.41 / 0.57
+simulated at 2 THz, four barriers, x5.5      2 / 3       0.14 / 0.22       7.4 / 13       0.55 / 0.97
+simulated at 2 THz, one barrier, x5.5        4 / 8       0.24 / 0.29       17 / 35        1.1 / 2.4
+0.3-THz value, response down 2.9 times       2 / 4       0.40 / 0.48       15 / 31        0.93 / 1.95
+0.3-THz value, response down 5.7 times       3 / 8       1.0 / 0.92        48 / 108       2.7 / 6.2
+Schottky detector on sale, up to 0.5 mW      4 / 9       0.43 / 0.46       28 / 62        1.7 / 3.9
+Schottky detector on sale, up to 0.2 mW      9 / 21      0.19 / 0.20       27 / 62        1.8 / 4.8
+resonant tunnelling module, up to 1 mW       10 / 24     0.98 / 0.98       144 / 342      7.9 / 19
+0.3-THz value, response down 11 times        6 / 13      1.9 / 2.1         169 / 398      9.0 / 21

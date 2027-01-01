@@ -1,0 +1,40 @@
+      2.00 ps, 14 s
+      4.00 ps, 26 s
+      6.00 ps, 40 s
+      8.00 ps, 53 s
+      10.00 ps, 67 s
+      12.00 ps, 80 s
+      14.00 ps, 93 s
+friction 0.85 ps, clock 0.260, switch-on 5.0 ps over 3.0 ps; 8 rows, 104 s
+  m  1 bit 0 (pump 296 deg, reference 30.5 uA): held level  -186.9 mV (at  -43.2 deg), 20 mV at 8.12 ps, 90 % at 13.47 ps ; supply 10.60 mA ; density 0.50 to 2.52, drift 0.65
+      level along the axis, 4 ps on (mV): -1.0 -1.6 -1.6 -6.7 -17.2 -34.3 -60.4 -95.2 -132.4 -159.6 -175.5 -183.4
+      arm's strip read per period from 3.6 ps: 0.510@138 0.508@140 0.501@141 0.482@142 0.450@142 0.403@142 0.337@141 0.258@141 0.045@-18 0.274@-38 0.368@-31 0.398@-29
+      electrons' T (K): 545 558 563 565 566 567 571 578 565 523 499 495 ; clock power (uW): 18.2 17.4 17.1 17.4 18.2 19.5 21.3 23.5 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -0.4 -0.4 -0.6 -1.2 -2.1 -3.2 -4.6 -5.7 2.8 5.2 7.6 8.7
+  m  1 bit 1 (pump 296 deg, reference 30.5 uA): held level   189.0 mV (at  135.2 deg), 20 mV at 8.13 ps, 90 % at 13.15 ps ; supply 10.59 mA ; density 0.48 to 2.60, drift 0.43
+      level along the axis, 4 ps on (mV): 3.7 3.8 3.9 7.1 17.4 34.1 60.1 94.9 132.7 164.3 180.0 186.1
+      arm's strip read per period from 3.6 ps: 0.434@67 0.445@69 0.454@71 0.463@74 0.482@79 0.519@85 0.583@92 0.676@99 0.537@102 0.497@126 0.617@128 0.663@126
+      electrons' T (K): 553 575 589 598 602 603 601 600 578 524 501 495 ; clock power (uW): 21.7 22.6 23.2 23.3 23.1 22.9 22.7 22.8 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -0.2 -0.2 -0.3 -0.5 -0.6 -0.5 0.2 1.9 -2.4 6.0 8.8 8.5
+  m  2 bit 0 (pump 296 deg, reference 31.6 uA): held level  -183.7 mV (at  -44.4 deg), 20 mV at 7.25 ps, 90 % at 11.71 ps ; supply 10.63 mA ; density 0.46 to 2.54, drift 0.69
+      level along the axis, 4 ps on (mV): -2.0 -3.3 -3.3 -13.3 -33.5 -63.5 -102.0 -140.3 -168.6 -180.2 -183.8 -184.2
+      arm's strip read per period from 3.6 ps: 0.507@138 0.506@141 0.495@142 0.459@143 0.402@143 0.326@143 0.242@143 0.173@144 0.100@-29 0.298@-36 0.370@-30 0.387@-27
+      electrons' T (K): 543 556 561 562 564 568 576 587 576 536 512 504 ; clock power (uW): 18.2 17.4 17.2 17.9 19.4 21.5 23.8 25.7 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -0.8 -0.8 -1.1 -2.2 -3.6 -5.0 -6.1 -6.7 3.9 6.1 7.8 8.5
+  m  2 bit 1 (pump 296 deg, reference 31.6 uA): held level   186.3 mV (at  132.2 deg), 20 mV at 7.25 ps, 90 % at 12.04 ps ; supply 10.62 mA ; density 0.42 to 2.60, drift 0.45
+      level along the axis, 4 ps on (mV): 7.4 7.6 7.9 13.8 32.7 60.8 98.0 136.3 166.4 186.5 189.6 187.2
+      arm's strip read per period from 3.6 ps: 0.430@69 0.441@71 0.451@73 0.462@78 0.498@86 0.566@94 0.665@101 0.771@106 0.620@109 0.568@129 0.647@130 0.664@128
+      electrons' T (K): 549 570 584 593 594 592 590 593 576 528 509 502 ; clock power (uW): 21.4 22.3 22.8 22.5 21.9 21.6 21.7 22.6 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -0.4 -0.5 -0.5 -0.9 -0.8 -0.2 1.5 3.7 -1.5 7.2 9.0 8.2
+  m  4 bit 0 (pump 296 deg, reference 32.4 uA): held level  -172.0 mV (at  -47.5 deg), 20 mV at 6.66 ps, 90 % at 10.12 ps ; supply 10.70 mA ; density 0.46 to 2.56, drift 0.71
+      level along the axis, 4 ps on (mV): -5.0 -7.6 -7.6 -27.4 -63.9 -108.1 -148.6 -176.5 -191.4 -189.3 -182.8 -176.6
+      arm's strip read per period from 3.6 ps: 0.501@140 0.499@143 0.481@144 0.414@145 0.320@146 0.225@145 0.155@147 0.114@151 0.131@-31 0.304@-33 0.357@-26 0.363@-23
+      electrons' T (K): 537 550 555 557 562 571 586 600 589 548 521 508 ; clock power (uW): 18.2 17.5 17.5 19.1 21.5 24.1 26.0 26.9 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -1.6 -1.7 -2.2 -4.0 -5.6 -6.4 -6.7 -6.9 4.7 6.4 7.6 7.8
+  m  4 bit 1 (pump 296 deg, reference 32.4 uA): held level   169.0 mV (at  125.1 deg), 20 mV at 6.66 ps, 90 % at 10.70 ps ; supply 10.71 mA ; density 0.38 to 2.59, drift 0.44
+      level along the axis, 4 ps on (mV): 14.2 14.6 15.1 25.1 54.1 89.8 127.0 156.4 175.8 190.7 183.7 173.5
+      arm's strip read per period from 3.6 ps: 0.420@73 0.430@75 0.440@77 0.456@86 0.513@96 0.607@105 0.711@110 0.796@113 0.623@118 0.584@136 0.636@136 0.627@134
+      electrons' T (K): 541 561 574 581 579 574 573 579 563 521 506 498 ; clock power (uW): 20.8 21.5 21.9 20.9 20.0 19.8 20.4 21.4 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -0.8 -1.0 -1.1 -1.5 -1.1 0.1 1.9 3.4 -1.3 7.9 8.4 7.0
+  m  8 bit 0 (pump 296 deg, reference 29.6 uA): held level  -128.2 mV (at  -53.2 deg), 20 mV at 4.58 ps, 90 % at 7.99 ps ; supply 10.80 mA ; density 0.44 to 2.56, drift 0.71
+      level along the axis, 4 ps on (mV): -16.9 -22.2 -22.5 -60.1 -116.1 -160.4 -188.4 -203.3 -209.9 -190.8 -167.3 -145.8
+      arm's strip read per period from 3.6 ps: 0.474@144 0.471@146 0.439@148 0.320@150 0.200@150 0.123@149 0.086@152 0.071@160 0.154@-28 0.292@-27 0.313@-18 0.292@-14
+      electrons' T (K): 528 540 545 550 562 581 599 613 599 556 523 499 ; clock power (uW): 18.4 17.9 18.5 21.3 24.4 26.5 27.5 27.9 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -3.5 -3.6 -4.4 -6.4 -7.1 -6.9 -6.9 -7.0 5.0 5.8 5.8 5.1
+  m  8 bit 1 (pump 296 deg, reference 29.6 uA): held level    53.8 mV (at  106.0 deg), 20 mV at 3.08 ps, 90 % at 8.06 ps ; supply 10.83 mA ; density 0.55 to 2.57, drift 0.40
+      level along the axis, 4 ps on (mV): 21.7 21.3 22.4 29.7 47.9 60.4 69.4 75.8 82.2 105.2 93.9 69.2
+      arm's strip read per period from 3.6 ps: 0.385@80 0.391@82 0.398@85 0.401@94 0.423@103 0.452@108 0.475@110 0.491@112 0.281@122 0.318@157 0.350@149 0.276@145
+      electrons' T (K): 523 540 552 557 553 548 543 539 515 472 448 427 ; clock power (uW): 19.2 19.6 19.9 18.6 17.8 17.7 17.7 17.6 0.0 0.0 0.0 0.0 ; power from the pair into the strips (uW, x 1/m): -1.7 -1.9 -2.0 -2.6 -2.6 -2.6 -2.5 -2.5 -2.5 3.5 2.1 0.8

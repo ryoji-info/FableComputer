@@ -1,0 +1,25 @@
+      2.00 ps, 90 s
+      4.00 ps, 186 s
+      6.00 ps, 279 s
+      8.00 ps, 368 s
+      10.00 ps, 452 s
+      12.00 ps, 531 s
+noise: friction 0.85 ps, m 1, S level 0.0, divider 0.535, P2's pump 299.4 deg, P2 on at 7.0 ps, 8 rows with noise per bit, seed 1, 552 s
+    5.0 ps: half distance    2.79 mV, means    2.64   -3.10, spreads   0.34   0.37 mV, F  8.06, wrong sign now 0 of 16
+    5.5 ps: half distance    3.53 mV, means    3.31   -3.72, spreads   0.36   0.48 mV, F  8.35, wrong sign now 0 of 16
+    6.0 ps: half distance    4.04 mV, means    3.82   -4.09, spreads   0.33   0.63 mV, F  8.28, wrong sign now 0 of 16
+    6.5 ps: half distance    4.62 mV, means    4.37   -4.69, spreads   0.35   0.62 mV, F  9.37, wrong sign now 0 of 16
+    7.0 ps: half distance    5.29 mV, means    5.31   -5.42, spreads   0.83   0.50 mV, F  8.03, wrong sign now 0 of 16
+    7.5 ps: half distance    5.62 mV, means    6.16   -5.73, spreads   0.85   0.81 mV, F  7.19, wrong sign now 0 of 16
+    8.0 ps: half distance    5.77 mV, means    6.63   -5.81, spreads   1.23   1.24 mV, F  5.03, wrong sign now 0 of 16
+    8.5 ps: half distance    8.12 mV, means    9.03   -7.42, spreads   2.79   2.05 mV, F  3.40, wrong sign now 0 of 16
+    9.0 ps: half distance   14.57 mV, means   15.84  -12.73, spreads   5.28   3.98 mV, F  3.08, wrong sign now 0 of 16
+    9.5 ps: half distance   24.32 mV, means   26.07  -21.41, spreads   8.33   5.94 mV, F  3.33, wrong sign now 0 of 16
+   10.0 ps: half distance   37.42 mV, means   39.46  -33.51, spreads  11.65   8.17 mV, F  3.68, wrong sign now 0 of 16
+   10.5 ps: half distance   53.49 mV, means   54.71  -49.78, spreads  14.48  10.43 mV, F  4.19, wrong sign now 0 of 16
+   11.0 ps: half distance   72.24 mV, means   72.18  -68.94, spreads  16.84  12.32 mV, F  4.84, wrong sign now 0 of 16
+   11.5 ps: half distance   93.70 mV, means   92.60  -89.77, spreads  18.57  12.99 mV, F  5.78, wrong sign now 0 of 16
+   12.0 ps: half distance  116.23 mV, means  114.20 -111.04, spreads  18.53  11.88 mV, F  7.41, wrong sign now 0 of 16
+  half distance of the means 10 to 25 mV (8.62 to 9.56 ps): F 3.200
+  half distance of the means 25 to 50 mV (9.56 to 10.28 ps): F 3.677
+  half distance of the means 50 to 80 mV (10.29 to 11.15 ps): F 4.541

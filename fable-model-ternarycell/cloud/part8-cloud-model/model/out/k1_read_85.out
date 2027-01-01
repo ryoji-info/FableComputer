@@ -1,0 +1,47 @@
+friction time 0.85 ps, clock 0.260, slot 14.49 ps, read end 10.60 ps, clock off at 11.59 ps; 24 rows, 7916 steps, 1617 s; speed up to 0.648, density 0.513 to 2.614; SciPy replaced by my stand-ins
+cooling time 2.5 ps
+  cold step (first burst in that slot): slot 0: 0.5556 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW ; slot 1: 0.5555 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW ; slot 2: 0.5555 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW
+  the period before the read period (9.60 ps) differs from the read period by 0.0074 steps in slot 0 (how settled the read is)
+  on on on        slot 0, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  on on on        slot 1, burst +1: step +0.9983 +0.0031i of the cold step, off by 0.0035 (along the axis -0.0017, across +0.0031) ; single arms off by 0.0000 (bit 0), 0.0035 (bit 1) ; T 568 / 620 K
+  on on on        slot 2, burst +1: step +0.9984 +0.0031i of the cold step, off by 0.0035 (along the axis -0.0016, across +0.0031) ; single arms off by 0.0000 (bit 0), 0.0035 (bit 1) ; T 568 / 620 K
+  off on on       slot 0, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+  off on on       slot 1, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  off on on       slot 2, burst +1: step +0.9984 +0.0031i of the cold step, off by 0.0035 (along the axis -0.0016, across +0.0031) ; single arms off by 0.0000 (bit 0), 0.0034 (bit 1) ; T 568 / 620 K
+  off off on      slot 0, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+  off off on      slot 1, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+  off off on      slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  on off on       slot 0, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  on off on       slot 1, no burst: the cell reads 0.0000 steps (along the axis -0.0000) ; T 354 / 354 K
+  on off on       slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis -0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  on minus on     slot 0, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  on minus on     slot 1, burst -1: step -0.9985 -0.0028i of the cold step, off by 0.0032 (along the axis -0.0015, across +0.0028) ; single arms off by 0.0000 (bit 0), 0.0032 (bit 1) ; T 568 / 620 K
+  on minus on     slot 2, burst +1: step +0.9985 +0.0028i of the cold step, off by 0.0032 (along the axis -0.0015, across +0.0028) ; single arms off by 0.0000 (bit 0), 0.0032 (bit 1) ; T 568 / 620 K
+  minus minus on  slot 0, burst -1: step -1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across -0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+  minus minus on  slot 1, burst -1: step -0.9983 -0.0031i of the cold step, off by 0.0035 (along the axis -0.0017, across +0.0031) ; single arms off by 0.0000 (bit 0), 0.0035 (bit 1) ; T 568 / 620 K
+  minus minus on  slot 2, burst +1: step +0.9985 +0.0028i of the cold step, off by 0.0032 (along the axis -0.0015, across +0.0028) ; single arms off by 0.0000 (bit 0), 0.0032 (bit 1) ; T 568 / 620 K
+  bit-1 arm with a burst in every slot: temperature at the start of slot 1 445 K (rest 353 K, read period of slot 0 619 K)
+  bit-1 arm with a burst in every slot: temperature at the start of slot 2 445 K (rest 353 K, read period of slot 0 619 K)
+cooling time 5.0 ps
+  cold step (first burst in that slot): slot 0: 0.5147 at 25.0 deg, T 615 / 701 K, power 14.8 / 27.6 uW ; slot 1: 0.5147 at 25.0 deg, T 615 / 701 K, power 14.8 / 27.6 uW ; slot 2: 0.5146 at 25.0 deg, T 615 / 701 K, power 14.8 / 27.6 uW
+  the period before the read period (9.60 ps) differs from the read period by 0.0196 steps in slot 0 (how settled the read is)
+  on on on        slot 0, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 615 / 701 K
+  on on on        slot 1, burst +1: step +0.9872 +0.0144i of the cold step, off by 0.0193 (along the axis -0.0128, across +0.0144) ; single arms off by 0.0003 (bit 0), 0.0190 (bit 1) ; T 615 / 706 K
+  on on on        slot 2, burst +1: step +0.9871 +0.0145i of the cold step, off by 0.0194 (along the axis -0.0129, across +0.0145) ; single arms off by 0.0003 (bit 0), 0.0192 (bit 1) ; T 615 / 706 K
+  off on on       slot 0, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+  off on on       slot 1, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 615 / 701 K
+  off on on       slot 2, burst +1: step +0.9872 +0.0144i of the cold step, off by 0.0193 (along the axis -0.0128, across +0.0144) ; single arms off by 0.0003 (bit 0), 0.0190 (bit 1) ; T 615 / 706 K
+  off off on      slot 0, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+  off off on      slot 1, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+  off off on      slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 615 / 701 K
+  on off on       slot 0, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 615 / 701 K
+  on off on       slot 1, no burst: the cell reads 0.0000 steps (along the axis -0.0000) ; T 360 / 367 K
+  on off on       slot 2, burst +1: step +0.9998 +0.0003i of the cold step, off by 0.0003 (along the axis -0.0002, across +0.0003) ; single arms off by 0.0000 (bit 0), 0.0003 (bit 1) ; T 615 / 701 K
+  on minus on     slot 0, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 615 / 701 K
+  on minus on     slot 1, burst -1: step -0.9872 -0.0144i of the cold step, off by 0.0193 (along the axis -0.0128, across +0.0144) ; single arms off by 0.0003 (bit 0), 0.0190 (bit 1) ; T 615 / 706 K
+  on minus on     slot 2, burst +1: step +0.9871 +0.0146i of the cold step, off by 0.0194 (along the axis -0.0129, across +0.0146) ; single arms off by 0.0003 (bit 0), 0.0192 (bit 1) ; T 615 / 706 K
+  minus minus on  slot 0, burst -1: step -1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across -0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 615 / 701 K
+  minus minus on  slot 1, burst -1: step -0.9872 -0.0144i of the cold step, off by 0.0193 (along the axis -0.0128, across +0.0144) ; single arms off by 0.0003 (bit 0), 0.0190 (bit 1) ; T 615 / 706 K
+  minus minus on  slot 2, burst +1: step +0.9871 +0.0146i of the cold step, off by 0.0194 (along the axis -0.0129, across +0.0146) ; single arms off by 0.0003 (bit 0), 0.0192 (bit 1) ; T 615 / 706 K
+  bit-1 arm with a burst in every slot: temperature at the start of slot 1 546 K (rest 353 K, read period of slot 0 701 K)
+  bit-1 arm with a burst in every slot: temperature at the start of slot 2 547 K (rest 353 K, read period of slot 0 701 K)

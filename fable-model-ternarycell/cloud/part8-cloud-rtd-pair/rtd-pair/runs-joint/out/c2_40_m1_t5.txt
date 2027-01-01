@@ -1,0 +1,13 @@
+input 40 uA x m 1, 6000 runs, switch-on 5 ps: wrong at the end 28 = 0.47 % -> F 2.60 (counted)  [58 s]
+    2.0 ps: half distance    2.26 mV, spread   0.47   0.47 mV, F 4.83, wrong sign now 0.00 %
+    3.0 ps: half distance    2.60 mV, spread   0.48   0.48 mV, F 5.46, wrong sign now 0.00 %
+    4.0 ps: half distance    2.65 mV, spread   0.49   0.47 mV, F 5.51, wrong sign now 0.00 %
+    5.0 ps: half distance    2.93 mV, spread   0.81   0.82 mV, F 3.59, wrong sign now 0.00 %
+    6.0 ps: half distance    3.00 mV, spread   1.47   1.48 mV, F 2.05, wrong sign now 2.12 %
+    7.0 ps: half distance    7.51 mV, spread   4.53   4.61 mV, F 1.67, wrong sign now 4.85 %
+    8.0 ps: half distance   19.09 mV, spread   9.74   9.69 mV, F 1.98, wrong sign now 2.52 %
+    9.0 ps: half distance   38.18 mV, spread  16.81  16.66 mV, F 2.27, wrong sign now 1.47 %
+   10.0 ps: half distance   68.36 mV, spread  25.48  25.13 mV, F 2.64, wrong sign now 0.97 %
+   11.0 ps: half distance  107.91 mV, spread  32.21  31.47 mV, F 3.23, wrong sign now 0.58 %
+   12.0 ps: half distance  146.87 mV, spread  33.56  32.47 mV, F 4.19, wrong sign now 0.47 %
+   13.0 ps: half distance  171.54 mV, spread  30.76  29.17 mV, F 5.43, wrong sign now 0.43 %

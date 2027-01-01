@@ -1,0 +1,17 @@
+k2: a row of 16 cells (32 arms) on one pair of strips that is NOT held; kinetic program with the electrons' own heat (kin_gate.py, k2_row.py); one program.
+Read in steps of the held cell.  A c: c cells of weight +1 with their burst on, the other cells of weight 0 with their burst on (half both-high, half both-low).  B 4: the other 12 cells without burst.
+With the sign scheme and the zero cells split evenly, the 32 arms of a row depend on the count alone (count c: 8 + c/2 arms each of high-plus and low-minus, 8 - c/2 each of high-minus and low-plus); these are the A rows.
+friction time 0.85 ps (clock 0.260, held step 0.5556, own capacitance of the 32 arms 5.97 fF):
+  reader's capacitance  0 fF: scale 0.8203 at count 1, 0.8224 at 4, 0.8149 at 16 -> count 16 is -0.088 steps off the line through count 1 ; across the axis -0.1326 per count ;
+       bursts on or off: with the 12 other bursts off the scale is 0.7623, -7.3 % ; worst case over counts and data about 0.39 steps ; strip voltage 1.79 mV peak per count at 1 THz
+  reader's capacitance  6 fF: scale 0.9074 at count 1, 0.9087 at 4, 0.9060 at 16 -> count 16 is -0.022 steps off the line through count 1 ; across the axis -0.0828 per count ;
+       bursts on or off: with the 12 other bursts off the scale is 0.8714, -4.1 % ; worst case over counts and data about 0.22 steps ; strip voltage 0.98 mV peak per count at 1 THz
+  reader's capacitance 30 fF: scale 0.9690 at count 1, 0.9695 at 4, 0.9691 at 16 -> count 16 is +0.002 steps off the line through count 1 ; across the axis -0.0321 per count ;
+       bursts on or off: with the 12 other bursts off the scale is 0.9552, -1.5 % ; worst case over counts and data about 0.08 steps ; strip voltage 0.35 mV peak per count at 1 THz
+friction time 0.40 ps (clock 0.375, held step 0.3747, own capacitance of the 32 arms 5.97 fF):
+  reader's capacitance  0 fF: scale 0.8408 at count 1, 0.8412 at 4, 0.8403 at 16 -> count 16 is -0.009 steps off the line through count 1 ; across the axis -0.1044 per count ;
+       bursts on or off: with the 12 other bursts off the scale is 0.7849, -6.7 % ; worst case over counts and data about 0.36 steps ; strip voltage 1.23 mV peak per count at 1 THz
+  reader's capacitance  6 fF: scale 0.9166 at count 1, 0.9168 at 4, 0.9165 at 16 -> count 16 is -0.002 steps off the line through count 1 ; across the axis -0.0626 per count ;
+       bursts on or off: with the 12 other bursts off the scale is 0.8837, -3.6 % ; worst case over counts and data about 0.19 steps ; strip voltage 0.66 mV peak per count at 1 THz
+  reader's capacitance 30 fF: scale 0.9715 at count 1, 0.9715 at 4, 0.9715 at 16 -> count 16 is +0.000 steps off the line through count 1 ; across the axis -0.0237 per count ;
+       bursts on or off: with the 12 other bursts off the scale is 0.9593, -1.3 % ; worst case over counts and data about 0.07 steps ; strip voltage 0.23 mV peak per count at 1 THz

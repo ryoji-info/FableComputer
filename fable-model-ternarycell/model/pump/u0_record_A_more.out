@@ -1,0 +1,8 @@
+﻿t0                100 numbers, largest difference 1.53e-05 ; wrong at the end: 400 uA 0.0000 / 0.0000 of 8 ; 2 s
+second_design     118 numbers, largest difference 5.68e-14 ; wrong at the end: 20 uA 0.1290 / 0.1290 of 3000 | 40 uA 0.0120 / 0.0120 of 3000 ; 232 s
+latch_n_held     largest difference 8.88e-16 ; held input +5 uA: wrong 0.476 / 0.476, 1.09 ps, 6.57 mW | held input +10 uA: wrong 0.436 / 0.436, 1.01 ps, 6.56 mW | held input +20 uA: wrong 0.3795 / 0.3795, 0.94 ps, 6.55 mW | held input +40 uA: wrong 0.264 / 0.264, 0.87 ps, 6.52 mW ; 306 s
+latch_n_cc03     largest difference 0 ; pad swing 190 mV through 0.30 fF, : wrong 0.0 / 0.0, 0.85 ps, 6.75 mW | pad swing 190 mV through 0.30 fF, : wrong 0.0 / 0.0, 0.85 ps, 6.21 mW ; 342 s
+latch_n_cc01     largest difference 8.88e-15 ; pad swing 190 mV through 0.10 fF, : wrong 0.0975 / 0.0975, 0.85 ps, 6.63 mW | pad swing 190 mV through 0.10 fF, : wrong 0.097 / 0.097, 0.85 ps, 6.45 mW ; 378 s
+latch_1thz_divided largest difference 2.66e-15 ; held input -50 uA: wrong None / None, 0.84 ps, 6.61 mW | held input -10 uA: wrong None / None, 1.01 ps, 6.58 mW | held input -2 uA: wrong None / None, 1.18 ps, 6.58 mW | held input +2 uA: wrong None / None, 1.18 ps, 6.57 mW | held input +10 uA: wrong None / None, 1.01 ps, 6.56 mW | held input +50 uA: wrong None / None, 0.84 ps, 6.51 mW ; 384 s
+latch_static: 15 of 15 lines equal
+written 2026-12-27 19:35:56 385 s

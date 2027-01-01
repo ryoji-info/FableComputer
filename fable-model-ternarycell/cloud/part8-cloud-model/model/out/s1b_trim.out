@@ -1,0 +1,12 @@
+friction time 0.85 ps
+  arm x 0.98: H levels: untrimmed +0.047 steps along; zero at an inner shift of -0.125 (-48 mV), then +0.033 across, speed 0.330, density 0.449; L levels: no zero within -0.24 to +0.24;
+  arm x 0.99: H levels: untrimmed +0.028 steps along; zero at an inner shift of -0.064 (-24 mV), then +0.016 across, speed 0.329, density 0.461; L levels: untrimmed +0.027 steps along; zero at an inner shift of -0.223 (-85 mV), then +0.196 across, speed 0.354, density 0.338;
+  arm x 1.01: H levels: untrimmed -0.036 steps along; zero at an inner shift of +0.070 (+27 mV), then -0.012 across, speed 0.327, density 0.468; L levels: untrimmed -0.025 steps along; zero at an inner shift of +0.096 (+37 mV), then -0.068 across, speed 0.329, density 0.559;
+  arm x 1.02: H levels: untrimmed -0.079 steps along; zero at an inner shift of +0.144 (+55 mV), then -0.021 across, speed 0.321, density 0.480; L levels: untrimmed -0.048 steps along; zero at an inner shift of +0.178 (+68 mV), then -0.120 across, speed 0.323, density 0.617;
+friction time 0.40 ps
+  arm x 0.98: H levels: untrimmed +0.064 steps along; zero at an inner shift of -0.136 (-52 mV), then +0.035 across, speed 0.297, density 0.479; L levels: untrimmed +0.062 steps along; zero at an inner shift of -0.094 (-36 mV), then +0.097 across, speed 0.372, density 0.372;
+  arm x 0.99: H levels: untrimmed +0.034 steps along; zero at an inner shift of -0.070 (-27 mV), then +0.016 across, speed 0.291, density 0.488; L levels: untrimmed +0.031 steps along; zero at an inner shift of -0.048 (-18 mV), then +0.048 across, speed 0.367, density 0.406;
+  arm x 1.01: H levels: untrimmed -0.038 steps along; zero at an inner shift of +0.076 (+29 mV), then -0.013 across, speed 0.282, density 0.494; L levels: untrimmed -0.030 steps along; zero at an inner shift of +0.049 (+19 mV), then -0.045 across, speed 0.351, density 0.508;
+  arm x 1.02: H levels: untrimmed -0.080 steps along; zero at an inner shift of +0.157 (+60 mV), then -0.024 across, speed 0.276, density 0.501; L levels: untrimmed -0.058 steps along; zero at an inner shift of +0.100 (+38 mV), then -0.089 across, speed 0.345, density 0.544;
+s1_free, 0.85 ps: groups with a row outside the limits: len (speed 0.338, density 0.438); trim (speed 0.339, density 0.359)
+s1_free, 0.4 ps: groups with a row outside the limits: inner outer 0.20 (speed 0.365, density 0.470); len (speed 0.362, density 0.469); trim (speed 0.363, density 0.391)

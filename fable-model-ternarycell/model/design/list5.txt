@@ -1,0 +1,8 @@
+model\design\q_a_phase_85.log | model\design\q_a_phase.py 0.85 model\design\q_a_phase_85.json 1
+model\design\q_a_phase_40.log | model\design\q_a_phase.py 0.40 model\design\q_a_phase_40.json 1
+model\design\q_b_rows_85_burst_6.log | model\design\q_b_rows.py 0.85 burst 6 model\design\q_b_rows_85_burst_6.json 1
+model\design\q_b_rows_40_burst_6.log | model\design\q_b_rows.py 0.40 burst 6 model\design\q_b_rows_40_burst_6.json 1
+model\design\q_b_rows_85_on_5.log | model\design\q_b_rows.py 0.85 on 5 model\design\q_b_rows_85_on_5.json 1
+model\design\q_b_rows_40_on_5.log | model\design\q_b_rows.py 0.40 on 5 model\design\q_b_rows_40_on_5.json 1
+model\design\q_b_rows_85_on_4.log | model\design\q_b_rows.py 0.85 on 4 model\design\q_b_rows_85_on_4.json 1
+model\design\q_b_rows_40_on_4.log | model\design\q_b_rows.py 0.40 on 4 model\design\q_b_rows_40_on_4.json 1

@@ -1,0 +1,7 @@
+cl_k2_85 | cl_k2_row.py p7 0.85 cl_k2_85.json 1
+t_noise_rest | t_noise_rest.py 9 8
+p2_cell8_A_85 | p2_cell8.py A 0.85
+p2_cell8_A_40 | p2_cell8.py A 0.40
+cl_k2_40 | cl_k2_row.py p7 0.40 cl_k2_40.json 1
+p2_noise8_85_iso_2 | p2_noise8.py 0.85 iso 2
+p2_cell8_C_40 | p2_cell8.py C 0.40

@@ -1,0 +1,7 @@
+ft_counts start 08:21:38 step 0: {"D": 256, "L": 4, "H": 4, "FF": 512, "ctx": 256, "B": 16, "T": 256, "ternary": 1, "steps": 250, "lr": 0.001, "lr_end": 0.05, "warm": 20, "wd": 0.05, "drop": 0.1, "opt": "adamw", "mlr": 0.02, "seed": 7, "threads": 1, "minutes": 1000000000.0, "look": 50, "init": "ternary", "noise": "counts", "level": 0.001, "nseed": 77}; torch 2.6.0+cpu, python 3.11.6, parameters 2754816
+ft_counts step    50  lr x0.963  train 1.1151  held-out 2.1667  3.3 min  4.01 s/step
+ft_counts step   100  lr x0.749  train 1.1258  held-out 2.1294  6.5 min  3.88 s/step
+ft_counts step   150  lr x0.435  train 1.1097  held-out 2.1365  9.5 min  3.80 s/step
+ft_counts step   200  lr x0.161  train 1.0988  held-out 2.1148  12.4 min  3.73 s/step
+ft_counts step   250  lr x0.050  train 1.0826  held-out 2.0997  15.4 min  3.69 s/step
+ft_counts end 08:37:02 after 15.4 min

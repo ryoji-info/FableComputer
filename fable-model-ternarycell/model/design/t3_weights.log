@@ -1,0 +1,16 @@
+0.85 ps H: spread to first order: real part 0.005805, imaginary part 0.005816
+0.85 ps L: spread to first order: real part 0.005888, imaginary part 0.005945
+   scale 0.25 H, 96 rows: slope 1.0026, left over 0.022 of the spread; spread along the axis: rows 0.001410, weighted sum 0.001406, ratio 1.0029; mean of the rows -0.000209
+   scale 0.25 L, 96 rows: slope 0.9987, left over 0.012 of the spread; spread along the axis: rows 0.001527, weighted sum 0.001529, ratio 0.9987; mean of the rows -0.000115
+   scale 1.00 H, 96 rows: slope 1.0066, left over 0.103 of the spread; spread along the axis: rows 0.005399, weighted sum 0.005336, ratio 1.0118; mean of the rows -0.000766
+   scale 1.00 L, 96 rows: slope 1.0011, left over 0.037 of the spread; spread along the axis: rows 0.005945, weighted sum 0.005934, ratio 1.0018; mean of the rows +0.000982
+   scale 2.00 H, 96 rows: slope 1.0022, left over 0.203 of the spread; spread along the axis: rows 0.010522, weighted sum 0.010291, ratio 1.0225; mean of the rows -0.002214
+   scale 2.00 L, 96 rows: slope 0.9894, left over 0.055 of the spread; spread along the axis: rows 0.011187, weighted sum 0.011290, ratio 0.9909; mean of the rows -0.000485
+0.40 ps H: spread to first order: real part 0.005703, imaginary part 0.005648
+0.40 ps L: spread to first order: real part 0.005767, imaginary part 0.005658
+   scale 0.25 H, 96 rows: slope 1.0021, left over 0.018 of the spread; spread along the axis: rows 0.001471, weighted sum 0.001468, ratio 1.0023; mean of the rows -0.000202
+   scale 0.25 L, 96 rows: slope 1.0020, left over 0.019 of the spread; spread along the axis: rows 0.001455, weighted sum 0.001452, ratio 1.0022; mean of the rows -0.000211
+   scale 1.00 H, 96 rows: slope 1.0044, left over 0.081 of the spread; spread along the axis: rows 0.005572, weighted sum 0.005529, ratio 1.0077; mean of the rows -0.000636
+   scale 1.00 L, 96 rows: slope 0.9945, left over 0.076 of the spread; spread along the axis: rows 0.005708, weighted sum 0.005723, ratio 0.9974; mean of the rows +0.000274
+   scale 2.00 H, 96 rows: slope 1.0035, left over 0.158 of the spread; spread along the axis: rows 0.011306, weighted sum 0.011130, ratio 1.0158; mean of the rows -0.001966
+   scale 2.00 L, 96 rows: slope 1.0033, left over 0.150 of the spread; spread along the axis: rows 0.011463, weighted sum 0.011299, ratio 1.0145; mean of the rows -0.002096

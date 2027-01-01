@@ -1,0 +1,35 @@
+t4c1 start 18:22:30 step 0: {"D": 256, "L": 4, "H": 4, "FF": 512, "ctx": 256, "B": 16, "T": 256, "ternary": 1, "steps": 3300, "lr": 0.003, "lr_end": 0.05, "warm": 100, "wd": 0.05, "drop": 0.1, "seed": 1, "minutes": 7.2, "total_minutes": 45.0, "look": 100, "init": "", "noise": "", "level": 0.0, "nseed": 77, "sel_every": 1}; torch 2.6.0+cu124, python 3.11.6, device NVIDIA graphics processor, parameters 2754816, selection windows 459 (117504 bytes), test windows 16
+t4c1 step   100  lr x1.000  train 2.9397  selection 2.6977  test positions 2.7800  0.09 min  0.057 s/step  * best
+t4c1 step   200  lr x0.998  train 1.9565  selection 2.4581  test positions 2.5762  0.18 min  0.054 s/step  * best
+t4c1 step   300  lr x0.991  train 1.6735  selection 2.3403  test positions 2.4045  0.25 min  0.051 s/step  * best
+t4c1 step   400  lr x0.980  train 1.5696  selection 2.3009  test positions 2.3230  0.33 min  0.049 s/step  * best
+t4c1 step   500  lr x0.964  train 1.4934  selection 2.2277  test positions 2.2620  0.40 min  0.048 s/step  * best
+t4c1 step   600  lr x0.944  train 1.4532  selection 2.2041  test positions 2.1852  0.48 min  0.048 s/step  * best
+t4c1 step   700  lr x0.920  train 1.4141  selection 2.2132  test positions 2.2532  0.55 min  0.047 s/step
+t4c1 step   800  lr x0.892  train 1.3807  selection 2.1821  test positions 2.1879  0.63 min  0.047 s/step  * best
+t4c1 step   900  lr x0.861  train 1.3661  selection 2.1148  test positions 2.0845  0.72 min  0.048 s/step  * best
+t4c1 step  1000  lr x0.827  train 1.3316  selection 2.1530  test positions 2.1273  0.81 min  0.049 s/step
+t4c1 step  1100  lr x0.789  train 1.3215  selection 2.1493  test positions 2.1195  0.90 min  0.049 s/step
+t4c1 step  1200  lr x0.749  train 1.2913  selection 2.1287  test positions 2.0768  1.00 min  0.050 s/step
+t4c1 step  1300  lr x0.707  train 1.2755  selection 2.0977  test positions 2.0690  1.09 min  0.050 s/step  * best
+t4c1 step  1400  lr x0.663  train 1.2584  selection 2.0887  test positions 2.0390  1.19 min  0.051 s/step  * best
+t4c1 step  1500  lr x0.618  train 1.2374  selection 2.1131  test positions 2.0288  1.28 min  0.051 s/step
+t4c1 step  1600  lr x0.572  train 1.2246  selection 2.0814  test positions 2.0408  1.37 min  0.051 s/step  * best
+t4c1 step  1700  lr x0.525  train 1.2218  selection 2.1030  test positions 1.9951  1.45 min  0.051 s/step
+t4c1 step  1800  lr x0.479  train 1.2051  selection 2.0767  test positions 2.0094  1.52 min  0.051 s/step  * best
+t4c1 step  1900  lr x0.433  train 1.1888  selection 2.0639  test positions 1.9492  1.60 min  0.051 s/step  * best
+t4c1 step  2000  lr x0.388  train 1.1818  selection 2.0852  test positions 1.9899  1.68 min  0.050 s/step
+t4c1 step  2100  lr x0.344  train 1.1636  selection 2.0910  test positions 2.0099  1.75 min  0.050 s/step
+t4c1 step  2200  lr x0.301  train 1.1540  selection 2.0531  test positions 1.9605  1.83 min  0.050 s/step  * best
+t4c1 step  2300  lr x0.261  train 1.1400  selection 2.0829  test positions 2.0154  1.90 min  0.050 s/step
+t4c1 step  2400  lr x0.224  train 1.1327  selection 2.0552  test positions 1.9767  1.99 min  0.050 s/step
+t4c1 step  2500  lr x0.189  train 1.1203  selection 2.0624  test positions 1.9943  2.07 min  0.050 s/step
+t4c1 step  2600  lr x0.158  train 1.1096  selection 2.0733  test positions 1.9898  2.15 min  0.050 s/step
+t4c1 step  2700  lr x0.130  train 1.1042  selection 2.0817  test positions 1.9862  2.22 min  0.049 s/step
+t4c1 step  2800  lr x0.106  train 1.0947  selection 2.0701  test positions 1.9779  2.29 min  0.049 s/step
+t4c1 step  2900  lr x0.086  train 1.0889  selection 2.0548  test positions 1.9713  2.37 min  0.049 s/step
+t4c1 step  3000  lr x0.071  train 1.0795  selection 2.0621  test positions 1.9726  2.45 min  0.049 s/step
+t4c1 step  3100  lr x0.059  train 1.0780  selection 2.0555  test positions 1.9638  2.54 min  0.049 s/step
+t4c1 step  3200  lr x0.052  train 1.0751  selection 2.0578  test positions 1.9516  2.64 min  0.049 s/step
+t4c1 step  3300  lr x0.050  train 1.0721  selection 2.0629  test positions 1.9605  2.73 min  0.050 s/step
+t4c1 end 18:25:14 at step 3300 after 2.7 min on the card; best selection loss 2.0531 at step 2200

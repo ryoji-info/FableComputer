@@ -1,0 +1,14 @@
+friction time 0.40 ps, clock 0.375, noise scale 2: 240 rows with noise, 6 slots each; lost rows 0; largest speed 0.426, lowest density 0.260
+  step 0.4067; without noise the off slots read at most 0.0000 steps and the on slots differ from the held read by at most 0.0000
+  one arm, H levels, burst on: noise along the axis 0.02664 steps, across 0.03009, mean shift -0.00255 (405 arm-slots)
+  one arm, H levels, burst off: noise along the axis 0.03178 steps, across 0.02936, mean shift +0.00252 (315 arm-slots)
+  one arm, L levels, burst on: noise along the axis 0.03233 steps, across 0.02421, mean shift -0.00423 (405 arm-slots)
+  one arm, L levels, burst off: noise along the axis 0.03165 steps, across 0.02830, mean shift -0.00229 (315 arm-slots)
+  one cell (two arms), burst on: spread 0.04189 steps, F = 11.9 for the three levels -1, 0, +1; burst off: spread 0.04485 (F 11.1)
+  rows of K cells on one read, 4000 groups each, weights -1, 0, +1 with a third each, bursts on in half of the slots:
+    K =  1 (  2 arms,   3 levels): spread 0.0438 steps, largest shift without noise 0.0000, F = 11.4; wrong counts 0 of 4000; a normal spread would give 0.0e+00 per read
+    K =  4 (  8 arms,   9 levels): spread 0.0859 steps, largest shift without noise 0.0001, F = 5.8; wrong counts 0 of 4000; a normal spread would give 5.8e-09 per read
+    K =  8 ( 16 arms,  17 levels): spread 0.1228 steps, largest shift without noise 0.0001, F = 4.1; wrong counts 0 of 4000; a normal spread would give 4.7e-05 per read
+    K = 16 ( 32 arms,  33 levels): spread 0.1721 steps, largest shift without noise 0.0001, F = 2.9; wrong counts 13 of 4000; a normal spread would give 3.7e-03 per read
+    K = 32 ( 64 arms,  65 levels): spread 0.2467 steps, largest shift without noise 0.0001, F = 2.0; wrong counts 155 of 4000; a normal spread would give 4.3e-02 per read
+    K = 64 (128 arms, 129 levels): spread 0.3549 steps, largest shift without noise 0.0002, F = 1.4; wrong counts 661 of 4000; a normal spread would give 1.6e-01 per read

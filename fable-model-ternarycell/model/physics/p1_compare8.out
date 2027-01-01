@@ -1,0 +1,25 @@
+k1_85_read               220 numbers compared (0 missing) ; largest difference 1.75e-06 at /5.0/minus minus on|1/arms/1 (record 0.0190445, here 0.0190463)
+k1_85                   1926 numbers compared (0 missing) ; largest difference 2.51e-02 at /Tmax/16/0/0 (record 354.82, here 354.795)
+k2_85                    248 numbers compared (0 missing) ; largest difference 1.67e-04 at /rows/2/strip_mV (record 28.3281, here 28.3282)
+k1_40_read               220 numbers compared (0 missing) ; largest difference 1.36e-06 at /5.0/off on on|2/arms/1 (record 0.00369844, here 0.0036998)
+k1_40                   1926 numbers compared (0 missing) ; largest difference 2.23e-02 at /Tmax/16/0/0 (record 354.826, here 354.804)
+k2_40                    248 numbers compared (0 missing) ; largest difference 1.43e-04 at /rows/2/strip_mV (record 19.5954, here 19.5955)
+k1_read_85.out: 457 of 478 printed numbers equal as printed
+     record: cold step (first burst in that slot): slot 0: 0.5556 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW ; slot 1: 0.5555 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW ; slot 2: 0.5555 at 13.7 deg, T 
+     here:   cold step (first burst in that slot): slot 0: 0.5556 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW ; slot 1: 0.5556 at 13.7 deg, T 568 / 619 K, power 16.7 / 24.9 uW ; slot 2: 0.5555 at 13.7 deg, T 
+     record: on on on        slot 1, burst +1: step +0.9983 +0.0031i of the cold step, off by 0.0035 (along the axis -0.0017, across +0.0031) ; single arms off by 0.0000 (bit 0), 0.0035 (bit 1) ; T 568 / 620 K
+     here:   on on on        slot 1, burst +1: step +0.9984 +0.0031i of the cold step, off by 0.0035 (along the axis -0.0016, across +0.0031) ; single arms off by 0.0000 (bit 0), 0.0035 (bit 1) ; T 568 / 620 K
+     record: off off on      slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+     here:   off off on      slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis -0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+     record: minus minus on  slot 0, burst -1: step -1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across -0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+     here:   minus minus on  slot 0, burst -1: step -1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis -0.0000, across -0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 568 / 619 K
+k1_read_40.out: 467 of 478 printed numbers equal as printed
+     record: off off on      slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis -0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 624 / 726 K
+     here:   off off on      slot 2, burst +1: step +1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 624 / 726 K
+     record: on off on       slot 1, no burst: the cell reads 0.0000 steps (along the axis -0.0000) ; T 354 / 354 K
+     here:   on off on       slot 1, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 354 / 354 K
+     record: minus minus on  slot 0, burst -1: step -1.0000 +0.0000i of the cold step, off by 0.0000 (along the axis +0.0000, across -0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 624 / 726 K
+     here:   minus minus on  slot 0, burst -1: step -1.0000 -0.0000i of the cold step, off by 0.0000 (along the axis -0.0000, across +0.0000) ; single arms off by 0.0000 (bit 0), 0.0000 (bit 1) ; T 624 / 726 K
+     record: off on on       slot 0, no burst: the cell reads 0.0000 steps (along the axis +0.0000) ; T 353 / 353 K
+     here:   off on on       slot 0, no burst: the cell reads 0.0000 steps (along the axis -0.0000) ; T 353 / 353 K
+written 2026-12-27 10:22:01

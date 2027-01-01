@@ -1,0 +1,20 @@
+model\design\cloudcheck\t0_check.out | model\design\cloudcheck\cl_t0_check.py ..\fable-model-mirrorarm\model3\design 1
+model\design\cloudcheck\s3_sign.out | model\design\cloudcheck\cl_s3_sign.py ..\fable-model-mirrorarm\model3\design model\design\cloudcheck\out\s3_sign.json 1
+model\design\q_d_85.log | model\design\q_d_runs.py 0.85 model\design\q_d_85.npz 1
+model\design\q_d_40.log | model\design\q_d_runs.py 0.40 model\design\q_d_40.npz 1
+model\design\cloudcheck\s1_free.log | model\design\cloudcheck\cl_s1_free.py ..\fable-model-mirrorarm\model3\design model\design\cloudcheck\out\s1_free.json 1
+model\design\t3_weights.log | model\design\t3_weights.py 1 96
+model\design\cloudcheck\s2_85.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.85 model\design\cloudcheck\out\s2_85.npz 1 15 1 1
+model\design\q_c_85.log | model\design\q_c_inner.py 0.85 model\design\q_c_85.json 1
+model\design\q_c_40.log | model\design\q_c_inner.py 0.40 model\design\q_c_40.json 1
+model\design\cloudcheck\s2_40.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.40 model\design\cloudcheck\out\s2_40.npz 1 15 1 2
+model\design\q_b_slot_85.log | model\design\q_b_slot.py 0.85 model\design\q_b_slot_85.json 1
+model\design\q_b_slot_40.log | model\design\q_b_slot.py 0.40 model\design\q_b_slot_40.json 1
+model\design\cloudcheck\s2_85_x2.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.85 model\design\cloudcheck\out\s2_85_x2.npz 1 15 2 11
+model\design\q_b_read_85.log | model\design\q_b_noise.py 0.85 model\design\q_b_read_85.json read 1
+model\design\q_b_read_40.log | model\design\q_b_noise.py 0.40 model\design\q_b_read_40.json read 1
+model\design\q_b_p7_85.log | model\design\q_b_noise.py 0.85 model\design\q_b_p7_85.json p7 1
+model\design\q_b_p7_40.log | model\design\q_b_noise.py 0.40 model\design\q_b_p7_40.json p7 1
+model\design\cloudcheck\s2_40_x2.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.40 model\design\cloudcheck\out\s2_40_x2.npz 1 15 2 12
+model\design\q_b_nslot_85.log | model\design\q_b_noise.py 0.85 model\design\q_b_nslot_85.json slot 1
+model\design\q_b_nslot_40.log | model\design\q_b_noise.py 0.40 model\design\q_b_nslot_40.json slot 1

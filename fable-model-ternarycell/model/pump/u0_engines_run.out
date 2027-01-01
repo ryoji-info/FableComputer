@@ -1,0 +1,7 @@
+﻿fast step 5.00 fs: noise 15.686 +- 0.055 uA (40000 runs) ; best phase -174.33 deg ; 27 s
+fast step 2.50 fs: noise 15.555 +- 0.071 uA (24000 runs) ; best phase -174.32 deg ; 59 s
+p4   step 2.50 fs: noise 15.514 +- 0.123 uA (8000 runs) ; best phase -174.91 deg ; 116 s
+p4   step 2.50 fs, 27.1 uA: 633 of 16000 wrong = 3.956 % (3.659 to 4.270), noise 15.43 uA ; the linear method says 4.033 % ; 228 s
+fast step 5.00 fs, 27.1 uA: 3952 of 96000 wrong = 4.117 % (3.992 to 4.244), noise 15.60 uA ; the linear method says 4.203 % ; 285 s
+   Part IV's integrator against mine at 27.1 uA: -0.95 chance errors apart
+written 2026-12-27 19:34:26
