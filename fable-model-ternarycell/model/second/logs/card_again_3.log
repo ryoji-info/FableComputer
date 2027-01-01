@@ -1,0 +1,17 @@
+﻿with_gpu: second_again_3 waits for the graphics processor, held by physics_rows
+with_gpu: second_again_3 waits for the graphics processor, held by physics_rows
+[09:41:34]    batch: 32 rows of 17 slots, eps +0.00, 3 s (0.08 s per arm row), 0 lost
+{"file": "S-SG-85_test1_g20.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 5.7, "finished": "2026-12-27 09:41:34"}
+[09:41:36]    batch: 32 rows of 17 slots, eps +0.00, 2 s (0.05 s per arm row), 0 lost
+{"file": "B2-SG-40_test1_g25.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 1.6, "finished": "2026-12-27 09:41:36"}
+[09:41:37]    batch: 32 rows of 17 slots, eps +0.00, 2 s (0.05 s per arm row), 0 lost
+{"file": "B2-OO-85_test1_g10.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 1.6, "finished": "2026-12-27 09:41:37"}
+[09:41:39]    batch: 32 rows of 17 slots, eps +0.00, 2 s (0.05 s per arm row), 0 lost
+{"file": "A8-85_test1_g12.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 1.6, "finished": "2026-12-27 09:41:39"}
+[09:41:40]    batch: 32 rows of 17 slots, eps +0.00, 2 s (0.05 s per arm row), 1 lost
+{"file": "R-SG-40_test2_g26.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1626, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 1.6, "finished": "2026-12-27 09:41:40"}
+[09:41:42]    batch: 32 rows of 17 slots, eps +0.00, 2 s (0.05 s per arm row), 1 lost
+{"file": "R-OO-40_test2_g14.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1590, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 1.6, "finished": "2026-12-27 09:41:42"}
+[09:41:44]    batch: 32 rows of 17 slots, eps +0.00, 2 s (0.05 s per arm row), 0 lost
+{"file": "R-OO-85_test1_g40.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 1.6, "finished": "2026-12-27 09:41:44"}
+with_gpu: second_again_3 held the graphics processor for 16 s, exit code 0

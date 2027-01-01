@@ -122,6 +122,14 @@ two halves of its top gate it shows a resonance; two sets of voltages on its thr
 segment gates turn the phase of its wave by tens of degrees, with little change of its
 size; and the same sheet with its contacts at one end, in the path of the wave, loses
 the resonance. MG1's pass threshold is not yet set.
+Part VIII, on two of Part VII's arms read together as a ternary cell, states one gate
+of its own, CG1 (its Section 16.1), which comes after MG1, in three steps: two arms on
+one clock line, the second with the halves of its clock exchanged, whose read is +1, −1
+or 0 step for the four settings of their gates and both signs of the burst; one voltage
+that brings a zero cell to zero when an arm has the wrong length; and four cells on one
+read whose reads lie on whole numbers of the right parity. All of it can be done slowly,
+with one source, one mixer and long averages. CG1's pass marks are not yet set; the
+section names values that would follow from the paper's numbers.
 A promoted note proposes re-issuing G1 as G1a (existence) and G1b (a knee
 report) with every convention pinned; adoption is the maintainer's, and Part I's
 repository copy keeps one pre-registered G1 row and records the re-issue as a

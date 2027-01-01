@@ -1,0 +1,503 @@
+﻿time 2026-12-27 11:05:24 manifest 7932862d5d68545cea58e0e62312985aee6df7f711ac3ccb47e0aaff0f3ce047
+
+### T0 friction 0.85 ps, clock 0.260: step 0.579069 theta -33.6793 deg; zeros H (+0.00000, +0.00000) L (+0.00000, +0.00000); rows 150 lost 0
+  a {'PH': [-0.007814, -0.617772], 'PL': [-0.489689, -0.296654], 'NH': [0.007814, 0.617772], 'NL': [0.489689, 0.296654]} largest deviation of a slot (steps) 
+  mirror {'H': 3.865052336641652e-10, 'L': 3.074677972699663e-11} {'H': 3.865052336641652e-10, 'L': 3.074677972699663e-11} y(-g)+y(g) {'PH': 3.865052336641652e-10, 'PL': 3.074677972699663e-11, 'NH': 3.865052336641652e-10, 'NL': 3.074677972699663e-11}
+  histories {'on_off': {'rows': 32, 'largest_along': 2.917997764850982e-06, 'largest_across': 1.4826888526433868e-06, 'largest_size': 3.273083743112646e-06, 'largest_size_at_g_0': 2.325169133172866e-06}, 'sign': {'rows': 32, 'largest_along': 4.4310155828185496e-07, 'largest_across': 6.985757443373562e-07, 'largest_size': 8.272426005959117e-07, 'largest_size_at_g_0': 0.0}} different rows 64
+  weight change {'g_plus': {'largest_along': 0.001405091594644291, 'largest_across': 0.0009241048447456341, 'worst_along': '+1 to zero-high', 'pairs_of_cell_states': 16}, 'g_minus': {'largest_along': 0.001405091594644291, 'largest_across': 0.0009241048447456341, 'worst_along': '-1 to zero-high', 'pairs_of_cell_states': 16}}
+  sizes u 0.00000 0.06534 0.13030 0.19460 0.25797 0.32017 0.38095 0.44013 0.49753 0.55297 0.60633 0.65747 0.70627 0.75263 0.79645 0.83762 0.87606 0.91164 0.94426 0.97377 1.00000
+  sizes w +0.00000 +0.01348 +0.02653 +0.03883 +0.05007 +0.06003 +0.06850 +0.07535 +0.08048 +0.08382 +0.08534 +0.08502 +0.08286 +0.07884 +0.07298 +0.06529 +0.05577 +0.04445 +0.03135 +0.01651 -0.00000
+  changing: along 2.71e-06 across 3.44e-06 size 4.10e-06; g_1 0.260730559 g_2 0.559243400; by solving 0.260731091 0.559245358; u(1/3) 0.42060 u(2/3) 0.76752
+  inner only, outer 0.20: step 0.9825 of s, angle +0.20 deg, zeros (own frame) H (-0.00000, -0.00000) L (+0.00000, +0.00000); (nominal steps) H (-0.00000, -0.00000) L (+0.00000, +0.00000); +1 cell (+0.98246, +0.00338)
+  inner only, outer 0.60: step 0.9704 of s, angle -0.77 deg, zeros (own frame) H (+0.00000, -0.00000) L (+0.00000, +0.00000); (nominal steps) H (+0.00000, -0.00000) L (+0.00000, +0.00000); +1 cell (+0.97031, -0.01298)
+  inner only, outer 1.00: step 0.9410 of s, angle -0.68 deg, zeros (own frame) H (-0.00000, -0.00000) L (+0.00000, -0.00000); (nominal steps) H (-0.00000, -0.00000) L (+0.00000, -0.00000); +1 cell (+0.94096, -0.01112)
+  speed 0.3508 density 0.4631 (held rows 0.3374 0.4807)
+
+### T0 friction 0.40 ps, clock 0.375: step 0.402116 theta -45.6004 deg; zeros H (+0.00000, +0.00000) L (+0.00000, +0.00000); rows 150 lost 0
+  a {'PH': [-0.231895, -0.565097], 'PL': [-0.513239, -0.277794], 'NH': [0.231895, 0.565097], 'NL': [0.513239, 0.277794]} largest deviation of a slot (steps) 
+  mirror {'H': 7.804896901693883e-11, 'L': 7.241808374210752e-11} {'H': 7.804896901693883e-11, 'L': 7.241808374210752e-11} y(-g)+y(g) {'PH': 7.804896901693883e-11, 'PL': 7.241808374210752e-11, 'NH': 7.804896901693883e-11, 'NL': 7.241808374210752e-11}
+  histories {'on_off': {'rows': 32, 'largest_along': 1.275083013997962e-05, 'largest_across': 5.440775216104352e-06, 'largest_size': 1.2751986715932402e-05, 'largest_size_at_g_0': 3.3986769389090626e-10}, 'sign': {'rows': 32, 'largest_along': 1.8062858392766122e-08, 'largest_across': 2.399389774896463e-08, 'largest_size': 2.510237867122583e-08, 'largest_size_at_g_0': 0.0}} different rows 64
+  weight change {'g_plus': {'largest_along': 0.0019767530990771123, 'largest_across': 0.0012277563969313693, 'worst_along': '+1 to -1', 'pairs_of_cell_states': 16}, 'g_minus': {'largest_along': 0.0019767530990771123, 'largest_across': 0.0012277563969313693, 'worst_along': '-1 to +1', 'pairs_of_cell_states': 16}}
+  sizes u 0.00000 0.06016 0.12014 0.17975 0.23885 0.29727 0.35487 0.41149 0.46699 0.52124 0.57411 0.62547 0.67521 0.72320 0.76932 0.81346 0.85550 0.89532 0.93279 0.96774 1.00000
+  sizes w +0.00000 +0.01543 +0.03033 +0.04431 +0.05701 +0.06813 +0.07746 +0.08484 +0.09019 +0.09348 +0.09470 +0.09389 +0.09106 +0.08625 +0.07949 +0.07081 +0.06022 +0.04777 +0.03351 +0.01754 -0.00000
+  changing: along 7.41e-06 across 6.18e-06 size 8.76e-06; g_1 0.281211219 g_2 0.591283746; by solving 0.281211167 0.591282860; u(1/3) 0.39273 u(2/3) 0.73879
+  inner only, outer 0.20: step 0.9575 of s, angle -1.46 deg, zeros (own frame) H (-0.00000, -0.00000) L (+0.00000, -0.00000); (nominal steps) H (-0.00000, -0.00000) L (+0.00000, -0.00000); +1 cell (+0.95720, -0.02438)
+  inner only, outer 0.60: step 0.9528 of s, angle -2.00 deg, zeros (own frame) H (-0.00000, +0.00000) L (-0.00000, +0.00000); (nominal steps) H (-0.00000, +0.00000) L (-0.00000, +0.00000); +1 cell (+0.95222, -0.03318)
+  inner only, outer 1.00: step 0.9309 of s, angle -2.04 deg, zeros (own frame) H (-0.00000, +0.00000) L (+0.00000, -0.00000); (nominal steps) H (-0.00000, +0.00000) L (+0.00000, -0.00000); +1 cell (+0.93028, -0.03321)
+  speed 0.3666 density 0.4567 (held rows 0.3598 0.4727)
+
+### R-SG-85 unit step frame R-SG-85: step 0.579068 theta -33.6794; zeros H (+0.00000, +0.00000) L (+0.00000, +0.00000); y at g=0 None; rows 3328 lost 0; groups {'tune_nf': 4, 'tune_n1': 4, 'test_n1': 64, 'test_n2': 32}; noise-free speed 0.3374 density 0.4804
+  slots per state {'PH': 576, 'PL': 448, 'NH': 480, 'NL': 544} largest deviation of a slot (steps) {'PH': '4.1e-06', 'PL': '3.6e-07', 'NH': '4.1e-06', 'NL': '3.6e-07'} own frame None s/row 3.0534044471153843
+  K  1: tuning reads 1024 spread 0.01482 +- 0.00033 (across 0.01361) F 33.74 / 67.49; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads 16384: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0001 rms 0.0148 max 0.062 lowest right 0.875 / 0.938; w rms 0.0138; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean +0.0000 rms 0.0295 max 0.113 lowest right 0.774 / 0.887; w rms 0.0282; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads  4096: wrong   0 / 0 (gauss nan / -) mean -0.0003 rms 0.0149 max 0.062 lowest right 0.875 / 0.938; w rms 0.0139; speed nan density nan
+      tests_base scale 2 groups  8 reads  2048: wrong   0 / 0 (gauss nan / -) mean -0.0005 rms 0.0302 max 0.113 lowest right 0.774 / 0.887; w rms 0.0279; speed nan density nan
+  K  2: tuning reads  512 spread 0.02106 +- 0.00066 (across 0.01883) F 23.75 / 47.49; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0001 rms 0.0209 max 0.078 lowest right 0.844 / 0.922; w rms 0.0195; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean +0.0000 rms 0.0412 max 0.160 lowest right 0.680 / 0.840; w rms 0.0399; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads  2048: wrong   0 / 0 (gauss nan / -) mean -0.0006 rms 0.0213 max 0.078 lowest right 0.844 / 0.922; w rms 0.0196; speed nan density nan
+      tests_base scale 2 groups  8 reads  1024: wrong   0 / 0 (gauss nan / -) mean -0.0011 rms 0.0422 max 0.160 lowest right 0.680 / 0.840; w rms 0.0392; speed nan density nan
+  K  4: tuning reads  256 spread 0.02998 +- 0.00132 (across 0.02730) F 16.68 / 33.36; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0002 rms 0.0301 max 0.103 lowest right 0.795 / 0.897; w rms 0.0273; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean +0.0001 rms 0.0577 max 0.223 lowest right 0.554 / 0.777; w rms 0.0558; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads  1024: wrong   0 / 0 (gauss nan / -) mean -0.0011 rms 0.0309 max 0.103 lowest right 0.795 / 0.897; w rms 0.0274; speed nan density nan
+      tests_base scale 2 groups  8 reads   512: wrong   0 / 0 (gauss nan / -) mean -0.0022 rms 0.0581 max 0.188 lowest right 0.623 / 0.812; w rms 0.0525; speed nan density nan
+  K  8: tuning reads  128 spread 0.04078 +- 0.00255 (across 0.04086) F 12.26 / 24.52; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0005 rms 0.0426 max 0.165 lowest right 0.669 / 0.835; w rms 0.0387; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean +0.0002 rms 0.0811 max 0.299 lowest right 0.403 / 0.701; w rms 0.0802; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads   512: wrong   0 / 0 (gauss nan / -) mean -0.0023 rms 0.0438 max 0.165 lowest right 0.669 / 0.835; w rms 0.0386; speed nan density nan
+      tests_base scale 2 groups  8 reads   256: wrong   0 / 0 (gauss nan / -) mean -0.0044 rms 0.0827 max 0.259 lowest right 0.481 / 0.741; w rms 0.0719; speed nan density nan
+  K 16: tuning reads   64 spread 0.05809 +- 0.00513 (across 0.05647) F 8.61 / 17.22; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0010 rms 0.0615 max 0.242 lowest right 0.516 / 0.758; w rms 0.0555; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads   512: wrong   0 / 0 (gauss 0.01 / 0.000) mean +0.0004 rms 0.1189 max 0.372 lowest right 0.256 / 0.628; w rms 0.1178; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads   256: wrong   0 / 0 (gauss nan / -) mean -0.0045 rms 0.0639 max 0.201 lowest right 0.597 / 0.799; w rms 0.0560; speed nan density nan
+      tests_base scale 2 groups  8 reads   128: wrong   0 / 0 (gauss nan / -) mean -0.0087 rms 0.1246 max 0.372 lowest right 0.256 / 0.628; w rms 0.1020; speed nan density nan
+  K 32: tuning reads   32 spread 0.07786 +- 0.00973 (across 0.08067) F 6.42 / 12.84; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads   512: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0019 rms 0.0845 max 0.298 lowest right 0.404 / 0.702; w rms 0.0787; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads   256: wrong   1 / 0 (gauss 0.34 / 0.000) mean +0.0007 rms 0.1732 max 0.518 lowest right 0.072 / 0.482; w rms 0.1636; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads   128: wrong   0 / 0 (gauss nan / -) mean -0.0091 rms 0.0876 max 0.250 lowest right 0.501 / 0.750; w rms 0.0826; speed nan density nan
+      tests_base scale 2 groups  8 reads    64: wrong   1 / 0 (gauss nan / -) mean -0.0175 rms 0.1865 max 0.518 lowest right 0.120 / 0.482; w rms 0.1587; speed nan density nan
+  K 64: tuning reads   16 spread 0.10782 +- 0.01906 (across 0.12579) F 4.64 / 9.27; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads   256: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0039 rms 0.1109 max 0.302 lowest right 0.396 / 0.698; w rms 0.1122; speed 0.391 density 0.375
+      tests      scale 2 groups 32 reads   128: wrong   4 / 0 (gauss 2.61 / 0.000) mean +0.0015 rms 0.2397 max 0.732 lowest right 0.031 / 0.268; w rms 0.2138; speed 0.420 density 0.264
+      tests_base scale 1 groups 16 reads    64: wrong   0 / 0 (gauss nan / -) mean -0.0182 rms 0.1101 max 0.258 lowest right 0.483 / 0.742; w rms 0.1229; speed nan density nan
+
+### R-SG-40 unit step frame R-SG-40: step 0.402117 theta -45.6005; zeros H (+0.00000, -0.00000) L (-0.00000, +0.00000); y at g=0 None; rows 3328 lost 0; groups {'tune_nf': 4, 'tune_n1': 4, 'test_n1': 64, 'test_n2': 32}; noise-free speed 0.3598 density 0.4727
+  slots per state {'PH': 544, 'PL': 480, 'NH': 512, 'NL': 512} largest deviation of a slot (steps) {'PH': '5.2e-06', 'PL': '2.1e-06', 'NH': '5.2e-06', 'NL': '2.1e-06'} own frame None s/row 3.020853365384615
+  K  1: tuning reads 1024 spread 0.02019 +- 0.00045 (across 0.01948) F 24.77 / 49.53; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads 16384: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0000 rms 0.0207 max 0.084 lowest right 0.832 / 0.916; w rms 0.0196; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0000 rms 0.0407 max 0.187 lowest right 0.626 / 0.813; w rms 0.0397; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads  4096: wrong   0 / 0 (gauss nan / -) mean -0.0004 rms 0.0205 max 0.072 lowest right 0.856 / 0.928; w rms 0.0197; speed nan density nan
+      tests_base scale 2 groups  8 reads  2048: wrong   0 / 0 (gauss nan / -) mean -0.0010 rms 0.0407 max 0.157 lowest right 0.686 / 0.843; w rms 0.0390; speed nan density nan
+  K  2: tuning reads  512 spread 0.02914 +- 0.00091 (across 0.02783) F 17.16 / 34.32; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0000 rms 0.0291 max 0.109 lowest right 0.783 / 0.891; w rms 0.0275; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0001 rms 0.0570 max 0.182 lowest right 0.635 / 0.818; w rms 0.0566; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads  2048: wrong   0 / 0 (gauss nan / -) mean -0.0008 rms 0.0289 max 0.100 lowest right 0.800 / 0.900; w rms 0.0275; speed nan density nan
+      tests_base scale 2 groups  8 reads  1024: wrong   0 / 0 (gauss nan / -) mean -0.0019 rms 0.0555 max 0.182 lowest right 0.635 / 0.818; w rms 0.0561; speed nan density nan
+  K  4: tuning reads  256 spread 0.03987 +- 0.00176 (across 0.03936) F 12.54 / 25.08; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0001 rms 0.0413 max 0.176 lowest right 0.648 / 0.824; w rms 0.0390; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0001 rms 0.0811 max 0.286 lowest right 0.429 / 0.714; w rms 0.0807; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads  1024: wrong   0 / 0 (gauss nan / -) mean -0.0017 rms 0.0418 max 0.131 lowest right 0.739 / 0.869; w rms 0.0393; speed nan density nan
+      tests_base scale 2 groups  8 reads   512: wrong   0 / 0 (gauss nan / -) mean -0.0039 rms 0.0821 max 0.286 lowest right 0.429 / 0.714; w rms 0.0798; speed nan density nan
+  K  8: tuning reads  128 spread 0.05263 +- 0.00329 (across 0.05104) F 9.50 / 19.00; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0002 rms 0.0583 max 0.281 lowest right 0.437 / 0.719; w rms 0.0554; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0002 rms 0.1122 max 0.375 lowest right 0.249 / 0.625; w rms 0.1133; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads   512: wrong   0 / 0 (gauss nan / -) mean -0.0033 rms 0.0588 max 0.210 lowest right 0.580 / 0.790; w rms 0.0560; speed nan density nan
+      tests_base scale 2 groups  8 reads   256: wrong   0 / 0 (gauss nan / -) mean -0.0077 rms 0.1100 max 0.309 lowest right 0.382 / 0.691; w rms 0.1128; speed nan density nan
+  K 16: tuning reads   64 spread 0.07483 +- 0.00661 (across 0.06850) F 6.68 / 13.36; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0003 rms 0.0837 max 0.311 lowest right 0.379 / 0.689; w rms 0.0782; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads   512: wrong   1 / 0 (gauss 0.43 / 0.000) mean -0.0005 rms 0.1595 max 0.528 lowest right 0.013 / 0.472; w rms 0.1605; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads   256: wrong   0 / 0 (gauss nan / -) mean -0.0067 rms 0.0855 max 0.247 lowest right 0.505 / 0.753; w rms 0.0794; speed nan density nan
+      tests_base scale 2 groups  8 reads   128: wrong   1 / 0 (gauss nan / -) mean -0.0155 rms 0.1621 max 0.528 lowest right 0.231 / 0.472; w rms 0.1659; speed nan density nan
+  K 32: tuning reads   32 spread 0.09522 +- 0.01190 (across 0.08935) F 5.25 / 10.50; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads   512: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0006 rms 0.1213 max 0.433 lowest right 0.133 / 0.567; w rms 0.1083; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads   256: wrong   5 / 0 (gauss 2.22 / 0.000) mean -0.0010 rms 0.2242 max 0.650 lowest right 0.023 / 0.350; w rms 0.2303; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads   128: wrong   0 / 0 (gauss nan / -) mean -0.0133 rms 0.1257 max 0.369 lowest right 0.263 / 0.631; w rms 0.1136; speed nan density nan
+      tests_base scale 2 groups  8 reads    64: wrong   2 / 0 (gauss nan / -) mean -0.0309 rms 0.2475 max 0.650 lowest right 0.023 / 0.350; w rms 0.2402; speed nan density nan
+  K 64: tuning reads   16 spread 0.11654 +- 0.02060 (across 0.12851) F 4.29 / 8.58; works True plain False; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 64 reads   256: wrong   1 / 0 (gauss 0.00 / 0.000) mean -0.0012 rms 0.1704 max 0.519 lowest right 0.087 / 0.481; w rms 0.1479; speed 0.407 density 0.374
+      tests      scale 2 groups 32 reads   128: wrong  15 / 0 (gauss 4.09 / 0.002) mean -0.0019 rms 0.3237 max 0.779 lowest right 0.008 / 0.221; w rms 0.3518; speed 0.426 density 0.267
+      tests_base scale 1 groups 16 reads    64: wrong   0 / 0 (gauss nan / -) mean -0.0267 rms 0.1655 max 0.407 lowest right 0.186 / 0.593; w rms 0.1556; speed nan density nan
+
+### R-OO-85 unit step frame R-OO-85: step 0.579068 theta -33.6794; zeros H (-0.00000, -0.00000) L (+0.00000, +0.00000); y at g=0 2.3689616612782103e-06; rows 3328 lost 0; groups {'tune_nf': 4, 'tune_n1': 4, 'test_n1': 64, 'test_n2': 32}; noise-free speed 0.3374 density 0.4806
+  slots per state {'PH': 233, 'PL': 262, 'NH': 267, 'NL': 228} largest deviation of a slot (steps) {'PH': '4.9e-06', 'PL': '8.4e-07', 'NH': '4.8e-06', 'NL': '8.4e-07'} own frame None s/row 2.8955588942307693
+  K  1: tuning reads 1024 spread 0.01544 +- 0.00034 (across 0.01443) F 32.38 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads 16384: wrong   0 / - (gauss 0.00 / -) mean +0.0001 rms 0.0152 max 0.064 lowest right 0.871 / -; w rms 0.0144; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads  8192: wrong   0 / - (gauss 0.00 / -) mean -0.0000 rms 0.0308 max 0.128 lowest right 0.744 / -; w rms 0.0292; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads  4096: wrong   0 / - (gauss nan / -) mean -0.0002 rms 0.0153 max 0.064 lowest right 0.871 / -; w rms 0.0144; speed nan density nan
+      tests_base scale 2 groups  8 reads  2048: wrong   0 / - (gauss nan / -) mean +0.0001 rms 0.0305 max 0.096 lowest right 0.808 / -; w rms 0.0294; speed nan density nan
+  K  2: tuning reads  512 spread 0.02136 +- 0.00067 (across 0.01983) F 23.40 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  8192: wrong   0 / - (gauss 0.00 / -) mean +0.0002 rms 0.0217 max 0.086 lowest right 0.827 / -; w rms 0.0204; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads  4096: wrong   0 / - (gauss 0.00 / -) mean -0.0000 rms 0.0442 max 0.202 lowest right 0.596 / -; w rms 0.0413; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads  2048: wrong   0 / - (gauss nan / -) mean -0.0004 rms 0.0217 max 0.086 lowest right 0.827 / -; w rms 0.0205; speed nan density nan
+      tests_base scale 2 groups  8 reads  1024: wrong   0 / - (gauss nan / -) mean +0.0002 rms 0.0444 max 0.149 lowest right 0.701 / -; w rms 0.0415; speed nan density nan
+  K  4: tuning reads  256 spread 0.02970 +- 0.00131 (across 0.02732) F 16.83 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  4096: wrong   0 / - (gauss 0.00 / -) mean +0.0003 rms 0.0306 max 0.118 lowest right 0.764 / -; w rms 0.0289; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads  2048: wrong   0 / - (gauss 0.00 / -) mean -0.0001 rms 0.0619 max 0.214 lowest right 0.571 / -; w rms 0.0578; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads  1024: wrong   0 / - (gauss nan / -) mean -0.0008 rms 0.0306 max 0.117 lowest right 0.767 / -; w rms 0.0291; speed nan density nan
+      tests_base scale 2 groups  8 reads   512: wrong   0 / - (gauss nan / -) mean +0.0005 rms 0.0618 max 0.193 lowest right 0.615 / -; w rms 0.0586; speed nan density nan
+  K  8: tuning reads  128 spread 0.04094 +- 0.00256 (across 0.03687) F 12.21 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  2048: wrong   0 / - (gauss 0.00 / -) mean +0.0006 rms 0.0433 max 0.157 lowest right 0.685 / -; w rms 0.0396; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads  1024: wrong   0 / - (gauss 0.00 / -) mean -0.0001 rms 0.0860 max 0.255 lowest right 0.490 / -; w rms 0.0813; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads   512: wrong   0 / - (gauss nan / -) mean -0.0016 rms 0.0424 max 0.129 lowest right 0.741 / -; w rms 0.0396; speed nan density nan
+      tests_base scale 2 groups  8 reads   256: wrong   0 / - (gauss nan / -) mean +0.0010 rms 0.0857 max 0.213 lowest right 0.574 / -; w rms 0.0801; speed nan density nan
+  K 16: tuning reads   64 spread 0.05611 +- 0.00496 (across 0.05341) F 8.91 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  1024: wrong   0 / - (gauss 0.00 / -) mean +0.0012 rms 0.0622 max 0.219 lowest right 0.562 / -; w rms 0.0553; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads   512: wrong   0 / - (gauss 0.00 / -) mean -0.0002 rms 0.1194 max 0.359 lowest right 0.281 / -; w rms 0.1146; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads   256: wrong   0 / - (gauss nan / -) mean -0.0033 rms 0.0594 max 0.198 lowest right 0.604 / -; w rms 0.0529; speed nan density nan
+      tests_base scale 2 groups  8 reads   128: wrong   0 / - (gauss nan / -) mean +0.0020 rms 0.1203 max 0.317 lowest right 0.365 / -; w rms 0.1176; speed nan density nan
+  K 32: tuning reads   32 spread 0.08962 +- 0.01120 (across 0.07967) F 5.58 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads   512: wrong   0 / - (gauss 0.00 / -) mean +0.0024 rms 0.0863 max 0.315 lowest right 0.371 / -; w rms 0.0781; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads   256: wrong   0 / - (gauss 1.35 / -) mean -0.0005 rms 0.1709 max 0.450 lowest right 0.099 / -; w rms 0.1501; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads   128: wrong   0 / - (gauss nan / -) mean -0.0066 rms 0.0782 max 0.222 lowest right 0.555 / -; w rms 0.0776; speed nan density nan
+      tests_base scale 2 groups  8 reads    64: wrong   0 / - (gauss nan / -) mean +0.0039 rms 0.1692 max 0.450 lowest right 0.099 / -; w rms 0.1457; speed nan density nan
+  K 64: tuning reads   16 spread 0.12988 +- 0.02296 (across 0.11781) F 3.85 / -; works False plain False; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads   256: wrong   1 / - (gauss 0.03 / -) mean +0.0049 rms 0.1275 max 0.528 lowest right 0.253 / -; w rms 0.1130; speed 0.391 density 0.380
+      tests      scale 2 groups 32 reads   128: wrong   5 / - (gauss 6.94 / -) mean -0.0010 rms 0.2297 max 0.614 lowest right 0.010 / -; w rms 0.2249; speed 0.421 density 0.292
+      tests_base scale 1 groups 16 reads    64: wrong   0 / - (gauss nan / -) mean -0.0132 rms 0.1007 max 0.251 lowest right 0.498 / -; w rms 0.1165; speed nan density nan
+
+### R-OO-40 unit step frame R-OO-40: step 0.402115 theta -45.6006; zeros H (+0.00000, -0.00000) L (-0.00000, +0.00000); y at g=0 3.6149344430408246e-10; rows 3328 lost 0; groups {'tune_nf': 4, 'tune_n1': 4, 'test_n1': 64, 'test_n2': 32}; noise-free speed 0.3598 density 0.4727
+  slots per state {'PH': 264, 'PL': 256, 'NH': 265, 'NL': 255} largest deviation of a slot (steps) {'PH': '1.1e-05', 'PL': '4.9e-06', 'NH': '1.0e-05', 'NL': '5.0e-06'} own frame None s/row 2.850192307692308
+  K  1: tuning reads 1024 spread 0.02191 +- 0.00048 (across 0.02004) F 22.82 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads 16384: wrong   0 / - (gauss 0.00 / -) mean +0.0002 rms 0.0217 max 0.093 lowest right 0.815 / -; w rms 0.0202; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads  8192: wrong   0 / - (gauss 0.00 / -) mean +0.0008 rms 0.0432 max 0.188 lowest right 0.624 / -; w rms 0.0409; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads  4096: wrong   0 / - (gauss nan / -) mean +0.0000 rms 0.0215 max 0.089 lowest right 0.821 / -; w rms 0.0197; speed nan density nan
+      tests_base scale 2 groups  8 reads  2048: wrong   0 / - (gauss nan / -) mean +0.0013 rms 0.0423 max 0.165 lowest right 0.669 / -; w rms 0.0407; speed nan density nan
+  K  2: tuning reads  512 spread 0.02994 +- 0.00094 (across 0.02733) F 16.70 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  8192: wrong   0 / - (gauss 0.00 / -) mean +0.0003 rms 0.0305 max 0.112 lowest right 0.776 / -; w rms 0.0282; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads  4096: wrong   0 / - (gauss 0.00 / -) mean +0.0016 rms 0.0618 max 0.252 lowest right 0.497 / -; w rms 0.0583; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads  2048: wrong   0 / - (gauss nan / -) mean +0.0000 rms 0.0308 max 0.105 lowest right 0.790 / -; w rms 0.0278; speed nan density nan
+      tests_base scale 2 groups  8 reads  1024: wrong   0 / - (gauss nan / -) mean +0.0025 rms 0.0599 max 0.181 lowest right 0.639 / -; w rms 0.0585; speed nan density nan
+  K  4: tuning reads  256 spread 0.04297 +- 0.00190 (across 0.03950) F 11.64 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  4096: wrong   0 / - (gauss 0.00 / -) mean +0.0007 rms 0.0437 max 0.163 lowest right 0.673 / -; w rms 0.0397; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads  2048: wrong   0 / - (gauss 0.00 / -) mean +0.0033 rms 0.0869 max 0.327 lowest right 0.346 / -; w rms 0.0815; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads  1024: wrong   0 / - (gauss nan / -) mean +0.0001 rms 0.0441 max 0.163 lowest right 0.673 / -; w rms 0.0387; speed nan density nan
+      tests_base scale 2 groups  8 reads   512: wrong   0 / - (gauss nan / -) mean +0.0050 rms 0.0828 max 0.246 lowest right 0.507 / -; w rms 0.0802; speed nan density nan
+  K  8: tuning reads  128 spread 0.05683 +- 0.00355 (across 0.05731) F 8.80 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  2048: wrong   0 / - (gauss 0.00 / -) mean +0.0013 rms 0.0618 max 0.220 lowest right 0.561 / -; w rms 0.0558; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads  1024: wrong   0 / - (gauss 0.01 / -) mean +0.0065 rms 0.1250 max 0.426 lowest right 0.149 / -; w rms 0.1156; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads   512: wrong   0 / - (gauss nan / -) mean +0.0001 rms 0.0618 max 0.198 lowest right 0.604 / -; w rms 0.0534; speed nan density nan
+      tests_base scale 2 groups  8 reads   256: wrong   0 / - (gauss nan / -) mean +0.0100 rms 0.1201 max 0.318 lowest right 0.365 / -; w rms 0.1189; speed nan density nan
+  K 16: tuning reads   64 spread 0.08111 +- 0.00717 (across 0.07763) F 6.16 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads  1024: wrong   0 / - (gauss 0.00 / -) mean +0.0027 rms 0.0854 max 0.269 lowest right 0.463 / -; w rms 0.0786; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads   512: wrong   2 / - (gauss 1.05 / -) mean +0.0131 rms 0.1736 max 0.578 lowest right 0.035 / -; w rms 0.1591; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads   256: wrong   0 / - (gauss nan / -) mean +0.0003 rms 0.0902 max 0.245 lowest right 0.509 / -; w rms 0.0769; speed nan density nan
+      tests_base scale 2 groups  8 reads   128: wrong   0 / - (gauss nan / -) mean +0.0201 rms 0.1635 max 0.402 lowest right 0.196 / -; w rms 0.1680; speed nan density nan
+  K 32: tuning reads   32 spread 0.11101 +- 0.01388 (across 0.10763) F 4.50 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads   512: wrong   0 / - (gauss 0.00 / -) mean +0.0054 rms 0.1229 max 0.374 lowest right 0.252 / -; w rms 0.1166; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads   256: wrong  13 / - (gauss 6.23 / -) mean +0.0262 rms 0.2479 max 0.776 lowest right 0.011 / -; w rms 0.2097; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads   128: wrong   0 / - (gauss nan / -) mean +0.0005 rms 0.1359 max 0.374 lowest right 0.252 / -; w rms 0.1086; speed nan density nan
+      tests_base scale 2 groups  8 reads    64: wrong   2 / - (gauss nan / -) mean +0.0402 rms 0.2183 max 0.572 lowest right 0.125 / -; w rms 0.1944; speed nan density nan
+  K 64: tuning reads   16 spread 0.15373 +- 0.02718 (across 0.13114) F 3.25 / -; works False plain False; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 64 reads   256: wrong   1 / - (gauss 0.29 / -) mean +0.0107 rms 0.1648 max 0.547 lowest right 0.025 / -; w rms 0.1705; speed 0.408 density 0.373
+      tests      scale 2 groups 32 reads   128: wrong  23 / - (gauss 13.30 / -) mean +0.0524 rms 0.3546 max 1.038 lowest right 0.003 / -; w rms 0.3126; speed 0.426 density 0.275
+      tests_base scale 1 groups 16 reads    64: wrong   1 / - (gauss nan / -) mean +0.0011 rms 0.1768 max 0.547 lowest right 0.171 / -; w rms 0.1486; speed nan density nan
+
+### S-SG-85 unit step frame S-SG-85: step 0.578709 theta -33.6701; zeros H (+0.00005, +0.00002) L (-0.00000, -0.00001); y at g=0 None; rows 1664 lost 0; groups {'tune_nf': 2, 'tune_n1': 2, 'test_n1': 32, 'test_n2': 16}; noise-free speed 0.3430 density 0.4627
+  slots per state {'PH': 263, 'PL': 249, 'NH': 242, 'NL': 270} largest deviation of a slot (steps) {'PH': '7.9e-04', 'PL': '5.2e-04', 'NH': '8.4e-04', 'NL': '5.0e-04'} own frame None s/row 3.2699338942307694
+  K  1: tuning reads  512 spread 0.01414 +- 0.00044 (across 0.01347) F 35.36 / 70.72; works True plain True; noise-free: wrong 0/0 max 0.0014
+      tests      scale 1 groups 32 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0002 rms 0.0151 max 0.070 lowest right 0.860 / 0.930; w rms 0.0137; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0006 rms 0.0299 max 0.120 lowest right 0.761 / 0.880; w rms 0.0285; speed 0.421 density 0.286
+      tests_base scale 1 groups  8 reads  2048: wrong   0 / 0 (gauss nan / -) mean +0.0001 rms 0.0150 max 0.060 lowest right 0.879 / 0.940; w rms 0.0137; speed nan density nan
+      tests_base scale 2 groups  4 reads  1024: wrong   0 / 0 (gauss nan / -) mean -0.0015 rms 0.0296 max 0.120 lowest right 0.761 / 0.880; w rms 0.0285; speed nan density nan
+  K  2: tuning reads  256 spread 0.02052 +- 0.00091 (across 0.01883) F 24.36 / 48.73; works True plain True; noise-free: wrong 0/0 max 0.0023
+      tests      scale 1 groups 32 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0004 rms 0.0215 max 0.079 lowest right 0.843 / 0.921; w rms 0.0195; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0011 rms 0.0421 max 0.164 lowest right 0.672 / 0.836; w rms 0.0402; speed 0.421 density 0.286
+      tests_base scale 1 groups  8 reads  1024: wrong   0 / 0 (gauss nan / -) mean +0.0002 rms 0.0210 max 0.064 lowest right 0.871 / 0.936; w rms 0.0188; speed nan density nan
+      tests_base scale 2 groups  4 reads   512: wrong   0 / 0 (gauss nan / -) mean -0.0031 rms 0.0406 max 0.118 lowest right 0.764 / 0.882; w rms 0.0406; speed nan density nan
+  K  4: tuning reads  128 spread 0.02935 +- 0.00183 (across 0.02724) F 17.04 / 34.07; works True plain True; noise-free: wrong 0/0 max 0.0035
+      tests      scale 1 groups 32 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0007 rms 0.0301 max 0.103 lowest right 0.794 / 0.897; w rms 0.0278; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0023 rms 0.0595 max 0.209 lowest right 0.582 / 0.791; w rms 0.0568; speed 0.421 density 0.286
+      tests_base scale 1 groups  8 reads   512: wrong   0 / 0 (gauss nan / -) mean +0.0005 rms 0.0284 max 0.090 lowest right 0.820 / 0.910; w rms 0.0266; speed nan density nan
+      tests_base scale 2 groups  4 reads   256: wrong   0 / 0 (gauss nan / -) mean -0.0061 rms 0.0584 max 0.177 lowest right 0.647 / 0.823; w rms 0.0568; speed nan density nan
+  K  8: tuning reads   64 spread 0.03875 +- 0.00343 (across 0.03719) F 12.90 / 25.80; works True plain True; noise-free: wrong 0/0 max 0.0043
+      tests      scale 1 groups 32 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0014 rms 0.0434 max 0.148 lowest right 0.705 / 0.852; w rms 0.0394; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads   512: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0045 rms 0.0813 max 0.268 lowest right 0.465 / 0.732; w rms 0.0819; speed 0.421 density 0.286
+      tests_base scale 1 groups  8 reads   256: wrong   0 / 0 (gauss nan / -) mean +0.0009 rms 0.0417 max 0.120 lowest right 0.759 / 0.880; w rms 0.0369; speed nan density nan
+      tests_base scale 2 groups  4 reads   128: wrong   0 / 0 (gauss nan / -) mean -0.0122 rms 0.0811 max 0.207 lowest right 0.585 / 0.793; w rms 0.0817; speed nan density nan
+  K 16: tuning reads   32 spread 0.04819 +- 0.00602 (across 0.05290) F 10.38 / 20.75; works True plain True; noise-free: wrong 0/0 max 0.0050
+      tests      scale 1 groups 32 reads   512: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0029 rms 0.0635 max 0.221 lowest right 0.558 / 0.779; w rms 0.0554; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads   256: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0091 rms 0.1154 max 0.355 lowest right 0.289 / 0.645; w rms 0.1215; speed 0.421 density 0.286
+      tests_base scale 1 groups  8 reads   128: wrong   0 / 0 (gauss nan / -) mean +0.0018 rms 0.0562 max 0.164 lowest right 0.672 / 0.836; w rms 0.0501; speed nan density nan
+      tests_base scale 2 groups  4 reads    64: wrong   0 / 0 (gauss nan / -) mean -0.0245 rms 0.1085 max 0.283 lowest right 0.434 / 0.717; w rms 0.1198; speed nan density nan
+  K 32: tuning reads   16 spread 0.06131 +- 0.01084 (across 0.07802) F 8.16 / 16.31; works True plain True; noise-free: wrong 0/0 max 0.0053
+      tests      scale 1 groups 32 reads   256: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0057 rms 0.0928 max 0.291 lowest right 0.418 / 0.709; w rms 0.0714; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads   128: wrong   1 / 0 (gauss 0.01 / 0.000) mean -0.0181 rms 0.1756 max 0.523 lowest right 0.231 / 0.477; w rms 0.1750; speed 0.421 density 0.286
+      tests_base scale 1 groups  8 reads    64: wrong   0 / 0 (gauss nan / -) mean +0.0036 rms 0.0833 max 0.223 lowest right 0.554 / 0.777; w rms 0.0629; speed nan density nan
+  K 64: tuning reads    0 spread - +- - (across -) F - / -; works True plain None; noise-free: None
+      tests      scale 1 groups 32 reads   128: wrong   1 / 0 (gauss nan / -) mean -0.0115 rms 0.1333 max 0.521 lowest right 0.266 / 0.479; w rms 0.1029; speed 0.393 density 0.370
+      tests      scale 2 groups 16 reads    64: wrong   3 / 0 (gauss nan / -) mean -0.0362 rms 0.2779 max 0.718 lowest right 0.010 / 0.282; w rms 0.2454; speed 0.421 density 0.286
+
+### S-SG-40 unit step frame S-SG-40: step 0.401729 theta -45.5651; zeros H (-0.00006, -0.00000) L (+0.00002, -0.00006); y at g=0 None; rows 1664 lost 0; groups {'tune_nf': 2, 'tune_n1': 2, 'test_n1': 32, 'test_n2': 16}; noise-free speed 0.3603 density 0.4554
+  slots per state {'PH': 256, 'PL': 256, 'NH': 250, 'NL': 262} largest deviation of a slot (steps) {'PH': '8.2e-04', 'PL': '6.8e-04', 'NH': '8.4e-04', 'NL': '7.5e-04'} own frame None s/row 3.1810576923076916
+  K  1: tuning reads  512 spread 0.02028 +- 0.00063 (across 0.01913) F 24.66 / 49.31; works True plain True; noise-free: wrong 0/0 max 0.0016
+      tests      scale 1 groups 32 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0001 rms 0.0207 max 0.089 lowest right 0.822 / 0.911; w rms 0.0196; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0008 rms 0.0409 max 0.153 lowest right 0.694 / 0.847; w rms 0.0393; speed 0.425 density 0.246
+      tests_base scale 1 groups  8 reads  2048: wrong   0 / 0 (gauss nan / -) mean +0.0000 rms 0.0211 max 0.089 lowest right 0.822 / 0.911; w rms 0.0198; speed nan density nan
+      tests_base scale 2 groups  4 reads  1024: wrong   0 / 0 (gauss nan / -) mean +0.0000 rms 0.0410 max 0.134 lowest right 0.733 / 0.866; w rms 0.0395; speed nan density nan
+  K  2: tuning reads  256 spread 0.02878 +- 0.00127 (across 0.02549) F 17.38 / 34.75; works True plain True; noise-free: wrong 0/0 max 0.0026
+      tests      scale 1 groups 32 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0003 rms 0.0291 max 0.109 lowest right 0.781 / 0.891; w rms 0.0277; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0017 rms 0.0586 max 0.200 lowest right 0.601 / 0.800; w rms 0.0550; speed 0.425 density 0.246
+      tests_base scale 1 groups  8 reads  1024: wrong   0 / 0 (gauss nan / -) mean +0.0001 rms 0.0298 max 0.108 lowest right 0.785 / 0.892; w rms 0.0281; speed nan density nan
+      tests_base scale 2 groups  4 reads   512: wrong   0 / 0 (gauss nan / -) mean +0.0000 rms 0.0592 max 0.178 lowest right 0.643 / 0.822; w rms 0.0561; speed nan density nan
+  K  4: tuning reads  128 spread 0.04056 +- 0.00253 (across 0.03713) F 12.33 / 24.66; works True plain True; noise-free: wrong 0/0 max 0.0051
+      tests      scale 1 groups 32 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0005 rms 0.0407 max 0.180 lowest right 0.641 / 0.820; w rms 0.0384; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0033 rms 0.0830 max 0.257 lowest right 0.487 / 0.743; w rms 0.0763; speed 0.425 density 0.246
+      tests_base scale 1 groups  8 reads   512: wrong   0 / 0 (gauss nan / -) mean +0.0002 rms 0.0419 max 0.119 lowest right 0.763 / 0.881; w rms 0.0388; speed nan density nan
+      tests_base scale 2 groups  4 reads   256: wrong   0 / 0 (gauss nan / -) mean +0.0001 rms 0.0837 max 0.198 lowest right 0.605 / 0.802; w rms 0.0771; speed nan density nan
+  K  8: tuning reads   64 spread 0.05781 +- 0.00511 (across 0.05618) F 8.65 / 17.30; works True plain True; noise-free: wrong 0/0 max 0.0061
+      tests      scale 1 groups 32 reads  1024: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0010 rms 0.0570 max 0.183 lowest right 0.634 / 0.817; w rms 0.0560; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads   512: wrong   0 / 0 (gauss 0.01 / 0.000) mean -0.0066 rms 0.1129 max 0.372 lowest right 0.256 / 0.628; w rms 0.1086; speed 0.425 density 0.246
+      tests_base scale 1 groups  8 reads   256: wrong   0 / 0 (gauss nan / -) mean +0.0003 rms 0.0576 max 0.167 lowest right 0.665 / 0.833; w rms 0.0564; speed nan density nan
+      tests_base scale 2 groups  4 reads   128: wrong   0 / 0 (gauss nan / -) mean +0.0002 rms 0.1134 max 0.317 lowest right 0.366 / 0.683; w rms 0.1137; speed nan density nan
+  K 16: tuning reads   32 spread 0.08486 +- 0.01061 (across 0.07616) F 5.89 / 11.78; works True plain True; noise-free: wrong 0/0 max 0.0066
+      tests      scale 1 groups 32 reads   512: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0020 rms 0.0823 max 0.309 lowest right 0.383 / 0.691; w rms 0.0795; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads   256: wrong   0 / 0 (gauss 0.82 / 0.000) mean -0.0132 rms 0.1524 max 0.422 lowest right 0.156 / 0.578; w rms 0.1556; speed 0.425 density 0.246
+      tests_base scale 1 groups  8 reads   128: wrong   0 / 0 (gauss nan / -) mean +0.0006 rms 0.0769 max 0.208 lowest right 0.583 / 0.792; w rms 0.0827; speed nan density nan
+      tests_base scale 2 groups  4 reads    64: wrong   0 / 0 (gauss nan / -) mean +0.0003 rms 0.1499 max 0.344 lowest right 0.312 / 0.656; w rms 0.1643; speed nan density nan
+  K 32: tuning reads   16 spread 0.10694 +- 0.01891 (across 0.12449) F 4.68 / 9.35; works True plain True; noise-free: wrong 0/0 max 0.0121
+      tests      scale 1 groups 32 reads   256: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0040 rms 0.1134 max 0.345 lowest right 0.310 / 0.655; w rms 0.1070; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads   128: wrong   1 / 0 (gauss 2.48 / 0.000) mean -0.0265 rms 0.2153 max 0.673 lowest right 0.019 / 0.327; w rms 0.2216; speed 0.425 density 0.246
+      tests_base scale 1 groups  8 reads    64: wrong   0 / 0 (gauss nan / -) mean +0.0012 rms 0.1062 max 0.253 lowest right 0.494 / 0.747; w rms 0.1193; speed nan density nan
+  K 64: tuning reads    0 spread - +- - (across -) F - / -; works True plain None; noise-free: None
+      tests      scale 1 groups 32 reads   128: wrong   0 / 0 (gauss nan / -) mean -0.0080 rms 0.1565 max 0.390 lowest right 0.219 / 0.610; w rms 0.1598; speed 0.409 density 0.348
+      tests      scale 2 groups 16 reads    64: wrong   8 / 0 (gauss nan / -) mean -0.0529 rms 0.3045 max 0.830 lowest right 0.026 / 0.170; w rms 0.3368; speed 0.425 density 0.246
+
+### B2-SG-85 unit third of a step frame R-SG-85: step 0.579068 theta -33.6794; zeros H (+0.00000, +0.00000) L (+0.00000, +0.00000); y at g=0 None; rows 1152 lost 0; groups {'tune_nf': 2, 'tune_n1': 2, 'test_n1': 32, 'test_n2': 0}; noise-free speed 0.3374 density 0.4804
+  slots per state {'PH': 576, 'PL': 448, 'NH': 480, 'NL': 544} largest deviation of a slot (steps) {'PH': '4.1e-06', 'PL': '3.6e-07', 'NH': '4.1e-06', 'NL': '3.6e-07'} own frame {'theta_deg': -33.67943710756921, 'step': 0.5790676810999253, 'zeros': {'H': [-6.879702455089523e-08, -6.025974325800758e-08], 'L': [1.0677683343028948e-08, 4.9287958077515576e-08]}} s/row 2.223498263888889
+  K  1: tuning reads  512 spread 0.04396 +- 0.00137 (across 0.04281) F 11.37 / 22.75; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 32 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0008 rms 0.0461 max 0.202 lowest right 0.596 / 0.798; w rms 0.1149; speed 0.386 density 0.380
+      tests_base scale 1 groups  8 reads  2048: wrong   0 / 0 (gauss nan / -) mean -0.0011 rms 0.0465 max 0.202 lowest right 0.596 / 0.798; w rms 0.1113; speed nan density nan
+  K  2: tuning reads  256 spread 0.06513 +- 0.00288 (across 0.06163) F 7.68 / 15.35; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 32 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0017 rms 0.0646 max 0.237 lowest right 0.525 / 0.763; w rms 0.1638; speed 0.386 density 0.380
+      tests_base scale 1 groups  8 reads  1024: wrong   0 / 0 (gauss nan / -) mean -0.0022 rms 0.0642 max 0.237 lowest right 0.525 / 0.763; w rms 0.1572; speed nan density nan
+  K  4: tuning reads  128 spread 0.09112 +- 0.00570 (across 0.09276) F 5.49 / 10.97; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 32 reads  2048: wrong   0 / 0 (gauss 0.00 / 0.000) mean -0.0033 rms 0.0915 max 0.373 lowest right 0.254 / 0.627; w rms 0.2335; speed 0.386 density 0.380
+      tests_base scale 1 groups  8 reads   512: wrong   0 / 0 (gauss nan / -) mean -0.0045 rms 0.0889 max 0.312 lowest right 0.376 / 0.688; w rms 0.2146; speed nan density nan
+  K  8: tuning reads   64 spread 0.11554 +- 0.01021 (across 0.13882) F 4.33 / 8.65; works True plain True; noise-free: wrong 0/0 max 0.0001
+      tests      scale 1 groups 32 reads  1024: wrong   0 / 0 (gauss 0.02 / 0.000) mean -0.0066 rms 0.1292 max 0.450 lowest right 0.100 / 0.550; w rms 0.3356; speed 0.386 density 0.380
+      tests_base scale 1 groups  8 reads   256: wrong   0 / 0 (gauss nan / -) mean -0.0090 rms 0.1203 max 0.370 lowest right 0.261 / 0.630; w rms 0.3176; speed nan density nan
+  K 16: tuning reads   32 spread 0.17110 +- 0.02139 (across 0.19395) F 2.92 / 5.84; works True plain False; noise-free: wrong 0/0 max 0.0001
+      tests      scale 1 groups 32 reads   512: wrong   4 / 0 (gauss 1.78 / 0.000) mean -0.0133 rms 0.1823 max 0.649 lowest right 0.006 / 0.351; w rms 0.4917; speed 0.386 density 0.380
+      tests_base scale 1 groups  8 reads   128: wrong   0 / 0 (gauss nan / -) mean -0.0179 rms 0.1732 max 0.496 lowest right 0.008 / 0.504; w rms 0.4402; speed nan density nan
+  g_1 0.260730559 g_2 0.559243400
+  without table (tune_nf): [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.2617985074804805, 'rms_error_thirds': 0.1324243450451359, 'wrong_plain_noise_free': 0, 'wrong_parity_noise_free': 0}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.523597014960961, 'rms_error_thirds': 0.187276360344478, 'wrong_plain_noise_free': 6, 'wrong_parity_noise_free': 0}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.7853955224414415, 'rms_error_thirds': 0.2502967974192283, 'wrong_plain_noise_free': 14, 'wrong_parity_noise_free': 0}, {'K': 8, 'reads': 64, 'largest_error_thirds': 1.047194029921922, 'rms_error_thirds': 0.3687902708993169, 'wrong_plain_noise_free': 17, 'wrong_parity_noise_free': 1}, {'K': 16, 'reads': 32, 'largest_error_thirds': 1.0471978476916424, 'rms_error_thirds': 0.5296977732839685, 'wrong_plain_noise_free': 17, 'wrong_parity_noise_free': 3}]
+  without table (test_n1): [{'K': 1, 'reads': 8192, 'largest_error_thirds': 0.2617985074804805, 'rms_error_thirds': 0.15212419125164095, 'wrong_plain_noise_free': 0, 'wrong_parity_noise_free': 0}, {'K': 2, 'reads': 4096, 'largest_error_thirds': 0.523597014960961, 'rms_error_thirds': 0.21606741182477768, 'wrong_plain_noise_free': 236, 'wrong_parity_noise_free': 0}, {'K': 4, 'reads': 2048, 'largest_error_thirds': 1.047194029921922, 'rms_error_thirds': 0.3069859459821728, 'wrong_plain_noise_free': 378, 'wrong_parity_noise_free': 2}, {'K': 8, 'reads': 1024, 'largest_error_thirds': 1.3089938099923093, 'rms_error_thirds': 0.44420240772770353, 'wrong_plain_noise_free': 370, 'wrong_parity_noise_free': 38}, {'K': 16, 'reads': 512, 'largest_error_thirds': 2.094391877613565, 'rms_error_thirds': 0.6448115805112401, 'wrong_plain_noise_free': 282, 'wrong_parity_noise_free': 75}]
+
+### B2-SG-40 unit third of a step frame R-SG-40: step 0.402117 theta -45.6005; zeros H (+0.00000, -0.00000) L (-0.00000, +0.00000); y at g=0 None; rows 1152 lost 0; groups {'tune_nf': 2, 'tune_n1': 2, 'test_n1': 32, 'test_n2': 0}; noise-free speed 0.3598 density 0.4727
+  slots per state {'PH': 544, 'PL': 480, 'NH': 512, 'NL': 512} largest deviation of a slot (steps) {'PH': '5.2e-06', 'PL': '2.1e-06', 'NH': '5.2e-06', 'NL': '2.1e-06'} own frame {'theta_deg': -45.60062431895723, 'step': 0.40211469073256817, 'zeros': {'H': [-3.6168427651129666e-07, -2.759661661508286e-07], 'L': [3.109487546619939e-08, 1.9230980660511736e-07]}} s/row 1.9023263888888888
+  K  1: tuning reads  512 spread 0.06334 +- 0.00198 (across 0.05920) F 7.89 / 15.79; works True plain True; noise-free: wrong 0/0 max 0.0000
+      tests      scale 1 groups 32 reads  8192: wrong   0 / 0 (gauss 0.00 / 0.000) mean +0.0004 rms 0.0645 max 0.292 lowest right 0.415 / 0.708; w rms 0.1419; speed 0.406 density 0.383
+      tests_base scale 1 groups  8 reads  2048: wrong   0 / 0 (gauss nan / -) mean +0.0011 rms 0.0636 max 0.212 lowest right 0.575 / 0.788; w rms 0.1372; speed nan density nan
+  K  2: tuning reads  256 spread 0.09334 +- 0.00413 (across 0.08531) F 5.36 / 10.71; works True plain True; noise-free: wrong 0/0 max 0.0001
+      tests      scale 1 groups 32 reads  4096: wrong   0 / 0 (gauss 0.00 / 0.000) mean +0.0009 rms 0.0898 max 0.349 lowest right 0.301 / 0.651; w rms 0.2008; speed 0.406 density 0.383
+      tests_base scale 1 groups  8 reads  1024: wrong   0 / 0 (gauss nan / -) mean +0.0022 rms 0.0876 max 0.303 lowest right 0.393 / 0.697; w rms 0.1917; speed nan density nan
+  K  4: tuning reads  128 spread 0.13591 +- 0.00849 (across 0.12164) F 3.68 / 7.36; works True plain False; noise-free: wrong 0/0 max 0.0001
+      tests      scale 1 groups 32 reads  2048: wrong   1 / 0 (gauss 0.48 / 0.000) mean +0.0018 rms 0.1259 max 0.533 lowest right 0.131 / 0.467; w rms 0.2831; speed 0.406 density 0.383
+      tests_base scale 1 groups  8 reads   512: wrong   0 / 0 (gauss nan / -) mean +0.0043 rms 0.1255 max 0.384 lowest right 0.231 / 0.616; w rms 0.2706; speed nan density nan
+  K  8: tuning reads   64 spread 0.18288 +- 0.01616 (across 0.17636) F 2.73 / 5.47; works True plain False; noise-free: wrong 0/0 max 0.0001
+      tests      scale 1 groups 32 reads  1024: wrong   2 / 0 (gauss 6.41 / 0.000) mean +0.0035 rms 0.1816 max 0.589 lowest right 0.002 / 0.411; w rms 0.4027; speed 0.406 density 0.383
+      tests_base scale 1 groups  8 reads   256: wrong   1 / 0 (gauss nan / -) mean +0.0087 rms 0.1863 max 0.554 lowest right 0.002 / 0.446; w rms 0.3932; speed nan density nan
+  K 16: tuning reads   32 spread 0.24062 +- 0.03008 (across 0.21172) F 2.08 / 4.16; works True plain False; noise-free: wrong 0/0 max 0.0002
+      tests      scale 1 groups 32 reads   512: wrong  24 / 0 (gauss 19.31 / 0.017) mean +0.0071 rms 0.2504 max 0.861 lowest right 0.024 / 0.139; w rms 0.5586; speed 0.406 density 0.383
+      tests_base scale 1 groups  8 reads   128: wrong   7 / 0 (gauss nan / -) mean +0.0174 rms 0.2483 max 0.784 lowest right 0.026 / 0.216; w rms 0.5425; speed nan density nan
+  g_1 0.281211219 g_2 0.591283746
+  without table (tune_nf): [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.178200164773763, 'rms_error_thirds': 0.12072773475243556, 'wrong_plain_noise_free': 0, 'wrong_parity_noise_free': 0}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.356400329547526, 'rms_error_thirds': 0.17000670745282787, 'wrong_plain_noise_free': 0, 'wrong_parity_noise_free': 0}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.5346008048976838, 'rms_error_thirds': 0.24854372106620676, 'wrong_plain_noise_free': 7, 'wrong_parity_noise_free': 0}, {'K': 8, 'reads': 64, 'largest_error_thirds': 0.891000823868815, 'rms_error_thirds': 0.3543058385416004, 'wrong_plain_noise_free': 11, 'wrong_parity_noise_free': 0}, {'K': 16, 'reads': 32, 'largest_error_thirds': 1.425601318190104, 'rms_error_thirds': 0.5834185119614418, 'wrong_plain_noise_free': 14, 'wrong_parity_noise_free': 4}]
+  without table (test_n1): [{'K': 1, 'reads': 8192, 'largest_error_thirds': 0.178200164773763, 'rms_error_thirds': 0.10446055503226481, 'wrong_plain_noise_free': 0, 'wrong_parity_noise_free': 0}, {'K': 2, 'reads': 4096, 'largest_error_thirds': 0.356400329547526, 'rms_error_thirds': 0.14830568054866164, 'wrong_plain_noise_free': 0, 'wrong_parity_noise_free': 0}, {'K': 4, 'reads': 2048, 'largest_error_thirds': 0.712800659095052, 'rms_error_thirds': 0.20966196365180384, 'wrong_plain_noise_free': 62, 'wrong_parity_noise_free': 0}, {'K': 8, 'reads': 1024, 'largest_error_thirds': 1.2474008428399461, 'rms_error_thirds': 0.2984873370432781, 'wrong_plain_noise_free': 133, 'wrong_parity_noise_free': 2}, {'K': 16, 'reads': 512, 'largest_error_thirds': 1.6038008618110773, 'rms_error_thirds': 0.42329861186969264, 'wrong_plain_noise_free': 143, 'wrong_parity_noise_free': 10}]
+
+### B2-OO-85 unit third of a step frame R-OO-85: step 0.579068 theta -33.6794; zeros H (-0.00000, -0.00000) L (+0.00000, +0.00000); y at g=0 2.3689616612782103e-06; rows 640 lost 0; groups {'tune_nf': 2, 'tune_n1': 2, 'test_n1': 16, 'test_n2': 0}; noise-free speed 0.3374 density 0.4806
+  slots per state {'PH': 233, 'PL': 262, 'NH': 267, 'NL': 228} largest deviation of a slot (steps) {'PH': '4.9e-06', 'PL': '8.4e-07', 'NH': '4.8e-06', 'NL': '8.4e-07'} own frame {'theta_deg': -33.67941276084848, 'step': 0.579067513984791, 'zeros': {'H': [-2.0650568471065726e-08, 2.3539033056807827e-08], 'L': [-1.0220295686136502e-09, 9.014315315032803e-09]}} s/row 2.516859375
+  K  1: tuning reads  512 spread 0.04669 +- 0.00146 (across 0.04443) F 10.71 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads  4096: wrong   0 / - (gauss 0.00 / -) mean +0.0000 rms 0.0465 max 0.170 lowest right 0.660 / -; w rms 0.1305; speed 0.383 density 0.389
+      tests_base scale 1 groups  4 reads  1024: wrong   0 / - (gauss nan / -) mean +0.0012 rms 0.0463 max 0.157 lowest right 0.687 / -; w rms 0.1393; speed nan density nan
+  K  2: tuning reads  256 spread 0.06736 +- 0.00298 (across 0.06191) F 7.42 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads  2048: wrong   0 / - (gauss 0.00 / -) mean +0.0001 rms 0.0654 max 0.244 lowest right 0.512 / -; w rms 0.1864; speed 0.383 density 0.389
+      tests_base scale 1 groups  4 reads   512: wrong   0 / - (gauss nan / -) mean +0.0023 rms 0.0652 max 0.191 lowest right 0.619 / -; w rms 0.1876; speed nan density nan
+  K  4: tuning reads  128 spread 0.09559 +- 0.00597 (across 0.08439) F 5.23 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads  1024: wrong   0 / - (gauss 0.00 / -) mean +0.0002 rms 0.0928 max 0.335 lowest right 0.330 / -; w rms 0.2637; speed 0.383 density 0.389
+      tests_base scale 1 groups  4 reads   256: wrong   0 / - (gauss nan / -) mean +0.0046 rms 0.0934 max 0.310 lowest right 0.379 / -; w rms 0.2738; speed nan density nan
+  K  8: tuning reads   64 spread 0.14015 +- 0.01239 (across 0.12240) F 3.57 / -; works False plain False; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads   512: wrong   1 / - (gauss 0.18 / -) mean +0.0004 rms 0.1329 max 0.555 lowest right 0.172 / -; w rms 0.3606; speed 0.383 density 0.389
+      tests_base scale 1 groups  4 reads   128: wrong   0 / - (gauss nan / -) mean +0.0093 rms 0.1330 max 0.414 lowest right 0.172 / -; w rms 0.3454; speed nan density nan
+  K 16: tuning reads   32 spread 0.20256 +- 0.02532 (across 0.17045) F 2.47 / -; works False plain False; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads   256: wrong   1 / - (gauss 3.47 / -) mean +0.0008 rms 0.1862 max 0.672 lowest right 0.008 / -; w rms 0.4989; speed 0.383 density 0.389
+      tests_base scale 1 groups  4 reads    64: wrong   0 / - (gauss nan / -) mean +0.0186 rms 0.1878 max 0.496 lowest right 0.008 / -; w rms 0.3975; speed nan density nan
+  g_1 0.260730559 g_2 0.559243400
+  without table (tune_nf): [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.30256544448272527, 'rms_error_thirds': 0.17807347009720778, 'wrong_plain_noise_free': 0}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.6051308889654505, 'rms_error_thirds': 0.2302943507356409, 'wrong_plain_noise_free': 12}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.6051321615553573, 'rms_error_thirds': 0.2544592278687828, 'wrong_plain_noise_free': 10}, {'K': 8, 'reads': 64, 'largest_error_thirds': 1.0879647846938867, 'rms_error_thirds': 0.3226222760583405, 'wrong_plain_noise_free': 9}, {'K': 16, 'reads': 32, 'largest_error_thirds': 1.1287329942860378, 'rms_error_thirds': 0.4874352358787417, 'wrong_plain_noise_free': 11}]
+  without table (test_n1): [{'K': 1, 'reads': 4096, 'largest_error_thirds': 0.30256544448272527, 'rms_error_thirds': 0.1588089883738709, 'wrong_plain_noise_free': 0}, {'K': 2, 'reads': 2048, 'largest_error_thirds': 0.6051308889654505, 'rms_error_thirds': 0.2280197570629262, 'wrong_plain_noise_free': 105}, {'K': 4, 'reads': 1024, 'largest_error_thirds': 1.1694948409286567, 'rms_error_thirds': 0.32398765657862505, 'wrong_plain_noise_free': 182}, {'K': 8, 'reads': 512, 'largest_error_thirds': 1.4720602854113825, 'rms_error_thirds': 0.4475483318988143, 'wrong_plain_noise_free': 170}, {'K': 16, 'reads': 256, 'largest_error_thirds': 1.6523236462974662, 'rms_error_thirds': 0.6163053647716463, 'wrong_plain_noise_free': 124}]
+
+### B2-OO-40 unit third of a step frame R-OO-40: step 0.402115 theta -45.6006; zeros H (+0.00000, -0.00000) L (-0.00000, +0.00000); y at g=0 3.6139016299689306e-10; rows 640 lost 0; groups {'tune_nf': 2, 'tune_n1': 2, 'test_n1': 16, 'test_n2': 0}; noise-free speed 0.3598 density 0.4727
+  slots per state {'PH': 264, 'PL': 256, 'NH': 265, 'NL': 255} largest deviation of a slot (steps) {'PH': '1.1e-05', 'PL': '4.9e-06', 'NH': '1.0e-05', 'NL': '5.0e-06'} own frame {'theta_deg': -45.60065729560061, 'step': 0.4021140639148082, 'zeros': {'H': [3.1608282419924225e-07, 2.8679575557176853e-08], 'L': [-9.794226644048617e-08, 5.1927992612154725e-08]}} s/row 2.35390625
+  K  1: tuning reads  512 spread 0.06742 +- 0.00211 (across 0.06028) F 7.42 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads  4096: wrong   0 / - (gauss 0.00 / -) mean +0.0000 rms 0.0651 max 0.220 lowest right 0.561 / -; w rms 0.1468; speed 0.406 density 0.395
+      tests_base scale 1 groups  4 reads  1024: wrong   0 / - (gauss nan / -) mean -0.0002 rms 0.0652 max 0.213 lowest right 0.574 / -; w rms 0.1407; speed nan density nan
+  K  2: tuning reads  256 spread 0.09367 +- 0.00414 (across 0.08642) F 5.34 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads  2048: wrong   0 / - (gauss 0.00 / -) mean +0.0001 rms 0.0923 max 0.305 lowest right 0.390 / -; w rms 0.2166; speed 0.406 density 0.395
+      tests_base scale 1 groups  4 reads   512: wrong   0 / - (gauss nan / -) mean -0.0004 rms 0.0936 max 0.305 lowest right 0.390 / -; w rms 0.2184; speed nan density nan
+  K  4: tuning reads  128 spread 0.14001 +- 0.00875 (across 0.12823) F 3.57 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads  1024: wrong   0 / - (gauss 0.36 / -) mean +0.0001 rms 0.1298 max 0.422 lowest right 0.155 / -; w rms 0.2977; speed 0.406 density 0.395
+      tests_base scale 1 groups  4 reads   256: wrong   0 / - (gauss nan / -) mean -0.0008 rms 0.1333 max 0.404 lowest right 0.192 / -; w rms 0.3097; speed nan density nan
+  K  8: tuning reads   64 spread 0.20233 +- 0.01788 (across 0.16775) F 2.47 / -; works True plain True; noise-free: wrong 0/None max 0.0000
+      tests      scale 1 groups 16 reads   512: wrong   0 / - (gauss 6.90 / -) mean +0.0002 rms 0.1751 max 0.495 lowest right 0.011 / -; w rms 0.4248; speed 0.406 density 0.395
+      tests_base scale 1 groups  4 reads   128: wrong   0 / - (gauss nan / -) mean -0.0017 rms 0.1868 max 0.486 lowest right 0.028 / -; w rms 0.3813; speed nan density nan
+  K 16: tuning reads   32 spread 0.27082 +- 0.03385 (across 0.27123) F 1.85 / -; works False plain False; noise-free: wrong 0/None max 0.0001
+      tests      scale 1 groups 16 reads   256: wrong   6 / - (gauss 16.60 / -) mean +0.0004 rms 0.2282 max 0.641 lowest right 0.027 / -; w rms 0.6211; speed 0.406 density 0.395
+      tests_base scale 1 groups  4 reads    64: wrong   3 / - (gauss nan / -) mean -0.0034 rms 0.2340 max 0.542 lowest right 0.027 / -; w rms 0.5493; speed nan density nan
+  g_1 0.281211219 g_2 0.591283746
+  without table (tune_nf): [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.21635745825049169, 'rms_error_thirds': 0.1003435066636344, 'wrong_plain_noise_free': 0}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.43271491650098337, 'rms_error_thirds': 0.13902832700673767, 'wrong_plain_noise_free': 0}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.43271491650098337, 'rms_error_thirds': 0.1942005358940183, 'wrong_plain_noise_free': 0}, {'K': 8, 'reads': 64, 'largest_error_thirds': 0.7891149354721154, 'rms_error_thirds': 0.3196182461755759, 'wrong_plain_noise_free': 7}, {'K': 16, 'reads': 32, 'largest_error_thirds': 1.1836728690727654, 'rms_error_thirds': 0.5470743957479084, 'wrong_plain_noise_free': 14}]
+  without table (test_n1): [{'K': 1, 'reads': 4096, 'largest_error_thirds': 0.21635745825049169, 'rms_error_thirds': 0.10954674854151679, 'wrong_plain_noise_free': 0}, {'K': 2, 'reads': 2048, 'largest_error_thirds': 0.43271491650098337, 'rms_error_thirds': 0.16264066102166813, 'wrong_plain_noise_free': 0}, {'K': 4, 'reads': 1024, 'largest_error_thirds': 0.7891152460485102, 'rms_error_thirds': 0.22353996266868636, 'wrong_plain_noise_free': 26}, {'K': 8, 'reads': 512, 'largest_error_thirds': 1.0054727042990006, 'rms_error_thirds': 0.32018484507405925, 'wrong_plain_noise_free': 57}, {'K': 16, 'reads': 256, 'largest_error_thirds': 1.2218304731258893, 'rms_error_thirds': 0.4743795093090793, 'wrong_plain_noise_free': 77}]
+
+### A8-85 rows 1024 lost 0 speed 0.3848 density 0.4017
+  per_K      K  1 groups 16 reads 4096: rms sum 0.4764; e noise-free rms 0.00001 mean -0.00000 max 0.00007  96.86 dB; with noise rms 0.01590 mean -0.00026 max 0.06239  29.53 dB; noise part 0.01590
+  per_K      K  2 groups 16 reads 2048: rms sum 0.6690; e noise-free rms 0.00001 mean -0.00000 max 0.00007  96.85 dB; with noise rms 0.02239 mean -0.00053 max 0.07602  29.51 dB; noise part 0.02239
+  per_K      K  4 groups 16 reads 1024: rms sum 0.9156; e noise-free rms 0.00001 mean -0.00000 max 0.00007  96.45 dB; with noise rms 0.03149 mean -0.00106 max 0.09578  29.27 dB; noise part 0.03149
+  per_K      K  8 groups 16 reads  512: rms sum 1.2508; e noise-free rms 0.00002 mean -0.00000 max 0.00010  96.18 dB; with noise rms 0.04531 mean -0.00212 max 0.15253  28.82 dB; noise part 0.04531
+  per_K      K 16 groups 16 reads  256: rms sum 1.8437; e noise-free rms 0.00003 mean -0.00000 max 0.00010  96.74 dB; with noise rms 0.06541 mean -0.00424 max 0.15658  29.00 dB; noise part 0.06541
+  per_K      K 32 groups 16 reads  128: rms sum 2.5335; e noise-free rms 0.00004 mean -0.00000 max 0.00013  96.34 dB; with noise rms 0.08463 mean -0.00848 max 0.23494  29.52 dB; noise part 0.08464
+  per_K      K 64 groups 16 reads   64: rms sum 3.3494; e noise-free rms 0.00005 mean -0.00000 max 0.00015  95.88 dB; with noise rms 0.12076 mean -0.01695 max 0.29338  28.86 dB; noise part 0.12077
+  per_K_base K 16 groups  4 reads   64: rms sum 1.9498; e noise-free rms 0.00003 mean +0.00000 max 0.00008  97.75 dB; with noise rms 0.06498 mean -0.00721 max 0.15658  29.54 dB; noise part 0.06498
+  per_K_base K 64 groups  4 reads   16: rms sum 3.2635; e noise-free rms 0.00006 mean +0.00000 max 0.00015  95.32 dB; with noise rms 0.12263 mean -0.02885 max 0.25891  28.50 dB; noise part 0.12265
+
+### A8-40 rows 1024 lost 0 speed 0.4022 density 0.3841
+  per_K      K  1 groups 16 reads 4096: rms sum 0.4769; e noise-free rms 0.00001 mean -0.00000 max 0.00004  99.47 dB; with noise rms 0.02196 mean +0.00036 max 0.08991  26.73 dB; noise part 0.02196
+  per_K      K  2 groups 16 reads 2048: rms sum 0.6758; e noise-free rms 0.00001 mean -0.00000 max 0.00006  99.57 dB; with noise rms 0.03093 mean +0.00073 max 0.12724  26.79 dB; noise part 0.03093
+  per_K      K  4 groups 16 reads 1024: rms sum 0.9552; e noise-free rms 0.00001 mean -0.00000 max 0.00005  99.86 dB; with noise rms 0.04277 mean +0.00146 max 0.15677  26.98 dB; noise part 0.04277
+  per_K      K  8 groups 16 reads  512: rms sum 1.3427; e noise-free rms 0.00001 mean -0.00000 max 0.00007  99.67 dB; with noise rms 0.06058 mean +0.00292 max 0.21554  26.91 dB; noise part 0.06058
+  per_K      K 16 groups 16 reads  256: rms sum 1.9498; e noise-free rms 0.00002 mean -0.00000 max 0.00007 100.15 dB; with noise rms 0.08608 mean +0.00584 max 0.27792  27.10 dB; noise part 0.08608
+  per_K      K 32 groups 16 reads  128: rms sum 2.6907; e noise-free rms 0.00003 mean -0.00000 max 0.00007 100.40 dB; with noise rms 0.11508 mean +0.01168 max 0.33745  27.38 dB; noise part 0.11508
+  per_K      K 64 groups 16 reads   64: rms sum 3.9472; e noise-free rms 0.00004 mean -0.00000 max 0.00010 100.40 dB; with noise rms 0.17587 mean +0.02335 max 0.42669  27.02 dB; noise part 0.17587
+  per_K_base K 16 groups  4 reads   64: rms sum 1.6812; e noise-free rms 0.00002 mean -0.00000 max 0.00005  98.74 dB; with noise rms 0.08254 mean -0.00334 max 0.17249  26.18 dB; noise part 0.08254
+  per_K_base K 64 groups  4 reads   16: rms sum 2.7782; e noise-free rms 0.00003 mean -0.00001 max 0.00006  98.20 dB; with noise rms 0.15950 mean -0.01337 max 0.34036  24.82 dB; noise part 0.15951
+
+### U-85 rows 1024 lost 0 groups 32 eps {'-0.02': 56, '-0.01': 273, '+0.00': 378, '+0.01': 248, '+0.02': 69} mean +0.00001 std 0.00999
+  K  1 tests      groups 32 reads  8192: wrong   0 / 0 mean -0.0007 rms 0.0434 max 0.146 lowest 0.708 / 0.854 | table, no noise: wrong   0 / 0 mean -0.0004 rms 0.0409 max 0.109 | v - table rms 0.0147 | speed 0.394 density 0.352 works True
+  K  1 tests_base groups  8 reads  2048: wrong   0 / 0 mean -0.0017 rms 0.0426 max 0.146 lowest 0.708 / 0.854 | table, no noise: wrong   0 / 0 mean -0.0015 rms 0.0394 max 0.105 | v - table rms 0.0146 | speed 0.393 density 0.367 works True
+  K  2 tests      groups 32 reads  4096: wrong   0 / 0 mean -0.0014 rms 0.0614 max 0.196 lowest 0.608 / 0.804 | table, no noise: wrong   0 / 0 mean -0.0008 rms 0.0579 max 0.167 | v - table rms 0.0208 | speed 0.394 density 0.352 works True
+  K  2 tests_base groups  8 reads  1024: wrong   0 / 0 mean -0.0035 rms 0.0596 max 0.179 lowest 0.643 / 0.821 | table, no noise: wrong   0 / 0 mean -0.0031 rms 0.0551 max 0.142 | v - table rms 0.0208 | speed 0.393 density 0.367 works True
+  K  4 tests      groups 32 reads  2048: wrong   0 / 0 mean -0.0028 rms 0.0872 max 0.278 lowest 0.445 / 0.722 | table, no noise: wrong   0 / 0 mean -0.0015 rms 0.0814 max 0.224 | v - table rms 0.0298 | speed 0.394 density 0.352 works True
+  K  4 tests_base groups  8 reads   512: wrong   0 / 0 mean -0.0070 rms 0.0848 max 0.242 lowest 0.516 / 0.758 | table, no noise: wrong   0 / 0 mean -0.0061 rms 0.0777 max 0.188 | v - table rms 0.0304 | speed 0.393 density 0.367 works True
+  K  8 tests      groups 32 reads  1024: wrong   0 / 0 mean -0.0057 rms 0.1245 max 0.361 lowest 0.278 / 0.639 | table, no noise: wrong   0 / 0 mean -0.0031 rms 0.1156 max 0.386 | v - table rms 0.0431 | speed 0.394 density 0.352 works True
+  K  8 tests_base groups  8 reads   256: wrong   0 / 0 mean -0.0140 rms 0.1152 max 0.299 lowest 0.403 / 0.701 | table, no noise: wrong   0 / 0 mean -0.0123 rms 0.1057 max 0.313 | v - table rms 0.0435 | speed 0.393 density 0.367 works True
+  K 16 tests      groups 32 reads   512: wrong   0 / 0 mean -0.0114 rms 0.1695 max 0.475 lowest 0.050 / 0.525 | table, no noise: wrong   0 / 0 mean -0.0061 rms 0.1606 max 0.485 | v - table rms 0.0624 | speed 0.394 density 0.352 works True
+  K 16 tests_base groups  8 reads   128: wrong   0 / 0 mean -0.0280 rms 0.1571 max 0.404 lowest 0.192 / 0.596 | table, no noise: wrong   0 / 0 mean -0.0245 rms 0.1476 max 0.361 | v - table rms 0.0606 | speed 0.393 density 0.367 works True
+  K 32 tests      groups 32 reads   256: wrong   9 / 0 mean -0.0228 rms 0.2369 max 0.750 lowest 0.041 / 0.250 | table, no noise: wrong   8 / 0 mean -0.0123 rms 0.2220 max 0.687 | v - table rms 0.0879 | speed 0.394 density 0.352 works True
+  K 32 tests_base groups  8 reads    64: wrong   3 / 0 mean -0.0560 rms 0.2283 max 0.575 lowest 0.122 / 0.425 | table, no noise: wrong   1 / 0 mean -0.0490 rms 0.1942 max 0.522 | v - table rms 0.0922 | speed 0.393 density 0.367 works True
+
+### U-40 rows 1024 lost 0 groups 32 eps {'-0.02': 69, '-0.01': 254, '+0.00': 385, '+0.01': 263, '+0.02': 53} mean -0.00022 std 0.00990
+  K  1 tests      groups 32 reads  8192: wrong   0 / 0 mean +0.0013 rms 0.0511 max 0.187 lowest 0.626 / 0.813 | table, no noise: wrong   0 / 0 mean +0.0017 rms 0.0466 max 0.153 | v - table rms 0.0205 | speed 0.410 density 0.373 works True
+  K  1 tests_base groups  8 reads  2048: wrong   0 / 0 mean +0.0011 rms 0.0544 max 0.187 lowest 0.626 / 0.813 | table, no noise: wrong   0 / 0 mean +0.0021 rms 0.0507 max 0.153 | v - table rms 0.0204 | speed 0.405 density 0.377 works True
+  K  2 tests      groups 32 reads  4096: wrong   0 / 0 mean +0.0027 rms 0.0724 max 0.236 lowest 0.528 / 0.764 | table, no noise: wrong   0 / 0 mean +0.0034 rms 0.0661 max 0.193 | v - table rms 0.0292 | speed 0.410 density 0.373 works True
+  K  2 tests_base groups  8 reads  1024: wrong   0 / 0 mean +0.0021 rms 0.0757 max 0.236 lowest 0.528 / 0.764 | table, no noise: wrong   0 / 0 mean +0.0042 rms 0.0708 max 0.190 | v - table rms 0.0290 | speed 0.405 density 0.377 works True
+  K  4 tests      groups 32 reads  2048: wrong   0 / 0 mean +0.0054 rms 0.1019 max 0.332 lowest 0.336 / 0.668 | table, no noise: wrong   0 / 0 mean +0.0068 rms 0.0930 max 0.311 | v - table rms 0.0421 | speed 0.410 density 0.373 works True
+  K  4 tests_base groups  8 reads   512: wrong   0 / 0 mean +0.0042 rms 0.1042 max 0.332 lowest 0.336 / 0.668 | table, no noise: wrong   0 / 0 mean +0.0083 rms 0.0982 max 0.311 | v - table rms 0.0404 | speed 0.405 density 0.377 works True
+  K  8 tests      groups 32 reads  1024: wrong   0 / 0 mean +0.0108 rms 0.1454 max 0.451 lowest 0.097 / 0.549 | table, no noise: wrong   0 / 0 mean +0.0135 rms 0.1339 max 0.387 | v - table rms 0.0588 | speed 0.410 density 0.373 works True
+  K  8 tests_base groups  8 reads   256: wrong   0 / 0 mean +0.0085 rms 0.1534 max 0.404 lowest 0.191 / 0.596 | table, no noise: wrong   0 / 0 mean +0.0167 rms 0.1515 max 0.387 | v - table rms 0.0537 | speed 0.405 density 0.377 works True
+  K 16 tests      groups 32 reads   512: wrong   8 / 0 mean +0.0216 rms 0.2053 max 0.636 lowest 0.001 / 0.364 | table, no noise: wrong   3 / 0 mean +0.0271 rms 0.1913 max 0.542 | v - table rms 0.0843 | speed 0.410 density 0.373 works True
+  K 16 tests_base groups  8 reads   128: wrong   2 / 0 mean +0.0169 rms 0.2144 max 0.636 lowest 0.093 / 0.364 | table, no noise: wrong   2 / 0 mean +0.0334 rms 0.2188 max 0.542 | v - table rms 0.0780 | speed 0.405 density 0.377 works True
+  K 32 tests      groups 32 reads   256: wrong  16 / 0 mean +0.0431 rms 0.2725 max 0.840 lowest 0.020 / 0.160 | table, no noise: wrong  14 / 0 mean +0.0542 rms 0.2636 max 0.781 | v - table rms 0.1132 | speed 0.410 density 0.373 works True
+  K 32 tests_base groups  8 reads    64: wrong   5 / 0 mean +0.0338 rms 0.2737 max 0.739 lowest 0.034 / 0.261 | table, no noise: wrong   5 / 0 mean +0.0667 rms 0.2884 max 0.781 | v - table rms 0.1179 | speed 0.405 density 0.377 works True
+
+### U trim
+   {'friction_ps': 0.85, 'eps_P': -0.02, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': 0.051183, 'w_untrimmed': 0.130743, 'd': -0.133661, 'v_left': -0.0, 'w_left': 0.015584, 'speed': 0.327071, 'density_min': 0.460469, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.13366511098312428, 'bracket': [-0.15, -0.125], 'stored_points_in_the_bracket': 6, 'nearest_stored_d': -0.1336608039, 'v_there': -9.10780999230365e-13, 'w_there': 0.015584440004244984, 'slope_v_per_unit_of_level': 0.5129683384365343}], 'v_plus_cell': 1.0, 'w_plus_cell': 0.015587, 'v_minus_cell': -0.979818, 'w_minus_cell': 0.098935, 'd_of_the_rows_used_for_the_two_cells': [-0.1336608039, -0.1336608039]}
+   {'friction_ps': 0.85, 'eps_P': -0.02, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 0, 'v_untrimmed': 0.053552, 'w_untrimmed': -0.023517, 'd': None, 'smallest_abs_v_in_range': 0.014245}
+   {'friction_ps': 0.85, 'eps_P': -0.01, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': 0.029178, 'w_untrimmed': 0.065435, 'd': -0.069021, 'v_left': 0.0, 'w_left': 0.006304, 'speed': 0.325385, 'density_min': 0.469575, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.0690154470046328, 'bracket': [-0.075, -0.05], 'stored_points_in_the_bracket': 6, 'nearest_stored_d': -0.0690208683, 'v_there': 2.3391392555555113e-11, 'w_there': 0.006303537931832032, 'slope_v_per_unit_of_level': 0.48916189379583186}], 'v_plus_cell': 1.0, 'w_plus_cell': 0.006306, 'v_minus_cell': -0.991147, 'w_minus_cell': 0.049141, 'd_of_the_rows_used_for_the_two_cells': [-0.0690208683, -0.0690208683]}
+   {'friction_ps': 0.85, 'eps_P': -0.01, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 2, 'v_untrimmed': 0.025595, 'w_untrimmed': -0.012571, 'd': -0.137202, 'v_left': 0.0, 'w_left': 0.112774, 'speed': 0.349433, 'density_min': 0.40318, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.2442777590759484, 'bracket': [-0.25, -0.225], 'stored_points_in_the_bracket': 2, 'nearest_stored_d': -0.25, 'v_there': 0.0004388800864762732, 'w_there': 0.22225344792458668, 'slope_v_per_unit_of_level': -0.07368262344043125}, {'d_from_the_scan_alone': -0.13712905210604903, 'bracket': [-0.15, -0.125], 'stored_points_in_the_bracket': 6, 'nearest_stored_d': -0.1372023966, 'v_there': 9.989196969595326e-12, 'w_there': 0.11277438443890175, 'slope_v_per_unit_of_level': 0.0790634479544442}], 'v_plus_cell': 0.962157, 'w_plus_cell': -0.051849, 'v_minus_cell': -1.0, 'w_minus_cell': 0.112772, 'd_of_the_rows_used_for_the_two_cells': [-0.1372023966, -0.1372023966]}
+   {'friction_ps': 0.85, 'eps_P': 0.01, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.036418, 'w_untrimmed': -0.064218, 'd': 0.074082, 'v_left': 0.0, 'w_left': -0.002996, 'speed': 0.315231, 'density_min': 0.493759, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.0740803531715945, 'bracket': [0.05, 0.075], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': 0.0740824551, 'v_there': 7.568971491234144e-12, 'w_there': -0.002995685995626247, 'slope_v_per_unit_of_level': 0.4227236077351038}], 'v_plus_cell': 1.0, 'w_plus_cell': -0.002994, 'v_minus_cell': -1.005444, 'w_minus_cell': -0.048523, 'd_of_the_rows_used_for_the_two_cells': [0.0740824551, 0.0740824551]}
+   {'friction_ps': 0.85, 'eps_P': 0.01, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.023292, 'w_untrimmed': 0.013881, 'd': 0.091349, 'v_left': 0.0, 'w_left': -0.062586, 'speed': 0.328292, 'density_min': 0.566683, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.0913436339124779, 'bracket': [0.075, 0.1], 'stored_points_in_the_bracket': 6, 'nearest_stored_d': 0.0913491946, 'v_there': 1.067266414134238e-11, 'w_there': -0.06258563766305826, 'slope_v_per_unit_of_level': 0.3299746188133807}], 'v_plus_cell': 1.007044, 'w_plus_cell': 0.011245, 'v_minus_cell': -1.0, 'w_minus_cell': -0.062588, 'd_of_the_rows_used_for_the_two_cells': [0.0913491946, 0.0913491946]}
+   {'friction_ps': 0.85, 'eps_P': 0.02, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.079818, 'w_untrimmed': -0.125831, 'd': 0.154228, 'v_left': 0.0, 'w_left': -0.002203, 'speed': 0.307177, 'density_min': 0.508939, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.15423408081390905, 'bracket': [0.15, 0.175], 'stored_points_in_the_bracket': 7, 'nearest_stored_d': 0.1542276401, 'v_there': 1.3006618351796284e-12, 'w_there': -0.0022027932395895537, 'slope_v_per_unit_of_level': 0.3811145375366836}], 'v_plus_cell': 1.0, 'w_plus_cell': -0.002201, 'v_minus_cell': -1.006299, 'w_minus_cell': -0.09667, 'd_of_the_rows_used_for_the_two_cells': [0.1542276401, 0.1542276401]}
+   {'friction_ps': 0.85, 'eps_P': 0.02, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.044336, 'w_untrimmed': 0.028799, 'd': 0.170713, 'v_left': -0.0, 'w_left': -0.109239, 'speed': 0.321269, 'density_min': 0.624827, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.17070714455834596, 'bracket': [0.15, 0.175], 'stored_points_in_the_bracket': 7, 'nearest_stored_d': 0.1707131715, 'v_there': -1.6902125532514134e-11, 'w_there': -0.10923929369492552, 'slope_v_per_unit_of_level': 0.3952607848925128}], 'v_plus_cell': 1.006054, 'w_plus_cell': 0.010995, 'v_minus_cell': -1.0, 'w_minus_cell': -0.109241, 'd_of_the_rows_used_for_the_two_cells': [0.1707131715, 0.1707131715]}
+   {'friction_ps': 0.4, 'eps_P': -0.02, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': 0.069875, 'w_untrimmed': 0.106327, 'd': -0.147831, 'v_left': -0.0, 'w_left': 0.014261, 'speed': 0.296423, 'density_min': 0.47926, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.14782979460842516, 'bracket': [-0.15, -0.125], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': -0.1478307989, 'v_there': -2.4551965495389627e-11, 'w_there': 0.01426081713558235, 'slope_v_per_unit_of_level': 0.5506273897152307}], 'v_plus_cell': 0.999997, 'w_plus_cell': 0.014261, 'v_minus_cell': -1.035386, 'w_minus_cell': 0.144198, 'd_of_the_rows_used_for_the_two_cells': [-0.1478307989, -0.1478307989]}
+   {'friction_ps': 0.4, 'eps_P': -0.02, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': 0.059581, 'w_untrimmed': -0.002232, 'd': -0.088193, 'v_left': -0.0, 'w_left': 0.081164, 'speed': 0.373563, 'density_min': 0.396892, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.08819306928675752, 'bracket': [-0.1, -0.075], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': -0.0881933536, 'v_there': -1.8570325832634182e-11, 'w_there': 0.0811637892060308, 'slope_v_per_unit_of_level': 0.6275903664889578}], 'v_plus_cell': 1.030964, 'w_plus_cell': 0.050823, 'v_minus_cell': -0.999997, 'w_minus_cell': 0.081164, 'd_of_the_rows_used_for_the_two_cells': [-0.0881933536, -0.0881933536]}
+   {'friction_ps': 0.4, 'eps_P': -0.01, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': 0.036694, 'w_untrimmed': 0.052216, 'd': -0.07657, 'v_left': 0.0, 'w_left': 0.005667, 'speed': 0.289992, 'density_min': 0.489026, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.07657073812437568, 'bracket': [-0.1, -0.075], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': -0.0765699638, 'v_there': 1.099630022455278e-11, 'w_there': 0.005666862433314103, 'slope_v_per_unit_of_level': 0.5180012253855254}], 'v_plus_cell': 0.999997, 'w_plus_cell': 0.005667, 'v_minus_cell': -1.019191, 'w_minus_cell': 0.071024, 'd_of_the_rows_used_for_the_two_cells': [-0.0765699638, -0.0765699638]}
+   {'friction_ps': 0.4, 'eps_P': -0.01, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': 0.029224, 'w_untrimmed': -0.001933, 'd': -0.045013, 'v_left': 0.0, 'w_left': 0.0399, 'speed': 0.367263, 'density_min': 0.434864, 'roots_in_the_range': [{'d_from_the_scan_alone': -0.04501134612043069, 'bracket': [-0.05, -0.025], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': -0.0450128389, 'v_there': 4.822496568746004e-12, 'w_there': 0.03989995462692086, 'slope_v_per_unit_of_level': 0.6253484615861172}], 'v_plus_cell': 1.015843, 'w_plus_cell': 0.02469, 'v_minus_cell': -0.999997, 'w_minus_cell': 0.0399, 'd_of_the_rows_used_for_the_two_cells': [-0.0450128389, -0.0450128389]}
+   {'friction_ps': 0.4, 'eps_P': 0.01, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.040009, 'w_untrimmed': -0.049893, 'd': 0.082541, 'v_left': -0.0, 'w_left': -0.002563, 'speed': 0.27643, 'density_min': 0.511583, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.08254182044799357, 'bracket': [0.075, 0.1], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': 0.0825405608, 'v_there': -1.3664447177930139e-11, 'w_there': -0.002563317675786841, 'slope_v_per_unit_of_level': 0.4463110948283159}], 'v_plus_cell': 0.999997, 'w_plus_cell': -0.002563, 'v_minus_cell': -0.977101, 'w_minus_cell': -0.067916, 'd_of_the_rows_used_for_the_two_cells': [0.0825405608, 0.0825405608]}
+   {'friction_ps': 0.4, 'eps_P': 0.01, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.028051, 'w_untrimmed': 0.0034, 'd': 0.046772, 'v_left': 0.0, 'w_left': -0.038203, 'speed': 0.351621, 'density_min': 0.513441, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.04677036115865513, 'bracket': [0.025, 0.05], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': 0.0467715208, 'v_there': 2.4525763364646735e-12, 'w_there': -0.038203275160724554, 'slope_v_per_unit_of_level': 0.6228082182335077}], 'v_plus_cell': 0.983441, 'w_plus_cell': -0.023269, 'v_minus_cell': -0.999997, 'w_minus_cell': -0.038203, 'd_of_the_rows_used_for_the_two_cells': [0.0467715208, 0.0467715208]}
+   {'friction_ps': 0.4, 'eps_P': 0.02, 'zero': 'zero-high', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.08307, 'w_untrimmed': -0.097062, 'd': 0.171905, 'v_left': -0.0, 'w_left': -0.001806, 'speed': 0.269255, 'density_min': 0.524336, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.17190383493306982, 'bracket': [0.15, 0.175], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': 0.1719050736, 'v_there': -1.3268617433080665e-11, 'w_there': -0.0018062298791524573, 'slope_v_per_unit_of_level': 0.4070645067047123}], 'v_plus_cell': 0.999997, 'w_plus_cell': -0.001806, 'v_minus_cell': -0.949686, 'w_minus_cell': -0.131763, 'd_of_the_rows_used_for_the_two_cells': [0.1719050736, 0.1719050736]}
+   {'friction_ps': 0.4, 'eps_P': 0.02, 'zero': 'zero-low', 'scan_points': 21, 'sign_changes_in_the_scan': 1, 'v_untrimmed': -0.054911, 'w_untrimmed': 0.008105, 'd': 0.095239, 'v_left': 0.0, 'w_left': -0.074444, 'speed': 0.343086, 'density_min': 0.556839, 'roots_in_the_range': [{'d_from_the_scan_alone': 0.095237232772721, 'bracket': [0.075, 0.1], 'stored_points_in_the_bracket': 5, 'nearest_stored_d': 0.0952385172, 'v_there': 3.309932189443643e-11, 'w_there': -0.07444388268557249, 'slope_v_per_unit_of_level': 0.6219724400805478}], 'v_plus_cell': 0.966196, 'w_plus_cell': -0.045141, 'v_minus_cell': -0.999997, 'w_minus_cell': -0.074444, 'd_of_the_rows_used_for_the_two_cells': [0.0952385172, 0.0952385172]}
+
+### U cells (g = +1)
+   0.85 ps eps_P -0.02 eps_N +0.00 trit +1           v +1.0512 w +0.1307
+   0.85 ps eps_P -0.02 eps_N +0.00 trit -1           v -0.9464 w -0.0235
+   0.85 ps eps_P -0.02 eps_N +0.00 trit 0 zero-high  v +0.0512 w +0.1307
+   0.85 ps eps_P -0.02 eps_N +0.00 trit 0 zero-low   v +0.0536 w -0.0235
+   0.85 ps eps_P -0.02 eps_N +0.02 trit +1           v +1.0955 w +0.1019
+   0.85 ps eps_P -0.02 eps_N +0.02 trit -1           v -0.8666 w +0.1023
+   0.85 ps eps_P -0.02 eps_N +0.02 trit 0 zero-high  v +0.1310 w +0.2566
+   0.85 ps eps_P -0.02 eps_N +0.02 trit 0 zero-low   v +0.0979 w -0.0523
+   0.85 ps eps_P -0.01 eps_N +0.00 trit +1           v +1.0292 w +0.0654
+   0.85 ps eps_P -0.01 eps_N +0.00 trit -1           v -0.9744 w -0.0126
+   0.85 ps eps_P -0.01 eps_N +0.00 trit 0 zero-high  v +0.0292 w +0.0654
+   0.85 ps eps_P -0.01 eps_N +0.00 trit 0 zero-low   v +0.0256 w -0.0126
+   0.85 ps eps_P -0.01 eps_N +0.01 trit +1           v +1.0525 w +0.0516
+   0.85 ps eps_P -0.01 eps_N +0.01 trit -1           v -0.9380 w +0.0516
+   0.85 ps eps_P -0.01 eps_N +0.01 trit 0 zero-high  v +0.0656 w +0.1297
+   0.85 ps eps_P -0.01 eps_N +0.01 trit 0 zero-low   v +0.0489 w -0.0265
+   0.85 ps eps_P +0.00 eps_N -0.02 trit +1           v +0.9464 w +0.0235
+   0.85 ps eps_P +0.00 eps_N -0.02 trit -1           v -1.0512 w -0.1307
+   0.85 ps eps_P +0.00 eps_N -0.02 trit 0 zero-high  v -0.0512 w -0.1307
+   0.85 ps eps_P +0.00 eps_N -0.02 trit 0 zero-low   v -0.0536 w +0.0235
+   0.85 ps eps_P +0.00 eps_N -0.01 trit +1           v +0.9744 w +0.0126
+   0.85 ps eps_P +0.00 eps_N -0.01 trit -1           v -1.0292 w -0.0654
+   0.85 ps eps_P +0.00 eps_N -0.01 trit 0 zero-high  v -0.0292 w -0.0654
+   0.85 ps eps_P +0.00 eps_N -0.01 trit 0 zero-low   v -0.0256 w +0.0126
+   0.85 ps eps_P +0.00 eps_N +0.00 trit +1           v +1.0000 w +0.0000
+   0.85 ps eps_P +0.00 eps_N +0.00 trit -1           v -1.0000 w -0.0000
+   0.85 ps eps_P +0.00 eps_N +0.00 trit 0 zero-high  v -0.0000 w -0.0000
+   0.85 ps eps_P +0.00 eps_N +0.00 trit 0 zero-low   v +0.0000 w -0.0000
+   0.85 ps eps_P +0.00 eps_N +0.01 trit +1           v +1.0233 w -0.0139
+   0.85 ps eps_P +0.00 eps_N +0.01 trit -1           v -0.9636 w +0.0642
+   0.85 ps eps_P +0.00 eps_N +0.01 trit 0 zero-high  v +0.0364 w +0.0642
+   0.85 ps eps_P +0.00 eps_N +0.01 trit 0 zero-low   v +0.0233 w -0.0139
+   0.85 ps eps_P +0.00 eps_N +0.02 trit +1           v +1.0443 w -0.0288
+   0.85 ps eps_P +0.00 eps_N +0.02 trit -1           v -0.9202 w +0.1258
+   0.85 ps eps_P +0.00 eps_N +0.02 trit 0 zero-high  v +0.0798 w +0.1258
+   0.85 ps eps_P +0.00 eps_N +0.02 trit 0 zero-low   v +0.0443 w -0.0288
+   0.85 ps eps_P +0.01 eps_N -0.01 trit +1           v +0.9380 w -0.0516
+   0.85 ps eps_P +0.01 eps_N -0.01 trit -1           v -1.0525 w -0.0516
+   0.85 ps eps_P +0.01 eps_N -0.01 trit 0 zero-high  v -0.0656 w -0.1297
+   0.85 ps eps_P +0.01 eps_N -0.01 trit 0 zero-low   v -0.0489 w +0.0265
+   0.85 ps eps_P +0.01 eps_N +0.00 trit +1           v +0.9636 w -0.0642
+   0.85 ps eps_P +0.01 eps_N +0.00 trit -1           v -1.0233 w +0.0139
+   0.85 ps eps_P +0.01 eps_N +0.00 trit 0 zero-high  v -0.0364 w -0.0642
+   0.85 ps eps_P +0.01 eps_N +0.00 trit 0 zero-low   v -0.0233 w +0.0139
+   0.85 ps eps_P +0.02 eps_N -0.02 trit +1           v +0.8666 w -0.1023
+   0.85 ps eps_P +0.02 eps_N -0.02 trit -1           v -1.0955 w -0.1019
+   0.85 ps eps_P +0.02 eps_N -0.02 trit 0 zero-high  v -0.1310 w -0.2566
+   0.85 ps eps_P +0.02 eps_N -0.02 trit 0 zero-low   v -0.0979 w +0.0523
+   0.85 ps eps_P +0.02 eps_N +0.00 trit +1           v +0.9202 w -0.1258
+   0.85 ps eps_P +0.02 eps_N +0.00 trit -1           v -1.0443 w +0.0288
+   0.85 ps eps_P +0.02 eps_N +0.00 trit 0 zero-high  v -0.0798 w -0.1258
+   0.85 ps eps_P +0.02 eps_N +0.00 trit 0 zero-low   v -0.0443 w +0.0288
+   0.40 ps eps_P -0.02 eps_N +0.00 trit +1           v +1.0699 w +0.1063
+   0.40 ps eps_P -0.02 eps_N +0.00 trit -1           v -0.9404 w -0.0022
+   0.40 ps eps_P -0.02 eps_N +0.00 trit 0 zero-high  v +0.0699 w +0.1063
+   0.40 ps eps_P -0.02 eps_N +0.00 trit 0 zero-low   v +0.0596 w -0.0022
+   0.40 ps eps_P -0.02 eps_N +0.02 trit +1           v +1.1248 w +0.0982
+   0.40 ps eps_P -0.02 eps_N +0.02 trit -1           v -0.8573 w +0.0948
+   0.40 ps eps_P -0.02 eps_N +0.02 trit 0 zero-high  v +0.1529 w +0.2034
+   0.40 ps eps_P -0.02 eps_N +0.02 trit 0 zero-low   v +0.1145 w -0.0103
+   0.40 ps eps_P -0.01 eps_N +0.00 trit +1           v +1.0367 w +0.0522
+   0.40 ps eps_P -0.01 eps_N +0.00 trit -1           v -0.9708 w -0.0019
+   0.40 ps eps_P -0.01 eps_N +0.00 trit 0 zero-high  v +0.0367 w +0.0522
+   0.40 ps eps_P -0.01 eps_N +0.00 trit 0 zero-low   v +0.0292 w -0.0019
+   0.40 ps eps_P -0.01 eps_N +0.01 trit +1           v +1.0647 w +0.0488
+   0.40 ps eps_P -0.01 eps_N +0.01 trit -1           v -0.9308 w +0.0480
+   0.40 ps eps_P -0.01 eps_N +0.01 trit 0 zero-high  v +0.0767 w +0.1021
+   0.40 ps eps_P -0.01 eps_N +0.01 trit 0 zero-low   v +0.0573 w -0.0053
+   0.40 ps eps_P +0.00 eps_N -0.02 trit +1           v +0.9404 w +0.0022
+   0.40 ps eps_P +0.00 eps_N -0.02 trit -1           v -1.0699 w -0.1063
+   0.40 ps eps_P +0.00 eps_N -0.02 trit 0 zero-high  v -0.0699 w -0.1063
+   0.40 ps eps_P +0.00 eps_N -0.02 trit 0 zero-low   v -0.0596 w +0.0022
+   0.40 ps eps_P +0.00 eps_N -0.01 trit +1           v +0.9708 w +0.0019
+   0.40 ps eps_P +0.00 eps_N -0.01 trit -1           v -1.0367 w -0.0522
+   0.40 ps eps_P +0.00 eps_N -0.01 trit 0 zero-high  v -0.0367 w -0.0522
+   0.40 ps eps_P +0.00 eps_N -0.01 trit 0 zero-low   v -0.0292 w +0.0019
+   0.40 ps eps_P +0.00 eps_N +0.00 trit +1           v +1.0000 w +0.0000
+   0.40 ps eps_P +0.00 eps_N +0.00 trit -1           v -1.0000 w -0.0000
+   0.40 ps eps_P +0.00 eps_N +0.00 trit 0 zero-high  v -0.0000 w -0.0000
+   0.40 ps eps_P +0.00 eps_N +0.00 trit 0 zero-low   v +0.0000 w -0.0000
+   0.40 ps eps_P +0.00 eps_N +0.01 trit +1           v +1.0280 w -0.0034
+   0.40 ps eps_P +0.00 eps_N +0.01 trit -1           v -0.9600 w +0.0499
+   0.40 ps eps_P +0.00 eps_N +0.01 trit 0 zero-high  v +0.0400 w +0.0499
+   0.40 ps eps_P +0.00 eps_N +0.01 trit 0 zero-low   v +0.0281 w -0.0034
+   0.40 ps eps_P +0.00 eps_N +0.02 trit +1           v +1.0549 w -0.0081
+   0.40 ps eps_P +0.00 eps_N +0.02 trit -1           v -0.9169 w +0.0971
+   0.40 ps eps_P +0.00 eps_N +0.02 trit 0 zero-high  v +0.0831 w +0.0971
+   0.40 ps eps_P +0.00 eps_N +0.02 trit 0 zero-low   v +0.0549 w -0.0081
+   0.40 ps eps_P +0.01 eps_N -0.01 trit +1           v +0.9308 w -0.0480
+   0.40 ps eps_P +0.01 eps_N -0.01 trit -1           v -1.0647 w -0.0488
+   0.40 ps eps_P +0.01 eps_N -0.01 trit 0 zero-high  v -0.0767 w -0.1021
+   0.40 ps eps_P +0.01 eps_N -0.01 trit 0 zero-low   v -0.0573 w +0.0053
+   0.40 ps eps_P +0.01 eps_N +0.00 trit +1           v +0.9600 w -0.0499
+   0.40 ps eps_P +0.01 eps_N +0.00 trit -1           v -1.0280 w +0.0034
+   0.40 ps eps_P +0.01 eps_N +0.00 trit 0 zero-high  v -0.0400 w -0.0499
+   0.40 ps eps_P +0.01 eps_N +0.00 trit 0 zero-low   v -0.0281 w +0.0034
+   0.40 ps eps_P +0.02 eps_N -0.02 trit +1           v +0.8573 w -0.0948
+   0.40 ps eps_P +0.02 eps_N -0.02 trit -1           v -1.1248 w -0.0982
+   0.40 ps eps_P +0.02 eps_N -0.02 trit 0 zero-high  v -0.1529 w -0.2034
+   0.40 ps eps_P +0.02 eps_N -0.02 trit 0 zero-low   v -0.1145 w +0.0103
+   0.40 ps eps_P +0.02 eps_N +0.00 trit +1           v +0.9169 w -0.0971
+   0.40 ps eps_P +0.02 eps_N +0.00 trit -1           v -1.0549 w +0.0081
+   0.40 ps eps_P +0.02 eps_N +0.00 trit 0 zero-high  v -0.0831 w -0.0971
+   0.40 ps eps_P +0.02 eps_N +0.00 trit 0 zero-low   v -0.0549 w +0.0081

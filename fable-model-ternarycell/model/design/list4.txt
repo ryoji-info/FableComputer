@@ -1,0 +1,7 @@
+model\design\q_b_swap_85.log | model\design\q_b_swap.py 0.85 model\design\q_b_swap_85.json 1
+model\design\q_b_swap_40.log | model\design\q_b_swap.py 0.40 model\design\q_b_swap_40.json 1
+model\design\cloudcheck\s1b_trim.out | model\design\cloudcheck\cl_s1b_trim.py ..\fable-model-mirrorarm\model3\design model\design\cloudcheck\out\s1b_trim.json model\design\cloudcheck\out\s1_free.json
+model\design\cloudcheck\rec_s2_read_85.out | model\design\cloudcheck\cl_s2_read.py cloud\part8-cloud-model\model\out\s2_85.npz
+model\design\cloudcheck\rec_s2_read_40.out | model\design\cloudcheck\cl_s2_read.py cloud\part8-cloud-model\model\out\s2_40.npz
+model\design\cloudcheck\rec_s2_read_85_x2.out | model\design\cloudcheck\cl_s2_read.py cloud\part8-cloud-model\model\out\s2_85_x2.npz
+model\design\cloudcheck\rec_s2_read_40_x2.out | model\design\cloudcheck\cl_s2_read.py cloud\part8-cloud-model\model\out\s2_40_x2.npz

@@ -1,0 +1,7 @@
+ft_a8_hot start 07:48:38 step 0: {"D": 256, "L": 4, "H": 4, "FF": 512, "ctx": 256, "B": 16, "T": 256, "ternary": 1, "steps": 250, "lr": 0.001, "lr_end": 0.05, "warm": 20, "wd": 0.05, "drop": 0.1, "opt": "adamw", "mlr": 0.02, "seed": 7, "threads": 1, "minutes": 1000000000.0, "look": 50, "init": "ternary", "noise": "a8", "level": 0.020833, "nseed": 77}; torch 2.6.0+cpu, python 3.11.6, parameters 2754816
+ft_a8_hot step    50  lr x0.963  train 1.1192  held-out 2.1786  3.0 min  3.63 s/step
+ft_a8_hot step   100  lr x0.749  train 1.1298  held-out 2.1195  6.1 min  3.69 s/step
+ft_a8_hot step   150  lr x0.435  train 1.1143  held-out 2.1213  9.3 min  3.72 s/step
+ft_a8_hot step   200  lr x0.161  train 1.1024  held-out 2.1071  12.5 min  3.74 s/step
+ft_a8_hot step   250  lr x0.050  train 1.0871  held-out 2.0960  15.7 min  3.76 s/step
+ft_a8_hot end 08:04:22 after 15.7 min

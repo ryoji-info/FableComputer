@@ -1,0 +1,76 @@
+S-SG-85 K 1 scale 1: 8192 reads, wrong plain 0, parity 0, rms 0.0149
+S-SG-85 K 1 scale 2: 4096 reads, wrong plain 0, parity 0, rms 0.0304
+S-SG-85 K 2 scale 1: 4096 reads, wrong plain 0, parity 0, rms 0.0208
+S-SG-85 K 2 scale 2: 2048 reads, wrong plain 0, parity 0, rms 0.0425
+S-SG-85 K 4 scale 1: 2048 reads, wrong plain 0, parity 0, rms 0.0294
+S-SG-85 K 4 scale 2: 1024 reads, wrong plain 0, parity 0, rms 0.0585
+S-SG-85 K 8 scale 1: 1024 reads, wrong plain 0, parity 0, rms 0.0419
+S-SG-85 K 8 scale 2: 512 reads, wrong plain 0, parity 0, rms 0.0799
+S-SG-85 K 16 scale 1: 512 reads, wrong plain 0, parity 0, rms 0.0587
+S-SG-85 K 16 scale 2: 256 reads, wrong plain 0, parity 0, rms 0.1134
+S-SG-85 K 32 scale 1: 256 reads, wrong plain 0, parity 0, rms 0.0860
+S-SG-85 K 32 scale 2: 128 reads, wrong plain 0, parity 0, rms 0.1579
+S-SG-85 K 64 scale 1: 128 reads, wrong plain 0, parity 0, rms 0.1234
+S-SG-85 K 64 scale 2: 64 reads, wrong plain 0, parity 0, rms 0.2088
+S-SG-40 K 1 scale 1: 8192 reads, wrong plain 0, parity 0, rms 0.0204
+S-SG-40 K 1 scale 2: 4096 reads, wrong plain 0, parity 0, rms 0.0405
+S-SG-40 K 2 scale 1: 4096 reads, wrong plain 0, parity 0, rms 0.0290
+S-SG-40 K 2 scale 2: 2048 reads, wrong plain 0, parity 0, rms 0.0568
+S-SG-40 K 4 scale 1: 2048 reads, wrong plain 0, parity 0, rms 0.0412
+S-SG-40 K 4 scale 2: 1024 reads, wrong plain 0, parity 0, rms 0.0803
+S-SG-40 K 8 scale 1: 1024 reads, wrong plain 0, parity 0, rms 0.0579
+S-SG-40 K 8 scale 2: 512 reads, wrong plain 0, parity 0, rms 0.1116
+S-SG-40 K 16 scale 1: 512 reads, wrong plain 0, parity 0, rms 0.0824
+S-SG-40 K 16 scale 2: 256 reads, wrong plain 0, parity 0, rms 0.1670
+S-SG-40 K 32 scale 1: 256 reads, wrong plain 0, parity 0, rms 0.1125
+S-SG-40 K 32 scale 2: 128 reads, wrong plain 3, parity 0, rms 0.2384
+S-SG-40 K 64 scale 1: 128 reads, wrong plain 0, parity 0, rms 0.1683
+S-SG-40 K 64 scale 2: 64 reads, wrong plain 4, parity 0, rms 0.2949
+B2-SG-85 K 1 scale 1: 8192 reads, wrong plain 0, parity 0, rms 0.0458
+   without the table: largest error 0.2557 (result file 0.2557), wrong plain 0, parity 0 of 8192
+B2-SG-85 K 2 scale 1: 4096 reads, wrong plain 0, parity 0, rms 0.0648
+   without the table: largest error 0.5114 (result file 0.5114), wrong plain 218, parity 0 of 4096
+B2-SG-85 K 4 scale 1: 2048 reads, wrong plain 0, parity 0, rms 0.0912
+   without the table: largest error 1.0229 (result file 1.0229), wrong plain 365, parity 4 of 2048
+B2-SG-85 K 8 scale 1: 1024 reads, wrong plain 0, parity 0, rms 0.1294
+   without the table: largest error 1.5343 (result file 1.5343), wrong plain 344, parity 32 of 1024
+B2-SG-85 K 16 scale 1: 512 reads, wrong plain 4, parity 0, rms 0.1832
+   without the table: largest error 2.0458 (result file 2.0458), wrong plain 252, parity 61 of 512
+B2-SG-40 K 1 scale 1: 8192 reads, wrong plain 0, parity 0, rms 0.0635
+   without the table: largest error 0.1771 (result file 0.1771), wrong plain 0, parity 0 of 8192
+B2-SG-40 K 2 scale 1: 4096 reads, wrong plain 0, parity 0, rms 0.0892
+   without the table: largest error 0.3542 (result file 0.3542), wrong plain 0, parity 0 of 4096
+B2-SG-40 K 4 scale 1: 2048 reads, wrong plain 0, parity 0, rms 0.1267
+   without the table: largest error 0.7084 (result file 0.7084), wrong plain 50, parity 0 of 2048
+B2-SG-40 K 8 scale 1: 1024 reads, wrong plain 4, parity 0, rms 0.1773
+   without the table: largest error 1.0625 (result file 1.0625), wrong plain 128, parity 1 of 1024
+B2-SG-40 K 16 scale 1: 512 reads, wrong plain 26, parity 0, rms 0.2506
+   without the table: largest error 1.2421 (result file 1.2421), wrong plain 133, parity 10 of 512
+B2-OO-85 K 1 scale 1: 4096 reads, wrong plain 0, rms 0.0465
+   without the table: largest error 0.2954 (result file 0.2954), wrong plain 0 of 4096
+B2-OO-85 K 2 scale 1: 2048 reads, wrong plain 0, rms 0.0662
+   without the table: largest error 0.5908 (result file 0.5908), wrong plain 118 of 2048
+B2-OO-85 K 4 scale 1: 1024 reads, wrong plain 0, rms 0.0941
+   without the table: largest error 0.8866 (result file 0.8866), wrong plain 202 of 1024
+B2-OO-85 K 8 scale 1: 512 reads, wrong plain 0, rms 0.1320
+   without the table: largest error 1.3977 (result file 1.3977), wrong plain 172 of 512
+B2-OO-85 K 16 scale 1: 256 reads, wrong plain 5, rms 0.1945
+   without the table: largest error 1.9882 (result file 1.9882), wrong plain 118 of 256
+B2-OO-40 K 1 scale 1: 4096 reads, wrong plain 0, rms 0.0640
+   without the table: largest error 0.2145 (result file 0.2145), wrong plain 0 of 4096
+B2-OO-40 K 2 scale 1: 2048 reads, wrong plain 0, rms 0.0905
+   without the table: largest error 0.4290 (result file 0.4290), wrong plain 0 of 2048
+B2-OO-40 K 4 scale 1: 1024 reads, wrong plain 0, rms 0.1266
+   without the table: largest error 0.8579 (result file 0.8579), wrong plain 42 of 1024
+B2-OO-40 K 8 scale 1: 512 reads, wrong plain 5, rms 0.1774
+   without the table: largest error 1.0712 (result file 1.0712), wrong plain 74 of 512
+B2-OO-40 K 16 scale 1: 256 reads, wrong plain 6, rms 0.2321
+   without the table: largest error 1.3144 (result file 1.3144), wrong plain 63 of 256
+A8-85 K 1: 4096 reads, e 0.0002 without, 0.0157 with noise, 70.08 and 30.02 dB
+A8-85 K 16: 256 reads, e 0.0007 without, 0.0661 with noise, 70.30 and 30.39 dB
+A8-85 K 64: 64 reads, e 0.0012 without, 0.1209 with noise, 70.41 and 30.37 dB
+A8-40 K 1: 4096 reads, e 0.0002 without, 0.0215 with noise, 67.25 and 26.65 dB
+A8-40 K 16: 256 reads, e 0.0009 without, 0.0795 with noise, 66.69 and 27.72 dB
+A8-40 K 64: 64 reads, e 0.0018 without, 0.1807 with noise, 66.57 and 26.38 dB
+whole numbers compared 310, different 0; largest difference of any other number 2.3e-11; rows checked 9216, faults 0 []
+clock factors: largest difference from my own inverse of the table 2.2e-16; the two ways to invert the table (g over u, u over g) lie at most 4.5e-05 steps apart

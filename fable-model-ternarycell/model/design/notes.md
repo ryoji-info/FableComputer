@@ -1,0 +1,60 @@
+# Notes of lane design, round 1 of Part VIII's model work
+
+Times are read from the computer's clock (JST). Model of the subagent: Claude Opus 5.6.
+Python for everything so far: PY_SYS (3.11.6, numpy 1.26.4, scipy 1.15.1, PyTorch 2.6.0 on the processor).
+
+- 2026-12-27 03:30:06 Start. My folder did not exist: nothing to take over. I made it at 03:30:39.
+- 03:30:39 Names in part8\model: arch, common, design, first, second, PLAN8.md, round1_main.js. `first` was made at 03:30:32 and `second` at 03:30:33 (the two other subagents started when I did). I do not open them.
+- Read so far: RULES8.md, PLAN8.md (Section 11: no amendments at that time), plan8_values.json, result_schema8.md; Part VII's model3\design: REPORT.md, notes.md, core.py, core2.py, core3.py, leap.py, lin2.py, lin.py, par.py, rules.py; PLAN3.md; the HS lines of the reports of Part VII's two codes; the cloud folder's model\: HANDOVER.md, tern3.py, t0_check.py, s1_free.py, s1_read.py, s1b_trim.py, s2_noise.py, s2_read.py, s3_sign.py and the outputs of these programs.
+- 03:35 Part VII's design programs copied to design\p7 (nine files, SHA-256 equal to the originals; the package's core3, core2, core, par are the same files).
+- 03:38 **leap8.py**: Part VII's leap.py with a clock factor per slot, kinds P and N, free levels, arms of other lengths, free slot timing. Test t1_leap8.py (t1_leap8.log): the same y as leap.py to 4e-16 without noise and to 2.3e-7 with noise (32 bit); y_N = -y_P to 6e-16; g = -1 on P is N exactly; 6.4 us per row and step with one thread at 96 rows.
+- 03:40 sets8.py (the sets' random numbers: PCG64 seeded with [20261227, set number, 0 tuning / 1 test, group]) and batch8.py (chunks of 3 groups, one process each). 03:41 started: R-SG and R-OO, both friction times, 18 groups each at noise scale 1, two processes (batch_a.log).
+- 03:46 **adj8.py**: the noise of a read to first order about the driven motion, by reverse differentiation of the step (no random rows). Test t2_adj8.log: y as leap8 to 7e-11; at rest per quadrature 0.00621 and 0.00661 against 0.006199 and 0.006608 of Part VII's linear program (0.85 ps, H and L). Noise of one arm along the axis with the burst on: H 0.005376, L 0.006460 (0.85 ps); H 0.005478, L 0.006069 (0.40 ps). Part VII's first code had 0.00550, 0.00659; 0.00570, 0.00605 in its test rows.
+- 03:47 p7codes.py (p7codes.json): step, axis and noise per arm of Part VII's two codes for the same arm, from their stored rows of the sets HS-85 and HS-40.
+- 03:48 free8.py: all rows without noise for the predictions on 100 and 200 cells per half, both friction times (free8_a.log, free8_b.log). The first start at 03:46 failed (a name used twice in a call), corrected at once.
+- 03:52 First own rows read (R-SG-85, 18 groups): spread of a cell 0.01469 steps (chance error 1.0 %), first order says 0.01430: 2.7 % higher. To be tested with t3_weights.py (the same random numbers in both programs).
+- 03:55 Copies of the cloud task's fluid programs in design\cloudcheck (first line says where they come from and what I changed: that line and the module's name).
+- 03:56 The plan's time stamp had changed to 03:31:12. I read its end again: amendment A0 (03:32 JST) corrects two times written in the plan and changes nothing else. Plan now SHA-256 9A72812F07C5CDD9D7961CCB5A216F4D7D0C3778C7287884164CF1AD67B43735.
+- Written, not yet run: q_b_slot.py, q_b_noise.py, q_c_inner.py, q_d_runs.py, q_d_read.py, q_efg.py (the design questions), predict8.py (predictions8.json).
+- 04:02 to 04:14 noise tables by adj8.py: noise8_85_100.json, noise8_40_100.json (eight clock sizes, five lengths), noise8_85_200.json, noise8_40_200.json (burst on and off). On 200 cells the noise of an arm is 0.3 to 1.1 % smaller.
+- 04:12:59 first own rows with noise done: R-SG-85, R-SG-40, R-OO-85, R-OO-40, 18 groups each at noise scale 1 (2,304 arm rows, none lost).
+- 04:13 predictions8_try.json: a first form (without the noise on 200 cells), kept, not used.
+- **04:16:46 predictions8.json stored** (predict8.py, predict8.log), 47 minutes after my start, SHA-256 **8D415F5F694B997705AAE3193BCAC9BFE429FB273EB7B8D3F71644BD628829BA**. Names in part8\model just before (04:15:17) and just after (04:16:46): arch, common, design, first, merge, second, PLAN8.md, round1_main.js. I did not open the folders of the two codes. The list of processes that I looked at at 04:04 to follow my own runs showed the names of programs that run there (tests8.py), nothing else.
+- 04:09 cloudcheck\pool_meaning.py: the cloud task's 4,000 rows of 16 cells were drawn from a pool that holds 45 rows without a repeated arm-slot (22 of 32 cells, 11 of 64).
+- 04:12:59 list2.txt started with two processes (runlist.py): the copies of the cloud programs and the runs for the design questions (b), (c), (d) and t3_weights.py.
+- 04:18 (d) read: q_d_read.py on q_d_85.npz and q_d_40.npz (314 arms without noise each): q_d_exact.json, q_d_read.log. 04:19 one budget for a row of 16: q_d_budget.py, q_d_budget.json.
+- 04:19 (e), (f), (g): q_efg.py, q_efg.json, q_efg.log (arithmetic on the predictions of design_100 and on q_d_exact.json).
+- 04:21 the graphics card's library still does not load (one test with PY_VENV, exit code 1 after 55 s). Everything goes on with PY_SYS on the processor.
+- 04:23 t3_weights.log: the same random numbers in the full equations and in the first order of the noise: slope 0.989 to 1.007 at all scales; the spread of the full equations is 1.012 (H) and 1.002 (L) times the first order at noise scale 1 and 1.023 and 0.991 at scale 2 (0.85 ps). So the first order is good to about 1 %; the 2.7 % seen at 03:52 were mostly chance.
+- 04:26:00 I stopped my own batch of check rows (batch8.py, processes 8812 and 18176; one chunk of the set U-85 was done, the second one is lost) to let the runs for question (b) go first (list3.txt). It is to be started again afterwards.
+- 04:33 cloud programs t0_check, s3_sign, s1_free with s1_read done here (list2.txt.log): the same printed numbers as the record as far as seen; compare.py will go through all of them.
+- 04:38 (c) done: q_c_85.log, q_c_40.log. The weight on the inner gate alone with the outer gates held at +0.2 to +0.4: 0.98 / 0.96 of the step, F 34.6 to 34.1 / 24.2 to 23.9 against 34.9 / 24.9.
+- 04:40 and 04:50 (b) longer reads done: q_b_p7_*.log, q_b_read_*.log. F of a cell for 1, 2, 3, 4, 8, 16 carrier periods: 34, 43, 51, 57, 78, 109 (0.85 ps); 25, 33, 39, 45, 61, 85 (0.40 ps).
+- 04:50 (b) shorter slots at 0.85 ps done: q_b_slot_85.log. The leftover of the slot before is below 0.003 steps from 6 ps on; with the sign input it is one fixed share of the slot before (0.070 at 4 ps, 0.010 at 5 ps).
+- 04:50:38 the cloud program s2_noise at 0.85 ps and noise scale 1 done here (1,573 s, one thread): its 256 rows are equal to the record's stored rows to 6e-16 (pool_meaning.json). Its other three noise runs take 25 minutes each; I put them off (the .ok files in cloudcheck say so) and read the record's stored rows instead (list4.txt).
+- 04:51:30 I stopped a run of my own that had been started twice (process 11076) and the list program 6796 whose work was done; process 7552 went on.
+- 05:06 (b) put together: q_b_read.py, q_b.json, q_b_read.log. Slots of 6 ps (0.85 ps friction) and 5 ps (0.40 ps) leave at most 0.003 and 0.002 steps of the slot before.
+- 05:06 q_a_phase_85.log: F of a cell depends a little on the slot, because every slot (14.49 periods) starts at another phase of the carrier: 34.9 in slot 0, 33.7 in slot 10 (0.85 ps). The noise tables behind predictions8.json were made for slot 0, so its F at 0.85 ps is about 2 % too high on average over the slots. The file stays as stored.
+- 05:06 batch_c.log: own rows of the sets U, B2, A8, S-SG again, one process. list4.txt (swapped weights at shorter slots, the cloud's s1b_trim, reading the record's stored pools) and list5.txt (phase, rows with noise at shorter slots) are running, one process each.
+- 05:14:00 I stopped my batch of check rows once more (8764, 9352) and started a shorter list (batch_d.log): U-40, B2-SG, A8, B2-OO, S-SG.
+- 05:17 q_a_phase_40.log done: F of a cell averaged over the slots 24.5 (sign), 23.2 (on or off) at 0.40 ps.
+- 05:19 RULES8.md had changed at 03:34:59, after my first reading. I read it again: the author's wish for Blender figures was added (the model round makes no figures); the rules are the same. Rule 14 asks for PY_VENV for programs that need only numpy and scipy; mine ran with PY_SYS. I will run the reading programs once more with PY_VENV and compare.
+- 05:21:59 swapped weights at shorter slots done (q_b_swap_85.log, q_b_swap_40.log).
+- 05:27 the cloud's s1b_trim done here; the record's four stored pools read with a copy of s2_read (rec_s2_read_*.out).
+- **05:29:31 point 2 done**: compare.py: 915 printed numbers of the cloud's fluid programs, all equal digit for digit; table_md.py: 21 of 21 numbers of its results 1 to 6 reproduced (cloud_check.json, cloud_check.md).
+- 05:24:54 rows with noise at a slot of 6 ps, 0.85 ps friction: 0 wrong of 96 reads of 16 cells at noise scales 1 and 2.
+- 05:29 batch_e.log: a second process does the check rows from the end of the list (S-SG, B2-OO).
+- 05:45:31 list5 done: rows with noise at slots of 6 ps (a burst in every slot) and 4 ps (clock that stays on), both friction times, noise scales 1 and 2: 0 wrong of 96 reads of 16 cells in each of the eight cases.
+- 05:49 venv_check.py with PY_VENV (numpy 2.4.6, scipy 1.17.1): 25,179 numbers of seven result files agree with those of PY_SYS to 4.9e-15 (venv_check.log). The copy of the predictions made there is in venv_check\ and is not the stored file.
+- 05:49 own check rows of the sets U, B2, A8, S-SG, B2-OO read: counts and spreads as predicted within chance (q_a.py).
+- 05:49 batch_f.log: three groups each of R-SG-40 and R-OO-40 at twice the noise.
+- 05:52:36 and 05:58:56 the last own rows done (batch_d.log, batch_e.log, batch_f.log). No process of mine is running.
+- final: predictions8.json, stored 04:16:46, SHA-256 8D415F5F694B997705AAE3193BCAC9BFE429FB273EB7B8D3F71644BD628829BA
+- final: cloud_check.json, stored 05:59:14, SHA-256 36EF3EB7EADF9903D2574AA07BD0E604C094B43896633D285D5763608B194DEE
+- final: q_a.json, stored 05:59:13, SHA-256 A76EC6B9E71EC0826FCA6811EC826AF27CDE5C8D8005CE576AFEA55C7C97E3E4
+- final: q_b.json, stored 05:59:15, SHA-256 D7F2400A6FD7E648A72D984679F95076554B1C2ABF4FC9E36350287EDDB16FD1
+- final: design_choice8.json, stored 05:59:15, SHA-256 167297DC097956CFCCAFD647DB12F4C877B591B13C5C0ED91229951EC7B17633
+- final: result_design.json, stored 05:59:21, SHA-256 655B04A56600007B846FDDBC99BB3341CD5D7317EE9239BE8E7D1F9A66DEAC51
+- final: FOR_THE_PAPER.md, stored 05:53:27, SHA-256 C05155F4438F90B519B766CAC79AAF56E5A692459C9D5D574680707793E8AD20
+- final: REPORT.md, stored 06:00:28, SHA-256 BD46B1EE51F4FA6F6E0AC0D55B1A8A4F520FB2BA4E95F7CE3E74581A9CDA43A5
+- 06:00:10 end_checks.log: 0 of 27 checks failed. REPORT.md is made by make_report.py from the result files; the text for the paper and this file were written by hand.

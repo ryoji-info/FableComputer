@@ -1,0 +1,11 @@
+friction 0.40 ps, clock 0.375, 24 rows, 3 slots; SciPy replaced by quad_standin.py
+      step 0 of 7916, 0 s
+      step 1000 of 7916, 155 s
+      step 2000 of 7916, 322 s
+      step 3000 of 7916, 497 s
+      step 4000 of 7916, 661 s
+      step 5000 of 7916, 842 s
+      step 6000 of 7916, 1007 s
+      step 7000 of 7916, 1162 s
+done: 7916 steps, 1334 s ; speed up to 0.701, density 0.468 to 2.655
+written k1_40.json

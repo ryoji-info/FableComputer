@@ -1,0 +1,1 @@
+friction 0.85: strip read 0.5031 at 140.9, 0.4727 at 71.6; current of the held strips 93.69 uA at -6.7 deg, 65.01 uA at 50.8 deg; difference 80.32 uA at 130.3 deg, mean 69.92 uA at 16.4 deg ; 41 s

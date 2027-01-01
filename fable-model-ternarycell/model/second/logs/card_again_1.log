@@ -1,0 +1,17 @@
+﻿[08:53:55]    batch: 32 rows of 17 slots, eps +0.00, 24 s (0.76 s per arm row), 0 lost
+{"file": "R-OO-40_test1_g16.json", "device": "card", "engine": "cell8_gpu.Kernel8", "precision": "f8", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 30.0, "finished": "2026-12-27 08:53:55"}
+[08:54:18]    batch: 32 rows of 17 slots, eps +0.00, 23 s (0.71 s per arm row), 0 lost
+{"file": "R-OO-85_test2_g05.json", "device": "card", "engine": "cell8_gpu.Kernel8", "precision": "f8", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 22.7, "finished": "2026-12-27 08:54:18"}
+[08:54:21]    batch: 2 rows of 17 slots, eps -0.02, 3 s (1.65 s per arm row), 0 lost
+[08:54:24]    batch: 8 rows of 17 slots, eps -0.01, 3 s (0.36 s per arm row), 0 lost
+[08:54:27]    batch: 13 rows of 17 slots, eps +0.00, 3 s (0.25 s per arm row), 0 lost
+[08:54:31]    batch: 6 rows of 17 slots, eps +0.01, 4 s (0.58 s per arm row), 0 lost
+[08:54:34]    batch: 3 rows of 17 slots, eps +0.02, 3 s (1.13 s per arm row), 0 lost
+{"file": "U-85_test1_g03.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 9.999778782798785e-13, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 16.4, "finished": "2026-12-27 08:54:34"}
+[08:54:36]    batch: 2 rows of 17 slots, eps -0.02, 2 s (0.90 s per arm row), 0 lost
+[08:54:38]    batch: 6 rows of 17 slots, eps -0.01, 2 s (0.30 s per arm row), 0 lost
+[08:54:39]    batch: 13 rows of 17 slots, eps +0.00, 2 s (0.14 s per arm row), 0 lost
+[08:54:41]    batch: 10 rows of 17 slots, eps +0.01, 2 s (0.18 s per arm row), 0 lost
+[08:54:43]    batch: 1 rows of 17 slots, eps +0.02, 2 s (1.70 s per arm row), 0 lost
+{"file": "U-40_test1_g07.json", "device": "card", "engine": "cell8_f4.KernelF", "precision": "f4", "rows": 32, "values": 1632, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 8.9, "finished": "2026-12-27 08:54:43"}
+with_gpu: second_again_1 held the graphics processor for 80 s, exit code 0

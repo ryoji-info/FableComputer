@@ -1,0 +1,36 @@
+friction time 0.85 ps, clock 0.185 (linear answer)
+  Part VII's bits: step 0.7488, noise of one arm 0.00650, 0.00596; F of two arms 42.4 (paper's design program: 34.7 and 23.8 at the strong clock)
+  weight on the inner S gate alone, outer S gates held at one level:
+    outer 0.20: inner -0.40 / 0.90, step 0.7467 = 1.00 of the bits' step, F of one cell (two arms) 43.4
+    outer 0.40: inner -0.40 / 0.90, step 0.7312 = 0.98 of the bits' step, F of one cell (two arms) 42.3
+    outer 0.60: inner -0.40 / 0.90, step 0.7097 = 0.95 of the bits' step, F of one cell (two arms) 41.1
+    outer 0.80: inner -0.40 / 1.00, step 0.6870 = 0.92 of the bits' step, F of one cell (two arms) 40.4
+    outer 1.00: inner -0.40 / 1.00, step 0.6643 = 0.89 of the bits' step, F of one cell (two arms) 39.3
+  outer S gates as the second port (inner gate common to both arms of the cell, weight = outer level 0.20 against 1.00):
+    inner -0.30: |P(outer 0.20) - P(outer 1.00)| = 0.0229 = 0.03 of the bits' step, at -77 deg
+    inner -0.20: |P(outer 0.20) - P(outer 1.00)| = 0.0328 = 0.04 of the bits' step, at -88 deg
+    inner 0.00: |P(outer 0.20) - P(outer 1.00)| = 0.0621 = 0.08 of the bits' step, at -87 deg
+    inner 0.20: |P(outer 0.20) - P(outer 1.00)| = 0.0947 = 0.13 of the bits' step, at -71 deg
+    inner 0.30: |P(outer 0.20) - P(outer 1.00)| = 0.1079 = 0.14 of the bits' step, at -62 deg
+    inner 0.40: |P(outer 0.20) - P(outer 1.00)| = 0.1172 = 0.16 of the bits' step, at -52 deg
+    inner 0.60: |P(outer 0.20) - P(outer 1.00)| = 0.1235 = 0.16 of the bits' step, at -33 deg
+    inner 0.80: |P(outer 0.20) - P(outer 1.00)| = 0.1178 = 0.16 of the bits' step, at -17 deg
+    inner 1.00: |P(outer 0.20) - P(outer 1.00)| = 0.1072 = 0.14 of the bits' step, at -6 deg
+friction time 0.40 ps, clock 0.255 (linear answer)
+  Part VII's bits: step 0.4676, noise of one arm 0.00636, 0.00603; F of two arms 26.7 (paper's design program: 34.7 and 23.8 at the strong clock)
+  weight on the inner S gate alone, outer S gates held at one level:
+    outer 0.20: inner -0.40 / 1.00, step 0.4860 = 1.04 of the bits' step, F of one cell (two arms) 28.6
+    outer 0.40: inner -0.40 / 1.00, step 0.4806 = 1.03 of the bits' step, F of one cell (two arms) 28.1
+    outer 0.60: inner -0.40 / 1.00, step 0.4719 = 1.01 of the bits' step, F of one cell (two arms) 27.5
+    outer 0.80: inner -0.40 / 1.00, step 0.4618 = 0.99 of the bits' step, F of one cell (two arms) 27.0
+    outer 1.00: inner -0.40 / 1.00, step 0.4511 = 0.96 of the bits' step, F of one cell (two arms) 26.5
+  outer S gates as the second port (inner gate common to both arms of the cell, weight = outer level 0.20 against 1.00):
+    inner -0.30: |P(outer 0.20) - P(outer 1.00)| = 0.0343 = 0.07 of the bits' step, at -30 deg
+    inner -0.20: |P(outer 0.20) - P(outer 1.00)| = 0.0379 = 0.08 of the bits' step, at -35 deg
+    inner 0.00: |P(outer 0.20) - P(outer 1.00)| = 0.0478 = 0.10 of the bits' step, at -39 deg
+    inner 0.20: |P(outer 0.20) - P(outer 1.00)| = 0.0586 = 0.13 of the bits' step, at -37 deg
+    inner 0.30: |P(outer 0.20) - P(outer 1.00)| = 0.0633 = 0.14 of the bits' step, at -35 deg
+    inner 0.40: |P(outer 0.20) - P(outer 1.00)| = 0.0672 = 0.14 of the bits' step, at -32 deg
+    inner 0.60: |P(outer 0.20) - P(outer 1.00)| = 0.0727 = 0.16 of the bits' step, at -25 deg
+    inner 0.80: |P(outer 0.20) - P(outer 1.00)| = 0.0750 = 0.16 of the bits' step, at -18 deg
+    inner 1.00: |P(outer 0.20) - P(outer 1.00)| = 0.0750 = 0.16 of the bits' step, at -13 deg

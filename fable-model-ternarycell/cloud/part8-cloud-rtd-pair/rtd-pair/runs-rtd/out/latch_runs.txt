@@ -1,0 +1,35 @@
+latch: area 0.250 (peak 6.35 mA), C_d 0.523 fF, tau_d 0.0209 ps, rho 12.0 ohm, C_x 1.12 fF, C_c 0.00 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  held input -50 uA                                          node -0.003 -> -0.563 V, within 10 % at 3.84 ps (0.84 ps after the edge's centre), 3.30 mA, 6.61 mW
+  held input -10 uA                                          node -0.001 -> -0.560 V, within 10 % at 4.01 ps (1.01 ps after the edge's centre), 3.29 mA, 6.58 mW
+  held input -2 uA                                           node -0.000 -> -0.559 V, within 10 % at 4.18 ps (1.18 ps after the edge's centre), 3.29 mA, 6.58 mW
+  held input +2 uA                                           node 0.000 -> 0.559 V, within 10 % at 4.18 ps (1.18 ps after the edge's centre), 3.29 mA, 6.57 mW
+  held input +10 uA                                          node 0.001 -> 0.560 V, within 10 % at 4.01 ps (1.01 ps after the edge's centre), 3.28 mA, 6.56 mW
+  held input +50 uA                                          node 0.003 -> 0.563 V, within 10 % at 3.84 ps (0.84 ps after the edge's centre), 3.25 mA, 6.51 mW
+latch: area 0.250 (peak 6.35 mA), C_d 0.523 fF, tau_d 0.0209 ps, rho 12.0 ohm, C_x 2.72 fF, C_c 0.00 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  held input -10 uA                                          node -0.001 -> -0.560 V, within 10 % at 4.60 ps (1.60 ps after the edge's centre), 3.29 mA, 6.58 mW
+  held input +10 uA                                          node 0.001 -> 0.560 V, within 10 % at 4.60 ps (1.60 ps after the edge's centre), 3.28 mA, 6.56 mW
+latch: area 0.083 (peak 2.12 mA), C_d 0.174 fF, tau_d 0.0209 ps, rho 36.0 ohm, C_x 0.27 fF, C_c 0.00 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  held input -10 uA                                          node -0.002 -> -0.561 V, within 10 % at 3.80 ps (0.80 ps after the edge's centre), 1.10 mA, 2.20 mW
+  held input +10 uA                                          node 0.002 -> 0.561 V, within 10 % at 3.80 ps (0.80 ps after the edge's centre), 1.09 mA, 2.18 mW
+latch: area 0.250 (peak 6.35 mA), C_d 2.500 fF, tau_d 0.1000 ps, rho 12.0 ohm, C_x 1.12 fF, C_c 0.00 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  held input -10 uA                                          node -0.001 -> -0.560 V, within 10 % at 5.79 ps (2.79 ps after the edge's centre), 3.29 mA, 6.58 mW
+  held input +10 uA                                          node 0.001 -> 0.560 V, within 10 % at 5.79 ps (2.79 ps after the edge's centre), 3.28 mA, 6.56 mW
+latch: area 0.250 (peak 6.35 mA), C_d 2.500 fF, tau_d 0.1000 ps, rho 12.0 ohm, C_x 2.72 fF, C_c 0.00 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  held input -10 uA                                          node -0.001 -> -0.560 V, within 10 % at 6.41 ps (3.41 ps after the edge's centre), 3.29 mA, 6.58 mW
+  held input +10 uA                                          node 0.001 -> 0.560 V, within 10 % at 6.41 ps (3.41 ps after the edge's centre), 3.28 mA, 6.56 mW
+latch: area 0.250 (peak 6.35 mA), C_d 0.523 fF, tau_d 0.0209 ps, rho 12.0 ohm, C_x 1.12 fF, C_c 0.30 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  pad swing 190 mV through 0.30 fF, phase 0 deg at the edge  node -0.013 -> -0.577 V, within 10 % at 3.94 ps (0.94 ps after the edge's centre), 3.36 mA, 6.71 mW
+  pad swing 190 mV through 0.30 fF, phase 30 deg at the edge node -0.006 -> -0.579 V, within 10 % at 3.89 ps (0.89 ps after the edge's centre), 3.37 mA, 6.74 mW
+  pad swing 190 mV through 0.30 fF, phase 60 deg at the edge node 0.002 -> -0.576 V, within 10 % at 3.84 ps (0.84 ps after the edge's centre), 3.37 mA, 6.73 mW
+  pad swing 190 mV through 0.30 fF, phase 90 deg at the edge node 0.010 -> -0.568 V, within 10 % at 3.82 ps (0.82 ps after the edge's centre), 3.34 mA, 6.68 mW
+  pad swing 190 mV through 0.30 fF, phase 120 deg at the edge node 0.016 -> -0.558 V, within 10 % at 3.86 ps (0.86 ps after the edge's centre), 3.30 mA, 6.59 mW
+  pad swing 190 mV through 0.30 fF, phase 150 deg at the edge node 0.017 -> 0.570 V, within 10 % at 4.02 ps (1.02 ps after the edge's centre), 3.21 mA, 6.43 mW
+  pad swing 190 mV through 0.30 fF, phase 180 deg at the edge node 0.013 -> 0.577 V, within 10 % at 3.94 ps (0.94 ps after the edge's centre), 3.14 mA, 6.28 mW
+  pad swing 190 mV through 0.30 fF, phase 210 deg at the edge node 0.006 -> 0.579 V, within 10 % at 3.89 ps (0.89 ps after the edge's centre), 3.11 mA, 6.21 mW
+  pad swing 190 mV through 0.30 fF, phase 240 deg at the edge node -0.002 -> 0.576 V, within 10 % at 3.84 ps (0.84 ps after the edge's centre), 3.12 mA, 6.24 mW
+  pad swing 190 mV through 0.30 fF, phase 270 deg at the edge node -0.010 -> 0.568 V, within 10 % at 3.82 ps (0.82 ps after the edge's centre), 3.18 mA, 6.36 mW
+  pad swing 190 mV through 0.30 fF, phase 300 deg at the edge node -0.016 -> 0.558 V, within 10 % at 3.86 ps (0.86 ps after the edge's centre), 3.27 mA, 6.54 mW
+  pad swing 190 mV through 0.30 fF, phase 330 deg at the edge node -0.017 -> -0.570 V, within 10 % at 4.02 ps (1.02 ps after the edge's centre), 3.32 mA, 6.64 mW
+latch: area 0.250 (peak 6.35 mA), C_d 0.523 fF, tau_d 0.0209 ps, rho 12.0 ohm, C_x 1.12 fF, C_c 0.00 fF, V_L 2.00 V, edge 0.50 ps centred at 3.00 ps
+  held input -10 uA                                          node -0.001 -> -0.560 V, within 10 % at 4.01 ps (1.01 ps after the edge's centre), 0.00 mA, 0.01 mW
+  held input +10 uA                                          node 0.001 -> 0.560 V, within 10 % at 4.01 ps (1.01 ps after the edge's centre), -0.01 mA, -0.01 mW

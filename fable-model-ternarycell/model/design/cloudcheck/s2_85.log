@@ -1,0 +1,6 @@
+      step 10000 of 44728, 342 s
+      step 20000 of 44728, 638 s
+      step 30000 of 44728, 1062 s
+      step 40000 of 44728, 1412 s
+0.85 ps, noise scale 1: 256 rows, 7 slots, 1573 s; lost rows 0; largest speed 0.380, lowest density 0.377
+done

@@ -1,0 +1,8 @@
+﻿t0_check.out           2 lines (record 2), 22 numbers, 22 equal as printed, largest difference 0
+s1_read.out            46 lines (record 46), 272 numbers, 272 equal as printed, largest difference 0
+s1b_trim.out           12 lines (record 12), 117 numbers, 117 equal as printed, largest difference 0
+s3_sign.out            10 lines (record 10), 136 numbers, 136 equal as printed, largest difference 0
+s2_read_85.out         14 lines (record 14), 92 numbers, 92 equal as printed, largest difference 0
+s2_read_40.out         14 lines (record 14), 92 numbers, 92 equal as printed, largest difference 0
+s2_read_85_x2.out      14 lines (record 14), 92 numbers, 92 equal as printed, largest difference 0
+s2_read_40_x2.out      14 lines (record 14), 92 numbers, 92 equal as printed, largest difference 0

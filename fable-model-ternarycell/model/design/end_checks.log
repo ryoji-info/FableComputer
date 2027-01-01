@@ -1,0 +1,28 @@
+﻿ok    65 JSON files read, with NaN or Infinity: none
+ok    predictions8.json as stored at 04:16:46: 04:16:46
+ok    __pycache__ folders in my folder: none
+ok    Part VII's package: 8210 files, changed since 03:30: 0
+ok    Part VII's round 3: 1195 files, changed since 03:30: 0
+ok    the cloud folder: 60 files, changed since 03:30: 0
+ok    FOR_THE_PAPER.md, F of a row of 16, on or off: 8.4 / 5.9
+ok    FOR_THE_PAPER.md, F of a row of 16, sign, parity: 17.5 / 12.5
+ok    FOR_THE_PAPER.md, F at 16, two bits from zero: 2.8 / 1.9
+ok    FOR_THE_PAPER.md, F at 16, two bits signed, parity: 5.6 / 4.0
+ok    FOR_THE_PAPER.md, largest rows, sign: 131 / 66
+ok    FOR_THE_PAPER.md, largest rows, on or off: 30 / 14
+ok    FOR_THE_PAPER.md, largest rows, two bits signed: 13 / 6
+ok    FOR_THE_PAPER.md, largest rows, two bits from zero: 3 / 1
+ok    FOR_THE_PAPER.md, one slot per activation, dB: 29.9 / 26.9
+ok    FOR_THE_PAPER.md, periods for 42.5 dB: 29 / 52
+ok    FOR_THE_PAPER.md, leftover of a changed weight: 0.0014 / 0.0020
+ok    FOR_THE_PAPER.md, thermal noise of a row: 0.057 / 0.080
+ok    FOR_THE_PAPER.md, arms 1 %, no trim: 0.165 / 0.191
+ok    FOR_THE_PAPER.md, arms 1 %, trimmed: 0.017 / 0.023
+ok    FOR_THE_PAPER.md, inner gates 5 mV: 0.029 / 0.040
+ok    FOR_THE_PAPER.md, clock 2 %: 0.032 / 0.040
+ok    FOR_THE_PAPER.md, three periods: 1.46 / 1.58
+ok    FOR_THE_PAPER.md, eight periods: 2.3 / 2.4
+ok    FOR_THE_PAPER.md, sixteen periods: 3.2 / 3.4
+ok    FOR_THE_PAPER.md, slot of 6 ps: 0.002 / 0.0004
+ok    words of the text for the paper: 642
+0 checks failed 2026-12-27 05:59:55

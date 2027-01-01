@@ -1,0 +1,26 @@
+﻿0.85 ps, noise followed to the start: largest |y - leap8| 7.2e-11; axis -33.80 deg, step 0.58726; 80 s
+   H on : noise of one arm, scale 1, along / across: read end 38.864: 0.005371 / 0.006250  read end 42.864: 0.005376 / 0.006216  read end 46.864: 0.005472 / 0.006301
+   L on : noise of one arm, scale 1, along / across: read end 38.864: 0.006394 / 0.005376  read end 42.864: 0.006460 / 0.005318  read end 46.864: 0.006703 / 0.005577
+   H off: noise of one arm, scale 1, along / across: read end 38.864: 0.006208 / 0.006206  read end 42.864: 0.006211 / 0.006204  read end 46.864: 0.006213 / 0.006201
+   L off: noise of one arm, scale 1, along / across: read end 38.864: 0.006637 / 0.006592  read end 42.864: 0.006695 / 0.006533  read end 46.864: 0.006751 / 0.006475
+   cell, bursts on: spread 0.00840, F_plain(1) = 34.94; on or off: spread 0.00878, F_plain(1) = 33.46
+0.85 ps, noise followed 25 units back: largest |y - leap8| 7.2e-11; axis -33.80 deg, step 0.58726; 52 s
+   H on : noise of one arm, scale 1, along / across: read end 38.864: 0.005358 / 0.006248  read end 42.864: 0.005371 / 0.006215  read end 46.864: 0.005471 / 0.006300
+   L on : noise of one arm, scale 1, along / across: read end 38.864: 0.006394 / 0.005367  read end 42.864: 0.006460 / 0.005315  read end 46.864: 0.006703 / 0.005576
+   H off: noise of one arm, scale 1, along / across: read end 38.864: 0.006206 / 0.006204  read end 42.864: 0.006211 / 0.006204  read end 46.864: 0.006213 / 0.006201
+   L off: noise of one arm, scale 1, along / across: read end 38.864: 0.006634 / 0.006590  read end 42.864: 0.006694 / 0.006533  read end 46.864: 0.006751 / 0.006475
+0.40 ps, noise followed to the start: largest |y - leap8| 3.4e-11; axis -45.53 deg, step 0.40667; 86 s
+   H on : noise of one arm, scale 1, along / across: read end 38.864: 0.005458 / 0.005901  read end 42.864: 0.005478 / 0.005866  read end 46.864: 0.005660 / 0.005965
+   L on : noise of one arm, scale 1, along / across: read end 38.864: 0.006011 / 0.005385  read end 42.864: 0.006069 / 0.005332  read end 46.864: 0.006429 / 0.005539
+   H off: noise of one arm, scale 1, along / across: read end 38.864: 0.006212 / 0.006081  read end 42.864: 0.006228 / 0.006064  read end 46.864: 0.006243 / 0.006049
+   L off: noise of one arm, scale 1, along / across: read end 38.864: 0.006608 / 0.006170  read end 42.864: 0.006662 / 0.006111  read end 46.864: 0.006711 / 0.006057
+   cell, bursts on: spread 0.00818, F_plain(1) = 24.87; on or off: spread 0.00866, F_plain(1) = 23.48
+0.40 ps, noise followed 25 units back: largest |y - leap8| 3.4e-11; axis -45.53 deg, step 0.40667; 44 s
+   H on : noise of one arm, scale 1, along / across: read end 38.864: 0.005450 / 0.005901  read end 42.864: 0.005476 / 0.005866  read end 46.864: 0.005659 / 0.005965
+   L on : noise of one arm, scale 1, along / across: read end 38.864: 0.006010 / 0.005379  read end 42.864: 0.006069 / 0.005330  read end 46.864: 0.006429 / 0.005538
+   H off: noise of one arm, scale 1, along / across: read end 38.864: 0.006212 / 0.006081  read end 42.864: 0.006228 / 0.006064  read end 46.864: 0.006243 / 0.006049
+   L off: noise of one arm, scale 1, along / across: read end 38.864: 0.006608 / 0.006170  read end 42.864: 0.006662 / 0.006111  read end 46.864: 0.006711 / 0.006057
+linear noise at rest (lin3.py, 100 cells), 0.85 ps, H: 0.006199 per quadrature
+linear noise at rest (lin3.py, 100 cells), 0.85 ps, L: 0.006608 per quadrature
+linear noise at rest (lin3.py, 100 cells), 0.40 ps, H: 0.006141 per quadrature
+linear noise at rest (lin3.py, 100 cells), 0.40 ps, L: 0.006388 per quadrature

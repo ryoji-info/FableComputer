@@ -1,0 +1,9 @@
+      step 20000 of 71946, 62 s
+      step 40000 of 71946, 124 s
+      step 60000 of 71946, 182 s
+0.85 ps: 69 rows, 11 slots, 215 s; lost rows 0
+      step 20000 of 71946, 58 s
+      step 40000 of 71946, 117 s
+      step 60000 of 71946, 173 s
+0.40 ps: 69 rows, 11 slots, 205 s; lost rows 0
+done

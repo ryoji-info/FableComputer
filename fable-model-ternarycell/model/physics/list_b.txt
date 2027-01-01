@@ -1,0 +1,9 @@
+cl_k1_40 | cl_kin_gate.py p7 0.40 cl_k1_40.json 1
+cl_k1_read_40 | cl_k1_read.py cl_k1_40.json cl_k1_40_read.json
+p2_noise8_40_hot_1 | p2_noise8.py 0.40 hot 1
+p2_cell8_B_40 | p2_cell8.py B 0.40
+p2_noise8_40_iso_1 | p2_noise8.py 0.40 iso 1
+p2_cell8_E_40 | p2_cell8.py E 0.40
+t_noise_fdt_40 | t_noise_fdt.py 0.40
+p2_cell8_D_40 | p2_cell8.py D 0.40
+p2_noise8_40_iso_2 | p2_noise8.py 0.40 iso 2

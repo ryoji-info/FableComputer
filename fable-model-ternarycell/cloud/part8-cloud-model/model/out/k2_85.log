@@ -1,0 +1,24 @@
+friction 0.85 ps, clock 0.260, 56 rows, loads [0.0, 6.0, 30.0] fF; own capacitance of the 32 arms 5.97 fF; SciPy replaced by quad_standin.py
+      step 0 of 2120, 1 s
+      step 1000 of 2120, 590 s
+      step 2000 of 2120, 1210 s
+done: 2120 steps, 1281 s ; speed up to 0.680, density 0.508 to 2.613 ; held step 0.5556 at 13.7 deg
+load 0 fF (strip follows 100 % of its free voltage)
+  A 1   count  1: read +0.8203 along the axis, -0.1391 across ; off the count by -0.1797 (-17.97 % of the count) ; strip 1.784 mV peak, 1.7844 mV per count ; T 618 622 567 569 K
+  A 4   count  4: read +3.2896 along the axis, -0.5430 across ; off the count by -0.7104 (-17.76 % of the count) ; strip 7.150 mV peak, 1.7875 mV per count ; T 612 628 564 572 K
+  A 16  count 16: read +13.0380 along the axis, -2.1221 across ; off the count by -2.9620 (-18.51 % of the count) ; strip 28.328 mV peak, 1.7705 mV per count ; T 586 584 K
+  B 4   count  4: read +3.0492 along the axis, -0.5112 across ; off the count by -0.9508 (-23.77 % of the count) ; strip 6.630 mV peak, 1.6575 mV per count ; T 611 572 353 354 K
+  D     count  4: read +3.2896 along the axis, -0.5430 across ; off the count by -0.7104 (-17.76 % of the count) ; strip 7.150 mV peak, 1.7875 mV per count ; T 612 572 564 628 K
+load 6 fF (strip follows 50 % of its free voltage)
+  A 1   count  1: read +0.9074 along the axis, -0.0858 across ; off the count by -0.0926 (-9.26 % of the count) ; strip 0.975 mV peak, 0.9745 mV per count ; T 618 621 568 569 K
+  A 4   count  4: read +3.6348 along the axis, -0.3341 across ; off the count by -0.3652 (-9.13 % of the count) ; strip 3.902 mV peak, 0.9756 mV per count ; T 615 624 566 570 K
+  A 16  count 16: read +14.4967 along the axis, -1.3241 across ; off the count by -1.5033 (-9.40 % of the count) ; strip 15.564 mV peak, 0.9727 mV per count ; T 601 577 K
+  B 4   count  4: read +3.4855 along the axis, -0.3289 across ; off the count by -0.5145 (-12.86 % of the count) ; strip 3.743 mV peak, 0.9358 mV per count ; T 615 570 353 353 K
+  D     count  4: read +3.6348 along the axis, -0.3341 across ; off the count by -0.3652 (-9.13 % of the count) ; strip 3.902 mV peak, 0.9756 mV per count ; T 615 570 566 624 K
+load 30 fF (strip follows 17 % of its free voltage)
+  A 1   count  1: read +0.9690 along the axis, -0.0331 across ; off the count by -0.0310 (-3.10 % of the count) ; strip 0.345 mV peak, 0.3449 mV per count ; T 619 619 568 568 K
+  A 4   count  4: read +3.8779 along the axis, -0.1285 across ; off the count by -0.1221 (-3.05 % of the count) ; strip 1.380 mV peak, 0.3450 mV per count ; T 617 621 568 569 K
+  A 16  count 16: read +15.5055 along the axis, -0.5130 across ; off the count by -0.4945 (-3.09 % of the count) ; strip 5.518 mV peak, 0.3449 mV per count ; T 613 571 K
+  B 4   count  4: read +3.8206 along the axis, -0.1311 across ; off the count by -0.1794 (-4.48 % of the count) ; strip 1.360 mV peak, 0.3399 mV per count ; T 617 569 353 353 K
+  D     count  4: read +3.8779 along the axis, -0.1285 across ; off the count by -0.1221 (-3.05 % of the count) ; strip 1.380 mV peak, 0.3450 mV per count ; T 617 569 568 621 K
+written k2_85.json

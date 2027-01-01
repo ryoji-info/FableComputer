@@ -1,0 +1,50 @@
+2000 dot products of 5120 ternary weights, Student-t activations in Q8_0 blocks of 32
+Q8_0's own error: 42.6 dB (Part III 5.1: 42.5 dB)
+  0.85 ps, cold electrons (fluid model), K 8, burst on or off                                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, cold electrons (fluid model), K 16, burst on or off                                                   wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, cold electrons (fluid model), K 32, burst on or off                                                   wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, cold electrons (fluid model), K 16, sign of the burst                                                 wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, cold electrons (fluid model), K 16, sign of the burst, parity used                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, cold electrons (fluid model), K 16, sign of the burst, parity used, offset read in a ninth slot       wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, cold electrons (fluid model), K 32, sign of the burst, parity used                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 8, burst on or off                                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 16, burst on or off                                                   wrong reads 1.95e-07 ; unit's error 69.4 dB ; with Q8_0's 42.5 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 32, burst on or off                                                   wrong reads 3.32e-05 ; unit's error 47.1 dB ; with Q8_0's 41.3 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 16, sign of the burst                                                 wrong reads 1.95e-07 ; unit's error 75.5 dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 16, sign of the burst, parity used                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 16, sign of the burst, parity used, offset read in a ninth slot       wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, cold electrons (fluid model), K 32, sign of the burst, parity used                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 8, burst on or off                                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 16, burst on or off                                          wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 32, burst on or off                                          wrong reads 2.11e-05 ; unit's error 48.6 dB ; with Q8_0's 41.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 16, sign of the burst                                        wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 16, sign of the burst, parity used                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 16, sign of the burst, parity used, offset read in a ninth slot wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms (Part VII's F 24 for a cell), K 32, sign of the burst, parity used                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 8, burst on or off                                           wrong reads 9.77e-08 ; unit's error 82.8 dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 16, burst on or off                                          wrong reads 5.90e-05 ; unit's error 40.4 dB ; with Q8_0's 38.2 dB ; FAILS
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 32, burst on or off                                          wrong reads 4.64e-03 ; unit's error 25.0 dB ; with Q8_0's 24.9 dB ; FAILS
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 16, sign of the burst                                        wrong reads 5.90e-05 ; unit's error 46.4 dB ; with Q8_0's 41.0 dB ; passes
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 16, sign of the burst, parity used                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 16, sign of the burst, parity used, offset read in a ninth slot wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms (Part VII's F 16 for a cell), K 32, sign of the burst, parity used                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 16, burst on or off, fixed offsets 0.01                                                   wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 16, sign of the burst, parity used, fixed offsets 0.01                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 16, burst on or off, fixed offsets 0.03                                                   wrong reads 3.69e-05 ; unit's error 44.3 dB ; with Q8_0's 40.2 dB ; passes
+  0.85 ps, hot arms, K 16, sign of the burst, parity used, fixed offsets 0.03                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 16, burst on or off, heat -0.002                                                          wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 8, burst on or off, heat -0.002                                                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 16, burst on or off, heat -0.013                                                          wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.85 ps, hot arms, K 8, burst on or off, heat -0.013                                                           wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms, K 16, burst on or off, fixed offsets 0.01                                                   wrong reads 9.38e-05 ; unit's error 37.9 dB ; with Q8_0's 36.7 dB ; FAILS
+  0.40 ps, hot arms, K 16, sign of the burst, parity used, fixed offsets 0.01                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms, K 16, burst on or off, fixed offsets 0.03                                                   wrong reads 1.04e-03 ; unit's error 28.6 dB ; with Q8_0's 28.4 dB ; FAILS
+  0.40 ps, hot arms, K 16, sign of the burst, parity used, fixed offsets 0.03                                    wrong reads 0.00e+00 ; unit's error none dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms, K 16, burst on or off, heat -0.002                                                          wrong reads 5.90e-05 ; unit's error 40.4 dB ; with Q8_0's 38.2 dB ; FAILS
+  0.40 ps, hot arms, K 8, burst on or off, heat -0.002                                                           wrong reads 9.77e-08 ; unit's error 82.8 dB ; with Q8_0's 42.6 dB ; passes
+  0.40 ps, hot arms, K 16, burst on or off, heat -0.013                                                          wrong reads 7.68e-05 ; unit's error 37.9 dB ; with Q8_0's 36.5 dB ; FAILS
+  0.40 ps, hot arms, K 8, burst on or off, heat -0.013                                                           wrong reads 9.77e-08 ; unit's error 82.8 dB ; with Q8_0's 42.6 dB ; passes
+
+real	1m48.435s
+user	1m7.464s
+sys	0m40.443s

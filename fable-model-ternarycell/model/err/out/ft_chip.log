@@ -1,0 +1,7 @@
+ft_chip start 08:37:19 step 0: {"D": 256, "L": 4, "H": 4, "FF": 512, "ctx": 256, "B": 16, "T": 256, "ternary": 1, "steps": 250, "lr": 0.001, "lr_end": 0.05, "warm": 20, "wd": 0.05, "drop": 0.1, "opt": "adamw", "mlr": 0.02, "seed": 7, "threads": 1, "minutes": 1000000000.0, "look": 50, "init": "ternary", "noise": "chip", "level": 2.0, "nseed": 4242}; torch 2.6.0+cpu, python 3.11.6, parameters 2754816
+ft_chip step    50  lr x0.963  train 1.1230  held-out 2.1795  3.1 min  3.74 s/step
+ft_chip step   100  lr x0.749  train 1.1317  held-out 2.1246  6.4 min  3.83 s/step
+ft_chip step   150  lr x0.435  train 1.1179  held-out 2.1340  9.8 min  3.94 s/step
+ft_chip step   200  lr x0.161  train 1.1046  held-out 2.1041  13.3 min  4.00 s/step
+ft_chip step   250  lr x0.050  train 1.0894  held-out 2.0879  17.0 min  4.08 s/step
+ft_chip end 08:54:21 after 17.0 min

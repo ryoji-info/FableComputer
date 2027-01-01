@@ -1,0 +1,15 @@
+﻿table8.py: exit code 0, 2 s
+predict8.py: exit code 0, 120 s
+q_d_read.py: exit code 0, 195 s
+q_efg.py: exit code 0, 201 s
+q_b_read.py: exit code 0, 203 s
+q_d_budget.py: exit code 0, 204 s
+q_a8_read.py: exit code 0, 204 s
+tables8.json: 5500 numbers, largest relative difference 0.0e+00 at ; keys missing []
+predictions8.json: 17115 numbers, largest relative difference 4.4e-16 at /sets/1/programs/second/per_K/0/F_plain; keys missing ['/own_rows/R-SG-85', '/own_rows/R-SG-40', '/own_rows/R-OO-85', '/own_rows/R-OO-40']
+q_d_exact.json: 536 numbers, largest relative difference 4.2e-16 at /0.85/unequal/2/cases/no trim/wrong_reads_of_a_row_of_16/parity; keys missing []
+q_efg.json: 718 numbers, largest relative difference 4.9e-15 at /g/6/wrong_per_read_128; keys missing []
+q_b.json: 1042 numbers, largest relative difference 0.0e+00 at ; keys missing []
+q_d_budget.json: 240 numbers, largest relative difference 1.5e-15 at /10/hot/wrong_parity; keys missing []
+q_a8_read.json: 28 numbers, largest relative difference 0.0e+00 at ; keys missing []
+Python 3.11.6, numpy 2.4.6, scipy 1.17.1: 25179 numbers of 7 files agree with a largest relative difference of 4.9e-15.

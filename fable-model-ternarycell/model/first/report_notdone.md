@@ -1,0 +1,4 @@
+- **Nothing of the plan's Section 2 is left undone for this code.** What the plan leaves to others: the blind recount (`recount_first`), the second code, and the comparison with the design lane's predictions, whose folder this lane may not open. The numbers were compared with the cloud record only where the plan itself quotes it.
+- "Works" at K = 64 is not decided for S-SG: two tuning groups give no noise-free read of 64 cells. With noise the counts at K = 64 are there.
+- Rows of unequal arms with the trim applied were not run (the plan asks for the trim of single cells only); so what a trim gives a whole row is not known from this code.
+- The step on this grid is 1.8 % larger than on fine cells; the sets were not run on a finer grid, apart from four groups per friction time as an addition (`fine8.json`).

@@ -1,0 +1,15 @@
+open: friction 0.85 ps, m 8, pump 295.7 deg, reference 29.6 uA, 8 rows with noise per bit, seed 4, 1 s
+    3.0 ps: half distance   20.25 mV, means   19.65  -20.14, spreads   2.05   1.27 mV, F 11.99, wrong sign now 0 of 16
+    3.5 ps: half distance   22.92 mV, means   22.96  -22.49, spreads   1.42   1.98 mV, F 13.36, wrong sign now 0 of 16
+    4.0 ps: half distance   23.99 mV, means   24.44  -23.34, spreads   1.20   1.93 mV, F 15.30, wrong sign now 0 of 16
+    4.5 ps: half distance   24.91 mV, means   25.15  -24.63, spreads   0.96   1.93 mV, F 17.19, wrong sign now 0 of 16
+    5.0 ps: half distance   26.71 mV, means   26.63  -27.08, spreads   2.43   1.57 mV, F 13.42, wrong sign now 0 of 16
+    5.5 ps: half distance   27.34 mV, means   25.71  -27.57, spreads   3.23   2.33 mV, F  9.59, wrong sign now 0 of 16
+    6.0 ps: half distance   27.36 mV, means   24.59  -26.53, spreads   2.19   3.63 mV, F  8.79, wrong sign now 0 of 16
+    6.5 ps: half distance   36.89 mV, means   35.45  -34.20, spreads   4.84   7.69 mV, F  5.56, wrong sign now 0 of 16
+    7.0 ps: half distance   61.03 mV, means   60.90  -57.19, spreads  10.91  13.30 mV, F  4.88, wrong sign now 0 of 16
+    7.5 ps: half distance   93.17 mV, means   94.46  -88.39, spreads  14.98  15.56 mV, F  5.99, wrong sign now 0 of 16
+  half distance of the means 10 to 25 mV (2.08 to 4.52 ps): F 13.042
+  half distance of the means 25 to 50 mV (4.53 to 6.71 ps): F 10.234
+  half distance of the means 50 to 80 mV (6.72 to 7.21 ps): F 5.063
+  F where the half distance is 25 to 50 mV: 10.23 (4.53 to 6.71 ps)

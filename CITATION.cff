@@ -42,9 +42,10 @@ preferred-citation:
     parametron, a fork in the device, Part IV, for the pumped graphene cell
     between two gate layers and its half adder Part V, for the drift-gain
     cell with segment gates below the sheet and its half adder by phase control
-    Part VI, and for the mirrored cell with metal contacts at the node of its
-    wave and its half adder without drift current and without pump Part VII
-    (see references).
+    Part VI, for the mirrored cell with metal contacts at the node of its
+    wave and its half adder without drift current and without pump Part VII,
+    and for the ternary unit made of such cells and the machine around it for
+    a language model Part VIII (see references).
 references:
   - type: report
     title: >-
@@ -151,3 +152,24 @@ references:
       chains of Parts I to III; the two codes of that model, the study's other
       programs, their job files and the stored runs are fable-model-mirrorarm/
       in this repository.
+  - type: report
+    title: >-
+      The Fable Computer, Part VIII: A Ternary Computing Unit of Mirrored
+      Graphene-Plasmon Arms for a Language Model with Weights of −1, 0 and +1
+    authors:
+      - family-names: Furui
+        given-names: Ryoji
+    year: 2027
+    month: 1
+    version: v1.0
+    url: https://github.com/ryoji-info/FableComputer/blob/main/papers/Fable-Computer-Part-VIII.pdf
+    notes: >-
+      Draft, not yet deposited on Zenodo. A ternary cell of two of the arms of
+      Part VII, whose gate voltages hold a weight and whose 1-THz clock carries
+      the input, rows of such cells, and a machine around them for a ternary
+      language model, which was not run; with published parts the design takes
+      more energy than what exists. Its claims are results of a
+      one-dimensional cell model that is not one of the released chains of
+      Parts I to III, of single programs and of arithmetic on published
+      devices; the programs and the stored results are
+      fable-model-ternarycell/ in this repository.

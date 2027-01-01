@@ -1,0 +1,15 @@
+      2.00 ps, 74 s
+      4.00 ps, 150 s
+      6.00 ps, 220 s
+      8.00 ps, 290 s
+      10.00 ps, 365 s
+friction 0.40 ps, clock 0.375; difference current at 105.7 deg -> pump phase 246.3 deg; 36 rows, 383 s
+  m  2, pump  206.3 deg: at 7.81 ps half distance along the axis  -20.03 mV, reference that centres   -0.9 uA (0.78 mV per uA) ; before switch-on 14.49 mV at 7, 11.41 mV at 40
+  m  2, pump  246.3 deg: at 7.74 ps half distance along the axis  -19.85 mV, reference that centres   32.0 uA (0.74 mV per uA) ; before switch-on 14.49 mV at 7, 11.41 mV at 40
+  m  2, pump  286.3 deg: at 7.74 ps half distance along the axis  -19.31 mV, reference that centres   61.6 uA (0.76 mV per uA) ; before switch-on 14.49 mV at 7, 11.41 mV at 40
+  m  4, pump  206.3 deg: at 7.18 ps half distance along the axis  -20.05 mV, reference that centres    3.6 uA (0.78 mV per uA) ; before switch-on 29.88 mV at 4, 23.24 mV at 36
+  m  4, pump  246.3 deg: at 7.10 ps half distance along the axis  -19.69 mV, reference that centres   35.4 uA (0.73 mV per uA) ; before switch-on 29.88 mV at 4, 23.24 mV at 36
+  m  4, pump  286.3 deg: at 7.10 ps half distance along the axis  -19.34 mV, reference that centres   64.8 uA (0.76 mV per uA) ; before switch-on 29.88 mV at 4, 23.24 mV at 36
+  m  8, pump  206.3 deg: at 6.28 ps half distance along the axis  -18.84 mV, reference that centres    3.0 uA (0.75 mV per uA) ; before switch-on 62.48 mV at -4, 47.36 mV at 27
+  m  8, pump  246.3 deg: at 6.24 ps half distance along the axis  -19.97 mV, reference that centres   35.0 uA (0.73 mV per uA) ; before switch-on 62.48 mV at -4, 47.36 mV at 27
+  m  8, pump  286.3 deg: at 6.23 ps half distance along the axis  -19.41 mV, reference that centres   64.4 uA (0.73 mV per uA) ; before switch-on 62.48 mV at -4, 47.36 mV at 27

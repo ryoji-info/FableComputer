@@ -1,0 +1,11 @@
+friction time 0.85 ps: step of the always-plus cell per slot 0.5872 0.5873 0.5873 0.5873 0.5873 0.5872 0.5872
+  plus         gate +1 +1 +1 +1 +1 +1 +1: read +1.0000 +1.0000 +1.0000 +1.0000 +1.0000 +1.0000 +1.0000 ; largest distance from the ideal 0.0000 steps
+  alternating  gate +1 -1 +1 -1 +1 -1 +1: read +1.0000 -1.0000 +1.0000 -1.0000 +1.0000 -1.0000 +1.0000 ; largest distance from the ideal 0.0000 steps
+  mixed        gate +1 +1 -1 -1 +1 -1 -1: read +1.0000 +1.0000 -1.0000 -1.0000 +1.0000 -1.0000 -1.0000 ; largest distance from the ideal 0.0000 steps
+  with gaps    gate +1 +0 -1 +0 -1 +1 +0: read +1.0000 +0.0000 -1.0000 -0.0000 -1.0000 +1.0000 +0.0000 ; largest distance from the ideal 0.0000 steps
+friction time 0.40 ps: step of the always-plus cell per slot 0.4067 0.4067 0.4067 0.4067 0.4067 0.4067 0.4067
+  plus         gate +1 +1 +1 +1 +1 +1 +1: read +1.0000 +1.0000 +1.0000 +1.0000 +1.0000 +1.0000 +1.0000 ; largest distance from the ideal 0.0000 steps
+  alternating  gate +1 -1 +1 -1 +1 -1 +1: read +1.0000 -1.0000 +1.0000 -1.0000 +1.0000 -1.0000 +1.0000 ; largest distance from the ideal 0.0000 steps
+  mixed        gate +1 +1 -1 -1 +1 -1 -1: read +1.0000 +1.0000 -1.0000 -1.0000 +1.0000 -1.0000 -1.0000 ; largest distance from the ideal 0.0000 steps
+  with gaps    gate +1 +0 -1 +0 -1 +1 +0: read +1.0000 -0.0000 -1.0000 +0.0000 -1.0000 +1.0000 -0.0000 ; largest distance from the ideal 0.0000 steps
+exit 0

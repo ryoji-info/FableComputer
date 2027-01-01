@@ -1,0 +1,3 @@
+model\design\card\cloud\s2_40.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.40 model\design\card\cloud\s2_40.npz 1 15 1 2
+model\design\card\cloud\s2_85_x2.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.85 model\design\card\cloud\s2_85_x2.npz 1 15 2 11
+model\design\card\cloud\s2_40_x2.log | model\design\cloudcheck\cl_s2_noise.py ..\fable-model-mirrorarm\model3\design 0.40 model\design\card\cloud\s2_40_x2.npz 1 15 2 12

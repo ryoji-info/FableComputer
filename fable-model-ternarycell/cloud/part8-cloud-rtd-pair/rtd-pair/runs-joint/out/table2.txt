@@ -1,0 +1,17 @@
+one unit (pair m times smaller on the arm's own strips; bits = S levels)
+ friction 0.85 ps: pair alone, m 1: 14 + 4 wrong of 3000 each -> F 2.80
+   m 1 joined: F 2.80 to 2.80 ; noise 12.3 to 12.3 x the arm's own (allowed 5 to 9) ; wrong per read 2.5e-03 to 2.5e-03 ; seven reads 1.8e-02 to 1.8e-02
+   m 2 joined: F 3.92 to 3.96 ; noise 8.7 to 8.8 x the arm's own (allowed 5 to 9) ; wrong per read 3.7e-05 to 4.4e-05 ; seven reads 2.6e-04 to 3.1e-04
+   m 4 joined: F 5.38 to 5.49 ; noise 6.3 to 6.4 x the arm's own (allowed 5 to 9) ; wrong per read 2.0e-08 to 3.7e-08 ; seven reads 1.4e-07 to 2.6e-07
+   m 8 joined: F 7.13 to 7.21 ; noise 4.8 to 4.8 x the arm's own (allowed 5 to 9) ; wrong per read 2.8e-13 to 4.9e-13 ; seven reads 1.9e-12 to 3.5e-12
+ friction 0.40 ps: pair alone, m 1: 162 + 59 wrong of 3000 each -> F 1.83
+   pair alone, m 2: 20 + 6 wrong of 3000 each -> F 2.68 (sqrt(m) law would give 2.59)
+   m 2 joined: F 2.59 to 2.62 ; noise 8.4 to 8.5 x the arm's own (allowed 3.5 to 7) ; wrong per read 4.4e-03 to 4.7e-03 ; seven reads 3.1e-02 to 3.3e-02
+   m 4 joined: F 3.56 to 3.63 ; noise 6.1 to 6.2 x the arm's own (allowed 3.5 to 7) ; wrong per read 1.4e-04 to 1.9e-04 ; seven reads 9.9e-04 to 1.3e-03
+pair on the next gate (bit = phase; S level 0)
+ friction 0.85 ps: next pair alone, strips' current x 0.4: 27 + 39 wrong of 3000 each -> F 2.30 -> 5.74 at full current
+ friction 0.85 ps: next pair alone, strips' current x 0.3: 156 + 119 wrong of 3000 each -> F 1.69 -> 5.63 at full current
+   m 1 joined: F 5.58 to 5.68 ; noise 6.1 to 6.2 x the arm's own (allowed 5 to 9) ; wrong per read 6.6e-09 to 1.2e-08
+   m 2 joined: F 7.04 to 7.33 ; noise 4.7 to 4.9 x the arm's own (allowed 5 to 9) ; wrong per read 1.2e-13 to 9.4e-13
+ friction 0.40 ps: next pair alone, strips' current x 0.4: 16 + 21 wrong of 3000 each -> F 2.51 -> 6.26 at full current
+   m 1 joined: F 6.14 to 6.14 ; noise 3.6 to 3.6 x the arm's own (allowed 3.5 to 7) ; wrong per read 4.2e-10 to 4.2e-10

@@ -1,0 +1,24 @@
+      2.00 ps, 9 s
+      4.00 ps, 18 s
+      6.00 ps, 28 s
+      8.00 ps, 37 s
+      10.00 ps, 45 s
+friction 0.85 ps, divider 0.535, P1 on at 2.0 ps, P2's supply off; 6 rows, 54 s ; gate half 0.4385 fF fixed
+  m  1, S level 0.0: P1 holds 179.6 mV at 12 deg (supply 10.64 mA), gate 96.1 mV ; gate half through the sheet: 0.075 fF and 1.656 mS ; arm: T 548 K, clock power 15.4 uW
+      P1 per ps (mV): 9 24 28 70 119 144 159 169 174 177 179 180 ; strip read per ps: 0.013 0.051 0.079 0.148 0.288 0.378 0.428 0.454 0.467 0.472 0.474 0.474
+      current of the strips: held 87.5 uA at 132 deg ; into P2's end 87.5 uA at 132 deg (P2 passive: 5.91 mV) -> pump phase of P2 299 deg
+  m  1, S level 1.0: P1 holds 179.8 mV at 6 deg (supply 10.66 mA), gate 96.2 mV ; gate half through the sheet: 0.544 fF and 2.070 mS ; arm: T 563 K, clock power 19.3 uW
+      P1 per ps (mV): 9 24 29 71 120 144 161 171 176 179 180 180 ; strip read per ps: 0.011 0.041 0.063 0.084 0.212 0.290 0.326 0.360 0.384 0.400 0.410 0.417
+      current of the strips: held 55.5 uA at -173 deg ; into P2's end 55.5 uA at -173 deg (P2 passive: 3.72 mV) -> pump phase of P2 -311 deg
+  m  2, S level 0.0: P1 holds 159.7 mV at 9 deg (supply 10.76 mA), gate 85.4 mV ; gate half through the sheet: 0.089 fF and 1.801 mS ; arm: T 523 K, clock power 13.3 uW
+      P1 per ps (mV): 9 24 28 67 109 126 138 146 152 156 158 160 ; strip read per ps: 0.013 0.050 0.076 0.140 0.267 0.340 0.379 0.403 0.416 0.424 0.429 0.432
+      current of the strips: held 78.7 uA at 132 deg ; into P2's end 78.7 uA at 132 deg (P2 passive: 10.84 mV) -> pump phase of P2 298 deg
+  m  2, S level 1.0: P1 holds 157.8 mV at -1 deg (supply 10.81 mA), gate 84.4 mV ; gate half through the sheet: 0.563 fF and 1.893 mS ; arm: T 512 K, clock power 13.6 uW
+      P1 per ps (mV): 9 24 28 68 110 126 140 148 153 156 157 158 ; strip read per ps: 0.011 0.040 0.059 0.084 0.196 0.252 0.277 0.304 0.324 0.337 0.346 0.352
+      current of the strips: held 45.5 uA at -178 deg ; into P2's end 45.5 uA at -178 deg (P2 passive: 6.25 mV) -> pump phase of P2 -320 deg
+  m  4, S level 0.0: P1 holds 90.5 mV at 2 deg (supply 11.02 mA), gate 48.4 mV ; gate half through the sheet: 0.145 fF and 2.302 mS ; arm: T 436 K, clock power 5.5 uW
+      P1 per ps (mV): 9 23 26 60 90 91 90 90 90 90 90 91 ; strip read per ps: 0.012 0.048 0.071 0.126 0.224 0.260 0.267 0.267 0.266 0.265 0.266 0.267
+      current of the strips: held 46.8 uA at 132 deg ; into P2's end 46.8 uA at 132 deg (P2 passive: 13.47 mV) -> pump phase of P2 300 deg
+  m  4, S level 1.0: P1 holds 69.5 mV at -16 deg (supply 11.06 mA), gate 37.2 mV ; gate half through the sheet: 0.596 fF and 1.428 mS ; arm: T 392 K, clock power 2.0 uW
+      P1 per ps (mV): 9 22 27 62 89 88 87 83 79 76 72 69 ; strip read per ps: 0.010 0.036 0.052 0.080 0.161 0.174 0.169 0.167 0.161 0.153 0.147 0.141
+      current of the strips: held 16.7 uA at 174 deg ; into P2's end 16.7 uA at 174 deg (P2 passive: 4.90 mV) -> pump phase of P2 383 deg

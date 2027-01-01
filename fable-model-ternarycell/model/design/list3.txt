@@ -1,0 +1,6 @@
+model\design\q_b_p7_85.log | model\design\q_b_noise.py 0.85 model\design\q_b_p7_85.json p7 1
+model\design\q_b_p7_40.log | model\design\q_b_noise.py 0.40 model\design\q_b_p7_40.json p7 1
+model\design\q_b_read_85.log | model\design\q_b_noise.py 0.85 model\design\q_b_read_85.json read 1
+model\design\q_b_read_40.log | model\design\q_b_noise.py 0.40 model\design\q_b_read_40.json read 1
+model\design\q_b_nslot_85.log | model\design\q_b_noise.py 0.85 model\design\q_b_nslot_85.json slot 1
+model\design\q_b_nslot_40.log | model\design\q_b_noise.py 0.40 model\design\q_b_nslot_40.json slot 1

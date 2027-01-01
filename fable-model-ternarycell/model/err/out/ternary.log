@@ -1,0 +1,19 @@
+ternary start 05:00:55 step 0: {"D": 256, "L": 4, "H": 4, "FF": 512, "ctx": 256, "B": 16, "T": 256, "ternary": 1, "steps": 3300, "lr": 0.003, "lr_end": 0.05, "warm": 100, "wd": 0.05, "drop": 0.1, "opt": "adamw", "mlr": 0.02, "seed": 1, "threads": 3, "minutes": 89.0, "look": 200, "init": "", "noise": "", "level": 0.0, "nseed": 77}; torch 2.6.0+cpu, python 3.11.6, parameters 2754816
+ternary step   200  lr x0.998  train 2.4459  held-out 2.5097  5.2 min  1.55 s/step
+ternary step   400  lr x0.980  train 1.6266  held-out 2.3290  10.3 min  1.55 s/step
+ternary step   600  lr x0.944  train 1.4823  held-out 2.2265  14.2 min  1.42 s/step
+ternary step   800  lr x0.892  train 1.4046  held-out 2.1956  18.1 min  1.36 s/step
+ternary step  1000  lr x0.827  train 1.3557  held-out 2.1973  23.0 min  1.38 s/step
+ternary step  1200  lr x0.749  train 1.3145  held-out 2.1801  27.1 min  1.35 s/step
+ternary step  1400  lr x0.663  train 1.2746  held-out 2.1155  30.8 min  1.32 s/step
+ternary step  1600  lr x0.572  train 1.2390  held-out 2.1254  34.1 min  1.28 s/step
+ternary step  1800  lr x0.479  train 1.2217  held-out 2.1206  37.4 min  1.25 s/step
+ternary step  2000  lr x0.388  train 1.1932  held-out 2.1175  41.0 min  1.23 s/step
+ternary step  2200  lr x0.301  train 1.1660  held-out 2.1077  44.9 min  1.23 s/step
+ternary step  2400  lr x0.224  train 1.1431  held-out 2.0768  49.0 min  1.22 s/step
+ternary step  2600  lr x0.158  train 1.1219  held-out 2.1096  52.5 min  1.21 s/step
+ternary step  2800  lr x0.106  train 1.1069  held-out 2.1098  55.6 min  1.19 s/step
+ternary step  3000  lr x0.071  train 1.0919  held-out 2.1137  58.6 min  1.17 s/step
+ternary step  3200  lr x0.052  train 1.0847  held-out 2.1042  61.4 min  1.15 s/step
+ternary step  3300  lr x0.050  train 1.0777  held-out 2.1039  62.8 min  1.14 s/step
+ternary end 06:03:46 after 62.9 min

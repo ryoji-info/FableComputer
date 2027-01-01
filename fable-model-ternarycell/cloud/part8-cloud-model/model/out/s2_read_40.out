@@ -1,0 +1,14 @@
+friction time 0.40 ps, clock 0.375, noise scale 1: 240 rows with noise, 6 slots each; lost rows 0; largest speed 0.398, lowest density 0.394
+  step 0.4067; without noise the off slots read at most 0.0000 steps and the on slots differ from the held read by at most 0.0000
+  one arm, H levels, burst on: noise along the axis 0.01339 steps, across 0.01369, mean shift -0.00245 (405 arm-slots)
+  one arm, H levels, burst off: noise along the axis 0.01568 steps, across 0.01422, mean shift +0.00005 (315 arm-slots)
+  one arm, L levels, burst on: noise along the axis 0.01545 steps, across 0.01294, mean shift -0.00136 (405 arm-slots)
+  one arm, L levels, burst off: noise along the axis 0.01646 steps, across 0.01444, mean shift -0.00090 (315 arm-slots)
+  one cell (two arms), burst on: spread 0.02044 steps, F = 24.5 for the three levels -1, 0, +1; burst off: spread 0.02273 (F 22.0)
+  rows of K cells on one read, 4000 groups each, weights -1, 0, +1 with a third each, bursts on in half of the slots:
+    K =  1 (  2 arms,   3 levels): spread 0.0217 steps, largest shift without noise 0.0000, F = 23.1; wrong counts 0 of 4000; a normal spread would give 0.0e+00 per read
+    K =  4 (  8 arms,   9 levels): spread 0.0434 steps, largest shift without noise 0.0001, F = 11.5; wrong counts 0 of 4000; a normal spread would give 0.0e+00 per read
+    K =  8 ( 16 arms,  17 levels): spread 0.0611 steps, largest shift without noise 0.0001, F = 8.2; wrong counts 0 of 4000; a normal spread would give 2.2e-16 per read
+    K = 16 ( 32 arms,  33 levels): spread 0.0859 steps, largest shift without noise 0.0001, F = 5.8; wrong counts 0 of 4000; a normal spread would give 5.9e-09 per read
+    K = 32 ( 64 arms,  65 levels): spread 0.1209 steps, largest shift without noise 0.0001, F = 4.1; wrong counts 0 of 4000; a normal spread would give 3.5e-05 per read
+    K = 64 (128 arms, 129 levels): spread 0.1747 steps, largest shift without noise 0.0002, F = 2.9; wrong counts 13 of 4000; a normal spread would give 4.2e-03 per read

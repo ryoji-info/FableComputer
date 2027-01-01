@@ -1,0 +1,9 @@
+﻿noise scale 0: largest |leap8 - leap| of y 3.788e-16 (|y| up to 0.625); speed 0.3417 0.3417, density 0.4565 0.4565; 667 steps per period; 5.8 and 6.0 s
+noise scale 1: largest |leap8 - leap| of y 2.286e-07 (|y| up to 0.632); speed 0.3627 0.3627, density 0.4123 0.4123; 667 steps per period; 8.3 and 8.8 s
+0.85 ps: |y_N + y_P| / step at H 5.75e-16, at L 6.05e-16; g reversed on P against N 0.00e+00; |y| at g = 0 / step 2.92e-06 1.08e-06; step in slot 0 0.58726; y_PH [-0.00537-0.62458j  0.00537+0.62458j -0.     +0.j       0.0443 -0.35675j] y_PL [-0.49336-0.29786j  0.49335+0.29786j -0.     +0.j      -0.27982-0.1973j ]
+0.40 ps: |y_N + y_P| / step at H 6.83e-16, at L 9.94e-16; g reversed on P against N 0.00e+00; |y| at g = 0 / step 4.54e-10 1.22e-10; step in slot 0 0.40667; y_PH [-0.231  -0.57039j  0.23099+0.5704j   0.     +0.j      -0.09428-0.33955j] y_PL [-0.51586-0.28017j  0.51586+0.28017j -0.     +0.j      -0.28498-0.19822j]
+32 rows, 1 threads: 0.40 ms per step, 12.45 us per row and step
+96 rows, 1 threads: 0.62 ms per step, 6.44 us per row and step
+32 rows, 3 threads: 0.42 ms per step, 13.06 us per row and step
+96 rows, 3 threads: 0.66 ms per step, 6.86 us per row and step
+192 rows, 3 threads: 1.00 ms per step, 5.20 us per row and step

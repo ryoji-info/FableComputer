@@ -1,0 +1,39 @@
+﻿OK    A seed of every row with noise from the formula      22400 rows, 0 exceptions []
+OK    A trits, inputs, length errors from the formula      760 groups made anew with numpy's default_rng, 0 exceptions []
+OK    A factors of B2 and A8 from the frozen table         largest difference 0.0e+00
+      R-SG-85: last noise-free tuning file 2026-12-27 04:06:48, frozen 2026-12-27 04:10:26, first file with noise that uses it 2026-12-27 04:12:56
+      R-SG-40: last noise-free tuning file 2026-12-27 04:07:46, frozen 2026-12-27 04:10:26, first file with noise that uses it 2026-12-27 04:25:33
+      R-OO-85: last noise-free tuning file 2026-12-27 04:08:44, frozen 2026-12-27 04:10:26, first file with noise that uses it 2026-12-27 04:40:54
+      R-OO-40: last noise-free tuning file 2026-12-27 04:10:25, frozen 2026-12-27 04:10:27, first file with noise that uses it 2026-12-27 04:58:34
+      S-SG-85: last noise-free tuning file 2026-12-27 05:42:10, frozen 2026-12-27 05:43:22, first file with noise that uses it 2026-12-27 05:45:38
+      S-SG-40: last noise-free tuning file 2026-12-27 05:43:21, frozen 2026-12-27 05:43:22, first file with noise that uses it 2026-12-27 05:53:45
+OK    B frozen axes at the three read ends                 180 numbers, largest difference 0.0e+00 (R-SG-85 step at 38.864: 0.5790571927176298 against mine 0.5790571927176298)
+OK    B tuning rows are those that were frozen (SHA-256)   24 files, all the same
+OK    B axes frozen after the noise-free rows and before any row with noise all six
+OK    B table8.json: hash and time                         SHA-256 161a56d34a6d..., frozen 2026-12-27 03:59:23, first B2 or A8 file 2026-12-27 06:01:20
+OK    B first run of T0 (superseded) has the same outputs  rows of run 1, run 2, equal to the last digit: {'85': (150, 150, 150), '40': (150, 150, 150)}
+OK    C counts of the base size (sets_base.json)           250 counts, different: []; 196 numbers, largest difference 7.1e-15 (A8-85: 28.501660351448777 against mine 28.501660351448784)
+OK    D T0 with a_X from slot 3 and g = +1 alone           70 numbers, largest difference 1.1e-14 (inner only angle, frame of slot 3: -0.7664809513784689 against mine -0.7664809513784795)
+OK    D trim: the rest of the entries                      45 numbers, largest difference 2.2e-16 ((0.85, -0.02, 'zero-high'): 1.0511829076126367 against mine 1.0511829076126369)
+info  D trim: more than one zero in the range              (0.85, -0.01, 'zero-low'): d = [-0.2443, -0.1371], driver takes -0.1372
+OK    E reads of 128 cells                                 26 counts, different []; 20 numbers, largest difference 1.8e-15 (R-SG-40: 0.6950795068900231 against mine 0.6950795068900213)
+OK    E rms over root K                                    84 numbers, largest difference 1.7e-17 (S-SG-85 test_n2 K 32: 0.031048945647041658 against mine 0.031048945647041675)
+OK    E reads beyond 2 to 4.5 times the rms                49 counts, different: [] (rms of a read of K cells = root K times that of a cell of the same set and scale)
+info  E the same with the rms of the reads of K cells themselves {1: {3.5: 64, 4.0: 14, 4.5: 2}, 16: {3.5: 4, 4.0: 0, 4.5: 0}, 64: {3.5: 2, 4.0: 1, 4.5: 0}}
+OK    E the three read ends                                wrong reads different: []; 72 numbers, largest difference 3.6e-15 (R-SG-40: 24.34317237265001 against mine 24.343172372650013)
+OK    E noise of a cell against the size of the burst      64 numbers, largest difference 3.5e-18 (R-OO-40 0.00 to 0.01: 0.023847500909526118 against mine 0.023847500909526115); slots of A8 with g exactly 0: [0, 0], with |g| up to 0.01: [60, 66]
+OK    E noise of single arms and cells, shape, gain        208 numbers, largest difference 8.9e-16 (R-SG-85 kurtosis: 0.061242246756964214 against mine 0.061242246756963326)
+OK    E largest row for a rate (searched by steps of one cell) 8 sets, different: []
+OK    E error of the weight by unequal arms                26 numbers, largest difference 1.1e-16 (+1: 0.1333691849953178 against mine 0.1333691849953177)
+OK    E random length errors U-85 K 8                      rms 0.1173 and 0.1244 (mine 0.1180, 0.1250); wrong with noise: plain 5.500e-05 (mine 6.187e-05), parity 0.00e+00 (mine 0.00e+00); without noise plain 1.625e-05 (mine 1.875e-05); differences in cautious chance errors -0.2 +0.0 -0.1
+OK    E random length errors U-85 K 16                     rms 0.1660 and 0.1759 (mine 0.1660, 0.1761); wrong with noise: plain 4.395e-03 (mine 4.537e-03), parity 0.00e+00 (mine 0.00e+00); without noise plain 2.475e-03 (mine 2.583e-03); differences in cautious chance errors -0.3 +0.0 -0.3
+OK    E random length errors U-85 K 32                     rms 0.2352 and 0.2490 (mine 0.2353, 0.2495); wrong with noise: plain 4.443e-02 (mine 4.493e-02), parity 5.50e-05 (mine 7.00e-05); without noise plain 3.331e-02 (mine 3.350e-02); differences in cautious chance errors -0.3 -0.2 -0.1
+OK    E random length errors U-85 K 64                     rms 0.3330 and 0.3524 (mine 0.3324, 0.3527); wrong with noise: plain 1.564e-01 (mine 1.561e-01), parity 4.26e-03 (mine 4.57e-03); without noise plain 1.332e-01 (mine 1.327e-01); differences in cautious chance errors +0.1 -0.4 +0.1
+OK    E random length errors U-40 K 8                      rms 0.1359 and 0.1478 (mine 0.1366, 0.1484); wrong with noise: plain 6.425e-04 (mine 6.662e-04), parity 0.00e+00 (mine 0.00e+00); without noise plain 1.962e-04 (mine 2.119e-04); differences in cautious chance errors -0.2 +0.0 -0.2
+OK    E random length errors U-40 K 16                     rms 0.1923 and 0.2089 (mine 0.1923, 0.2091); wrong with noise: plain 1.623e-02 (mine 1.684e-02), parity 5.00e-06 (mine 2.50e-06); without noise plain 9.033e-03 (mine 9.206e-03); differences in cautious chance errors -0.7 +0.2 -0.3
+OK    E random length errors U-40 K 32                     rms 0.2726 and 0.2957 (mine 0.2718, 0.2956); wrong with noise: plain 9.005e-02 (mine 9.053e-02), parity 7.60e-04 (mine 6.75e-04); without noise plain 6.610e-02 (mine 6.593e-02); differences in cautious chance errors -0.2 +0.4 +0.1
+OK    E random length errors U-40 K 64                     rms 0.3859 and 0.4184 (mine 0.3849, 0.4186); wrong with noise: plain 2.328e-01 (mine 2.318e-01), parity 1.65e-02 (mine 1.70e-02); without noise plain 1.951e-01 (mine 1.936e-01); differences in cautious chance errors +0.2 -0.3 +0.3
+OK    E fine grid (428 cells, axis from the driver's test_grid.json) wrong reads different: []; 14 numbers, largest difference 2.2e-16 (ratio: 0.9966532564287489 against mine 0.9966532564287487)
+info  D test (iv): v of the read by hand, my axis of R-SG-40 16 numbers, largest difference 2.7e-06 (slot 13: -1.0339914007592488 against mine -1.0339886922680077)
+OK    D test (iv): the same with the axis of T0            16 numbers, largest difference 2.2e-16 (slot 1: -1.0243425923339067 against mine -1.0243425923339065)
+29 checks, 0 failed

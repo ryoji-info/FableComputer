@@ -1,0 +1,31 @@
+open: friction 0.40 ps, m 1, S level 0.0, divider 0.772, P2's pump 278.7 deg, P2 on at 7.0 ps, 3000 rows with noise per bit, seed 41, 90 s
+  counted at 18.0 ps: wrong 16 and 21 of 3000 each
+    5.0 ps: half distance    1.28 mV, means    1.28   -1.29, spreads   0.45   0.46 mV, F  2.83, wrong sign now 15 of 6000
+    5.5 ps: half distance    1.73 mV, means    1.73   -1.74, spreads   0.46   0.45 mV, F  3.83, wrong sign now 1 of 6000
+    6.0 ps: half distance    1.95 mV, means    1.96   -1.96, spreads   0.46   0.45 mV, F  4.33, wrong sign now 0 of 6000
+    6.5 ps: half distance    2.15 mV, means    2.16   -2.17, spreads   0.53   0.53 mV, F  4.11, wrong sign now 0 of 6000
+    7.0 ps: half distance    2.43 mV, means    2.42   -2.44, spreads   0.76   0.76 mV, F  3.20, wrong sign now 3 of 6000
+    7.5 ps: half distance    2.57 mV, means    2.55   -2.58, spreads   1.00   1.01 mV, F  2.55, wrong sign now 38 of 6000
+    8.0 ps: half distance    2.63 mV, means    2.62   -2.62, spreads   1.33   1.30 mV, F  1.99, wrong sign now 152 of 6000
+    8.5 ps: half distance    3.65 mV, means    3.66   -3.60, spreads   2.39   2.38 mV, F  1.52, wrong sign now 382 of 6000
+    9.0 ps: half distance    6.59 mV, means    6.62   -6.45, spreads   4.48   4.48 mV, F  1.46, wrong sign now 422 of 6000
+    9.5 ps: half distance   11.17 mV, means   11.15  -10.92, spreads   6.82   6.78 mV, F  1.62, wrong sign now 309 of 6000
+   10.0 ps: half distance   17.42 mV, means   17.30  -17.08, spreads   9.68   9.57 mV, F  1.79, wrong sign now 213 of 6000
+   10.5 ps: half distance   25.38 mV, means   25.13  -24.91, spreads  13.00  12.82 mV, F  1.94, wrong sign now 170 of 6000
+   11.0 ps: half distance   35.41 mV, means   34.84  -34.60, spreads  16.75  16.58 mV, F  2.08, wrong sign now 142 of 6000
+   11.5 ps: half distance   48.19 mV, means   46.98  -46.76, spreads  21.03  20.91 mV, F  2.24, wrong sign now 110 of 6000
+   12.0 ps: half distance   63.78 mV, means   61.57  -61.32, spreads  25.54  25.43 mV, F  2.41, wrong sign now 97 of 6000
+   12.5 ps: half distance   81.94 mV, means   78.15  -77.91, spreads  29.77  29.68 mV, F  2.63, wrong sign now 75 of 6000
+   13.0 ps: half distance  102.03 mV, means   96.16  -95.95, spreads  33.14  33.12 mV, F  2.90, wrong sign now 60 of 6000
+   13.5 ps: half distance  122.66 mV, means  114.61 -114.42, spreads  35.27  35.39 mV, F  3.24, wrong sign now 52 of 6000
+   14.0 ps: half distance  142.11 mV, means  132.30 -132.12, spreads  35.96  36.27 mV, F  3.66, wrong sign now 48 of 6000
+   14.5 ps: half distance  159.03 mV, means  148.27 -148.08, spreads  35.26  35.93 mV, F  4.16, wrong sign now 47 of 6000
+   15.0 ps: half distance  172.72 mV, means  161.91 -161.67, spreads  33.67  34.83 mV, F  4.72, wrong sign now 47 of 6000
+   15.5 ps: half distance  183.11 mV, means  172.99 -172.68, spreads  31.69  33.38 mV, F  5.31, wrong sign now 45 of 6000
+   16.0 ps: half distance  190.62 mV, means  181.62 -181.19, spreads  29.68  31.91 mV, F  5.89, wrong sign now 42 of 6000
+   16.5 ps: half distance  195.84 mV, means  188.10 -187.55, spreads  27.95  30.64 mV, F  6.41, wrong sign now 39 of 6000
+   17.0 ps: half distance  199.34 mV, means  192.83 -192.23, spreads  26.68  29.72 mV, F  6.83, wrong sign now 37 of 6000
+   17.5 ps: half distance  201.63 mV, means  196.21 -195.52, spreads  25.94  29.16 mV, F  7.11, wrong sign now 38 of 6000
+  half distance of the means 10 to 25 mV (9.27 to 10.50 ps): F 1.766
+  half distance of the means 25 to 50 mV (10.50 to 11.60 ps): F 2.114
+  half distance of the means 50 to 80 mV (11.60 to 12.56 ps): F 2.472

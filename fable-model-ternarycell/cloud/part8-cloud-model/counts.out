@@ -1,0 +1,40 @@
+ternary MACs per token = weights that need a cell: 25598361600 (Part III: 25,598,361,600)
+input values per token (one vector per matrix use): 2905088; output values: 4147712; weight groups of 128: 199987200
+cells 2.56e+10, arms 5.12e+10; sheet alone 205 cm2, with 200 nm between arms 265 cm2 (a 300-mm wafer has 707 cm2)
+held gate nodes, two per cell (the two inner S gates): 5.12e+10 = 2.00 bits per weight against 1.76 in the file
+charge that tells +1 from -1: 1.25 fC on one inner gate = 7803 electrons (Part VII 11.2)
+
+exact count of K cells on one read (2K hot arms, their own noise only, ideal reader, equal arms): F = F2 / sqrt(K)
+needed: lane error power <= Q8_0's (Part III's rule).  A row off by one in bit plane m costs 4^m; 8 planes: 21845 per unit of error rate; a dot product of 5,120 has 5120/K rows
+  K   1: levels   3, F needed 4.70;  0.85 ps: F 24.0, wrong reads 0.0e+00 (passes)  0.40 ps: F 16.0, wrong reads 0.0e+00 (passes)
+  K   2: levels   5, F needed 4.56;  0.85 ps: F 17.0, wrong reads 0.0e+00 (passes)  0.40 ps: F 11.3, wrong reads 0.0e+00 (passes)
+  K   4: levels   9, F needed 4.41;  0.85 ps: F 12.0, wrong reads 0.0e+00 (passes)  0.40 ps: F 8.0, wrong reads 1.3e-15 (passes)
+  K   8: levels  17, F needed 4.26;  0.85 ps: F 8.5, wrong reads 0.0e+00 (passes)  0.40 ps: F 5.7, wrong reads 1.5e-08 (passes)
+  K  16: levels  33, F needed 4.10;  0.85 ps: F 6.0, wrong reads 2.0e-09 (passes)  0.40 ps: F 4.0, wrong reads 6.3e-05 (fails)
+  K  32: levels  65, F needed 3.94;  0.85 ps: F 4.2, wrong reads 2.2e-05 (passes)  0.40 ps: F 2.8, wrong reads 4.7e-03 (fails)
+  K  64: levels 129, F needed 3.77;  0.85 ps: F 3.0, wrong reads 2.7e-03 (fails)  0.40 ps: F 2.0, wrong reads 4.6e-02 (fails)
+  K 128: levels 257, F needed 3.59;  0.85 ps: F 2.1, wrong reads 3.4e-02 (fails)  0.40 ps: F 1.4, wrong reads 1.6e-01 (fails)
+
+analogue variants, arms' own noise only (noise of one cell = step / (2 F2)):
+  activation rms that goes with 42.5 dB: 38.5 LSB = 0.30 of full scale
+  0.85 ps: sum of a group not rounded: 21.5 dB (signed clock), 15.5 dB (clock 0 to 1), 20.2 dB (8 bit planes); Part III's yardstick 42.5 dB
+           two bits per input and slot (four clock sizes, step a third): F of K cells = 8.0 / sqrt(K): K = 1: 8.0, K = 2: 5.7, K = 4: 4.0
+  0.40 ps: sum of a group not rounded: 18.0 dB (signed clock), 12.0 dB (clock 0 to 1), 16.7 dB (8 bit planes); Part III's yardstick 42.5 dB
+           two bits per input and slot (four clock sizes, step a third): F of K cells = 5.3 / sqrt(K): K = 1: 5.3, K = 2: 3.8, K = 4: 2.7
+
+per token:
+  0.85 ps: clock energy of the arms 0.08 mJ (8 planes, half of the bits 1; Part III's lanes: 0.00 to 0.00 J at 29 to 39 fJ per MAC)
+  0.40 ps: clock energy of the arms 0.12 mJ (8 planes, half of the bits 1; Part III's lanes: 0.00 to 0.00 J at 29 to 39 fJ per MAC)
+  reads at K =   1: 2.05e+11 per token; at 22 to 38 pJ per decision (Part VII's stage of published parts): 4.51 to 7.78 J
+  reads at K =  16: 1.28e+10 per token; at 22 to 38 pJ per decision (Part VII's stage of published parts): 0.282 to 0.486 J
+  reads at K = 128: 1.6e+09 per token; at 22 to 38 pJ per decision (Part VII's stage of published parts): 0.0352 to 0.0608 J
+  reading the weights from HBM today: 0.18 J (Part III 4.5)
+  memory traffic at 32 k: 8.13 GB with streamed weights, 2.46 GB with weights in the cells (KV cache and GDN state stay); weights alone 5.669 GB to 0
+  into the array: 2.9 MB of activations (8 bits each); out: 0.40 GB if the 199987200 group sums go to the host with 16 bits each, plus 0.40 GB of FP16 group scales; 8.3 MB if scaled and added beside the array (16 bits per output)
+
+the clock:
+  0.85 ps: one cell with its clock on takes 42 uW; one line of 16 cells 0.67 mW; a tile of 16 x 16 cells 10.8 mW; a 2-mW source feeds 48 cells with no loss and no margin
+           FFN gate matrix (17,408 x 5,120) all at once: 3.7 kW of 1 THz while on
+  0.40 ps: one cell with its clock on takes 69 uW; one line of 16 cells 1.10 mW; a tile of 16 x 16 cells 17.7 mW; a 2-mW source feeds 29 cells with no loss and no margin
+           FFN gate matrix (17,408 x 5,120) all at once: 6.1 kW of 1 THz while on
+  tiles of 16 x 16 cells for Bonsai 2.5: 1e+08; rows of 16 (readers if every row has its own): 1.6e+09

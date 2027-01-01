@@ -1,0 +1,20 @@
+      2.00 ps, 5 s
+      4.00 ps, 10 s
+      6.00 ps, 14 s
+      8.00 ps, 19 s
+      10.00 ps, 23 s
+      12.00 ps, 28 s
+      14.00 ps, 33 s
+friction 0.40 ps, divider 0.772, P1 on at 2.0, P2 on at 7.0 ps, edge 3.0; 4 rows, 38 s
+  m  1, S level 0.0, bit +1, P2's pump  278.7 deg: P2 holds   207.8 mV (at  128.5 deg), 20 mV at 9.16 ps, 90 % at 13.71 ps ; P1 167.5 mV at 5.9 deg ; supplies 10.73 10.47 mA ; density 0.47 to 2.48, drift 0.59
+      from 5 ps, per ps: P2 along its axis (mV) 3.3 4.7 5.9 6.4 15.9 40.6 78.1 124.1 164.3 189.7 202.3 ; P1 (mV) 114 135 150 161 167 170 170 170 168 168 167
+      strip read 0.391 0.430 0.454 0.450 0.420 0.380 0.350 0.347 0.358 0.369 ; T (K) 463 509 542 564 576 583 585 585 586 586 ; power into the gate (uW, x 1/m) 15.7 18.2 19.6 21.0 22.6 24.2 25.8 26.4 26.3 26.1 ; into the strips -0.3 -0.5 -0.6 -1.5 -3.7 -6.7 -9.7 -11.6 -12.4 -12.6
+  m  1, S level 0.0, bit -1, P2's pump  278.7 deg: P2 holds  -207.8 mV (at  -51.5 deg), 20 mV at 9.16 ps, 90 % at 13.71 ps ; P1 167.5 mV at -174.1 deg ; supplies 10.73 10.47 mA ; density 0.47 to 2.48, drift 0.59
+      from 5 ps, per ps: P2 along its axis (mV) -3.3 -4.7 -5.9 -6.4 -15.9 -40.6 -78.1 -124.1 -164.3 -189.7 -202.3 ; P1 (mV) 114 135 150 161 167 170 170 170 168 168 167
+      strip read 0.391 0.430 0.454 0.450 0.420 0.380 0.350 0.347 0.358 0.369 ; T (K) 463 509 542 564 576 583 585 585 586 586 ; power into the gate (uW, x 1/m) 15.7 18.2 19.6 21.0 22.6 24.2 25.8 26.4 26.3 26.1 ; into the strips -0.3 -0.5 -0.6 -1.5 -3.7 -6.7 -9.7 -11.6 -12.4 -12.6
+  m  2, S level 0.0, bit +1, P2's pump  273.7 deg: P2 holds   212.4 mV (at  124.2 deg), 20 mV at 8.71 ps, 90 % at 13.13 ps ; P1 107.6 mV at -7.1 deg ; supplies 10.98 10.45 mA ; density 0.50 to 2.38, drift 0.48
+      from 5 ps, per ps: P2 along its axis (mV) 6.1 7.9 9.5 10.1 24.5 60.3 108.4 155.4 187.1 203.3 210.0 ; P1 (mV) 98 107 114 120 125 127 125 121 117 113 110
+      strip read 0.322 0.342 0.358 0.342 0.296 0.254 0.253 0.280 0.304 0.318 ; T (K) 441 472 493 508 517 521 521 520 517 513 ; power into the gate (uW, x 1/m) 10.7 11.8 12.7 14.1 15.6 16.3 16.0 14.7 13.4 12.3 ; into the strips -0.5 -0.6 -0.7 -1.7 -4.0 -6.2 -7.2 -7.0 -6.4 -5.8
+  m  2, S level 0.0, bit -1, P2's pump  273.7 deg: P2 holds  -212.4 mV (at  -55.8 deg), 20 mV at 8.71 ps, 90 % at 13.13 ps ; P1 107.6 mV at 172.9 deg ; supplies 10.98 10.45 mA ; density 0.50 to 2.38, drift 0.48
+      from 5 ps, per ps: P2 along its axis (mV) -6.1 -7.9 -9.5 -10.1 -24.5 -60.3 -108.4 -155.4 -187.1 -203.3 -210.0 ; P1 (mV) 98 107 114 120 125 127 125 121 117 113 110
+      strip read 0.322 0.342 0.358 0.342 0.296 0.254 0.253 0.280 0.304 0.318 ; T (K) 441 472 493 508 517 521 521 520 517 513 ; power into the gate (uW, x 1/m) 10.7 11.8 12.7 14.1 15.6 16.3 16.0 14.7 13.4 12.3 ; into the strips -0.5 -0.6 -0.7 -1.7 -4.0 -6.2 -7.2 -7.0 -6.4 -5.8

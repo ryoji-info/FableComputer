@@ -1,0 +1,1 @@
+﻿{"file": "R-OO-40_tune1_g03.json", "device": "processor", "engine": "cell8.Tile", "precision": "f4", "rows": 16, "values": 816, "missing_the_same": true, "largest_difference_y": 0.0, "largest_difference_speed": 0.0, "largest_difference_density": 0.0, "same_losses": true, "seconds": 217.9, "finished": "2026-12-27 08:57:04"}

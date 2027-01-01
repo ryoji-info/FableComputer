@@ -1,0 +1,447 @@
+﻿2026-12-27 09:59:22 arm rows 24576 files 768
+
+T0 0.85 step 0.573542 theta -33.5499 zeros H ['0.000000', '0.000000'] L ['0.000000', '0.000000']
+   from T0's own held rows (g = +1 and -1, slots 1 to 3) | axis of R-SG: 0.573544 -33.5194  mirror {'H': 0.0, 'L': 0.0} {'H': 0.0, 'L': 0.0}
+   history on_off {'rows': 32, 'different': 32, 'largest_along': 3.288866190803298e-06, 'largest_across': 1.7175911296261325e-06}
+   history sign {'rows': 32, 'different': 32, 'largest_along': 2.408014558950144e-07, 'largest_across': 5.833165436187826e-07}
+   weight change {'g_plus': {'largest_along': 0.0013716547948486577, 'largest_across': 0.000978221912147826, 'pairs_of_cell_states': 16}, 'g_minus': {'largest_along': 0.0013716547948486577, 'largest_across': 0.000978221912147826, 'pairs_of_cell_states': 16}}
+   u ['0.0000', '0.0650', '0.1297', '0.1936', '0.2567', '0.3186', '0.3791', '0.4380', '0.4952', '0.5505', '0.6038', '0.6549', '0.7037', '0.7502', '0.7942', '0.8356', '0.8743', '0.9102', '0.9432', '0.9731', '0.9999']
+   w ['0.0000', '0.0132', '0.0259', '0.0379', '0.0489', '0.0586', '0.0669', '0.0736', '0.0786', '0.0819', '0.0835', '0.0832', '0.0812', '0.0774', '0.0719', '0.0645', '0.0554', '0.0445', '0.0319', '0.0175', '0.0015']
+    {'sizes': 21, 'slot': 'slot 3 (third counted slot)', 'minus_cell_against_plus_cell_largest': 0.0, 'zero_cells_largest': 0.0, 'changing_same_sizes_in_all_states': True, 'changing_largest_difference': 0.0009404167670674646, 'changing_largest_difference_across': 0.001410393297398338, 'monotone': True, 'g_1_from_g_of_u': 0.26208024357540294, 'g_2_from_g_of_u': 0.561828291481341, 'g_1_from_u_of_g': 0.2620807702754531, 'g_2_from_u_of_g': 0.5618302364673478, 'u_at_one_third': 0.41857438482567794, 'u_at_two_thirds': 0.7651378874503655}
+   inner {'outer_level': 0.2, 'step_fraction': 0.9825752512533843, 'angle_deg': 0.3146546120763305, 'zeros': {'H': [0.0, 0.0], 'L': [0.0, 0.0]}, 'arm_swing': 0.9825752512533843}
+   inner {'outer_level': 0.6, 'step_fraction': 0.968298770575629, 'angle_deg': -0.7055437028030429, 'zeros': {'H': [0.0, 0.0], 'L': [0.0, 0.0]}, 'arm_swing': 0.968298770575629}
+   inner {'outer_level': 1.0, 'step_fraction': 0.936480404036972, 'angle_deg': -0.7060312581679543, 'zeros': {'H': [0.0, 0.0], 'L': [0.0, 0.0]}, 'arm_swing': 0.936480404036972}
+   speed 0.34738800953694515 dmin 0.4718060257011861 held 0.3342192400852549 0.4881306262643394 rows 180 lost 0
+
+T0 0.4 step 0.398000 theta -45.5865 zeros H ['0.000000', '0.000000'] L ['0.000000', '0.000000']
+   from T0's own held rows (g = +1 and -1, slots 1 to 3) | axis of R-SG: 0.397950 -45.5577  mirror {'H': 0.0, 'L': 0.0} {'H': 0.0, 'L': 0.0}
+   history on_off {'rows': 32, 'different': 32, 'largest_along': 1.2680479939824906e-05, 'largest_across': 5.81571007271991e-06}
+   history sign {'rows': 32, 'different': 32, 'largest_along': 1.901575720338115e-08, 'largest_across': 2.5555050860472232e-08}
+   weight change {'g_plus': {'largest_along': 0.0018906167639766924, 'largest_across': 0.0013440664363601226, 'pairs_of_cell_states': 16}, 'g_minus': {'largest_along': 0.0018906167639766924, 'largest_across': 0.0013440664363601226, 'pairs_of_cell_states': 16}}
+   u ['-0.0000', '0.0601', '0.1200', '0.1796', '0.2386', '0.2970', '0.3545', '0.4111', '0.4666', '0.5208', '0.5736', '0.6249', '0.6746', '0.7226', '0.7687', '0.8128', '0.8549', '0.8947', '0.9322', '0.9672', '0.9996']
+   w ['0.0000', '0.0154', '0.0303', '0.0442', '0.0568', '0.0677', '0.0769', '0.0842', '0.0894', '0.0926', '0.0937', '0.0929', '0.0901', '0.0853', '0.0787', '0.0702', '0.0598', '0.0477', '0.0339', '0.0184', '0.0013']
+    {'sizes': 21, 'slot': 'slot 3 (third counted slot)', 'minus_cell_against_plus_cell_largest': 0.0, 'zero_cells_largest': 0.0, 'changing_same_sizes_in_all_states': True, 'changing_largest_difference': 0.0005136446040940879, 'changing_largest_difference_across': 0.0016132981780367373, 'monotone': True, 'g_1_from_g_of_u': 0.28148222409592377, 'g_2_from_g_of_u': 0.5918771108948816, 'g_1_from_u_of_g': 0.28148216585413943, 'g_2_from_u_of_g': 0.5918762364825378, 'u_at_one_third': 0.3923636199698501, 'u_at_two_thirds': 0.7381596544585312}
+   inner {'outer_level': 0.2, 'step_fraction': 0.9563411048693194, 'angle_deg': -1.330637052993753, 'zeros': {'H': [0.0, 0.0], 'L': [0.0, 0.0]}, 'arm_swing': 0.9563411048693194}
+   inner {'outer_level': 0.6, 'step_fraction': 0.9503096484200603, 'angle_deg': -1.9187816882255195, 'zeros': {'H': [0.0, 0.0], 'L': [0.0, 0.0]}, 'arm_swing': 0.9503096484200603}
+   inner {'outer_level': 1.0, 'step_fraction': 0.9270431284973543, 'angle_deg': -2.04981903643463, 'zeros': {'H': [0.0, 0.0], 'L': [0.0, 0.0]}, 'arm_swing': 0.9270431284973543}
+   speed 0.36079043719892334 dmin 0.46357786244884946 held 0.35345011196797665 0.4797348776301705 rows 180 lost 0
+
+R-SG-85  size full  groups {'tune0': 4, 'tune1': 4, 'test1': 64, 'test2': 32}  step 0.573544 theta -33.5194  zeros H ['-0.00000', '-0.00000'] L ['-0.00000', '-0.00000']  y(g=0) None  lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 0}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 0}
+   speed/dmin noise free 0.33421924008525455 0.4879055883455476 sec {'card f4': 0.041184129901960756, 'processor f4': 15.300669642857141, 'processor f8': 24.582031250000004}
+  K  1 tuning reads 1024 spread 0.01496 F_plain 33.42 F_par 66.85 | noise free reads 1024 wrong 0/0 largest 0.00095 | works True
+       scale 1 groups 64 reads 16384 (lost 0) wrong plain 0 parity 0 mean -0.00005 rms 0.01472 +- 0.00008 largest 0.0753 lowest right 0.8494 / 0.9247 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 4096 wrong 0/0 rms 0.01470  engines: {'card f4': (12288, 0, 0, 0.01473), 'processor f4': (4096, 0, 0, 0.0147)}
+       scale 2 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean -0.00013 rms 0.02967 +- 0.00023 largest 0.1196 lowest right 0.7608 / 0.8804 speed 0.4258 dmin 0.2656 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.02957  engines: {'card f4': (6144, 0, 0, 0.0297), 'processor f4': (2048, 0, 0, 0.02957)}
+  K  2 tuning reads  512 spread 0.02237 F_plain 22.35 F_par 44.71 | noise free reads 512 wrong 0/0 largest 0.00190 | works True
+       scale 1 groups 64 reads 8192 (lost 0) wrong plain 0 parity 0 mean -0.00011 rms 0.02055 +- 0.00016 largest 0.0921 lowest right 0.8158 / 0.9079 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 2048 wrong 0/0 rms 0.02058  engines: {'card f4': (6144, 0, 0, 0.02054), 'processor f4': (2048, 0, 0, 0.02058)}
+       scale 2 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean -0.00027 rms 0.04136 +- 0.00046 largest 0.1784 lowest right 0.6433 / 0.8216 speed 0.4258 dmin 0.2656 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.04139  engines: {'card f4': (3072, 0, 0, 0.04135), 'processor f4': (1024, 0, 0, 0.04139)}
+  K  4 tuning reads  256 spread 0.03263 F_plain 15.32 F_par 30.65 | noise free reads 256 wrong 0/0 largest 0.00379 | works True
+       scale 1 groups 64 reads 4096 (lost 0) wrong plain 0 parity 0 mean -0.00021 rms 0.02915 +- 0.00032 largest 0.1009 lowest right 0.7982 / 0.8991 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 1024 wrong 0/0 rms 0.02936  engines: {'card f4': (3072, 0, 0, 0.02909), 'processor f4': (1024, 0, 0, 0.02936)}
+       scale 2 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean -0.00054 rms 0.05872 +- 0.00092 largest 0.2324 lowest right 0.5352 / 0.7676 speed 0.4258 dmin 0.2656 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.05849  engines: {'card f4': (1536, 0, 0, 0.0588), 'processor f4': (512, 0, 0, 0.05849)}
+  K  8 tuning reads  128 spread 0.04767 F_plain 10.49 F_par 20.98 | noise free reads 128 wrong 0/0 largest 0.00362 | works True
+       scale 1 groups 64 reads 2048 (lost 0) wrong plain 0 parity 0 mean -0.00042 rms 0.04164 +- 0.00065 largest 0.1616 lowest right 0.6768 / 0.8384 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 512 wrong 0/0 rms 0.04073  engines: {'card f4': (1536, 0, 0, 0.04194), 'processor f4': (512, 0, 0, 0.04073)}
+       scale 2 groups 32 reads 1024 (lost 0) wrong plain 0 parity 0 mean -0.00107 rms 0.08288 +- 0.00183 largest 0.3198 lowest right 0.3604 / 0.6802 speed 0.4258 dmin 0.2656 clip 0
+           base groups 8: reads 256 wrong 0/0 rms 0.08453  engines: {'card f4': (768, 0, 0, 0.08232), 'processor f4': (256, 0, 0, 0.08453)}
+  K 16 tuning reads   64 spread 0.07354 F_plain 6.80 F_par 13.60 | noise free reads 64 wrong 0/0 largest 0.00544 | works True
+       scale 1 groups 64 reads 1024 (lost 0) wrong plain 0 parity 0 mean -0.00084 rms 0.05804 +- 0.00128 largest 0.2025 lowest right 0.5950 / 0.7975 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 256 wrong 0/0 rms 0.05686  engines: {'card f4': (768, 0, 0, 0.05843), 'processor f4': (256, 0, 0, 0.05686)}
+       scale 2 groups 32 reads 512 (lost 0) wrong plain 0 parity 0 mean -0.00215 rms 0.11933 +- 0.00373 largest 0.3800 lowest right 0.2401 / 0.6200 speed 0.4258 dmin 0.2656 clip 0
+           base groups 8: reads 128 wrong 0/0 rms 0.12922  engines: {'card f4': (384, 0, 0, 0.11584), 'processor f4': (128, 0, 0, 0.12922)}
+  K 32 tuning reads   32 spread 0.10708 F_plain 4.67 F_par 9.34 | noise free reads 32 wrong 0/0 largest 0.00725 | works True
+       scale 1 groups 64 reads 512 (lost 0) wrong plain 0 parity 0 mean -0.00168 rms 0.08149 +- 0.00255 largest 0.2597 lowest right 0.4806 / 0.7403 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 128 wrong 0/0 rms 0.07860  engines: {'card f4': (384, 0, 0, 0.08243), 'processor f4': (128, 0, 0, 0.0786)}
+       scale 2 groups 32 reads 256 (lost 0) wrong plain 0 parity 0 mean -0.00429 rms 0.16468 +- 0.00728 largest 0.4306 lowest right 0.1387 / 0.5694 speed 0.4258 dmin 0.2656 clip 0
+           base groups 8: reads 64 wrong 0/0 rms 0.19336  engines: {'card f4': (192, 0, 0, 0.15393), 'processor f4': (64, 0, 0, 0.19336)}
+  K 64 tuning reads   16 spread 0.14184 F_plain 3.53 F_par 7.05 | noise free reads 16 wrong 0/0 largest 0.01087 | works True
+       scale 1 groups 64 reads 256 (lost 0) wrong plain 0 parity 0 mean -0.00336 rms 0.11840 +- 0.00523 largest 0.3290 lowest right 0.3420 / 0.6710 speed 0.3970 dmin 0.3627 clip 0
+           base groups 16: reads 64 wrong 0/0 rms 0.11811  engines: {'card f4': (192, 0, 0, 0.1185), 'processor f4': (64, 0, 0, 0.11811)}
+       scale 2 groups 32 reads 128 (lost 0) wrong plain 5 parity 0 mean -0.00859 rms 0.23072 +- 0.01442 largest 0.7048 lowest right 0.1111 / 0.2952 speed 0.4258 dmin 0.2656 clip 5
+           base groups 8: reads 32 wrong 2/0 rms 0.25814  engines: {'card f4': (96, 3, 0, 0.22083), 'processor f4': (32, 2, 0, 0.25814)}
+
+R-SG-40  size full  groups {'tune0': 4, 'tune1': 4, 'test1': 64, 'test2': 32}  step 0.397950 theta -45.5577  zeros H ['-0.00000', '-0.00000'] L ['-0.00000', '0.00000']  y(g=0) None  lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 2}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 8}
+   speed/dmin noise free 0.3534501183794159 0.4768514037132263 sec {'card f4': 0.04123774509803917, 'processor f4': 14.056347656250002}
+  K  1 tuning reads 1024 spread 0.01945 F_plain 25.71 F_par 51.42 | noise free reads 1024 wrong 0/0 largest 0.00071 | works True
+       scale 1 groups 64 reads 16384 (lost 0) wrong plain 0 parity 0 mean -0.00008 rms 0.02006 +- 0.00011 largest 0.0808 lowest right 0.8385 / 0.9192 speed 0.4175 dmin 0.3524 clip 0
+           base groups 16: reads 4096 wrong 0/0 rms 0.02030  engines: {'card f4': (12288, 0, 0, 0.01998), 'processor f4': (4096, 0, 0, 0.0203)}
+       scale 2 groups 32 reads 8184 (lost 8) wrong plain 0 parity 0 mean -0.00053 rms 0.03988 +- 0.00031 largest 0.1693 lowest right 0.6615 / 0.8307 speed 0.4290 dmin 0.0104 clip 0
+           base groups 8: reads 2042 wrong 0/0 rms 0.03907  engines: {'card f4': (6142, 0, 0, 0.04015), 'processor f4': (2042, 0, 0, 0.03907)}
+  K  2 tuning reads  512 spread 0.02752 F_plain 18.17 F_par 36.33 | noise free reads 512 wrong 0/0 largest 0.00142 | works True
+       scale 1 groups 64 reads 8192 (lost 0) wrong plain 0 parity 0 mean -0.00015 rms 0.02872 +- 0.00022 largest 0.1163 lowest right 0.7674 / 0.8837 speed 0.4175 dmin 0.3524 clip 0
+           base groups 16: reads 2048 wrong 0/0 rms 0.02896  engines: {'card f4': (6144, 0, 0, 0.02863), 'processor f4': (2048, 0, 0, 0.02896)}
+       scale 2 groups 32 reads 4088 (lost 8) wrong plain 0 parity 0 mean -0.00105 rms 0.05672 +- 0.00063 largest 0.2050 lowest right 0.5899 / 0.7950 speed 0.4290 dmin 0.0104 clip 0
+           base groups 8: reads 1018 wrong 0/0 rms 0.05533  engines: {'card f4': (3070, 0, 0, 0.05717), 'processor f4': (1018, 0, 0, 0.05533)}
+  K  4 tuning reads  256 spread 0.03797 F_plain 13.17 F_par 26.34 | noise free reads 256 wrong 0/0 largest 0.00283 | works True
+       scale 1 groups 64 reads 4096 (lost 0) wrong plain 0 parity 0 mean -0.00031 rms 0.04079 +- 0.00045 largest 0.1639 lowest right 0.6721 / 0.8361 speed 0.4175 dmin 0.3524 clip 0
+           base groups 16: reads 1024 wrong 0/0 rms 0.04200  engines: {'card f4': (3072, 0, 0, 0.04039), 'processor f4': (1024, 0, 0, 0.042)}
+       scale 2 groups 32 reads 2040 (lost 8) wrong plain 0 parity 0 mean -0.00212 rms 0.08051 +- 0.00126 largest 0.2571 lowest right 0.4858 / 0.7429 speed 0.4290 dmin 0.0104 clip 0
+           base groups 8: reads 506 wrong 0/0 rms 0.07749  engines: {'card f4': (1534, 0, 0, 0.08149), 'processor f4': (506, 0, 0, 0.07749)}
+  K  8 tuning reads  128 spread 0.05199 F_plain 9.62 F_par 19.23 | noise free reads 128 wrong 0/0 largest 0.00354 | works True
+       scale 1 groups 64 reads 2048 (lost 0) wrong plain 0 parity 0 mean -0.00062 rms 0.05636 +- 0.00088 largest 0.1858 lowest right 0.6285 / 0.8142 speed 0.4175 dmin 0.3524 clip 0
+           base groups 16: reads 512 wrong 0/0 rms 0.05822  engines: {'card f4': (1536, 0, 0, 0.05573), 'processor f4': (512, 0, 0, 0.05822)}
+       scale 2 groups 32 reads 1016 (lost 8) wrong plain 0 parity 0 mean -0.00423 rms 0.11088 +- 0.00246 largest 0.4229 lowest right 0.1543 / 0.5771 speed 0.4290 dmin 0.0104 clip 0
+           base groups 8: reads 250 wrong 0/0 rms 0.10836  engines: {'card f4': (766, 0, 0, 0.11169), 'processor f4': (250, 0, 0, 0.10836)}
+  K 16 tuning reads   64 spread 0.06549 F_plain 7.63 F_par 15.27 | noise free reads 64 wrong 0/0 largest 0.00373 | works True
+       scale 1 groups 64 reads 1024 (lost 0) wrong plain 0 parity 0 mean -0.00123 rms 0.08021 +- 0.00177 largest 0.2806 lowest right 0.4388 / 0.7194 speed 0.4175 dmin 0.3524 clip 0
+           base groups 16: reads 256 wrong 0/0 rms 0.08555  engines: {'card f4': (768, 0, 0, 0.07835), 'processor f4': (256, 0, 0, 0.08555)}
+       scale 2 groups 32 reads 504 (lost 8) wrong plain 0 parity 0 mean -0.00849 rms 0.15261 +- 0.00481 largest 0.4575 lowest right 0.0849 / 0.5425 speed 0.4290 dmin 0.0104 clip 0
+           base groups 8: reads 122 wrong 0/0 rms 0.15262  engines: {'card f4': (382, 0, 0, 0.15261), 'processor f4': (122, 0, 0, 0.15262)}
+  K 32 tuning reads   32 spread 0.09437 F_plain 5.30 F_par 10.60 | noise free reads 32 wrong 0/0 largest 0.00415 | works True
+       scale 1 groups 64 reads 512 (lost 0) wrong plain 0 parity 0 mean -0.00247 rms 0.11598 +- 0.00362 largest 0.4482 lowest right 0.1036 / 0.5518 speed 0.4175 dmin 0.3524 clip 0
+           base groups 16: reads 128 wrong 0/0 rms 0.12671  engines: {'card f4': (384, 0, 0, 0.11218), 'processor f4': (128, 0, 0, 0.12671)}
+       scale 2 groups 32 reads 248 (lost 8) wrong plain 5 parity 0 mean -0.01799 rms 0.21144 +- 0.00949 largest 0.5633 lowest right 0.0178 / 0.4367 speed 0.4290 dmin 0.0104 clip 5
+           base groups 8: reads 58 wrong 0/0 rms 0.19468  engines: {'card f4': (190, 5, 0, 0.21629), 'processor f4': (58, 0, 0, 0.19468)}
+  K 64 tuning reads   16 spread 0.12267 F_plain 4.08 F_par 8.15 | noise free reads 16 wrong 0/0 largest 0.00549 | works True
+       scale 1 groups 64 reads 256 (lost 0) wrong plain 2 parity 0 mean -0.00493 rms 0.16404 +- 0.00725 largest 0.5412 lowest right 0.0516 / 0.4588 speed 0.4175 dmin 0.3524 clip 2
+           base groups 16: reads 64 wrong 1/0 rms 0.18598  engines: {'card f4': (192, 1, 0, 0.15605), 'processor f4': (64, 1, 0, 0.18598)}
+       scale 2 groups 32 reads 120 (lost 8) wrong plain 14 parity 0 mean -0.03085 rms 0.30280 +- 0.01955 largest 0.8277 lowest right 0.0919 / 0.1723 speed 0.4290 dmin 0.0104 clip 14
+           base groups 8: reads 26 wrong 2/0 rms 0.28033  engines: {'card f4': (94, 12, 0, 0.30873), 'processor f4': (26, 2, 0, 0.28033)}
+
+R-OO-85  size full  groups {'tune0': 4, 'tune1': 4, 'test1': 64, 'test2': 32}  step 0.573546 theta -33.5191  zeros H ['0.00001', '-0.00003'] L ['-0.00000', '-0.00000']  y(g=0) 1.8477078103737076e-06  lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 0}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 0}
+   speed/dmin noise free 0.33421940716941095 0.4881051182746887 sec {'card f4': 0.042008782679738524, 'card f8': 0.649579831932773, 'processor f4': 14.213068181818185}
+  K  1 tuning reads 1024 spread 0.01462 F_plain 34.19 F_par - | noise free reads 1024 wrong 0/None largest 0.00096 | works True
+       scale 1 groups 64 reads 16384 (lost 0) wrong plain 0 parity None mean 0.00011 rms 0.01519 +- 0.00008 largest 0.0577 lowest right 0.8847 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 4096 wrong 0/None rms 0.01533  engines: {'card f4': (12288, 0, None, 0.01515), 'card f8': (3328, 0, None, 0.01543), 'processor f4': (768, 0, None, 0.01487)}
+       scale 2 groups 32 reads 8192 (lost 0) wrong plain 0 parity None mean -0.00013 rms 0.03030 +- 0.00024 largest 0.1142 lowest right 0.7715 / - speed 0.4243 dmin 0.2922 clip 0
+           base groups 8: reads 2048 wrong 0/None rms 0.03036  engines: {'card f4': (6144, 0, None, 0.03028), 'card f8': (2048, 0, None, 0.03036)}
+  K  2 tuning reads  512 spread 0.02048 F_plain 24.42 F_par - | noise free reads 512 wrong 0/None largest 0.00191 | works True
+       scale 1 groups 64 reads 8192 (lost 0) wrong plain 0 parity None mean 0.00021 rms 0.02173 +- 0.00017 largest 0.0906 lowest right 0.8188 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 2048 wrong 0/None rms 0.02205  engines: {'card f4': (6144, 0, None, 0.02162), 'card f8': (1664, 0, None, 0.02208), 'processor f4': (384, 0, None, 0.02192)}
+       scale 2 groups 32 reads 4096 (lost 0) wrong plain 0 parity None mean -0.00026 rms 0.04267 +- 0.00047 largest 0.1432 lowest right 0.7136 / - speed 0.4243 dmin 0.2922 clip 0
+           base groups 8: reads 1024 wrong 0/None rms 0.04217  engines: {'card f4': (3072, 0, None, 0.04283), 'card f8': (1024, 0, None, 0.04217)}
+  K  4 tuning reads  256 spread 0.02887 F_plain 17.32 F_par - | noise free reads 256 wrong 0/None largest 0.00191 | works True
+       scale 1 groups 64 reads 4096 (lost 0) wrong plain 0 parity None mean 0.00043 rms 0.03068 +- 0.00034 largest 0.1072 lowest right 0.7856 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 1024 wrong 0/None rms 0.03114  engines: {'card f4': (3072, 0, None, 0.03052), 'card f8': (832, 0, None, 0.03109), 'processor f4': (192, 0, None, 0.03135)}
+       scale 2 groups 32 reads 2048 (lost 0) wrong plain 0 parity None mean -0.00052 rms 0.06104 +- 0.00095 largest 0.1895 lowest right 0.6209 / - speed 0.4243 dmin 0.2922 clip 0
+           base groups 8: reads 512 wrong 0/None rms 0.06079  engines: {'card f4': (1536, 0, None, 0.06113), 'card f8': (512, 0, None, 0.06079)}
+  K  8 tuning reads  128 spread 0.03903 F_plain 12.81 F_par - | noise free reads 128 wrong 0/None largest 0.00340 | works True
+       scale 1 groups 64 reads 2048 (lost 0) wrong plain 0 parity None mean 0.00085 rms 0.04308 +- 0.00067 largest 0.1755 lowest right 0.6491 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 512 wrong 0/None rms 0.04431  engines: {'card f4': (1536, 0, None, 0.04267), 'card f8': (416, 0, None, 0.04387), 'processor f4': (96, 0, None, 0.04615)}
+       scale 2 groups 32 reads 1024 (lost 0) wrong plain 0 parity None mean -0.00104 rms 0.08375 +- 0.00185 largest 0.2975 lowest right 0.4051 / - speed 0.4243 dmin 0.2922 clip 0
+           base groups 8: reads 256 wrong 0/None rms 0.08099  engines: {'card f4': (768, 0, None, 0.08465), 'card f8': (256, 0, None, 0.08099)}
+  K 16 tuning reads   64 spread 0.05667 F_plain 8.82 F_par - | noise free reads 64 wrong 0/None largest 0.00509 | works True
+       scale 1 groups 64 reads 1024 (lost 0) wrong plain 0 parity None mean 0.00170 rms 0.06121 +- 0.00135 largest 0.2464 lowest right 0.5072 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 256 wrong 0/None rms 0.06534  engines: {'card f4': (768, 0, None, 0.05977), 'card f8': (208, 0, None, 0.06618), 'processor f4': (48, 0, None, 0.06157)}
+       scale 2 groups 32 reads 512 (lost 0) wrong plain 0 parity None mean -0.00208 rms 0.11750 +- 0.00367 largest 0.3689 lowest right 0.2621 / - speed 0.4243 dmin 0.2922 clip 0
+           base groups 8: reads 128 wrong 0/None rms 0.11627  engines: {'card f4': (384, 0, None, 0.11791), 'card f8': (128, 0, None, 0.11627)}
+  K 32 tuning reads   32 spread 0.08206 F_plain 6.09 F_par - | noise free reads 32 wrong 0/None largest 0.00319 | works True
+       scale 1 groups 64 reads 512 (lost 0) wrong plain 0 parity None mean 0.00340 rms 0.08718 +- 0.00272 largest 0.2918 lowest right 0.4163 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 128 wrong 0/None rms 0.08997  engines: {'card f4': (384, 0, None, 0.08624), 'card f8': (96, 0, None, 0.09385), 'mixed': (16, 0, None, 0.09293), 'processor f4': (16, 0, None, 0.05716)}
+       scale 2 groups 32 reads 256 (lost 0) wrong plain 4 parity None mean -0.00415 rms 0.17152 +- 0.00758 largest 0.5583 lowest right 0.0350 / - speed 0.4243 dmin 0.2922 clip 4
+           base groups 8: reads 64 wrong 0/None rms 0.16031  engines: {'card f4': (192, 4, None, 0.1751), 'card f8': (64, 0, None, 0.16031)}
+  K 64 tuning reads   16 spread 0.10857 F_plain 4.61 F_par - | noise free reads 16 wrong 0/None largest 0.00265 | works True
+       scale 1 groups 64 reads 256 (lost 0) wrong plain 0 parity None mean 0.00680 rms 0.12438 +- 0.00550 largest 0.3981 lowest right 0.2038 / - speed 0.3986 dmin 0.3716 clip 0
+           base groups 16: reads 64 wrong 0/None rms 0.14189  engines: {'card f4': (192, 0, None, 0.11797), 'card f8': (48, 0, None, 0.14627), 'mixed': (16, 0, None, 0.12785)}
+       scale 2 groups 32 reads 128 (lost 0) wrong plain 8 parity None mean -0.00830 rms 0.23709 +- 0.01482 largest 0.6632 lowest right 0.0194 / - speed 0.4243 dmin 0.2922 clip 8
+           base groups 8: reads 32 wrong 2/None rms 0.25727  engines: {'card f4': (96, 6, None, 0.22997), 'card f8': (32, 2, None, 0.25727)}
+
+R-OO-40  size full  groups {'tune0': 4, 'tune1': 4, 'test1': 64, 'test2': 32}  step 0.397959 theta -45.5573  zeros H ['0.00001', '0.00000'] L ['0.00002', '-0.00003']  y(g=0) 9.505073237655773e-07  lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 2}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0, 'test2': 26}
+   speed/dmin noise free 0.3534501183794159 0.47647061944007874 sec {'card f4': 0.04271343954248363, 'card f8': 0.6665134803921567, 'processor f4': 12.565234375000003}
+  K  1 tuning reads 1024 spread 0.02050 F_plain 24.39 F_par - | noise free reads 1024 wrong 0/None largest 0.00068 | works True
+       scale 1 groups 64 reads 16384 (lost 0) wrong plain 0 parity None mean -0.00009 rms 0.02125 +- 0.00012 largest 0.0899 lowest right 0.8202 / - speed 0.4181 dmin 0.3580 clip 0
+           base groups 16: reads 4096 wrong 0/None rms 0.02100  engines: {'card f4': (12288, 0, None, 0.02133), 'card f8': (4096, 0, None, 0.021)}
+       scale 2 groups 32 reads 8166 (lost 26) wrong plain 0 parity None mean -0.00019 rms 0.04251 +- 0.00033 largest 0.1717 lowest right 0.6567 / - speed 0.4289 dmin 0.0493 clip 0
+           base groups 8: reads 2048 wrong 0/None rms 0.04344  engines: {'card f4': (6118, 0, None, 0.0422), 'card f8': (2048, 0, None, 0.04344)}
+  K  2 tuning reads  512 spread 0.02945 F_plain 16.98 F_par - | noise free reads 512 wrong 0/None largest 0.00136 | works True
+       scale 1 groups 64 reads 8192 (lost 0) wrong plain 0 parity None mean -0.00017 rms 0.02971 +- 0.00023 largest 0.1153 lowest right 0.7694 / - speed 0.4181 dmin 0.3580 clip 0
+           base groups 16: reads 2048 wrong 0/None rms 0.02936  engines: {'card f4': (6144, 0, None, 0.02983), 'card f8': (2048, 0, None, 0.02936)}
+       scale 2 groups 32 reads 4070 (lost 26) wrong plain 0 parity None mean -0.00033 rms 0.06016 +- 0.00067 largest 0.2216 lowest right 0.5567 / - speed 0.4289 dmin 0.0493 clip 0
+           base groups 8: reads 1024 wrong 0/None rms 0.06105  engines: {'card f4': (3046, 0, None, 0.05986), 'card f8': (1024, 0, None, 0.06105)}
+  K  4 tuning reads  256 spread 0.04083 F_plain 12.25 F_par - | noise free reads 256 wrong 0/None largest 0.00170 | works True
+       scale 1 groups 64 reads 4096 (lost 0) wrong plain 0 parity None mean -0.00035 rms 0.04203 +- 0.00046 largest 0.1317 lowest right 0.7365 / - speed 0.4181 dmin 0.3580 clip 0
+           base groups 16: reads 1024 wrong 0/None rms 0.04094  engines: {'card f4': (3072, 0, None, 0.04239), 'card f8': (1024, 0, None, 0.04094)}
+       scale 2 groups 32 reads 2022 (lost 26) wrong plain 0 parity None mean -0.00062 rms 0.08380 +- 0.00132 largest 0.3416 lowest right 0.3169 / - speed 0.4289 dmin 0.0493 clip 0
+           base groups 8: reads 512 wrong 0/None rms 0.08331  engines: {'card f4': (1510, 0, None, 0.08396), 'card f8': (512, 0, None, 0.08331)}
+  K  8 tuning reads  128 spread 0.05463 F_plain 9.15 F_par - | noise free reads 128 wrong 0/None largest 0.00136 | works True
+       scale 1 groups 64 reads 2048 (lost 0) wrong plain 0 parity None mean -0.00070 rms 0.06060 +- 0.00095 largest 0.2038 lowest right 0.5923 / - speed 0.4181 dmin 0.3580 clip 0
+           base groups 16: reads 512 wrong 0/None rms 0.05958  engines: {'card f4': (1536, 0, None, 0.06094), 'card f8': (512, 0, None, 0.05958)}
+       scale 2 groups 32 reads 998 (lost 26) wrong plain 0 parity None mean -0.00149 rms 0.11496 +- 0.00257 largest 0.4186 lowest right 0.1628 / - speed 0.4289 dmin 0.0493 clip 0
+           base groups 8: reads 256 wrong 0/None rms 0.11719  engines: {'card f4': (742, 0, None, 0.11418), 'card f8': (256, 0, None, 0.11719)}
+  K 16 tuning reads   64 spread 0.07111 F_plain 7.03 F_par - | noise free reads 64 wrong 0/None largest 0.00227 | works True
+       scale 1 groups 64 reads 1024 (lost 0) wrong plain 0 parity None mean -0.00140 rms 0.08534 +- 0.00189 largest 0.3231 lowest right 0.3538 / - speed 0.4181 dmin 0.3580 clip 0
+           base groups 16: reads 256 wrong 0/None rms 0.08268  engines: {'card f4': (768, 0, None, 0.08621), 'card f8': (256, 0, None, 0.08268)}
+       scale 2 groups 32 reads 486 (lost 26) wrong plain 0 parity None mean -0.00339 rms 0.16496 +- 0.00529 largest 0.4824 lowest right 0.0353 / - speed 0.4289 dmin 0.0493 clip 0
+           base groups 8: reads 128 wrong 0/None rms 0.16475  engines: {'card f4': (358, 0, None, 0.16503), 'card f8': (128, 0, None, 0.16475)}
+  K 32 tuning reads   32 spread 0.10097 F_plain 4.95 F_par - | noise free reads 32 wrong 0/None largest 0.00283 | works True
+       scale 1 groups 64 reads 512 (lost 0) wrong plain 0 parity None mean -0.00279 rms 0.11877 +- 0.00371 largest 0.3897 lowest right 0.2205 / - speed 0.4181 dmin 0.3580 clip 0
+           base groups 16: reads 128 wrong 0/None rms 0.11189  engines: {'card f4': (384, 0, None, 0.12097), 'card f8': (128, 0, None, 0.11189)}
+       scale 2 groups 32 reads 230 (lost 26) wrong plain 5 parity None mean -0.00481 rms 0.22510 +- 0.01050 largest 0.5982 lowest right 0.0145 / - speed 0.4289 dmin 0.0493 clip 5
+           base groups 8: reads 64 wrong 1/None rms 0.21847  engines: {'card f4': (166, 4, None, 0.2276), 'card f8': (64, 1, None, 0.21847)}
+  K 64 tuning reads   16 spread 0.15059 F_plain 3.32 F_par - | noise free reads 16 wrong 0/None largest 0.00235 | works False
+       scale 1 groups 64 reads 256 (lost 0) wrong plain 1 parity None mean -0.00558 rms 0.17275 +- 0.00763 largest 0.5088 lowest right 0.0735 / - speed 0.4181 dmin 0.3580 clip 1
+           base groups 16: reads 64 wrong 0/None rms 0.15451  engines: {'card f4': (192, 1, None, 0.17842), 'card f8': (64, 0, None, 0.15451)}
+       scale 2 groups 32 reads 114 (lost 14) wrong plain 14 parity None mean -0.01124 rms 0.33258 +- 0.02203 largest 1.0347 lowest right 0.0108 / - speed 0.4289 dmin 0.0493 clip 14
+           base groups 8: reads 32 wrong 5/None rms 0.33989  engines: {'card f4': (82, 9, None, 0.32969), 'card f8': (32, 5, None, 0.33989)}
+
+S-SG-85  size full  groups {'tune0': 2, 'tune1': 2, 'test1': 32, 'test2': 16}  step 0.573193 theta -33.5106  zeros H ['0.00005', '-0.00001'] L ['0.00001', '0.00001']  y(g=0) None  lost {'tune0': 0, 'tune1': 0, 'twin1': 0, 'test1': 0, 'test2': 0}  slots lost {'tune0': 0, 'tune1': 0, 'twin1': 0, 'test1': 0, 'test2': 0}
+   speed/dmin noise free 0.34004414081573486 0.47164708375930786 sec {'card f4': 0.04639683998599443}
+  K  1 tuning reads  512 spread 0.01427 F_plain 35.04 F_par 70.09 | noise free reads 512 wrong 0/0 largest 0.00169 | works True
+       scale 1 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean 0.00012 rms 0.01490 +- 0.00012 largest 0.0617 lowest right 0.8766 / 0.9383 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.01441  engines: {'card f4': (8192, 0, 0, 0.0149)}
+       scale 2 groups 16 reads 4096 (lost 0) wrong plain 0 parity 0 mean 0.00015 rms 0.03038 +- 0.00034 largest 0.1185 lowest right 0.7630 / 0.8815 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 1024 wrong 0/0 rms 0.02995  engines: {'card f4': (4096, 0, 0, 0.03038)}
+  K  2 tuning reads  256 spread 0.02083 F_plain 24.00 F_par 48.00 | noise free reads 256 wrong 0/0 largest 0.00285 | works True
+       scale 1 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean 0.00024 rms 0.02082 +- 0.00023 largest 0.0900 lowest right 0.8200 / 0.9100 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.01994  engines: {'card f4': (4096, 0, 0, 0.02082)}
+       scale 2 groups 16 reads 2048 (lost 0) wrong plain 0 parity 0 mean 0.00030 rms 0.04249 +- 0.00066 largest 0.1378 lowest right 0.7244 / 0.8622 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 512 wrong 0/0 rms 0.04320  engines: {'card f4': (2048, 0, 0, 0.04249)}
+  K  4 tuning reads  128 spread 0.02955 F_plain 16.92 F_par 33.84 | noise free reads 128 wrong 0/0 largest 0.00454 | works True
+       scale 1 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean 0.00047 rms 0.02936 +- 0.00046 largest 0.1074 lowest right 0.7852 / 0.8926 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.02785  engines: {'card f4': (2048, 0, 0, 0.02936)}
+       scale 2 groups 16 reads 1024 (lost 0) wrong plain 0 parity 0 mean 0.00060 rms 0.05852 +- 0.00129 largest 0.1936 lowest right 0.6128 / 0.8064 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 256 wrong 0/0 rms 0.06110  engines: {'card f4': (1024, 0, 0, 0.05852)}
+  K  8 tuning reads   64 spread 0.04380 F_plain 11.42 F_par 22.83 | noise free reads 64 wrong 0/0 largest 0.00603 | works True
+       scale 1 groups 32 reads 1024 (lost 0) wrong plain 0 parity 0 mean 0.00095 rms 0.04191 +- 0.00093 largest 0.1589 lowest right 0.6822 / 0.8411 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 256 wrong 0/0 rms 0.03940  engines: {'card f4': (1024, 0, 0, 0.04191)}
+       scale 2 groups 16 reads 512 (lost 0) wrong plain 0 parity 0 mean 0.00119 rms 0.07990 +- 0.00250 largest 0.2366 lowest right 0.5268 / 0.7634 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 128 wrong 0/0 rms 0.08275  engines: {'card f4': (512, 0, 0, 0.0799)}
+  K 16 tuning reads   32 spread 0.05870 F_plain 8.52 F_par 17.04 | noise free reads 32 wrong 0/0 largest 0.00871 | works True
+       scale 1 groups 32 reads 512 (lost 0) wrong plain 0 parity 0 mean 0.00189 rms 0.05869 +- 0.00183 largest 0.2213 lowest right 0.5573 / 0.7787 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 128 wrong 0/0 rms 0.05341  engines: {'card f4': (512, 0, 0, 0.05869)}
+       scale 2 groups 16 reads 256 (lost 0) wrong plain 0 parity 0 mean 0.00238 rms 0.11341 +- 0.00501 largest 0.3028 lowest right 0.3943 / 0.6972 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 64 wrong 0/0 rms 0.11937  engines: {'card f4': (256, 0, 0, 0.11341)}
+  K 32 tuning reads   16 spread 0.09462 F_plain 5.28 F_par 10.57 | noise free reads 16 wrong 0/0 largest 0.01361 | works True
+       scale 1 groups 32 reads 256 (lost 0) wrong plain 0 parity 0 mean 0.00379 rms 0.08598 +- 0.00380 largest 0.2614 lowest right 0.4773 / 0.7386 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 64 wrong 0/0 rms 0.07380  engines: {'card f4': (256, 0, 0, 0.08598)}
+       scale 2 groups 16 reads 128 (lost 0) wrong plain 0 parity 0 mean 0.00477 rms 0.15785 +- 0.00987 largest 0.4500 lowest right 0.1001 / 0.5500 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 32 wrong 0/0 rms 0.15327  engines: {'card f4': (128, 0, 0, 0.15785)}
+  K 64 tuning reads    0 spread - F_plain - F_par - | noise free reads None wrong None/None largest None | works True
+       scale 1 groups 32 reads 128 (lost 0) wrong plain 0 parity 0 mean 0.00758 rms 0.12343 +- 0.00771 largest 0.3349 lowest right 0.3302 / 0.6651 speed 0.3950 dmin 0.3721 clip 0
+           base groups 8: reads 32 wrong 0/0 rms 0.11609  engines: {'card f4': (128, 0, 0, 0.12343)}
+       scale 2 groups 16 reads 64 (lost 0) wrong plain 0 parity 0 mean 0.00954 rms 0.20878 +- 0.01845 largest 0.4646 lowest right 0.0708 / 0.5354 speed 0.4260 dmin 0.2664 clip 0
+           base groups 4: reads 16 wrong 0/0 rms 0.21523  engines: {'card f4': (64, 0, 0, 0.20878)}
+
+S-SG-40  size full  groups {'tune0': 2, 'tune1': 2, 'test1': 32, 'test2': 16}  step 0.397536 theta -45.5149  zeros H ['-0.00004', '-0.00002'] L ['0.00001', '-0.00006']  y(g=0) None  lost {'tune0': 0, 'tune1': 0, 'twin1': 0, 'test1': 0, 'test2': 0}  slots lost {'tune0': 0, 'tune1': 0, 'twin1': 0, 'test1': 0, 'test2': 0}
+   speed/dmin noise free 0.3547840714454651 0.4629718065261841 sec {'card f4': 0.044152661064425815}
+  K  1 tuning reads  512 spread 0.01999 F_plain 25.01 F_par 50.01 | noise free reads 512 wrong 0/0 largest 0.00175 | works True
+       scale 1 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean 0.00032 rms 0.02039 +- 0.00016 largest 0.0776 lowest right 0.8447 / 0.9224 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.02006  engines: {'card f4': (8192, 0, 0, 0.02039)}
+       scale 2 groups 16 reads 4096 (lost 0) wrong plain 0 parity 0 mean -0.00052 rms 0.04047 +- 0.00045 largest 0.1644 lowest right 0.6713 / 0.8356 speed 0.4288 dmin 0.0775 clip 0
+           base groups 4: reads 1024 wrong 0/0 rms 0.04101  engines: {'card f4': (4096, 0, 0, 0.04047)}
+  K  2 tuning reads  256 spread 0.02886 F_plain 17.33 F_par 34.66 | noise free reads 256 wrong 0/0 largest 0.00293 | works True
+       scale 1 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean 0.00064 rms 0.02899 +- 0.00032 largest 0.1040 lowest right 0.7919 / 0.8960 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.02852  engines: {'card f4': (4096, 0, 0, 0.02899)}
+       scale 2 groups 16 reads 2048 (lost 0) wrong plain 0 parity 0 mean -0.00103 rms 0.05685 +- 0.00089 largest 0.2041 lowest right 0.5918 / 0.7959 speed 0.4288 dmin 0.0775 clip 0
+           base groups 4: reads 512 wrong 0/0 rms 0.05701  engines: {'card f4': (2048, 0, 0, 0.05685)}
+  K  4 tuning reads  128 spread 0.04415 F_plain 11.32 F_par 22.65 | noise free reads 128 wrong 0/0 largest 0.00428 | works True
+       scale 1 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean 0.00129 rms 0.04122 +- 0.00064 largest 0.1671 lowest right 0.6659 / 0.8329 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.03875  engines: {'card f4': (2048, 0, 0, 0.04122)}
+       scale 2 groups 16 reads 1024 (lost 0) wrong plain 0 parity 0 mean -0.00206 rms 0.08028 +- 0.00177 largest 0.2844 lowest right 0.4311 / 0.7156 speed 0.4288 dmin 0.0775 clip 0
+           base groups 4: reads 256 wrong 0/0 rms 0.07735  engines: {'card f4': (1024, 0, 0, 0.08028)}
+  K  8 tuning reads   64 spread 0.06232 F_plain 8.02 F_par 16.05 | noise free reads 64 wrong 0/0 largest 0.00634 | works True
+       scale 1 groups 32 reads 1024 (lost 0) wrong plain 0 parity 0 mean 0.00257 rms 0.05791 +- 0.00128 largest 0.2008 lowest right 0.5984 / 0.7992 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 256 wrong 0/0 rms 0.05523  engines: {'card f4': (1024, 0, 0, 0.05791)}
+       scale 2 groups 16 reads 512 (lost 0) wrong plain 0 parity 0 mean -0.00413 rms 0.11162 +- 0.00349 largest 0.4731 lowest right 0.0538 / 0.5269 speed 0.4288 dmin 0.0775 clip 0
+           base groups 4: reads 128 wrong 0/0 rms 0.11257  engines: {'card f4': (512, 0, 0, 0.11162)}
+  K 16 tuning reads   32 spread 0.09671 F_plain 5.17 F_par 10.34 | noise free reads 32 wrong 0/0 largest 0.01005 | works True
+       scale 1 groups 32 reads 512 (lost 0) wrong plain 0 parity 0 mean 0.00514 rms 0.08240 +- 0.00258 largest 0.2568 lowest right 0.4864 / 0.7432 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 128 wrong 0/0 rms 0.07849  engines: {'card f4': (512, 0, 0, 0.0824)}
+       scale 2 groups 16 reads 256 (lost 0) wrong plain 0 parity 0 mean -0.00826 rms 0.16697 +- 0.00738 largest 0.4857 lowest right 0.0287 / 0.5143 speed 0.4288 dmin 0.0775 clip 0
+           base groups 4: reads 64 wrong 0/0 rms 0.18064  engines: {'card f4': (256, 0, 0, 0.16697)}
+  K 32 tuning reads   16 spread 0.15599 F_plain 3.21 F_par 6.41 | noise free reads 16 wrong 0/0 largest 0.01433 | works True
+       scale 1 groups 32 reads 256 (lost 0) wrong plain 0 parity 0 mean 0.01028 rms 0.11253 +- 0.00497 largest 0.3616 lowest right 0.2769 / 0.6384 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 64 wrong 0/0 rms 0.11089  engines: {'card f4': (256, 0, 0, 0.11253)}
+       scale 2 groups 16 reads 128 (lost 0) wrong plain 3 parity 0 mean -0.01651 rms 0.23844 +- 0.01490 largest 0.7488 lowest right 0.0079 / 0.2512 speed 0.4288 dmin 0.0775 clip 3
+           base groups 4: reads 32 wrong 1/0 rms 0.24175  engines: {'card f4': (128, 3, 0, 0.23844)}
+  K 64 tuning reads    0 spread - F_plain - F_par - | noise free reads None wrong None/None largest None | works True
+       scale 1 groups 32 reads 128 (lost 0) wrong plain 0 parity 0 mean 0.02057 rms 0.16829 +- 0.01052 largest 0.4529 lowest right 0.0942 / 0.5471 speed 0.4188 dmin 0.3394 clip 0
+           base groups 8: reads 32 wrong 0/0 rms 0.14593  engines: {'card f4': (128, 0, 0, 0.16829)}
+       scale 2 groups 16 reads 64 (lost 0) wrong plain 4 parity 0 mean -0.03302 rms 0.29485 +- 0.02606 largest 0.7770 lowest right 0.0203 / 0.2230 speed 0.4288 dmin 0.0775 clip 4
+           base groups 4: reads 16 wrong 1/0 rms 0.28303  engines: {'card f4': (64, 4, 0, 0.29485)}
+
+B2-SG-85  size full  groups {'tune0': 2, 'tune1': 2, 'test1': 32}  step 0.573544 theta -33.5194  zeros H ['-0.00000', '-0.00000'] L ['-0.00000', '-0.00000']  y(g=0) None  lost {'tune0': 0, 'tune1': 0, 'test1': 0}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0}
+   speed/dmin noise free 0.3342198431491852 0.4879007935523987 sec {'card f4': 0.042432598039215653}
+  K  1 tuning reads  512 spread 0.04701 F_plain 10.64 F_par 21.27 | noise free reads 512 wrong 0/0 largest 0.00285 | works True
+       scale 1 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean -0.00049 rms 0.04576 +- 0.00036 largest 0.1747 lowest right 0.6507 / 0.8253 speed 0.3922 dmin 0.3813 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.04612  engines: {'card f4': (8192, 0, 0, 0.04576)}
+  K  2 tuning reads  256 spread 0.06300 F_plain 7.94 F_par 15.87 | noise free reads 256 wrong 0/0 largest 0.00570 | works True
+       scale 1 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean -0.00099 rms 0.06482 +- 0.00072 largest 0.2377 lowest right 0.5246 / 0.7623 speed 0.3922 dmin 0.3813 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.06637  engines: {'card f4': (4096, 0, 0, 0.06482)}
+  K  4 tuning reads  128 spread 0.08782 F_plain 5.69 F_par 11.39 | noise free reads 128 wrong 0/0 largest 0.00568 | works True
+       scale 1 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean -0.00197 rms 0.09115 +- 0.00142 largest 0.3088 lowest right 0.3824 / 0.6912 speed 0.3922 dmin 0.3813 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.09283  engines: {'card f4': (2048, 0, 0, 0.09115)}
+  K  8 tuning reads   64 spread 0.12889 F_plain 3.88 F_par 7.76 | noise free reads 64 wrong 0/0 largest 0.00542 | works True
+       scale 1 groups 32 reads 1024 (lost 0) wrong plain 0 parity 0 mean -0.00394 rms 0.12937 +- 0.00286 largest 0.4516 lowest right 0.0967 / 0.5484 speed 0.3922 dmin 0.3813 clip 0
+           base groups 8: reads 256 wrong 0/0 rms 0.12686  engines: {'card f4': (1024, 0, 0, 0.12937)}
+  K 16 tuning reads   32 spread 0.19529 F_plain 2.56 F_par 5.12 | noise free reads 32 wrong 0/0 largest 0.00592 | works True
+       scale 1 groups 32 reads 512 (lost 0) wrong plain 4 parity 0 mean -0.00788 rms 0.18322 +- 0.00573 largest 0.6129 lowest right 0.0018 / 0.3871 speed 0.3922 dmin 0.3813 clip 4
+           base groups 8: reads 128 wrong 3/0 rms 0.18959  engines: {'card f4': (512, 4, 0, 0.18322)}
+   g_1 0.262080243575403 g_2 None sizes used [0.262080243575403, 1.0]
+   without table {'u_of_sizes': [0.418610772372994, 0.765175183241672, 1.0], 'tune0': [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.255832317118982, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.511664634237964, 'wrong_plain': 14, 'wrong_parity': 0}, {'K': 4, 'reads': 128, 'largest_error_thirds': 1.023329268475928, 'wrong_plain': 22, 'wrong_parity': 1}, {'K': 8, 'reads': 64, 'largest_error_thirds': 1.023329268475928, 'wrong_plain': 22, 'wrong_parity': 3}, {'K': 16, 'reads': 32, 'largest_error_thirds': 1.0233292684759299, 'wrong_plain': 18, 'wrong_parity': 5}], 'test1': [{'K': 1, 'reads': 8192, 'largest_error_thirds': 0.255832317118982, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 2, 'reads': 4096, 'largest_error_thirds': 0.511664634237964, 'wrong_plain': 218, 'wrong_parity': 0}, {'K': 4, 'reads': 2048, 'largest_error_thirds': 1.023329268475928, 'wrong_plain': 365, 'wrong_parity': 4}, {'K': 8, 'reads': 1024, 'largest_error_thirds': 1.5349939027138921, 'wrong_plain': 344, 'wrong_parity': 32}, {'K': 16, 'reads': 512, 'largest_error_thirds': 2.046658536951856, 'wrong_plain': 252, 'wrong_parity': 61}]}
+
+B2-SG-40  size full  groups {'tune0': 2, 'tune1': 2, 'test1': 32}  step 0.397950 theta -45.5577  zeros H ['-0.00000', '-0.00000'] L ['-0.00000', '0.00000']  y(g=0) None  lost {'tune0': 0, 'tune1': 0, 'test1': 0}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0}
+   speed/dmin noise free 0.3534519672393799 0.4764973819255829 sec {'card f4': 0.03891186683006534}
+  K  1 tuning reads  512 spread 0.06449 F_plain 7.75 F_par 15.51 | noise free reads 512 wrong 0/0 largest 0.00213 | works True
+       scale 1 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean 0.00103 rms 0.06348 +- 0.00050 largest 0.2602 lowest right 0.4797 / 0.7398 speed 0.4127 dmin 0.3797 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.06353  engines: {'card f4': (8192, 0, 0, 0.06348)}
+  K  2 tuning reads  256 spread 0.09359 F_plain 5.34 F_par 10.68 | noise free reads 256 wrong 0/0 largest 0.00253 | works True
+       scale 1 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean 0.00206 rms 0.08925 +- 0.00099 largest 0.3075 lowest right 0.3850 / 0.6925 speed 0.4127 dmin 0.3797 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.08836  engines: {'card f4': (4096, 0, 0, 0.08925)}
+  K  4 tuning reads  128 spread 0.13834 F_plain 3.61 F_par 7.23 | noise free reads 128 wrong 0/0 largest 0.00426 | works True
+       scale 1 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean 0.00412 rms 0.12673 +- 0.00198 largest 0.4598 lowest right 0.0804 / 0.5402 speed 0.4127 dmin 0.3797 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.12434  engines: {'card f4': (2048, 0, 0, 0.12673)}
+  K  8 tuning reads   64 spread 0.16130 F_plain 3.10 F_par 6.20 | noise free reads 64 wrong 0/0 largest 0.00568 | works True
+       scale 1 groups 32 reads 1024 (lost 0) wrong plain 4 parity 0 mean 0.00824 rms 0.17733 +- 0.00392 largest 0.5740 lowest right 0.0072 / 0.4260 speed 0.4127 dmin 0.3797 clip 4
+           base groups 8: reads 256 wrong 1/0 rms 0.17813  engines: {'card f4': (1024, 4, 0, 0.17733)}
+  K 16 tuning reads   32 spread 0.24743 F_plain 2.02 F_par 4.04 | noise free reads 32 wrong 0/0 largest 0.00655 | works True
+       scale 1 groups 32 reads 512 (lost 0) wrong plain 26 parity 0 mean 0.01648 rms 0.25061 +- 0.00783 largest 0.7733 lowest right 0.0001 / 0.2267 speed 0.4127 dmin 0.3797 clip 26
+           base groups 8: reads 128 wrong 11/0 rms 0.26346  engines: {'card f4': (512, 26, 0, 0.25061)}
+   g_1 0.281482224095924 g_2 None sizes used [0.281482224095924, 1.0]
+   without table {'u_of_sizes': [0.3924545163147027, 0.7382950201283279, 1.0], 'tune0': [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.1773635489441081, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.3547270978882162, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.3547270978882162, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 8, 'reads': 64, 'largest_error_thirds': 0.5320906468323265, 'wrong_plain': 5, 'wrong_parity': 0}, {'K': 16, 'reads': 32, 'largest_error_thirds': 0.8868177447205392, 'wrong_plain': 6, 'wrong_parity': 0}], 'test1': [{'K': 1, 'reads': 8192, 'largest_error_thirds': 0.1773635489441081, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 2, 'reads': 4096, 'largest_error_thirds': 0.3547270978882162, 'wrong_plain': 0, 'wrong_parity': 0}, {'K': 4, 'reads': 2048, 'largest_error_thirds': 0.7094541957764324, 'wrong_plain': 50, 'wrong_parity': 0}, {'K': 8, 'reads': 1024, 'largest_error_thirds': 1.0641812936646486, 'wrong_plain': 128, 'wrong_parity': 1}, {'K': 16, 'reads': 512, 'largest_error_thirds': 1.2415448426087607, 'wrong_plain': 133, 'wrong_parity': 10}]}
+
+B2-OO-85  size full  groups {'tune0': 2, 'tune1': 2, 'test1': 16}  step 0.573546 theta -33.5191  zeros H ['0.00001', '-0.00003'] L ['-0.00000', '-0.00000']  y(g=0) 1.1901073981943813e-06  lost {'tune0': 0, 'tune1': 0, 'test1': 0}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0}
+   speed/dmin noise free 0.3342198431491852 0.4880914092063904 sec {'card f4': 0.03907935049019608}
+  K  1 tuning reads  512 spread 0.04456 F_plain 11.22 F_par - | noise free reads 512 wrong 0/None largest 0.00286 | works True
+       scale 1 groups 16 reads 4096 (lost 0) wrong plain 0 parity None mean 0.00002 rms 0.04652 +- 0.00051 largest 0.1776 lowest right 0.6447 / - speed 0.3909 dmin 0.3892 clip 0
+           base groups 4: reads 1024 wrong 0/None rms 0.04710  engines: {'card f4': (4096, 0, None, 0.04652)}
+  K  2 tuning reads  256 spread 0.06602 F_plain 7.57 F_par - | noise free reads 256 wrong 0/None largest 0.00572 | works True
+       scale 1 groups 16 reads 2048 (lost 0) wrong plain 0 parity None mean 0.00004 rms 0.06622 +- 0.00103 largest 0.2619 lowest right 0.4762 / - speed 0.3909 dmin 0.3892 clip 0
+           base groups 4: reads 512 wrong 0/None rms 0.06820  engines: {'card f4': (2048, 0, None, 0.06622)}
+  K  4 tuning reads  128 spread 0.09224 F_plain 5.42 F_par - | noise free reads 128 wrong 0/None largest 0.00858 | works True
+       scale 1 groups 16 reads 1024 (lost 0) wrong plain 0 parity None mean 0.00009 rms 0.09415 +- 0.00208 largest 0.3173 lowest right 0.3653 / - speed 0.3909 dmin 0.3892 clip 0
+           base groups 4: reads 256 wrong 0/None rms 0.09563  engines: {'card f4': (1024, 0, None, 0.09415)}
+  K  8 tuning reads   64 spread 0.13429 F_plain 3.72 F_par - | noise free reads 64 wrong 0/None largest 0.00741 | works True
+       scale 1 groups 16 reads 512 (lost 0) wrong plain 0 parity None mean 0.00018 rms 0.13196 +- 0.00412 largest 0.4707 lowest right 0.0586 / - speed 0.3909 dmin 0.3892 clip 0
+           base groups 4: reads 128 wrong 0/None rms 0.14614  engines: {'card f4': (512, 0, None, 0.13196)}
+  K 16 tuning reads   32 spread 0.21074 F_plain 2.37 F_par - | noise free reads 32 wrong 0/None largest 0.00682 | works False
+       scale 1 groups 16 reads 256 (lost 0) wrong plain 5 parity None mean 0.00036 rms 0.19447 +- 0.00859 largest 0.6166 lowest right 0.0560 / - speed 0.3909 dmin 0.3892 clip 5
+           base groups 4: reads 64 wrong 3/None rms 0.20929  engines: {'card f4': (256, 5, None, 0.19447)}
+   g_1 0.262080243575403 g_2 0.561828291481341 sizes used [0.0, 0.262080243575403, 0.561828291481341, 1.0]
+   without table {'u_of_sizes': [0.418610772372994, 0.765175183241672, 1.0], 'tune0': [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.2955255497250162, 'wrong_plain': 0, 'wrong_parity': None}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.5910510994500324, 'wrong_plain': 21, 'wrong_parity': None}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.8865766491750486, 'wrong_plain': 37, 'wrong_parity': None}, {'K': 8, 'reads': 64, 'largest_error_thirds': 1.3188548182009452, 'wrong_plain': 24, 'wrong_parity': None}, {'K': 16, 'reads': 32, 'largest_error_thirds': 1.7334600657440618, 'wrong_plain': 18, 'wrong_parity': None}], 'test1': [{'K': 1, 'reads': 4096, 'largest_error_thirds': 0.2955255497250162, 'wrong_plain': 0, 'wrong_parity': None}, {'K': 2, 'reads': 2048, 'largest_error_thirds': 0.5910510994500324, 'wrong_plain': 118, 'wrong_parity': None}, {'K': 4, 'reads': 1024, 'largest_error_thirds': 0.8865766491750486, 'wrong_plain': 202, 'wrong_parity': None}, {'K': 8, 'reads': 512, 'largest_error_thirds': 1.3982412834130127, 'wrong_plain': 172, 'wrong_parity': None}, {'K': 16, 'reads': 256, 'largest_error_thirds': 1.989292382863045, 'wrong_plain': 118, 'wrong_parity': None}]}
+
+B2-OO-40  size full  groups {'tune0': 2, 'tune1': 2, 'test1': 16}  step 0.397959 theta -45.5573  zeros H ['0.00001', '0.00000'] L ['0.00002', '-0.00003']  y(g=0) 6.051928370362623e-09  lost {'tune0': 0, 'tune1': 0, 'test1': 0}  slots lost {'tune0': 0, 'tune1': 0, 'test1': 0}
+   speed/dmin noise free 0.3534519672393799 0.47645917534828186 sec {'card f4': 0.042864583333333324}
+  K  1 tuning reads  512 spread 0.06415 F_plain 7.79 F_par - | noise free reads 512 wrong 0/None largest 0.00206 | works True
+       scale 1 groups 16 reads 4096 (lost 0) wrong plain 0 parity None mean 0.00084 rms 0.06397 +- 0.00071 largest 0.2229 lowest right 0.5541 / - speed 0.4115 dmin 0.3847 clip 0
+           base groups 4: reads 1024 wrong 0/None rms 0.06485  engines: {'card f4': (4096, 0, None, 0.06397)}
+  K  2 tuning reads  256 spread 0.09034 F_plain 5.53 F_par - | noise free reads 256 wrong 0/None largest 0.00399 | works True
+       scale 1 groups 16 reads 2048 (lost 0) wrong plain 0 parity None mean 0.00168 rms 0.09045 +- 0.00141 largest 0.3124 lowest right 0.3751 / - speed 0.4115 dmin 0.3847 clip 0
+           base groups 4: reads 512 wrong 0/None rms 0.09098  engines: {'card f4': (2048, 0, None, 0.09045)}
+  K  4 tuning reads  128 spread 0.12735 F_plain 3.93 F_par - | noise free reads 128 wrong 0/None largest 0.00602 | works True
+       scale 1 groups 16 reads 1024 (lost 0) wrong plain 0 parity None mean 0.00336 rms 0.12665 +- 0.00280 largest 0.4696 lowest right 0.0607 / - speed 0.4115 dmin 0.3847 clip 0
+           base groups 4: reads 256 wrong 0/None rms 0.12040  engines: {'card f4': (1024, 0, None, 0.12665)}
+  K  8 tuning reads   64 spread 0.17416 F_plain 2.87 F_par - | noise free reads 64 wrong 0/None largest 0.00585 | works False
+       scale 1 groups 16 reads 512 (lost 0) wrong plain 5 parity None mean 0.00671 rms 0.17741 +- 0.00554 largest 0.6666 lowest right 0.0797 / - speed 0.4115 dmin 0.3847 clip 5
+           base groups 4: reads 128 wrong 0/None rms 0.14307  engines: {'card f4': (512, 5, None, 0.17741)}
+  K 16 tuning reads   32 spread 0.24182 F_plain 2.07 F_par - | noise free reads 32 wrong 0/None largest 0.00622 | works False
+       scale 1 groups 16 reads 256 (lost 0) wrong plain 6 parity None mean 0.01342 rms 0.23211 +- 0.01026 largest 0.7461 lowest right 0.0067 / - speed 0.4115 dmin 0.3847 clip 6
+           base groups 4: reads 64 wrong 1/None rms 0.20086  engines: {'card f4': (256, 6, None, 0.23211)}
+   g_1 0.281482224095924 g_2 0.591877110894882 sizes used [0.0, 0.281482224095924, 0.591877110894882, 1.0]
+   without table {'u_of_sizes': [0.3924545163147027, 0.7382950201283279, 1.0], 'tune0': [{'K': 1, 'reads': 512, 'largest_error_thirds': 0.2148850603849839, 'wrong_plain': 0, 'wrong_parity': None}, {'K': 2, 'reads': 256, 'largest_error_thirds': 0.4297701207699678, 'wrong_plain': 0, 'wrong_parity': None}, {'K': 4, 'reads': 128, 'largest_error_thirds': 0.6071336697140755, 'wrong_plain': 2, 'wrong_parity': None}, {'K': 8, 'reads': 64, 'largest_error_thirds': 0.6446551811549517, 'wrong_plain': 5, 'wrong_parity': None}, {'K': 16, 'reads': 32, 'largest_error_thirds': 0.8595402415399356, 'wrong_plain': 10, 'wrong_parity': None}], 'test1': [{'K': 1, 'reads': 4096, 'largest_error_thirds': 0.2148850603849839, 'wrong_plain': 0, 'wrong_parity': None}, {'K': 2, 'reads': 2048, 'largest_error_thirds': 0.4297701207699678, 'wrong_plain': 0, 'wrong_parity': None}, {'K': 4, 'reads': 1024, 'largest_error_thirds': 0.8595402415399356, 'wrong_plain': 42, 'wrong_parity': None}, {'K': 8, 'reads': 512, 'largest_error_thirds': 1.0744253019249186, 'wrong_plain': 74, 'wrong_parity': None}, {'K': 16, 'reads': 256, 'largest_error_thirds': 1.3165878654905097, 'wrong_plain': 63, 'wrong_parity': None}]}
+
+ A8-85 full step 0.573544 speed 0.33416512608528137 0.3814420700073242 dmin 0.487964391708374 0.3912665545940399 lost 0 twins same True
+    K 1 reads 4096 rms sum 0.4965 rms e free 0.000156 noisy 0.01567 dB free 70.08 noisy 30.02 base 
+    K 2 reads 2048 rms sum 0.7088 rms e free 0.000218 noisy 0.02196 dB free 70.23 noisy 30.18 base 
+    K 4 reads 1024 rms sum 1.0247 rms e free 0.000319 noisy 0.03102 dB free 70.14 noisy 30.38 base 
+    K 8 reads 512 rms sum 1.4653 rms e free 0.000452 noisy 0.04545 dB free 70.21 noisy 30.17 base 
+    K 16 reads 256 rms sum 2.1870 rms e free 0.000668 noisy 0.06612 dB free 70.30 noisy 30.39 base ('69.23', '30.14', 64)
+    K 32 reads 128 rms sum 2.9986 rms e free 0.000902 noisy 0.09199 dB free 70.43 noisy 30.26 base 
+    K 64 reads 64 rms sum 3.9883 rms e free 0.001203 noisy 0.12085 dB free 70.41 noisy 30.37 base ('72.53', '30.94', 16)
+
+ A8-40 full step 0.397950 speed 0.3534519672393799 0.41482508182525635 dmin 0.4766353964805603 0.3828487694263458 lost 0 twins same True
+    K 1 reads 4096 rms sum 0.4626 rms e free 0.000201 noisy 0.02150 dB free 67.25 noisy 26.65 base 
+    K 2 reads 2048 rms sum 0.6520 rms e free 0.000284 noisy 0.02939 dB free 67.22 noisy 26.92 base 
+    K 4 reads 1024 rms sum 0.9280 rms e free 0.000404 noisy 0.04291 dB free 67.23 noisy 26.70 base 
+    K 8 reads 512 rms sum 1.3411 rms e free 0.000604 noisy 0.05766 dB free 66.93 noisy 27.33 base 
+    K 16 reads 256 rms sum 1.9333 rms e free 0.000895 noisy 0.07953 dB free 66.69 noisy 27.72 base ('66.78', '26.37', 64)
+    K 32 reads 128 rms sum 2.8721 rms e free 0.001387 noisy 0.11569 dB free 66.32 noisy 27.90 base 
+    K 64 reads 64 rms sum 3.7636 rms e free 0.001766 noisy 0.18065 dB free 66.57 noisy 26.38 base ('67.15', '28.75', 16)
+
+U-85  size full  groups {'tune0': 0, 'tune1': 0, 'test1': 32}  step 0.573544 theta -33.5194  zeros H ['-0.00000', '-0.00000'] L ['-0.00000', '-0.00000']  y(g=0) None  lost {'test1': 0}  slots lost {'test1': 0}
+   speed/dmin noise free None None sec {'card f4': 0.052965240182692976}
+  K  1 tuning reads    0 spread - F_plain - F_par - | noise free reads 8192 wrong 0/0 largest 0.13079 | works True
+       spread against table 0.01481 noise-free table: mean 0.00066 rms 0.04448
+       scale 1 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean 0.00075 rms 0.04729 +- 0.00037 largest 0.1617 lowest right 0.6766 / 0.8383 speed 0.4001 dmin 0.3400 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.04725  engines: {'card f4': (8192, 0, 0, 0.04729)}
+  K  2 tuning reads    0 spread - F_plain - F_par - | noise free reads 4096 wrong 0/0 largest 0.19514 | works True
+       spread against table 0.02111 noise-free table: mean 0.00133 rms 0.06234
+       scale 1 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean 0.00150 rms 0.06657 +- 0.00074 largest 0.2298 lowest right 0.5403 / 0.7702 speed 0.4001 dmin 0.3400 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.06752  engines: {'card f4': (4096, 0, 0, 0.06657)}
+  K  4 tuning reads    0 spread - F_plain - F_par - | noise free reads 2048 wrong 0/0 largest 0.29357 | works True
+       spread against table 0.02907 noise-free table: mean 0.00265 rms 0.08791
+       scale 1 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean 0.00299 rms 0.09342 +- 0.00146 largest 0.3352 lowest right 0.3296 / 0.6648 speed 0.4001 dmin 0.3400 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.09553  engines: {'card f4': (2048, 0, 0, 0.09342)}
+  K  8 tuning reads    0 spread - F_plain - F_par - | noise free reads 1024 wrong 0/0 largest 0.39115 | works True
+       spread against table 0.04081 noise-free table: mean 0.00531 rms 0.12517
+       scale 1 groups 32 reads 1024 (lost 0) wrong plain 0 parity 0 mean 0.00599 rms 0.13325 +- 0.00294 largest 0.4032 lowest right 0.1937 / 0.5968 speed 0.4001 dmin 0.3400 clip 0
+           base groups 8: reads 256 wrong 0/0 rms 0.13876  engines: {'card f4': (1024, 0, 0, 0.13325)}
+  K 16 tuning reads    0 spread - F_plain - F_par - | noise free reads 512 wrong 3/0 largest 0.55708 | works True
+       spread against table 0.05855 noise-free table: mean 0.01061 rms 0.17897
+       scale 1 groups 32 reads 512 (lost 0) wrong plain 4 parity 0 mean 0.01197 rms 0.18883 +- 0.00590 largest 0.6033 lowest right 0.0512 / 0.3967 speed 0.4001 dmin 0.3400 clip 4
+           base groups 8: reads 128 wrong 1/0 rms 0.19349  engines: {'card f4': (512, 4, 0, 0.18883)}
+  K 32 tuning reads    0 spread - F_plain - F_par - | noise free reads 256 wrong 7/0 largest 0.65986 | works True
+       spread against table 0.08391 noise-free table: mean 0.02123 rms 0.25176
+       scale 1 groups 32 reads 256 (lost 0) wrong plain 14 parity 0 mean 0.02395 rms 0.26669 +- 0.01179 largest 0.7746 lowest right 0.0302 / 0.2254 speed 0.4001 dmin 0.3400 clip 14
+           base groups 8: reads 64 wrong 4/0 rms 0.29199  engines: {'card f4': (256, 14, 0, 0.26669)}
+   eps drawn {'-0.02': 75, '-0.01': 262, '+0.00': 374, '+0.01': 251, '+0.02': 62}
+
+U-40  size full  groups {'tune0': 0, 'tune1': 0, 'test1': 32}  step 0.397950 theta -45.5577  zeros H ['-0.00000', '-0.00000'] L ['-0.00000', '0.00000']  y(g=0) None  lost {'test1': 0}  slots lost {'test1': 0}
+   speed/dmin noise free None None sec {'card f4': 0.05299179106730705}
+  K  1 tuning reads    0 spread - F_plain - F_par - | noise free reads 8192 wrong 0/0 largest 0.15378 | works True
+       spread against table 0.02005 noise-free table: mean 0.00059 rms 0.04937
+       scale 1 groups 32 reads 8192 (lost 0) wrong plain 0 parity 0 mean 0.00093 rms 0.05330 +- 0.00042 largest 0.1838 lowest right 0.6324 / 0.8162 speed 0.4152 dmin 0.3724 clip 0
+           base groups 8: reads 2048 wrong 0/0 rms 0.05122  engines: {'card f4': (8192, 0, 0, 0.0533)}
+  K  2 tuning reads    0 spread - F_plain - F_par - | noise free reads 4096 wrong 0/0 largest 0.21131 | works True
+       spread against table 0.02878 noise-free table: mean 0.00119 rms 0.06854
+       scale 1 groups 32 reads 4096 (lost 0) wrong plain 0 parity 0 mean 0.00187 rms 0.07477 +- 0.00083 largest 0.2772 lowest right 0.4456 / 0.7228 speed 0.4152 dmin 0.3724 clip 0
+           base groups 8: reads 1024 wrong 0/0 rms 0.07273  engines: {'card f4': (4096, 0, 0, 0.07477)}
+  K  4 tuning reads    0 spread - F_plain - F_par - | noise free reads 2048 wrong 0/0 largest 0.33527 | works True
+       spread against table 0.04084 noise-free table: mean 0.00237 rms 0.09646
+       scale 1 groups 32 reads 2048 (lost 0) wrong plain 0 parity 0 mean 0.00374 rms 0.10512 +- 0.00164 largest 0.3352 lowest right 0.3296 / 0.6648 speed 0.4152 dmin 0.3724 clip 0
+           base groups 8: reads 512 wrong 0/0 rms 0.10417  engines: {'card f4': (2048, 0, 0, 0.10512)}
+  K  8 tuning reads    0 spread - F_plain - F_par - | noise free reads 1024 wrong 0/0 largest 0.47353 | works True
+       spread against table 0.05859 noise-free table: mean 0.00474 rms 0.14119
+       scale 1 groups 32 reads 1024 (lost 0) wrong plain 2 parity 0 mean 0.00748 rms 0.15192 +- 0.00336 largest 0.5407 lowest right 0.0713 / 0.4593 speed 0.4152 dmin 0.3724 clip 2
+           base groups 8: reads 256 wrong 0/0 rms 0.15456  engines: {'card f4': (1024, 2, 0, 0.15192)}
+  K 16 tuning reads    0 spread - F_plain - F_par - | noise free reads 512 wrong 9/0 largest 0.67682 | works True
+       spread against table 0.08210 noise-free table: mean 0.00949 rms 0.20363
+       scale 1 groups 32 reads 512 (lost 0) wrong plain 15 parity 0 mean 0.01496 rms 0.22057 +- 0.00689 largest 0.7692 lowest right 0.0221 / 0.2308 speed 0.4152 dmin 0.3724 clip 15
+           base groups 8: reads 128 wrong 5/0 rms 0.23479  engines: {'card f4': (512, 15, 0, 0.22057)}
+  K 32 tuning reads    0 spread - F_plain - F_par - | noise free reads 256 wrong 20/0 largest 0.76426 | works True
+       spread against table 0.11147 noise-free table: mean 0.01897 rms 0.27708
+       scale 1 groups 32 reads 256 (lost 0) wrong plain 27 parity 0 mean 0.02992 rms 0.29783 +- 0.01316 largest 0.9110 lowest right 0.0061 / 0.0890 speed 0.4152 dmin 0.3724 clip 27
+           base groups 8: reads 64 wrong 9/0 rms 0.32913  engines: {'card f4': (256, 27, 0, 0.29783)}
+   eps drawn {'-0.02': 64, '-0.01': 234, '+0.00': 390, '+0.01': 254, '+0.02': 82}
+
+TRIM
+   {'friction_ps': 0.85, 'eps_P': -0.02, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.06975203913388753, 0.06691030383609828], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': 0.051249, 'w_untrimmed': 0.129537, 'all_zeros_in_range': [-0.13735717976227288], 'd_by_my_interpolation': -0.137357, 'd_from_the_first_scan_alone': -0.137312, 'd': -0.137357, 'v_left': 0.0, 'w_left': 0.011296, 'speed': 0.322808, 'density_min': 0.463987, 'v_plus_cell': 0.999878, 'w_plus_cell': 0.012226, 'v_minus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.85, 'eps_P': -0.02, 'zero': 'zero-low', 'points': 11, 'v_at_the_ends_of_the_range': [0.015369966508404567, 0.2009302105444703], 'range_run': [-0.25, 0.25], 'sign_changes': 0, 'v_untrimmed': 0.053481, 'w_untrimmed': -0.024177, 'd': None, 'w_left': None, 'speed': None, 'density_min': None, 'v_plus_cell': None, 'v_minus_cell': None, 'smallest_abs_v_in_range': 0.015054, 'd_there': -0.2}
+   {'friction_ps': 0.85, 'eps_P': -0.01, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.11663272054802816, 0.06456377318292571], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': 0.02916, 'w_untrimmed': 0.064866, 'all_zeros_in_range': [-0.07113523853850195], 'd_by_my_interpolation': -0.071135, 'd_from_the_first_scan_alone': -0.071156, 'd': -0.071135, 'v_left': -0.0, 'w_left': 0.00393, 'speed': 0.320794, 'density_min': 0.474675, 'v_plus_cell': 0.999878, 'w_plus_cell': 0.004861, 'v_minus_cell': None, 'v_left_g_minus': 0.0}
+   {'friction_ps': 0.85, 'eps_P': -0.01, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [0.001228400529681442, 0.1556306627482075], 'range_run': [-0.25, 0.25], 'sign_changes': 2, 'v_untrimmed': 0.025554, 'w_untrimmed': -0.012894, 'all_zeros_in_range': [-0.23438711650259894, -0.14178332894920953], 'd_by_my_interpolation': -0.141783, 'd_from_the_first_scan_alone': -0.139689, 'd': -0.141783, 'v_left': 0.0, 'w_left': 0.118217, 'speed': 0.345517, 'density_min': 0.401358, 'v_minus_cell': -0.999878, 'w_minus_cell': 0.117286, 'v_plus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.85, 'eps_P': 0.01, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.22700299307149036, 0.04408948061637981], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.036315, 'w_untrimmed': -0.0637, 'all_zeros_in_range': [0.07696940154487783], 'd_by_my_interpolation': 0.076969, 'd_from_the_first_scan_alone': 0.076952, 'd': 0.076969, 'v_left': 0.0, 'w_left': -1.2e-05, 'speed': 0.307264, 'density_min': 0.504091, 'v_plus_cell': 0.999878, 'w_plus_cell': 0.000919, 'v_minus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.85, 'eps_P': 0.01, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [-0.023269749323825556, 0.07306578117622564], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.023214, 'w_untrimmed': 0.014211, 'all_zeros_in_range': [0.09173101434652095], 'd_by_my_interpolation': 0.091731, 'd_from_the_first_scan_alone': 0.091666, 'd': 0.091731, 'v_left': 0.0, 'w_left': -0.063308, 'speed': 0.32579, 'density_min': 0.567778, 'v_minus_cell': -0.999878, 'w_minus_cell': -0.064239, 'v_plus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.85, 'eps_P': 0.02, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.2884737389075468, 0.024633480309852938], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.079545, 'w_untrimmed': -0.124883, 'all_zeros_in_range': [0.16124548650505438], 'd_by_my_interpolation': 0.161245, 'd_from_the_first_scan_alone': 0.161305, 'd': 0.161245, 'v_left': 0.0, 'w_left': 0.0046, 'speed': 0.298358, 'density_min': 0.521356, 'v_plus_cell': 0.999878, 'w_plus_cell': 0.005531, 'v_minus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.85, 'eps_P': 0.02, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [-0.033772431981216045, 0.036242545288020546], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.044164, 'w_untrimmed': 0.029445, 'all_zeros_in_range': [0.17116579840165316], 'd_by_my_interpolation': 0.171166, 'd_from_the_first_scan_alone': 0.171195, 'd': 0.171166, 'v_left': -0.0, 'w_left': -0.110156, 'speed': 0.318106, 'density_min': 0.625527, 'v_minus_cell': -0.999878, 'w_minus_cell': -0.111087, 'v_plus_cell': None, 'v_left_g_minus': 0.0}
+   {'friction_ps': 0.4, 'eps_P': -0.02, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.05882301028760395, 0.13637451375609994], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': 0.070375, 'w_untrimmed': 0.105632, 'all_zeros_in_range': [-0.1515373094021494], 'd_by_my_interpolation': -0.151537, 'd_from_the_first_scan_alone': -0.151541, 'd': -0.151537, 'v_left': 0.0, 'w_left': 0.011055, 'speed': 0.294598, 'density_min': 0.485756, 'v_plus_cell': 0.99972, 'w_plus_cell': 0.011899, 'v_minus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.4, 'eps_P': -0.02, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [-0.08674118482325788, 0.2682335146790993], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': 0.059872, 'w_untrimmed': -0.00296, 'all_zeros_in_range': [-0.08818193192892768], 'd_by_my_interpolation': -0.088182, 'd_from_the_first_scan_alone': -0.088169, 'd': -0.088182, 'v_left': -0.0, 'w_left': 0.081274, 'speed': 0.368308, 'density_min': 0.402981, 'v_minus_cell': -0.99972, 'w_minus_cell': 0.08043, 'v_plus_cell': None, 'v_left_g_minus': 0.0}
+   {'friction_ps': 0.4, 'eps_P': -0.01, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.10230024753142572, 0.11416302621430324], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': 0.036921, 'w_untrimmed': 0.051869, 'all_zeros_in_range': [-0.07865952864343313], 'd_by_my_interpolation': -0.07866, 'd_from_the_first_scan_alone': -0.078655, 'd': -0.07866, 'v_left': 0.0, 'w_left': 0.003897, 'speed': 0.287929, 'density_min': 0.496324, 'v_plus_cell': 0.99972, 'w_plus_cell': 0.004741, 'v_minus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.4, 'eps_P': -0.01, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [-0.10506147400566185, 0.22619547987061972], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': 0.029361, 'w_untrimmed': -0.002303, 'all_zeros_in_range': [-0.04502439512055185], 'd_by_my_interpolation': -0.045024, 'd_from_the_first_scan_alone': -0.045015, 'd': -0.045024, 'v_left': -0.0, 'w_left': 0.039957, 'speed': 0.360979, 'density_min': 0.440407, 'v_minus_cell': -0.99972, 'w_minus_cell': 0.039114, 'v_plus_cell': None, 'v_left_g_minus': 0.0}
+   {'friction_ps': 0.4, 'eps_P': 0.01, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.19679002762236708, 0.05873365395642539], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.040195, 'w_untrimmed': -0.049541, 'all_zeros_in_range': [0.08528309890176794], 'd_by_my_interpolation': 0.085283, 'd_from_the_first_scan_alone': 0.085272, 'd': 0.085283, 'v_left': 0.0, 'w_left': -0.00039, 'speed': 0.273718, 'density_min': 0.52104, 'v_plus_cell': 0.99972, 'w_plus_cell': 0.000453, 'v_minus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.4, 'eps_P': 0.01, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [-0.13941633752897764, 0.1452774027816033], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.028173, 'w_untrimmed': 0.003776, 'all_zeros_in_range': [0.04682086980119153], 'd_by_my_interpolation': 0.046821, 'd_from_the_first_scan_alone': 0.046815, 'd': 0.046821, 'v_left': 0.0, 'w_left': -0.038259, 'speed': 0.345886, 'density_min': 0.520993, 'v_minus_cell': -0.99972, 'w_minus_cell': -0.039102, 'v_plus_cell': None, 'v_left_g_minus': -0.0}
+   {'friction_ps': 0.4, 'eps_P': 0.02, 'zero': 'zero-high', 'points': 15, 'v_at_the_ends_of_the_range': [-0.2470619931784208, 0.0256305384153672], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.083404, 'w_untrimmed': -0.096356, 'all_zeros_in_range': [0.17830833599421828], 'd_by_my_interpolation': 0.178308, 'd_from_the_first_scan_alone': 0.178304, 'd': 0.178308, 'v_left': -0.0, 'w_left': 0.003038, 'speed': 0.266129, 'density_min': 0.535216, 'v_plus_cell': 0.99972, 'w_plus_cell': 0.003882, 'v_minus_cell': None, 'v_left_g_minus': 0.0}
+   {'friction_ps': 0.4, 'eps_P': 0.02, 'zero': 'zero-low', 'points': 15, 'v_at_the_ends_of_the_range': [-0.15546789794048665, 0.10670556144000093], 'range_run': [-0.25, 0.25], 'sign_changes': 1, 'v_untrimmed': -0.055138, 'w_untrimmed': 0.00886, 'all_zeros_in_range': [0.09536518997144772], 'd_by_my_interpolation': 0.095365, 'd_from_the_first_scan_alone': 0.095358, 'd': 0.095365, 'v_left': 0.0, 'w_left': -0.074532, 'speed': 0.338489, 'density_min': 0.564108, 'v_minus_cell': -0.99972, 'w_minus_cell': -0.075375, 'v_plus_cell': None, 'v_left_g_minus': -0.0}
+
+OTHER READ ENDS
+   R-SG-85 38.864 step 0.57360 theta -33.526 [(1, '34.59', 16384, 0, 0), (4, '16.41', 4096, 0, 0), (16, '8.23', 1024, 0, 0), (64, '4.30', 256, 0, 0)]
+   R-SG-85 42.864 step 0.57354 theta -33.519 [(1, '33.42', 16384, 0, 0), (4, '15.32', 4096, 0, 0), (16, '6.80', 1024, 0, 0), (64, '3.53', 256, 0, 0)]
+   R-SG-85 46.864 step 0.55375 theta -32.233 [(1, '32.14', 16384, 0, 0), (4, '15.84', 4096, 0, 0), (16, '7.71', 1024, 0, 0), (64, '3.28', 256, 0, 0)]
+   R-SG-40 38.864 step 0.39796 theta -45.562 [(1, '24.29', 16384, 0, 0), (4, '12.21', 4096, 0, 0), (16, '6.75', 1024, 0, 0), (64, '4.22', 256, 0, 0)]
+   R-SG-40 42.864 step 0.39795 theta -45.558 [(1, '25.71', 16384, 0, 0), (4, '13.17', 4096, 0, 0), (16, '7.63', 1024, 0, 0), (64, '4.08', 256, 2, 0)]
+   R-SG-40 46.864 step 0.36275 theta -43.068 [(1, '22.08', 16384, 0, 0), (4, '10.69', 4096, 0, 0), (16, '5.33', 1024, 0, 0), (64, '2.55', 256, 2, 0)]
+   R-OO-85 38.864 step 0.57359 theta -33.526 [(1, '31.93', 16384, 0, None), (4, '16.36', 4096, 0, None), (16, '8.16', 1024, 0, None), (64, '4.91', 256, 0, None)]
+   R-OO-85 42.864 step 0.57355 theta -33.519 [(1, '34.19', 16384, 0, None), (4, '17.32', 4096, 0, None), (16, '8.82', 1024, 0, None), (64, '4.61', 256, 0, None)]
+   R-OO-85 46.864 step 0.55403 theta -32.223 [(1, '30.96', 16384, 0, None), (4, '15.09', 4096, 0, None), (16, '7.00', 1024, 0, None), (64, '3.44', 256, 0, None)]
+   R-OO-40 38.864 step 0.39794 theta -45.560 [(1, '23.64', 16384, 0, None), (4, '12.28', 4096, 0, None), (16, '6.24', 1024, 0, None), (64, '3.23', 256, 1, None)]
+   R-OO-40 42.864 step 0.39796 theta -45.557 [(1, '24.39', 16384, 0, None), (4, '12.25', 4096, 0, None), (16, '7.03', 1024, 0, None), (64, '3.32', 256, 1, None)]
+   R-OO-40 46.864 step 0.36253 theta -43.068 [(1, '20.87', 16384, 0, None), (4, '10.63', 4096, 0, None), (16, '5.61', 1024, 0, None), (64, '3.25', 256, 4, None)]
+   S-SG-85 38.864 step 0.57300 theta -33.507 [(1, '33.31', 8192, 0, 0), (4, '16.27', 2048, 0, 0), (16, '8.13', 512, 0, 0), (64, '-', 128, 0, 0)]
+   S-SG-85 42.864 step 0.57319 theta -33.511 [(1, '35.04', 8192, 0, 0), (4, '16.92', 2048, 0, 0), (16, '8.52', 512, 0, 0), (64, '-', 128, 0, 0)]
+   S-SG-85 46.864 step 0.55346 theta -32.218 [(1, '32.19', 8192, 0, 0), (4, '15.90', 2048, 0, 0), (16, '9.75', 512, 0, 0), (64, '-', 128, 0, 0)]
+   S-SG-40 38.864 step 0.39725 theta -45.486 [(1, '25.94', 8192, 0, 0), (4, '13.50', 2048, 0, 0), (16, '7.21', 512, 0, 0), (64, '-', 128, 2, 0)]
+   S-SG-40 42.864 step 0.39754 theta -45.515 [(1, '25.01', 8192, 0, 0), (4, '11.32', 2048, 0, 0), (16, '5.17', 512, 0, 0), (64, '-', 128, 0, 0)]
+   S-SG-40 46.864 step 0.36285 theta -43.064 [(1, '20.99', 8192, 0, 0), (4, '10.19', 2048, 0, 0), (16, '5.71', 512, 0, 0), (64, '-', 128, 1, 0)]
